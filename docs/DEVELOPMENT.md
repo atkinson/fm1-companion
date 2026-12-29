@@ -376,10 +376,10 @@ saved-data sector at `0x93000`; M-Flasher wrote exactly that 4 KiB sector,
 verified the chip CRC, and saved its own pre-restore backup. The untouched
 original backup was then restored, the same sector was written back and
 verified, and the FM-1 restarted on SLOOP over MIDI. The changed-sector backup
-was a temporary test copy, not a library backup. Firmware **install over
-CoreMIDI** has not been executed on this unit; do one install with the bundled
-official V15 as the way back and watch the in-app install log before trusting it
-with a performance.
+was a temporary test copy, not a library backup. The app's firmware **install
+over CoreMIDI** has also been exercised on this physical FM-1. It is still
+safety-critical software: use the bundled official V15 as the way back and keep
+a full-flash backup before flashing.
 
 ## Roadmap
 
@@ -393,9 +393,9 @@ favorites/package-inspection/no-network half of Iteration 4 are implemented.
 The download and release-notice work is implemented. A focused safety review
 tightened install identity matching, multi-unit install refusal, per-unit
 full-backup gating, helper timeouts, and corrupt-catalogue recovery. The
-changed-sector restore test and the native UX/accessibility pass are complete.
-The remaining verification work is a full VoiceOver/large-text pass and a
-hardware install run.
+changed-sector restore test, the firmware install test and the native
+UX/accessibility pass are complete. The remaining verification work is a full
+VoiceOver/large-text pass.
 
 ## Protocol notes
 

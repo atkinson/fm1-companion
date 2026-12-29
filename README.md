@@ -88,11 +88,10 @@ private.
 
 This is firmware-writing software. Back up first.
 
-- **Firmware installation over USB MIDI is still beta.** The protocol and
-  failure paths are covered by the virtual-device test suite, but a full install
-  has not yet been executed on a physical FM-1. The full-flash backup and
-  restore paths have been tested on hardware. If you install firmware, use the
-  bundled official V15 as your recovery route and watch the in-app install log.
+- **Hardware-tested, still safety-critical.** Firmware installation over USB
+  MIDI has been exercised on a physical FM-1, and the full-flash backup and
+  guarded restore paths are hardware-tested. Use the bundled official V15 as
+  your recovery route and keep a full-flash backup.
 - Restore is a full-chip operation. It replaces the current firmware, presets,
   patterns and projects with the contents of the backup.
 - The app refuses packages that do not match the connected hardware identity,
