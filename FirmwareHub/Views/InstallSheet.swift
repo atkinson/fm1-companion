@@ -285,7 +285,6 @@ struct InstallSheet: View {
                     }
                     .buttonStyle(.plain)
                     .foregroundStyle(Theme.link)
-                    .disabled(session.monitor.isScanning)
                 }
 
                 if session.deviceIsAmbiguous {
@@ -293,10 +292,6 @@ struct InstallSheet: View {
                         .font(.callout)
                         .foregroundStyle(.orange)
                         .fixedSize(horizontal: false, vertical: true)
-                }
-
-                if session.monitor.isScanning {
-                    ProgressView().controlSize(.small)
                 }
 
                 if session.monitor.connectedDevice != nil,

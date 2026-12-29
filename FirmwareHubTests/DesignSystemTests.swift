@@ -163,6 +163,10 @@ extension DesignSystemTests {
         let device = try String(contentsOf: viewsDirectory.appendingPathComponent("DeviceView.swift"), encoding: .utf8)
         XCTAssertTrue(device.contains("switch model.monitor.connectionStatus"))
         XCTAssertFalse(device.contains("model.monitor.status"), "The periodic scan must not swap the disconnected card")
+        XCTAssertFalse(device.contains("isScanning"), "Background scans must not draw or disable controls")
+
+        let install = try String(contentsOf: viewsDirectory.appendingPathComponent("InstallSheet.swift"), encoding: .utf8)
+        XCTAssertFalse(install.contains("isScanning"), "Background scans must not flicker the install sheet")
 
         let settings = try String(contentsOf: viewsDirectory.appendingPathComponent("SettingsView.swift"), encoding: .utf8)
         XCTAssertTrue(settings.contains("switch model.monitor.connectionStatus"))

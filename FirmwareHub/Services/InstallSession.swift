@@ -305,7 +305,7 @@ final class InstallSession {
         if let connected = monitor.connectedDevice {
             return "\(connected.identity.text) · port \(connected.port.name)"
         }
-        return monitor.isScanning ? "Looking for an FM-1…" : "No FM-1 detected"
+        return "No FM-1 detected"
     }
 
     // MARK: Prepare

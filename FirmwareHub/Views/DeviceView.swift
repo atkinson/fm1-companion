@@ -35,20 +35,12 @@ struct DeviceView: View {
             )
             Spacer()
             HStack(spacing: 8) {
-                ProgressView()
-                    .controlSize(.small)
-                    .frame(width: 16, height: 16)
-                    .opacity(model.monitor.isScanning ? 1 : 0)
-                    .accessibilityHidden(!model.monitor.isScanning)
-                    .accessibilityLabel("Scanning for an FM-1")
-
                 Button {
                     model.scanNow()
                 } label: {
                     Label("Scan", systemImage: "arrow.clockwise")
                 }
                 .buttonStyle(.bordered)
-                .disabled(model.monitor.isScanning)
 
                 Button {
                     model.scanNow(probeAll: true)
@@ -56,7 +48,6 @@ struct DeviceView: View {
                     Label(model.hasScannedAllPorts ? "Scan all" : "Scan all ports", systemImage: "antenna.radiowaves.left.and.right")
                 }
                 .buttonStyle(.bordered)
-                .disabled(model.monitor.isScanning)
                 .help("Probe every MIDI port on this Mac, not just the ones that look like an FM-1")
             }
             .padding(.top, 4)
@@ -283,7 +274,6 @@ struct DeviceView: View {
                 }
                 .buttonStyle(.bordered)
                 .accessibilityLabel("Use \(port.name) as the FM-1")
-                .disabled(model.monitor.isScanning)
             }
         }
         .padding(.horizontal, 12)
