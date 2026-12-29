@@ -30,6 +30,10 @@ repository, and check the SHA-256 published with the release.
 
    Then open it normally.
 
+The full-flash backup helper is a separate executable inside the app. If macOS
+blocks it when you start a backup or restore, clear the quarantine on the whole
+app once with the same command. Nothing else in the app needs this.
+
 You can verify the download before opening it:
 
 ```sh
