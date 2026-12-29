@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-27",
+  "packages": [
+    {
+      "firmwareID": "felucca",
+      "file": "felucca-1.8.6.fwsc",
+      "sha256": "65e71cbb4c46e25f49673ab093e4f774cecce0b7f864b77b6a7f3f3f9765afd7",
+      "size": 612216,
+      "product": "FM-1_918",
+      "name": "Felucca",
+      "version": "1.8.6",
+      "author": "Leo Kuroshita (Hügelton Instruments)",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/hugelton/Felucca/tree/v1.8.6"
+    },
+    {
+      "firmwareID": "sloop",
+      "file": "sloop-2.8.5.fwsc",
+      "sha256": "b0446effb840740a3aa5c386ce004e79334e4f833d48d82a9eb5edbfde92ae67",
+      "size": 610076,
+      "product": "FM-1_900",
+      "name": "SLOOP",
+      "version": "2.8.5",
+      "author": "isod89",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/isod89/sloop-fm1/tree/v2.8.5"
+    },
+    {
+      "firmwareID": "sloopdx",
+      "file": "sloopdx-4.0.2+286ef5db.fwsc",
+      "sha256": "286ef5db0b3c683b6a4994cce921d467a338b904b82fe34a94a200eadf48fc16",
+      "size": 610154,
+      "product": "FM-1_940",
+      "name": "sloopDX",
+      "version": "4.0.2",
+      "author": "zvenson",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/zvenson/dxsloop/tree/v4.0.2"
+    },
+    {
+      "firmwareID": "dinghy",
+      "file": "dinghy-0.6.1.fwsc",
+      "sha256": "3850a141d3d7d21c360dc763c0da1dff1fd4f46d3b03d737e86386799872d81c",
+      "size": 612256,
+      "product": "FM-1_996",
+      "name": "Dinghy",
+      "version": "0.6.1",
+      "author": "zvenson",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/zvenson/dinghy/tree/v0.6.1"
+    },
+    {
+      "firmwareID": "zp12",
+      "file": "zp12-3.0.fwsc",
+      "sha256": "3e37b14b43566baf3e0bf18e31266a504b63ec3b1e4d127e1138c5ec9ed4a386",
+      "size": 612919,
+      "product": "FM-1_970",
+      "name": "zp12",
+      "version": "3.0",
+      "author": "zvenson",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/zvenson/zp12"
+    },
+    {
+      "firmwareID": "x0x",
+      "file": "x0x-1.3.1.fwsc",
+      "sha256": "bf42d520804739ce298ebbfdb13176731851b85f95c4c451ce646bc31f91d07b",
+      "size": 609682,
+      "product": "FM-1_9010301",
+      "name": "X0X",
+      "version": "1.3.1",
+      "author": "Charles Vestal",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/charlesvestal/fm1-x0x/tree/v1.3.1"
+    },
+    {
+      "firmwareID": "choralroot",
+      "file": "choralroot-0.47.fwsc",
+      "sha256": "8d23af9e0c6634058ded1cf74c8d22cd2b593894f3962ff1c503b0262069a2b1",
+      "size": 676628,
+      "product": "FM-1_920",
+      "name": "ChoralRoot",
+      "version": "0.47",
+      "author": "Quixotic7",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/Quixotic7/ChoralRootFM1/tree/v0.47"
+    },
+    {
+      "firmwareID": "jangada",
+      "file": "jangada-1.0.1.fwsc",
+      "sha256": "c382e334057bd107294940e456e5c1140754917ba152a1958af3aa1696333588",
+      "size": 610133,
+      "product": "FM-1_910",
+      "name": "Jangada",
+      "version": "1.0.1",
+      "author": "zednaked",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/zednaked/jangada/tree/v1.0.1"
+    },
+    {
+      "firmwareID": "ghoulbox",
+      "file": "ghoulbox-2.4.1.fwsc",
+      "sha256": "306b95a341a49f90d17fb4b555d91c10fef8de04ef5d18a4ff8a7ab41c205886",
+      "size": 610086,
+      "product": "FM-1_900",
+      "name": "GHOULBOX",
+      "version": "2.4.1",
+      "author": "Jason Persinger",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/tree/ghoulbox-v2.4.1"
+    },
+    {
+      "firmwareID": "melodee",
+      "file": "melodee-1.6.1.fwsc",
+      "sha256": "8555dc54670a9e39b352e228cf5fb5ecc877fc2b702f19631f155dd85e58ba66",
+      "size": 668948,
+      "product": "FM-1_91061",
+      "name": "Melodee",
+      "version": "1.6.1",
+      "author": "keremimo",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/keremimo/melodee/tree/v1.6.1"
+    },
+    {
+      "firmwareID": "orbit",
+      "file": "orbit-1.0.1B.fwsc",
+      "sha256": "7309faae591d43cc21490c5a465dc4143ac4e3939c4482c8a1214bc16d61e164",
+      "size": 610032,
+      "product": "FM-1_900",
+      "name": "ORBIT",
+      "version": "1.0.1B",
+      "author": "dspaudio",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/dspaudio/orbit/tree/v1.0.1B"
+    },
+    {
+      "firmwareID": "amb",
+      "file": "amb-1.3.3.fwsc",
+      "sha256": "e914a867ca9a817830cfb364d375ec5870a0edb68b542570840e8a327fe022c9",
+      "size": 616816,
+      "product": "FM-1_7010303",
+      "name": "AMB-1",
+      "version": "1.3.3",
+      "author": "Charles Vestal",
+      "lic": "MPL-2.0",
+      "sourceURL": "https://github.com/charlesvestal/fm1-amb/tree/v1.3.3"
+    },
+    {
+      "firmwareID": "fm106",
+      "file": "fm106-1.02+f3a1229b.fwsc",
+      "sha256": "f3a1229b4176de901191a6ce1da2985daa7de925bedda78bae20325e47190034",
+      "size": 611486,
+      "product": "FM-1_907",
+      "name": "FM-106",
+      "version": "1.02",
+      "author": "PatttF",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/PatttF/fm-106/tree/1.02"
+    },
+    {
+      "firmwareID": "rainbow",
+      "file": "rainbow-1.1.5-rb23.1.fwsc",
+      "sha256": "19993be80d4751625fdcf0d96d802821881bcc42a4ec57d3ba5f4243c8e6a92c",
+      "size": 610086,
+      "product": "FM-1_911",
+      "name": "Rainbow Mode",
+      "version": "1.1.5-rb23.1",
+      "author": "joshbartlettband-web",
+      "lic": "GPL-3.0",
+      "sourceURL": "https://github.com/joshbartlettband-web/felucca-rainbow/tree/main"
+    }
+  ]
+}
