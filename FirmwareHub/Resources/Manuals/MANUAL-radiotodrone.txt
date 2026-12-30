@@ -1,0 +1,1012 @@
+Source: https://matiasbrunacci.github.io/radio-to-drone/#manual
+Firmware: Radio To Drone (radiotodrone)
+Licence: MPL-2.0
+
+Radio To Drone — Wi-Fi Soundscape Machine
+
+Skip to content
+
+Radio To Drone
+
+The Firmware Hub
+↗
+
+ES
+↗
+
+Instrument
+
+Manual
+
+GitHub
+Soon
+
+Emulator
+
+Install
+
+Version 1.4.0 for M-VAVE FM-1
+
+M-VAVE FM-1
+Photo by M-VAVE
+
+Created by
+Matias Brunacci
+
+Tune in to radio stations and field recordings over Wi-Fi. Capture a fragment, stretch it into a texture, and play three tracks while the radio stays live.
+
+Try the emulator
+Read the manual
+
+Tune
+Capture
+Transform
+Sequence
+Mix
+
+The instrument
+
+From signal to texture.
+
+Record sounds as you find them and turn each take into a layer with its own playback engine and effects. The radio has its own channel, so the live source can stay in the mix.
+
+HOME
+Explore the airwaves
+Browse stations by genre or country, explore radio aporee by theme and region, or play your computer through the FM-1 with USB IN.
+
+EDIT
+Three playback engines
+Trim and loop with Clip, build clouds with Grain, or slow time with Stretch.
+
+SEQ / LFO
+Patterns that evolve
+Play step patterns, Euclidean rhythms, three Orbit playheads, or an arpeggiator. Shape pitches with scales and automate parameters with Morph.
+
+GLO / FX
+Three tracks plus radio
+Mix four signals, shape them with Filter, Delay, and Reverb, and resample the result to a track.
+
+Browser emulator
+
+Play Radio To Drone.
+
+Play Radio To Drone 1.4.0 in your browser. Click
+OCT−
+or
+OCT+
+to hold it, and click again to release. To load the example, press
+SAVE
+, turn
+SELECT
+to LOAD SCENE, then press
+SEL
+.
+
+Run
+python3 site/serve.py
+from the project root and open
+localhost:8767
+to enable the emulator.
+
+Open emulator on its own page
+
+User manual
+
+Learn to play.
+
+Labels in capitals match the FM-1 panel and display. Select a capture to enlarge it or view the original 240 × 240 pixels.
+
+First session
+Radio and Wi-Fi
+Capture and trim
+Grain and Stretch
+Sequencers and ARP
+Morph modulation
+Mix and effects
+Scenes and USB audio
+FAQ
+
+Your first session
+
+Start with the example scene, or turn a voice, instrument, or noise from the radio into your first layer.
+
+Load the demo scene
+
+In a fresh emulator session, press
+SAVE
+, turn
+SELECT
+one notch to LOAD SCENE, and press
+SEL
+. The local FM-1 session opens in MIX with three Stretch layers. Its saved takes play offline, and the RADIO channel plays the patch’s Soundscape when connected. With the built-in example, the screen opens in EUCLID. Press
+PLAY
+to hear it and
+GLO
+to explore the mix. If you’ve saved a scene, LOAD SCENE opens that scene. On the FM-1, press
+SEQ
+from HOME and then
+SEL
+with empty tracks to open the built-in example.
+
+LOAD SCENE highlighted in the SAVE menu
+
+EUCLID with three tracks from the example scene
+
+The example scene in MIX
+
+Make a layer from the radio
+
+Connect to 2.4 GHz Wi-Fi
+. In
+HOME
+, choose LIVE RADIOS with
+ALGORITHM
+, browse with
+SELECT
+, then press
+SEL
+to tune in.
+
+With a track free, press
+REC
+from HOME when you hear something you want to keep. Press
+REC
+again to stop early.
+
+In CLIP, trim the take with
+K1
+and
+K2
+. Set
+K3
+to FORWARD to loop it. Switch to GRAIN with
+EDIT
+and press
+PLAY
+. Try turning
+K2
+and
+K3
+as it plays.
+
+When you want to keep the scene, press
+SAVE
+, choose SAVE SCENE, and press
+SEL
+.
+
+Recording a take on Track 1
+
+GRAIN playing the recorded clip
+
+Radio and Wi-Fi
+
+In HOME, the globe shows the source’s location, and white dots mark the sources you can browse with the current choice. The source and its active browser filter appear above the control hints. Long station names scroll within the title row.
+
+Connect the FM-1
+
+The FM-1 needs 2.4 GHz Wi-Fi for streaming.
+A 5 GHz-only network will not appear. A dual-band router can use the same name for both bands as long as 2.4 GHz is enabled.
+Phone hotspot setup
+
+Hold
+OCT−
+and press
+GLO
+. Press
+SEL
+to scan for networks, turn
+SELECT
+to find yours, and press
+PLAY
+. For the password, turn
+K1
+to pick a character and
+K2
+to change rows. Press
+SEL
+to add it and
+OCT−
+to delete, or hold
+OCT−
+to keep deleting. Press
+PLAY
+to connect, then return to
+HOME
+once you see CONNECTED. If joining fails, what you typed is still there when you reopen the same network.
+
+Wi-Fi settings
+
+Available Wi-Fi networks
+
+Password entry grid
+
+Use a phone hotspot
+
+Turn on mobile data and the Wi-Fi hotspot. A 5G cellular connection works fine. The hotspot’s Wi-Fi band is what matters.
+
+iPhone
+Open Settings → Personal Hotspot and turn on Allow Others to Join. On iPhone 12 or later, enable Maximize Compatibility. Keep this screen open while the FM-1 scans.
+
+Android
+Open Settings and search for “hotspot”. In the Wi-Fi hotspot settings, choose 2.4 GHz under Band or AP band and turn off Hidden network. Menu names vary by phone.
+
+Network missing?
+Make sure the router or hotspot broadcasts its name. Move closer and press SEL on the FM-1 to scan again.
+
+Network visible but unable to join?
+Check the password. If the hotspot uses WPA3 only, try WPA2-Personal with a password. If the FM-1 says CONNECTED but stations stay silent, check internet access and try another station.
+
+Choose a source
+
+LIVE RADIOS
+Turn
+PRESETS
+to filter by genre and
+SELECT
+to browse stations. Press
+SEL
+to tune in.
+
+SOUNDSCAPES
+Browse 100 radio aporee field recordings. Turn
+PRESETS
+to choose ALL, WEATHER, BIRDS, WATER, URBAN, MACHINES, HOLLOW, SUBMERGED, or IMPACT. Turn
+SELECT
+to browse matches while the current recording plays, and press
+SEL
+to open the focused one. Hold
+OCT−
+and press
+SEL
+for a random match. The white countdown above the bitrate shows the time remaining.
+
+LIVE MICS
+Browse live field microphones with
+SELECT
+. Press
+SEL
+to listen and
+REC
+to capture. When sharing a recording, credit Locus Sonus Vitae and the contributing recordist.
+Locustream terms
+WORLD
+Turn
+PRESETS
+to change country. Pick a station, live microphone or field recording with
+SELECT
+and press
+SEL
+to tune in.
+
+FAVORITES
+Hold
+OCT+
+and press the lit
+SAVE
+button in HOME to add or remove the focused source. Return to your favorites with
+ALGORITHM
+. The list starts empty.
+
+USB IN
+Plays the sound of a computer connected over USB. It appears only while one is connected.
+How to use USB IN
+
+In HOME,
+PLAY
+starts or stops the radio. If it is tuned in with monitoring turned off, the first press turns monitoring back on.
+
+HOME remembers your last source and selection. If the radio was playing, it resumes after Wi-Fi connects.
+
+Restore the station catalog
+
+If LIVE or WORLD shows only a few stations, connect the FM-1 to Wi-Fi and press
+SAVE
+. Turn
+SELECT
+to SCAN RADIOS, below IMPORT USB AUDIO, and press
+SEL
+. Wait for RADIOS READY, then return to LIVE or WORLD. SCAN RADIOS disappears once the catalog is complete. This recovery option runs on the FM-1.
+
+SCAN RADIOS
+
+RADIOS READY after the catalog has been restored
+
+Complete catalog
+
+Reveal the HOME controls
+
+Hold
+OCT−
+to show
+K1–K4
+and adjust them immediately. You can also turn a K knob once to reveal the controls. The next step of that knob adjusts its value. The controls close after three seconds without a turn.
+
+SOUNDSCAPES
+K1
+sets LENGTH and
+K2
+sets REGION. These filters apply when you choose the next recording.
+K3
+sets END to LOOP, NEXT, or STOP. NEXT chooses another matching recording at the natural end.
+K4
+sets the loop FADE to 35, 70, or 140 ms.
+
+LIVE RADIOS, LIVE MICS, WORLD, FAVORITES, USB IN
+K1
+sets LEVEL,
+K2
+sets PAN,
+K3
+sets the radio’s FX SEND, and
+K4
+switches MON monitoring on or off. LEVEL, PAN, and SEND share their settings with MIX. Turning MON off leaves the stream running.
+
+Soundscapes length, region, end behavior, and loop fade
+
+Radio level, pan, effect send, and monitoring in HOME
+
+Saved and hidden networks
+The FM-1 reconnects to a saved network on its own. A network marked SAVED joins with
+PLAY
+without retyping the password;
+SAVE
+enters a new one. For a hidden network choose the last row, press
+PLAY
+, type the name, press
+PLAY
+, then type the password (empty if the network is open) and press
+PLAY
+. On the Wi-Fi screen,
+PLAY
+turns Wi-Fi off or on.
+USB IN · play your computer
+USB IN brings the sound of a computer into the FM-1, on the same channel as the radio. Connect a USB data cable and HOME moves to USB IN by itself. On the computer, choose
+FM-1 Radio
+as the sound output, then press
+SEL
+. The radio stops and you hear the computer.
+PLAY
+stops it.
+LEVEL, PAN, the filter, Delay, Reverb, and DIAL work as they do with the radio, and
+REC
+captures it to a track. NO SIGNAL means the computer is not sending sound to the FM-1. CONNECT USB means no computer is connected. To go back to the radio, choose another source with
+ALGORITHM
+and press
+SEL
+. The browser emulator does not include USB IN.
+USB IN playing a computer
+DIAL · play the radio
+In HOME, press
+HOME
+again to switch between the globe and DIAL.
+K1
+TUNE moves the needle off the station into static and a whistle; past the edge, another station comes in.
+K2
+sets STATIC,
+K3
+DRIFT, and
+K4
+AUTO station changes every 60, 30, 15, or 8 seconds, or OFF.
+SELECT
+jumps to a random station,
+SEL
+locks the needle, and the keys move it while held.
+ALGORITHM
+changes the source and
+PLAY
+stops or starts.
+REC
+records DIAL as you hear it. It keeps sounding on other pages; return to the globe to switch it off. DIAL settings last until you switch the FM-1 off.
+DIAL with the needle off the station
+
+LIVE with the genre filter
+
+SOUNDSCAPES playing a radio aporee recording
+
+WORLD with the country filter
+
+Empty FAVORITES page
+
+Capture and trim a clip
+
+Each take lives on one of the three tracks. In EDIT, turn PRESETS to switch tracks.
+
+Record a take
+
+Press
+REC
+from HOME, FX, LFO, or another page outside EDIT. If a track is free, recording starts there immediately. MIX records the mix. Other pages capture the clean radio signal when it’s playing, or resample the playing tracks if the radio is stopped. A take runs for up to two seconds. Press
+REC
+again to stop early.
+
+CLIP while recording
+
+Record to a specific track in EDIT
+
+Turn
+PRESETS
+to choose the track and press
+REC
+. An empty track records immediately. If it contains a take, REC TO REPLACE shows its name and
+REC
+blinks. Press
+REC
+again or
+SEL
+to confirm. Press
+HOME
+to dismiss the prompt and stay in EDIT, or press another section button to open that section.
+
+REC TO REPLACE showing the existing take
+
+Edit the waveform
+
+In CLIP, adjust the start and end with
+K1
+IN and
+K2
+OUT. Hold
+OCT+
+for finer adjustments. Use
+K3
+to select ONE SHOT, FORWARD, REVERSE, or PING PONG.
+K4
+switches radio monitoring on or off.
+
+Press
+PLAY
+to play the clip, or use the keys to trigger pitched notes.
+SEL
+toggles the track between DRY and FX. Hold
+OCT−
+for SLICES, AUTO PLAY, FADE, and CLIP GAIN. When AUTO PLAY is enabled, finishing a radio take turns off monitoring and starts the clip.
+OCT−
++
+SEL
+toggles AUTO GAIN for the track. It keeps loud takes at the volume of the radio when both have the same LEVEL, and raises quiet ones.
+
+Trim points, loop direction, and radio monitor
+
+CLIP options while holding OCT−
+
+Grain and Stretch
+
+Press EDIT or turn SELECT in the editor to cycle through CLIP, GRAIN, and STRETCH. The current engine keeps playing as you browse. Press PLAY on the page of the engine you want to use.
+
+Grain · build clouds of sound
+
+K1
+OFFSET chooses where to read the clip.
+K2
+SIZE sets grain length,
+K3
+DENSITY sets how many grains start per second, and
+K4
+SPREAD changes how widely they are scattered. Press
+SEL
+to freeze or release the reading position.
+
+Hold
+OCT−
+for SCAN speed, DRY/WET balance, and INTERVAL between grains. QUALITY applies across all Grain tracks. Choose 22 kHz, 44 kHz, or AUTO to let the firmware adapt to the current load.
+
+Grain position, size, density, and spread
+
+Grain scan speed, mix, interval, and quality
+
+Stretch · slow time
+
+Use
+K1
+to choose 8×, 16×, or 32×, and
+K2
+to select the quality profile. Start on AUTO to let the firmware adjust to the current load. With Stretch on all three tracks while the radio or USB IN plays, AUTO keeps one track at higher quality and the other two sound darker, which avoids gaps. Stretch follows the clip’s trim, loop, and fade settings.
+
+Turn
+K3
+(PITCH) to transpose from −24 to +24 semitones. Turn
+K4
+(FINE) for an offset of −600 to +600 cents in one-cent steps. You can tune a playing track while the playhead and stretch ratio carry on. SAVE SCENE keeps each track’s tuning.
+
+On the GRAIN page,
+PLAY
+starts the cloud and the keys set its pitch.
+
+Stretch ratio, quality, pitch, and fine tuning
+
+Sequencers and ARP
+
+Press SEQ to cycle through STEPS, EUCLID, and ORBIT. PLAY starts or stops the pattern. To switch between Orbit and Steps/Euclid, stop playback first and then start it from the desired page.
+
+Steps and Euclid
+
+In STEPS, turn
+PRESETS
+to choose the track and press the white keys to toggle steps. Set the tempo with
+K1
+. If the clip uses slices, pick which one to trigger with
+K2
+. In EUCLID, the four knobs adjust steps, pulses, rotation, and probability. Track 1 is the inner ring and RADIO is the outer ring. Turn
+ALGORITHM
+to choose a scale. Pitched modes move sampler hits through the scale as the pattern advances. The RADIO ring still controls its rhythmic gate.
+
+Choose RADIO with
+PRESETS
+to sequence the live signal’s gate. In STEPS, the gate opens on marked steps. An empty row lets the radio through continuously. In EUCLID,
+SEL
+toggles the radio between the Euclidean gate and the STEPS row.
+
+Step grid with four lanes
+
+Euclidean pulses arranged in four rings
+
+Orbit · one phrase, three playheads
+
+Enter notes with the keys, move the cursor with
+SELECT
+, and clear the highlighted note with
+SEL
+. Each playhead triggers its track’s clip along the same phrase. Choose a playhead with
+PRESETS
+and use
+K1–K4
+for speed, direction, transposition, and enable. Turn
+ALGORITHM
+to choose the scale for the phrase. Orbit adjusts notes to that scale after transposition.
+
+FWD and REV play in opposite directions. BOUNCE travels back and forth. PARTICLE chooses a programmed note when it reaches an edge. Hold
+OCT−
+to adjust length, BPM, swing, and the playhead’s starting position.
+
+Orbit phrase and playhead controls
+
+Orbit length, BPM, swing, and starting offset
+
+ENV and ARP
+
+In
+ENV
+, pick a track and use
+K1–K3
+for the attack, duration, and release of the notes triggered by STEPS, EUCLID, and ORBIT.
+
+In
+ARP
+, one key triggers a pitched clip. Two or more arpeggiate at the scene’s tempo. Turn
+PRESETS
+to switch tracks and
+SELECT
+to choose the ARP scale.
+K1–K4
+control rate, order, gate length, and HOLD. Press
+SEL
+or
+PLAY
+to clear the selected track’s arpeggio.
+
+ARP, ORBIT, and EUCLID each remember their own scale in a saved scene. Choose Chromatic, Major, Minor, Major Pentatonic, Minor Pentatonic, or Dorian. Chromatic keeps the entered notes in ARP and ORBIT and uses the clip pitch for EUCLID.
+
+In EUCLID,
+SEL
+cycles a track between MANUAL (its STEPS row), CONT (a continuous grain loop), and EUCLID.
+
+Attack, duration, and release in ENV
+
+ARP keyboard with held notes
+
+Modulate with Morph
+
+LFO opens MORPH. A parameter can move between two values, A and B, over time.
+
+Set up a route
+
+Choose a track or RADIO with
+PRESETS
+and a destination with
+SELECT
+.
+
+Set A with
+K1
+, B with
+K4
+, the curve with
+K2
+, and the full A → B → A cycle time with
+K3
+.
+
+Hold
+OCT−
+. Enable ROUTE with
+K3
+and set the track to LOOP with
+K2
+. In HOLD,
+K4
+selects the fixed endpoint. Press
+SEL
+to copy the current parameter value into the selected endpoint.
+
+Modulate level, pan, filter cutoff, and Delay and Reverb sends. Grain adds position, size, density, and spread. Turn the filter on in FX to hear cutoff modulation.
+
+On a Stretch track, select FINE as the Morph destination. Set the A and B offsets from −600 to +600 cents. Press
+SEL
+to copy the track’s current FINE setting to the selected endpoint. The PITCH setting still controls the base transposition.
+
+FINE modulation on a Stretch track
+
+Morph endpoints, curve, and cycle time
+
+Morph route and track mode
+
+Mix and process
+
+MIX has four channels. K1–K3 correspond to the three tracks and K4 controls RADIO.
+
+Level, pan, and sends
+
+Press
+GLO
+or turn
+SELECT
+to cycle through LEVEL, PAN, and FX SEND. In FX SEND, use
+PRESETS
+to select a channel and press
+SEL
+to bypass or re-enable its effects. The send amount is retained while the channel shows FX OFF. To mute or solo a channel, hold
+OCT−
+and turn its knob left or right.
+OCT−
++
+SEL
+clears solo.
+
+The RADIO Delay and Reverb sends follow its channel level. Turning RADIO down to zero or muting it stops new audio from feeding the effects. Existing tails decay naturally. When HOME records the radio into a free track, it captures the clean input. See
+Resample the mix
+for recording from MIX.
+
+Channel levels and meters
+
+Pan controls for tracks and RADIO
+
+Track 1 bypassed with its send amount retained
+
+Filter, Delay, and Reverb
+
+Press
+FX
+or turn
+SELECT
+to change effect pages. Use
+PRESETS
+to select a track or RADIO. The control columns on screen follow
+K1–K4
+from left to right.
+
+FILTER
+Choose a filter type, cutoff, and resonance.
+
+DELAY
+SEND is per channel. TIME, FB, and TONE adjust the shared stereo delay. Hold
+OCT−
+to set stereo or ping-pong with
+K1
+, select FREE, CLOCK, or COMB with
+K2
+, and adjust width and return level.
+
+REVERB
+Set SEND per channel and shape the shared plate with DECAY, DAMP, and PRE DLY. Hold
+OCT−
+for return level, tone, modulation, and how much Delay feeds the Reverb. Press
+SEL
+to freeze or release the tail.
+
+Comb delay
+
+On DELAY, hold
+OCT−
+and turn
+K2
+past FREE and CLOCK to COMB. Keep holding
+OCT−
+and use
+K1
+to choose STEREO or PING PONG. Release
+OCT−
+and raise
+K1
+(SEND) on the channel you want to hear.
+K2
+sets the time from 1.0 to 11.0 ms in 0.1 ms steps,
+K3
+sets feedback up to 90%, and
+K4
+adjusts tone. Try 3.0 ms with moderate feedback, then turn
+K2
+slowly to sweep the resonance.
+
+Comb uses the shared Delay return, so changing the mode affects every track and the radio sending to Delay. The knob position stays the same when you change modes, and the delay time follows the new mode’s range. Before downgrading to firmware older than 1.0.9, switch to FREE or CLOCK and save the scene again.
+
+Comb send, time, feedback, and tone
+
+Hold OCT− and turn K2 to select Comb
+
+In LEVEL and PAN,
+SEL
+mutes or unmutes the focused channel.
+PLAY
+starts or stops that channel, and the keys play the selected track. FILTER types are OFF, LP, HP, and BP.
+
+Filter cutoff and resonance
+
+Delay send and repeats
+
+Plate reverb and its tail
+
+Scenes and USB audio
+
+Save a scene to recall its clips, playback engines, settings, effects, and patterns.
+
+Save and recall
+
+Press
+SAVE
+, turn
+SELECT
+to choose SAVE SCENE or LOAD SCENE, and confirm with
+SEL
+.
+
+EDIT SCENE
+
+Edit the active scene
+
+Open SAVE → EDIT SCENE. Turn SELECT to choose an action and press SEL. Choose the target when prompted. The dialog starts on CANCEL. Turn to CONFIRM and press SEL to apply, or press HOME to go back.
+
+CLEAR SAMPLE
+removes a recording and keeps the track settings and steps.
+CLEAR SEQUENCE
+clears one STEPS row (1, 2, 3 or RADIO) or the ORBIT phrase shared by all tracks.
+CLEAR TRACK
+removes the recording and steps and resets that track.
+RESET SOUND
+returns tracks, radio, mix, and effects to their default sound and keeps takes and patterns.
+NEW SCENE
+discards unsaved work, clears all recordings including the USB slot, and resets the mix and tempo to 100 BPM. The radio keeps its source and playback state.
+
+LOAD SCENE restores the last saved scene. SAVE SCENE replaces it with your current work.
+
+RESET SOUND confirmation
+RECORD RADIO TO with all three tracks full
+Resample the mix
+
+Choose a free destination in MIX.
+Press
+GLO
+to open MIX, turn
+PRESETS
+to select an empty track, and press
+REC
+. Recording starts there immediately. If the selected track is occupied and another track is free, the FM-1 uses the next free track. To resample just one playing track, solo it in MIX before recording.
+PRESETS
+sets the destination preference and solo sets what you hear in the mix.
+
+Replace a take when all three tracks are full.
+Press
+REC
+anywhere outside EDIT to open RESAMPLE TO, or RECORD RADIO TO in HOME while the radio is playing. The selected track is highlighted first. Press
+REC
+or
+SEL
+to use it, or turn
+SELECT
+to choose another destination. If that track is playing, it keeps playing during capture. Press
+HOME
+to dismiss the prompt and stay on the same page, or press a section button to go there directly.
+
+At least one audible sampler track must be playing. Resampling includes the effects returns and happens before the MASTER level. The direct radio is off by default. To include it, turn
+SELECT
+to INCLUDE LIVE RADIO in RESAMPLE TO and press
+SEL
+, or hold
+OCT+
+and press
+REC
+in MIX. The MIX shortcut changes the setting for the next recording. Press
+REC
+on its own to start.
+
+MIX with Track 2 selected and empty
+
+RESAMPLE TO with Track 3 highlighted and live radio off
+
+RESAMPLE TO with INCLUDE LIVE RADIO on
+
+CLIP drawing the waveform during resampling
+
+RESAMPLE READY with the new take in CLIP
+
+Record via USB
+
+The simplest way to sample a computer is to play it with
+USB IN
+and press
+REC
+. To record incoming USB audio without listening first, select a track in EDIT, send audio to the FM-1 from your computer, and press
+OCT−
++
+REC
+. You can also choose
+SAVE
+→ IMPORT USB AUDIO, then press
+REC
+.
+
+USB AUDIO waiting for REC
+
+The saved scene loads when the FM-1 starts. Recordings and settings you have not saved are lost when you switch it off.
+SAVE → EDIT SCENE → RESET SOUND
+returns tracks, radio, mix, and effects to their default sound and keeps recordings, trim, slices, patterns, scales, and tempo.
+MASTER
+sets the output volume.
+Record the FM-1 on a computer
+The FM-1 works as a USB audio input: no mixer or drivers needed. Connect it with a USB data cable, choose
+FM-1 Radio
+as the stereo recording device in an app such as Audacity (44.1 or 48 kHz), and record. You capture the master output, so
+MASTER
+also sets the recording level. If the app records silence, allow it to use the microphone.
+Play it with MIDI
+Send MIDI from a computer or USB host over the USB cable, or use a 3.5 mm TRS type A cable into MIDI IN (DIN and TRS type B need an adapter). A USB-only keyboard cannot plug straight into the FM-1. Notes play a track with its engine: middle C (60) is the recorded pitch, velocity sets volume, each track plays one note at a time, looping tracks sound while held, and with slices each note plays one slice.
+In
+SAVE
+, the last row chooses
+MIDI IN: ANY CH
+(every channel plays the selected track) or
+MIDI IN: CH 1-4
+(channels 1–3 play tracks 1–3, channel 4 controls the radio).
+CC 1 or 20, 21, 22, 23: GRAIN position, size, density, spread.
+CC 7 level, 10 pan, 71 resonance, 74 cutoff, 91 Reverb send, 94 Delay send. These also control the radio.
+With external MIDI Clock, STEPS, EUCLID, ORBIT, ARP, and a CLOCK delay follow its tempo. Start, Continue, and Stop control the sequence.
+MIDI IN: CH 1-4 in the SAVE menu
+
+Frequently asked questions
+
+Which device is supported?
+Radio To Drone is firmware for the M-VAVE FM-1. You can also try the browser emulator without the hardware.
+
+Why can’t I connect to Wi-Fi?
+The FM-1 needs a visible 2.4 GHz network. Check the password and internet connection, move closer to the router, and try WPA2-Personal if your hotspot uses WPA3 only. If your password has symbols you cannot find, update to version 1.2.1 or later. See
+Wi-Fi setup
+.
+
+Why can’t I hear a station?
+Check that Wi-Fi has internet access, press PLAY in HOME, turn up MASTER, check RADIO level and monitoring, and try another station. Some streams are offline or use a format the FM-1 cannot play.
+
+Why does the radio have static or whistles?
+DIAL is on, and it keeps sounding on other pages. Press HOME until you return to the globe. See
+DIAL
+.
+
+Can I play music from my computer through the FM-1?
+Yes, from version 1.4.0. Connect it over USB, choose FM-1 Radio as the computer’s sound output, and press SEL on USB IN. See
+USB IN
+.
+
+Why can’t I find USB IN, or why is it silent?
+USB IN appears only with a computer connected through a USB data cable. A charger, power bank, or charge-only cable does not show it. If you see NO SIGNAL, choose FM-1 Radio as the sound output on the computer and check that something is playing. Windows can still show it as FIELD if you used FM1 Field before.
+
+Why does HOME change when I connect the USB cable?
+HOME moves to USB IN so it is ready to use. The station keeps playing until you press SEL. Turn ALGORITHM to go back to your source.
+
+Why are some buttons dark?
+Only the buttons that act on the current page are lit. The ones that open other pages still work.
+
+Can I play it from a MIDI keyboard or sequencer?
+Yes, over USB from a computer or host, or through MIDI IN with a TRS type A cable. A USB-only keyboard needs a host in between. See
+MIDI
+.
+
+How do I reset the sound without losing my takes?
+Use SAVE → EDIT SCENE → RESET SOUND. It keeps takes and patterns.
+
+Why are there only a few stations?
+If SCAN RADIOS appears in the SAVE menu, connect to Wi-Fi, run it, and wait for RADIOS READY. See
+station catalog recovery
+.
+
+Can I use it without internet?
+Radio streams need internet. Takes kept with SAVE SCENE play offline; the browser emulator also has a built-in Demo radio source.
+
+How do I save or reload my work?
+Press SAVE, choose SAVE SCENE or LOAD SCENE with SELECT, and confirm with SEL. The saved scene loads when the FM-1 starts. See
+scenes
+.
+
+How do I record the mix or USB audio?
+To record the FM-1 on a computer, use it as a
+USB audio input
+. Use REC in MIX to resample to a track. For a computer, play it with
+USB IN
+and press REC. See
+resampling
+and
+USB audio
+.
+
+Why did my recordings disappear after I switched off?
+Takes and settings stay on the FM-1 only after SAVE → SAVE SCENE. Save before switching off.
+How do I update Radio To Drone?
+Run the
+installer
+with the new version. The startup screen shows the version you have. Save your scene first. Updates are meant to keep it, but installing firmware can erase it.
+Can I copy my scenes and takes to a computer?
+There is no tool for that yet. To keep the audio, play it and
+record it over USB
+.
+Can I return to the official firmware?
+Yes. Returning to V15 can erase Radio To Drone scenes, takes, and saved Wi-Fi settings, so record any audio you want to keep first. Follow the
+restoration guide
+.
+
+M-VAVE FM-1
+
+Install Radio To Drone.
+
+Radio To Drone 1.4.0 adds USB IN, which plays your computer through the FM-1. Explore over 500 radio stations and 100 Soundscapes.
+
+Open installer
+
+Install via The Firmware Hub ↗
+
+Download firmware
+
+Try in the browser
+
+Before you install
+
+Switching firmware can erase Radio To Drone scenes, takes, and saved Wi-Fi settings.
+Record over USB
+any audio you want to keep.
+
+Install over USB
+
+Charge your FM-1, connect it with a USB data cable, and close other apps or tabs using MIDI. Follow the installer and keep the cable connected until the FM-1 restarts. Confirm the Radio To Drone startup screen before unplugging.
+
+Return to official V15
+
+Record any audio you want to keep first. Then use
+Back to official V15
+in the Firmware Hub’s Official firmware section.
+
+Firmware Hub’s V15 restoration guide
+
+Creator
+Matias Brunacci
+Creator of Radio To Drone, a Wi-Fi soundscape machine.
+
+Buy me a coffee
+
+Website and manual © Matias Brunacci. Firmware components retain their own licenses, including
+MPL 2.0
+for FM1 Field. See
+GitHub
+for source code and component notices.
+
+Radio To Drone
+
+Firmware by
+Matias Brunacci
+· Built on FM1 Field.
+
+GitHub coming soon
+
+The Firmware Hub ↗
+
+Back to top
+
+Close
+
+View original (240 × 240)

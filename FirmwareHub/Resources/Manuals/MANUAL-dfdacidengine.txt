@@ -1,0 +1,223 @@
+Source: https://drophlex.github.io/DFD-ACID-ENGINE/manual/DFD-ACID-ENGINE-FM1-Manual-EN.pdf
+Firmware: DFD ACID ENGINE (dfdacidengine)
+Licence: GPL-3.0
+
+D F D
+U S E R  M A N U A L  ·  M - V A V E  F M - 1  ·  v 1 . 8 . 2 - d a 2
+E N G L I S H  E D I T I O N
+DARK FUNK DURCAL DESIGN · DESARROLLADO EN POLARIS SOUND LAB · M ÉRIDA , YUCATÁN, M ÉXICO
+Instagram @polaris.sound.lab · YouTube @PolarisSoundLab · ♥  Donate
+ACID
+ENGINE
+S E Q U E N C E R  /  S Y N T H E S I Z E R  /  PAT T E R N  L A B  /
+H A R D W A R E  T W I N
+0000 W E L C O M E
+ACID AND DIRTY ELECTRO, IN YOUR
+HANDS.
+DFD ACID ENGINE for the M-VAVE FM-1 is a ﬁrmware with its own screens and controls: one acid / dirty
+voice playing the web version’s generator, note for note, in 16 styles, 3 scales, 12 keys and 24 seeds
+each, with 19 sounds, a DIRTY page and drums under it.
+S A F E T Y Tested on a real FM-1, and on every build automatically on a computer (the patterns against the web version, the
+voice, every control, the screens, the storage). Back up the music you care about before installing; the installer can always
+take you back to the oﬃcial ﬁrmware. Use it at your own risk.
+fig. 1 · ACID HOUSE, the SOUND page.
+CONTENTS
+Install (and go back) 03
+The screen 04
+Controls 05
+Styles and sounds 06
+The DIRTY page 07
+Drums 08
+Generate, mutate, lock 09
+Recipes and
+troubleshooting
+10
+Credits and support 11
+Built on Felucca 1.8.2 by Hügelton Instruments (its drivers: keys,
+knobs, screen, audio, ﬂash, USB, sequencer). Everything you see
+and play is DFD ACID ENGINE’s own.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N We l c o m e 0 2
+0101 I N S TA L L
+INSTALL, AND GO BACK.
+BACK TO THE OFFICIAL FIRMWARE
+Open the same page, Return to oﬃcial ﬁrmware, pick the oﬃcial FM-1.fwsc (V15 or V16, from m-vave.com): it saves a
+complete backup of what is on the FM-1 to your computer ﬁrst, checks the oﬃcial package and writes it.
+T I P If the FM-1 ever does not start: hold OCT- and OCT+ while powering it on (UPDATE MODE), then use the installer
+page again.
+Connect the FM-1 straight to the computer with a USB-C data cable (no hub). Quit apps that use MIDI (DAWs,
+editors).
+01
+Open drophlex.github.io/DFD-ACID-ENGINE/fm1/install in Chrome or Edge, allow MIDI when asked.02
+First save the music and sounds you care about: with the oﬃcial workbench (oﬃcial ﬁrmware) or the editor (a
+Felucca-based ﬁrmware). Install writes the ﬁrmware; it does not make that backup for you.
+03
+Press Install and keep the cable in until it says it is done (about a minute).04
+The FM-1 restarts: the splash, then ACID HOUSE. Press PLAY.05
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N I n s t a l l  ( a n d  g o  b a c k ) 0 3
+0202 T H E  S C R E E N
+THREE BANDS, ONE GLANCE.
+fig. 2 · DIRTY HOUSE on the DIRTY page, playing.
+BA N D S H OW S
+top the DFD mark, the style (or MY PATTERN after a
+mutation), the tempo (orange while playing)
+middle the 16 steps as a roll: height = pitch, lime notes,
+orange accents, violet slides, blue ties, dots =
+ratchets; the playhead glows. Key and scale on top, the
+DNA lock on the right
+bottom the page (SOUND lime, DIRTY LAB orange with its
+stripe), the sound’s name and the four knobs; what you
+just turned shows large for a moment
+fig. 3 · PRESETS just turned: the style, large.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N T h e  s c r e e n 0 4
+0303 C O N T R O L S
+EVERY CONTROL, ONE JOB.
+C O N T R O L D O E S
+PRESETS STYLE: 16 (10 styles and the DIRTY LAB’s 6 riﬀ families). A style loads its sound, its tempo and a pattern
+ALGORITHM SOUND: 19 (each style’s own and the 9 dirty sounds); the pattern stays
+SELECT TEMPO 40 … 220
+K1 K2 K3 K4 SOUND page: CUT · RES · ENV · DEC. DIRTY page: FILTH · PUMP · ZAP · WIDTH
+OCT+ GENERATE: another seed of the style
+OCT- MUTATE: a few notes, accents, slides change (step 1 stays)
+FX the SOUND / DIRTY page (FX lit = DIRTY)
+SCL the scale: MINOR · PHRYGIAN · DORIAN (the same seed in it)
+ENV the key: C … B, the pattern moves with it
+LFO DNA LOCK: OFF · NOTES · RHYTHM (LFO lit = on)
+ARP DRUMS: OFF · HOUSE · TECHNO · BREAKS · ELECTRO · RAVE (ARP lit = on)
+PLAY play / stop
+HOME about: the controls and the credit (and back)
+EDIT English / Español, remembered
+the keys play the voice over the pattern (slides when you play legato)
+T I P Everything comes back after a power-oﬀ: the pattern, the sound, the style, key, scale, seed, lock and drums.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N C o n t r o l s 0 5
+0404 S T Y L E S
+SIXTEEN STYLES, NINETEEN
+SOUNDS.
+The patterns are the web version’s, computed by its own generator for every style, scale and seed: an FM-1 pattern and
+the web’s with the same style, scale and seed are the same notes.
+S T Y L E B P M
+ACID HOUSE 124
+ACID TECHNO 138
+FILTER HOUSE 122
+BIG BEAT 118
+RAVE 150
+BRAINDANCE 166
+ELECTRO 128
+HYPNOTIC 120
+DIRTY HOUSE 128
+FIDGET 130
+OCTAVE PUMP · ZAP BOUNCE · GRIND 16THS 128
+CALL & RESPONSE · STAB GATE · DROP RIDE 128
+VO I C E S O U N D
+ACID SAW · ACID
+SQR
+one oscillator through the 24 dB ﬁlter,
+accent climbing
+DIRTY three detuned saws and a sub: the wall
+FIDGET two detuned pulses and a saw an octave
+up
+Sounds: the 10 styles’ own, then ROTTEN SAW · TEUTON GRIND ·
+ZAP CANNON · OCTAVE MONSTER · 8-BIT BRUISER · SQUEAL
+PIG · BASS SLAB · GUTTER STAB · RAVE SIREN.
+fig. 4 · FIDGET.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N S t y l e s  a n d  s o u n d s 0 6
+0505 D I R T Y  L A B
+THE DIRTY PAGE.
+fig. 5 · DROP RIDE with SQUEAL PIG.
+K D O E S
+K1 FILTH drive into the ﬁlter and a wavefold after it: the grind
+K2 PUMP the sidechain duck on every beat, in time from PLAY
+K3 ZAP each note starts up to 24 semitones high and falls in
+~70 ms
+K4
+WIDTH
+the detune of DIRTY and FIDGET
+Press FX to come here; turn PRESETS to the riﬀ families (after
+FIDGET) for the DIRTY LAB’s patterns; ALGORITHM to the dirty
+sounds.
+T I P A ﬁlthy start: PRESETS → OCTAVE PUMP, ALGORITHM → TEUTON GRIND, FX, FILTH up, PUMP up, OCT+ until it
+bites.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N T h e  D I R T Y  p a g e 0 7
+0606 D R U M S
+A BEAT UNDER THE ACID.
+fig. 6 · ARP just pressed: DRUMS TECHNO.
+fig. 7 · BIG BEAT over BREAKS: the groove on top of the roll.
+Press ARP and a drum machine plays under the acid line,
+on the FM-1’s second track, with Felucca’s DRUM engine:
+kick, snare, clap, closed and open hats, tom, rim and bell.
+G R O OV E K I T F E E L
+HOUSE 77 four on the ﬂoor, clap on 2 and 4, open hat
+oﬀ the beat
+TECHNO DEEP 16th hats, rim answers, a driving kick
+BREAKS TIGHT a broken kick, snare on 2 and 4, ghost
+snares
+ELECTRO 80 the syncopated kick, snare and clap
+together, tom ﬁlls
+RAVE 10 hats running, snare build at the end of the
+bar
+ARP again: the next groove; after RAVE, OFF.
+Each style brings its own groove (ACID HOUSE → HOUSE,
+ACID TECHNO → TECHNO, BIG BEAT → BREAKS,
+ELECTRO → ELECTRO, RAVE → RAVE). Drums OFF stay
+oﬀ when you change style.
+OCT+ GENERATE also varies the drums: the same style
+and seed always play the same beat.
+T I P Acid techno in two presses: PRESETS → ACID TECHNO, ARP until TECHNO, PLAY. Then sweep CUT.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N D r u m s 0 8
+0707 G E N E R AT E
+GENERATE, MUTATE, LOCK.
+fig. 8 · LOCK NOTES on the DIRTY page.
+D O G E T
+OCT+ another seed of the style: a new line in the same
+genre
+OCT- a mutation: four small changes; press again for
+more. The screen says MY PATTERN
+LFO
+NOTES
+OCT+ keeps the notes where old and new both
+play, changes the rhythm around them
+LFO
+RHYTHM
+OCT+ keeps the timing, accents and slides,
+brings new notes
+SCL  /
+ENV
+the same seed in another scale / key
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N G e n e r a t e ,  m u t a t e ,  l o c k 0 9
+0808 R E C I P E S
+START HERE, FIX IT HERE.
+S Q U E LC H  L I N E
+1. PRESETS → ACID HOUSE
+2. K2 RES high, K3 ENV high
+3. sweep K1 CUT slowly
+4. OCT+ until the riﬀ sticks; LFO → NOTES
+E L E C T R O  F I LT H
+1. PRESETS → DIRTY HOUSE
+2. FX → DIRTY
+3. K1 FILTH up, K2 PUMP up, K3 ZAP 5
+4. ENV for the key of your track
+P R O B L E M T RY  T H I S
+No sound PLAY; the FM-1’s volume; headphones / line out
+Notes double or hang stop and start; nothing else should send MIDI to the FM-1
+The installer does not see the FM-1 a data cable, straight to the computer, Chrome or Edge, quit MIDI apps
+I want the oﬃcial ﬁrmware back the installer page → back to the oﬃcial ﬁrmware (page 03)
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N R e c i p e s  a n d  t r o u b l e s h o o t i n g 1 0
+0909 C R E D I T S
+FREE, OPEN, MADE IN MÉRIDA.
+DFD ACID ENGINE is free software under the GNU GPL-3.0: use it, study it, change it and share it. The
+engine, the generator, the factory patterns, the sounds and this manual are original work.
+PA R T D E TA I L
+Source code github.com/drophlex/DFD-ACID-ENGINE
+Website, web version, every
+manual
+drophlex.github.io/DFD-ACID-ENGINE
+Built with JUCE 8 (the plug-in, AGPL / GPL-compatible use), Felucca 1.8.2 by Hügelton Instruments (the
+FM-1 drivers, GPL-3.0)
+D F D
+ACID ENGINE
+DARK FUNK DURCAL DESIGN · DESARROLLADO EN POLARIS SOUND LAB · MÉRIDA, YUCATÁN,
+MÉXICO
+Instagram @polaris.sound.lab · YouTube @PolarisSoundLab
+♥  Keep it free · Donate with PayPal
+Independent software, not affiliated with or endorsed by Roland Corporation or M-VAVE. Roland, TB-3, M-VAVE and FM-1 are
+trademarks of their owners, used only to describe compatibility. No warranty.
+D F D  /  AC I D  E N G I N E  ·  F M - 1  M A N UA L  ·  E N C r e d i t s  a n d  s u p p o r t 1 1

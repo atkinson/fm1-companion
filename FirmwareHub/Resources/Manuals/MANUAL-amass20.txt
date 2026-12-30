@@ -1,0 +1,248 @@
+Source: https://raw.githubusercontent.com/krachmaninoff/amass-20/main/docs/AMASS-20-cheat-sheet.pdf
+Firmware: AMASS-20 (amass20)
+Licence: MPL-2.0
+
+M-VAVE FM-1    CONTROL MAP
+SEQ   Open patch field
+SELECT Column K1 Row SEL Pick jack
+ARP opens Sounds. EDIT opens Synths. Turn PRESET and press SEL to switch synth while keeping your patch.
+01 Performance
+Keys Play F3 to G5. Any control skips the intro.
+MASTER Set the output level.
+OCT - Lower the next notes by one octave (min -4).
+OCT + Raise the next notes by one octave (max +4).
+PLAY Panic: silence notes and stop transport.
+REC Hold to close the manual switch.
+02 Sound navigation
+HOME Return to the filter page.
+ALGO Cycle through the eight module pages below.
+EDIT Alternate oscillator 1 and oscillator 2.
+ENV Alternate envelope 1 and envelope 2.
+LFO Alternate the two modulation and ESP pages.
+FX held Turn a parameter knob in fine steps.
+SEL Enter the patch field from a sound page.
+03 Browse sounds    ·    ARP opens the library
+PRESET Scroll mixed sounds. ARP clears the filter.
+ALGO / K2 Filter by category / by synth.
+SEQ MAP previews wiring. LIST returns to Sounds.
+SELECT Step through routes when two or more exist.
+LFO Isolate the selected route.
+SEL Load sound and rack. Confirm to discard edits.
+K1 Sort: mixed (default), number, synth or A-Z.
+HOME Back out one level.
+04 Store a sound    ·    SAVE opens user slots
+Before save Release the keys and let the sound fade.
+PRESET Choose a destination from U01 to U16.
+K1 Move the name cursor.
+K2 Change the selected character.
+SEL Save current rack and patch. Confirm to replace.
+HOME Cancel without saving.Amber: jack. Teal: source. Filled key, outlined action.
+05 Sound pages K1 K2 K3 K4
+Filters HP cutoff HP peak LP cutoff LP peak
+01   Oscillator 1 Wave Scale Pulse width Level
+02   Oscillator 2 Wave Scale Pitch interval Level
+03   Pitch Master tune Glide MG depth (Total) EG1 depth (Ext)
+04   Filter modulation HP from MG HP from EG2 LP from MG LP from EG2
+05   Envelope 1 Delay Attack Release EG2 hold
+06   Envelope 2 Attack Decay Sustain Release
+07   MG and ESP MG rate Shape Input gain Threshold
+08   ESP and filter Low cut High cut CV adjust Early or late model
+06 Patch field    ·    SEQ opens the field
+SELECT Turn left or right to choose a column.
+K1 Turn to move up or down a row.
+K2 Jump to the next connected input.
+K3 Cycle Patch, Probe and Routes.
+K4 Set the manual wheel position.
+SEL Press at each jack to connect the two ends.
+LFO Isolate the selected route.
+EDIT Pull cable? SEL removes, HOME cancels.
+FX Undo wiring. In Routes, redo (12 steps).
+SEQ Request clear-all. Confirm with SEL.
+HOME Cancel the pending operation.
+07 I/O setup    ·    GLO opens setup
+SEL Switch USB role. Use external power for host.
+EDIT Feed USB audio to ESP in device mode.
+LFO ESP: K1 gain, K2 low, K3 high, K4 threshold.
+ESP SELECT Left: fast tracking. Right: smooth tracking.
+08 Analog response    ·    FX from setup
+SEL Toggle analog response.
+K1 Set oscillator character.
+K2 Set filter drive.
+K3 Set pitch drift.
+K4 Turn right to enable pot travel, left to disable.
+FX Return to setup.
+09 MIDI and clock    ·    GLO twice
+K1 Set input channel: omni or 1 to 16.
+K2 Choose internal, TRS or USB clock.
+K3 Set internal tempo: 20 to 300 BPM.
+K4 Set MG sync: free or 1/16 to one bar.
+SEL Start or stop the internal clock.
+REC Continue stopped internal transport.
+ENV Toggle USB clock out while internal is stopped.
+FX Toggle program changes.
+GLO Return to setup.
+10 Controller learn    ·    MIDI page
+SELECT Choose the target parameter.
+EDIT Arm or cancel learning.
+LFO Clear the selected assignment.
+Allowed CC 16-31, 75-79, 81-83, 85-90.
+11 Incoming MIDI
+Notes Play with pitch bend and sustain.
+CC 1 Manual wheel.
+CC 71 Low-pass peak.
+CC 74 Low-pass cutoff.
+CC 80 Manual switch.
+CC 0 = 0 PC 0-47: classic. 48-63: user. 64-78: racks.
+CC 0 = 1 PC 0-15: user slots only.
+GLO then ENV: K1 priority, K2 sustain, K3 clock loss, K4 boot sound. FX toggles USB CC feedback.
+EDIT sends a USB patch. SEL arms receive. SAVE twice when quiet to store preferences. Back up first.
+12 Patch jacks Inputs   ·   One source per jack Outputs   ·   Feed multiple inputs
+Pitch and keyboard VCO12, VCO2, FREQ KEY, GATE
+Signal path EXT, HPF, LPF, GAIN OUT
+Envelopes TRIG (both), TRG1 (EG1 only) EG1, REV1, REV2
+Modulation and noise TOTAL TRI, PULS, WHITE, PINK
+Manual controls - WHEEL, SW
+Sample and hold SAMP, CLOCK HOLD
+Row 5 module Columns 4-5: SIG, CTRL on MS-20 Column 6: VCA on MS-20
+External signal processor INPUT AMP, BAND, CV, ENV, TRIG (detector)
+AMASS-20   /   v1.3 1 / 3 github.com/krachmaninoff/amass-20
+M-VAVE FM-1    PATCHBAY SYNTHS
+16 SYNTHS   /   63 FACTORY SOUNDS
+F01-F48: MS-20. F49-F63: original racks inspired by the styles below.
+Load a preset to hear its synth. To keep your own patch, press ARP then EDIT, turn PRESET and press SEL.
+MS-20 F08  GLASS DICE
+Korg MS-20 · Subtractive synthesis
+Two resonant filters turn a thick bass into a
+sharp whistle. Pull FREQ. The filter keeps
+stepping as the pitch settles.
+PRISM F49  BENT GLASS
+Buchla-style wavefolder
+Folding the wave back on itself adds a bright,
+brassy rasp. Replace TRI with WHEEL at
+FOLDS. Sweep K4.
+ORBIT F50  LUNAR DUST
+DX-style FM · Phase modulation
+One oscillator shifts the phase of another.
+Listen for a glassy chime that turns metallic.
+Pull INDEX to steady it.
+RATCHET F51  TOOTH BELT
+Prophet-style hard-sync lead
+Each cycle restarts a second oscillator. Its
+growl sweeps up while the note stays put. Try
+WHEEL into RATIO.
+ANCHOR F52  TIDAL BASS
+SH-101-style sub-octave bass
+A divider adds a deep tone one octave below
+the key. Pull DEPTH to hear the pulsing bass
+become continuous.
+CHANCEL F53  HIGH LOFT
+Hammond-style drawbar organ
+Upper harmonics swell above a round,
+flute-like tone. Patch WHEEL to STOPS and
+raise K4 for a brighter reed.
+ALLOY F54  GILT EDGE
+Additive bell synth · Inharmonic tones
+An off-harmonic upper tone gives each strike
+a bright metallic ping. Pull STRIK to hear it
+fade as the note rises.
+TRESTLE F55  FELT BRIDGE
+Karplus-Strong-style string model
+Noise excites a short loop. A grainy attack
+gives way to a pitched twang. Try PINK into
+EXCIT for a softer scrape.
+CANE F56  WIND COLUMN
+Waveguide woodwind · Reed and bore
+A nonlinear reed feeds a tuned tube. The tone
+alternates between breath and buzz. Try TRI
+into AIR for softer pulses.
+THROAT F57  OPEN MOUTH
+FOF-style vocal formant synth
+A shifting band of harmonics suggests
+changing vowels. Hold one note and sweep
+WHEEL into MOUTH with K4.
+GONG F58  DARK BRONZE
+West Coast complex oscillator
+Two oscillators bend each other, producing a
+dark clang with beating overtones. Patch
+WHEEL to MASS and turn K4.
+RELAY F59  BIT SPLICE
+CMOS logic synth · Exclusive OR
+Two pulse states combine into a hollow, buzzy
+lead. Patch TRI to B to flip the pulse pattern at
+the MG rate.
+LOOM F60  WARP THREAD
+Modular sample-and-hold synth
+A pitch-linked clock freezes tiny slices of the
+waveform. Sweep WHEEL into RATE for a
+grainy, ringing edge.
+TERRACE F61  CHALK STAIRS
+Low-bit digital synth · Quantization
+A staircase of voltage levels gives the note a
+gritty edge. Pull BITS to hear a fixed
+resolution instead of two.
+EMBER F62  COAL PULSE
+Buchla-style low-pass gate
+Brightness and volume decay together like a
+wooden pluck. Replace PULS with TRI at
+OPEN for a softer swell.
+MURMUR F63  NIGHT FLOCK
+String ensemble · Detuned triangles
+Closely spaced pitches drift in and out of
+phase, giving a soft chorus. Patch WHEEL to
+SPACE to vary the beating.
+Same grid on every synth. Row 5 ends with the rack module. Editors: EDIT output, ENV stage and level, LFO cycle.
+AMASS-20   /   v1.3 2 / 3 github.com/krachmaninoff/amass-20
+M-VAVE FM-1    SOUND EDITORS
+ALGO   /   EIGHT SOUND PAGES
+Turn either way. The top counter wraps from 8/8 to 1/8.
+From HOME: EDIT toggles 1/2, ENV toggles 5/6, LFO toggles 7/8. Hold FX while turning a knob for fine steps.
+01 Oscillator 1
+Choose a waveform and octave.
+With pulse selected, turn Width
+to thin or thicken the tone. Level
+feeds the mixer.
+K1 Wave   K2 Scale   K3 Width   K4 Level
+02 Oscillator 2
+Mix in the second voice. Tune it
+just off unison for slow beats, or
+up seven semitones for a fifth.
+K1 Wave   K2 Scale   K3 Pitch   K4 Level
+03 Pitch control
+Tune both oscillators. Glide
+slides between notes. Raise
+MG/T for vibrato or EG1/EXT for
+a pitch sweep.
+K1 Tune   K2 Glide   K3 MG/T   K4 EG1/EXT
+04 Filter modulation
+K1 and K2 move the high-pass
+cutoff. K3 and K4 move the
+low-pass cutoff. Try K4 with a
+short decay on page 6.
+K1 HP MG   K2 HP EG2   K3 LP MG   K4 LP EG2
+05 EG1 and EG2 hold
+Delay postpones EG1, Attack
+sets its rise and Release its fall.
+K4 belongs to EG2: it delays
+release after key-up.
+K1 Delay   K2 Attack   K3 Release   K4 Hold 2
+06 Envelope 2
+Shape loudness over a note.
+Lower Sustain and shorten
+Decay for a pluck. Watch the
+stage name and live level bar.
+K1 Attack   K2 Decay   K3 Sustain   K4 Release
+07 Modulation and ESP
+Set modulation speed and
+skew. The marker tracks the
+cycle. Amp and Threshold set
+external signal gain and trigger
+level.
+K1 MG rate   K2 Shape   K3 Amp   K4 Threshold
+08 ESP and filter type
+Narrow the external signal band
+and scale its pitch voltage. K4
+switches the main filters
+between Early and Late.
+K1 Low cut   K2 High cut   K3 CV adj   K4 Filter
+HOME returns to filters. SEQ opens the patch field. In Sounds, ALGO filters by category instead of changing pages.
+AMASS-20   /   v1.3 3 / 3 github.com/krachmaninoff/amass-20

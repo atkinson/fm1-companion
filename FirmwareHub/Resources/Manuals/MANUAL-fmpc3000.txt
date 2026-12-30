@@ -1,0 +1,50 @@
+Source: https://jazzyrhythmer.github.io/fmpc3000/manual/
+Firmware: FMPC3000 (fmpc3000)
+Licence: GPL-3.0
+
+FMPC3000 Manual
+
+Skip to the manual
+
+FMPC3000
+FOR FM-1
+OVERVIEW
+FEATURES
+GET STARTED
+MANUAL
+EDITOR
+STUDIO
+FOR FM-1 & SMK37
+JAZZY
+RHYTHMER
+FMPC3000
+FOR MPC SAMPLE
+RHYTHMER
+FOR MAC & WINDOWS
+RHYTHMER
+
+Contents
+
+FMPC3000 /
+Manual
+
+FMPC3000 is a fork of Hortator by DEADACTIVE, built on Felucca by Leo Kuroshita (@kurogedelic),
+Hügelton Instruments
+. GPL-3.0, no warranty.
+Hortator source
+.
+
+Drum algorithms (Plaits, stmlib), GRIDS and the compressor (Streams): Emilie Gillet,
+Mutable Instruments
+. SKIN and RESON:
+DaisySP
+. Samples: Versilian Studios VSCO-2 CE and VCSL (CC0 1.0). The device screens' font: Terminus (Dimitar Toshkov Zhekov, SIL OFL 1.1). Machinedrum is a trademark of Elektron; M-VAVE and FM-1 are trademarks of their owners; FMPC3000 is not affiliated with either.
+
+FMPC3000
+FOUR SAMPLES. THAT SWING.
+JAZZY RHYTHMER ↗
+MANUAL →
+STUDIO ↑
+FREE & OPEN SOURCE · GPL-3.0 · 2026
+CREDITS / LICENCE
+SOURCE ↗

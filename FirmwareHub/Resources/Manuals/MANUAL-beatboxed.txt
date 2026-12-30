@@ -1,0 +1,153 @@
+Source: https://madmooneyham.github.io/BeatBoxed/cheatsheet/
+Firmware: BeatBoxed (beatboxed)
+Licence: GPL-3.0
+
+BeatBoxed Cheat Sheet
+
+BEATBOXED
+
+2.0 · a rhythm game for the M-VAVE FM-1 · cheat sheet
+
+Play it
+Read me
+Releases
+
+Start
+
+1
+Open
+the game
+in
+Chrome or Edge
+(they have Web MIDI). No FM-1? Play on the computer keyboard right away.
+
+2
+Plug the FM-1 in over USB. The first time, allow MIDI when the browser asks.
+
+3
+
+Your FM-1 → Install the controller firmware
+, once. The FM-1 goes silent: the browser makes all the sound.
+
+4
+
+Setup → Latency tap test
+, once, on the speakers or headphones you'll play on.
+
+5
+Pick a track and a level, press
+PLAY
+. Notes fall onto the drawn FM-1: press the key they land on.
+
+The notes
+
+Tap
+Press the key the note lands on, as it lands.
+
+Black note
+The black key it falls toward (the tune's sharps and flats).
+
+Chord
+Two notes joined by a bright bar: press them together.
+
+Hold
+A note with a tail: keep the key down to the end for bonus points. Letting go early is never a miss.
+
+Turn
+A band marked ↻ or ↺: turn a knob that way while it passes. On Expert it names the knob (K1-K4, in its colour).
+
+Fullness: the music is the meter
+
+A song starts as the full band. Miss a run of notes and it thins out, one layer of instruments at a time.
+
+Play your way back and the layers return. A single miss mutes nothing, and it never falls silent.
+
+A long combo heats up the picture (at 10, 25, 50 and 100); a miss cools it.
+
+The levels
+
+Level
+The chart
+
+Easy
+The outline of the tune, in whole phrases.
+
+Normal
+The main line, without its fastest details.
+
+Hard
+Nearly the whole part, with chords and fast runs.
+
+Expert
+The part as it is played.
+
+Playing style
+(menu, or Setup): how strict the keys and knobs are, at any level. Relaxed: key zones, no black keys, the turns play themselves. Standard (+30% score): nearby keys, black keys by group, the named knob. Strict (+50%): exact keys, the named knob the right way. Without an FM-1 the turns play themselves.
+
+Practice
+(beside Play): 50-100% speed, looping any bars you drag over. ↑ ↓ change the speed, Esc or HOME pauses, and again goes back.
+
+Setup → Notes
+
+Note speed; when the keys light up (as a note appears, halfway, or just before it lands), on the FM-1 and on screen; note size; light trails; Full or Calm effects.
+
+The score
+
+Judgement
+Timing
+Share
+
+Marvelous
+within 25 ms
+100%
+
+Perfect
+within 50 ms
+98%
+
+Great
+within 100 ms
+60%
+
+Good
+within 150 ms
+20%
+
+Miss
+later, or not at all
+0, the combo ends
+
+Every note, turn and hold's end scores, times the combo's multiplier: ×2 from 10 in a row, ×3 from 25, ×4 from 50, back to ×1 on a miss. The grade comes from the accuracy alone. Stray presses (Setup) are free unless you choose to have them break the combo or count as misses, for a bigger bonus. A hold kept to the end is OK!; let go early, NG (no miss, but no full combo).
+
+Grade
+Score
+
+AAA
+990,000 and up
+
+AA
+/
+A
+950,000 / 900,000
+
+B
+/
+C
+/
+D
+800,000 / 700,000 / below
+
+E
+failed (failing on)
+
+Full combos: FC no misses, PFC nothing under perfect, MFC all marvelous. Failing is off unless you pick the life gauge or sudden death in Setup.
+
+Going back
+
+BeatBoxed's firmware replaces the one on your FM-1. To return, install your previous firmware with its own installer (Penumbra's web installer can also put M-VAVE's own firmware back).
+
+BeatBoxed by Lunar Eclipse Forge · GPL-3.0
+
+Tracks: BeatBoxed's own, and classics from their public-domain scores
+
+madmooneyham.github.io/BeatBoxed

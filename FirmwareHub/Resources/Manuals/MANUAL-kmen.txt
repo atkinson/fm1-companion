@@ -1,0 +1,145 @@
+Source: https://github.com/oliverstej-ux/kmen-fm1/blob/main/docs/cheatsheet.pdf
+Firmware: KMEN (kmen)
+Licence: MPL-2.0
+
+Live tekno for the M-VAVE FM-1
+Lit means playing. Green is in your hand.
+MASTER SELECT
+PRESETS ALGORITHM
+KNOB 1 KNOB 2 KNOB 3 KNOB 4
+OCT − OCT +
+FX
+effects
+SEL
+hold +
+ENV
+groove
+LFO
+melody
+EDIT
+drums
+GLO
+sounds
+HOME
+main
+SAVE
+slots
+ARP
+melodies
+SEQ
+steps
+PLAY
+STOP
+REC
+record
+1 2 3 4 5 6 7 8 9 10 11
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+tempo
+sound track
+PUNCH LENGTH DIRT TUNE
+scene before next scene
+KICK
+BASS
+HAT
+CLAP
+PERC
+ACID
+STAB
+DRONE
+1-8: TRACKS ON AND OFF 9-16: PATTERNS OF YOUR TRACK
+BLACK 1-10: HOLD FOR AN EFFECT HOLD: DROP
+START
+PLAY
+start, stop. Hold: autopilot
+ALGORITHM
+which track is in your hand
+Knobs 1-4
+kick: PUNCH, LENGTH, DIRT, TUNE
+SEL + knobs
+kick: DRIVE, RUMBLE, CLICK, ROOM
+DROPS
+Hold black 11
+the tension climbs. Let go: it lands
+FX three times
+the DROPS page
+White 1-8
+DROP KICK COIL DIVE SINK HALF
+CHOK HUSH
+FX four times
+FAKE FALL GALP STAK ROLL SPIN WAIL
+3TIM
+Black keys
+what it lands in
+White 13-16
+when it lands
+DICE
+ENV
+a whole new groove
+ENV + white 1-8
+TRIBE, HYPNOTIC, HARD, PSY,
+TRIBECORE, MENTAL, HARDCORE,
+DARKPSY
+LFO / EDIT / GLO
+new melody / drums / sounds
+Die + knob
+chance in small doses
+Hold SAVE
+undo. SEL + SAVE: forward again
+MELODY
+ARP once
+hold a white key, it runs
+ARP twice
+64 ready melodies, loops
+ARP three times
+play by hand, it answers
+SEL + REC
+keep the last four bars
+SEQ
+sixteen steps on the white keys
+SOUND
+PRESETS
+24 sounds a track
+OCT
+the next four knobs
+SELECT on its page
+the sound moves in time
+SEL + PRESETS
+MUTATE, bar by bar
+REC + knob
+the knob repeats your hand
+Tap SEL
+the sound as new
+LOST?
+HOME
+the main screen, always
+Hold SEL
+what the keys do here
+Hold HOME
+settings, CLEAN START last
+SEL + HOME
+stop all that moves
+EFFECTS
+FX
+the whole mix on knobs
+FX twice
+27 effects on the keys
+SEL + key
+the effect stays
+SEL + SELECT
+TRIP: all but the kick sinks
+Tap SEL
+these effects off, again: back
+SCENES AND SAVING
+Tap OCT
+next scene, right now
+Hold OCT
+it ﬂows in over 4, 8 or 16 bars
+OCT + SELECT
+crossfade by hand
+SEL + white 9-16
+straight to a scene
+SAVE
+sixteen slots
+SAVE + white
+straight to a slot
+Knobs shown for the kick. Hold SEL anywhere: the screen says what the keys do. kmen.app

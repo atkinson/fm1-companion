@@ -1,0 +1,7 @@
+Source: https://jpark-spec.github.io/fmy262/#help
+Firmware: FMY262 (fmy262)
+Licence: GPL-2.0
+
+FMY262 Workbench
+
+FMY262 Workbench

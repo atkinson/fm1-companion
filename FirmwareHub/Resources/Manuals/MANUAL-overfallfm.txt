@@ -1,0 +1,226 @@
+Source: https://delirioux.github.io/overfall-fm/cheatsheet/
+Firmware: Overfall FM (overfallfm)
+Licence: GPL-3.0
+
+Overfall FM cheat sheet
+
+over
+fall
+
+fm
+Cheat sheet for version 1.0
+
+White: tap.
+
+Orange: hold.
+The buttons in the order of the FM-1.
+
+FX
+Open the track, then its next page
+Delete the track: SEQ confirms
+
+SCL
+Key, scale, chords
+UNDO, again: forward
+
+ENV
+Add a track
+Fill
+
+LFO
+–
+Filter sweep
+
+EDIT
+Step editor
+Tape stop
+
+GLO
+Mixer, style, live, patterns, chain, master
+
+HOME
+Back to your tracks
+Start page, then HOME: menu, MIDI, REC, system, DIAG
+
+SAVE
+Sessions, again: patterns
+CATCH the last bar you played
+
+ARP
+–
+Break, back on the 1
+
+SEQ
+Enter, everywhere
+GENERATE new parts
+
+PLAY
+Start, pause
+Fade out, stop
+
+REC
+Record keys or MIDI, again: stop
+Wobble
+
+PRESETS
+next track, or next in a list
+
+SELECT
+tempo, from any page
+
+KNOB 1–4
+the four settings on the screen
+
+OCT−
+
+OCT+
+octave;
+hold: wash, throw
+
+Your first groove
+PRESETS
+to COMPOSE A GROOVE, then
+SEQ
+.
+KNOB 1
+picks a style,
+SEQ
+writes it.
+PLAY
+. Hold
+SEQ
+on GROOVE for a new take.
+SAVE
+,
+KNOB 1
+picks a place,
+SEQ
+keeps it.
+
+Build it yourself
+Start with NEW EMPTY GROOVE.
+ENV
+adds a track:
+PRESETS
+picks,
+SEQ
+adds. Up to six.
+PRESETS
+picks a track. Play it on the keys.
+GLO
+is the mixer: level, pump, energy, mute and solo.
+
+Shape the sound
+FX
+turns a track’s pages: instrument, sound, effect, arp, gate, LFO, space, pump, feel, manual.
+Instrument:
+
+KNOB 1
+browses,
+KNOB 2
+kind,
+KNOB 3
+mood,
+KNOB 4
+glide.
+Sound edit:
+
+SEQ
+on SOUND.
+SEQ
+again keeps it in MINE,
+HOME
+goes back.
+The groove’s own pages:
+style, evolve, freeze, space.
+
+Write the notes
+Steps:
+
+EDIT
+.
+KNOB 1
+step,
+KNOB 2
+length,
+KNOB 3
+note or chord,
+KNOB 4
+fill. A key writes; again: longer; held: off.
+SEQ
+: done.
+Drums:
+white keys are the steps, black keys pick the drum. Hold a step for accent, chance, roll and nudge.
+Record:
+
+REC
+, a bar’s count-in, then bar after bar.
+Forgot REC?
+Hold
+SAVE
+.
+
+Chords and key
+SCL
+: the key, the scale, and a chord progression or OFF.
+My chords:
+pick MY CHORDS,
+SCL
+again: root, type and count, up to eight.
+Last page: triads, 7ths or 9ths.
+Half-lit keys
+are the notes of the chord playing.
+
+Make a song
+SAVE
+twice,
+KNOB 1
+picks a pattern,
+SEQ
+stores the band as it sounds.
+Change the groove and store the next one.
+GLO
+to PATTERNS:
+KNOB 2
+play, save, clear, song, compose.
+SEQ
+does it.
+GLO
+to CHAIN: patterns in order, each for its bars.
+
+A dot on top of the screen?
+LIFEGUARD: the FM-1 is busy, and it drops a note rather than let the sound crack.
+Yellow: a note held back
+Blue: tails let go on the bar line
+Orange: a fading voice let go
+Purple: voices cut
+Red: too late, a crack
+
+MIDI
+A keyboard on USB or TRS plays the track you picked.
+Channels:
+hold
+HOME
+, then
+HOME
+twice.
+KNOB 1
+out,
+KNOB 2
+in.
+Learn:
+
+KNOB 3
+there, turn a knob on the FM-1, then one on your controller.
+
+Nothing happens?
+Silent keys:
+GROOVE is picked. Pick a track.
+No change yet:
+it comes in on the next bar.
+It stopped evolving:
+FREEZE is on.
+
+The keys only play or write notes, they never change a setting. Every feature is in the
+manual
+.

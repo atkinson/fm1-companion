@@ -1,0 +1,493 @@
+Source: https://github.com/drophlex/ANDROMEDAFM1/blob/main/manual/ANDROMEDA-FM1-Manual-EN.pdf
+Firmware: ANDROMEDA (andromeda)
+Licence: GPL-3.0
+
+U S E R  M A N U A L  ·  F I R M W A R E  1 . 8 . 2 - a n 1
+A N D R O M E D A
+an ambient instrument for the M-VAVE FM-1
+I N S T A L L P L A Y E V E R Y  P A G E
+E N G L I S H  E D I T I O N
+D A R K  F U N K  D U R C A L  D E S I G N  ·  P O L A R I S  S O U N D  L A B
+Instagram @polaris.sound.lab  ·  YouTube @PolarisSoundLab
+W E L C O M E
+Your FM-1, dreaming
+ANDROMEDA is a new firmware for the M-VAVE FM-1. It turns it into an ambient instrument
+that writes whole pieces in one press, keeps them growing by themselves and follows you when you
+play. Everything is always in key. Everything the FM-1 could do before is still there.
+Y O U  N E E D
+An M-VAVE FM-1 with its battery
+charged, a USB-C cable that carries
+data (not only charging), and a
+computer (Mac or Windows) with
+Google Chrome or Microsoft Edge.
+I T  T A K E S
+About five minutes to install. Nothing
+is installed on your computer: the
+installer is a web page.
+W A Y  B A C K
+The same installer can put the official
+M-VAVE firmware back at any time,
+and saves a backup of your music
+first.
+English · Español. The screen is in English. To read it in Spanish: go to the VISION page and turn knob K4 (LANG) to ES.
+The FM-1 remembers it. Free and open source (GPL-3.0) · ♥  D O N AT E  W I T H  PAY PA L
+I N  T H I S  M A N U A L
+Know your controls 3 Install: get ready 4
+Install ANDROMEDA 5 Problems and the way back 6
+Your first piece 7 Finding your way 8
+ALIGN 9 AUTO 10
+KEYS 11 SKY 12
+SPACE TAPE 13 VISION 14
+Sounds and saving 15 Recipes and help 16
+fig. 1 — the six ANDROMEDA pages: ALIGN, AUTO, KEYS, SKY, SPACE TAPE, VISION.
+A N D R O M E D A  ·  F M - 1  ·  E N W E L C O M E 02
+T H E  F M - 1
+Know your controls
+fig. 2 — the FM-1 (drawing from Felucca’s documentation).
+C O N T R O L W H A T  I T  D O E S  I N  A N D R O M E D A
+A MASTER · SELECT · PRESETS ·
+ALGORITHM
+MASTER: volume. SELECT: tempo, or the page on a page. PRESETS: the sound of the
+selected track. ALGORITHM: which track (T1–T4) you work on.
+B KNOB 1–4 The four values shown in the cards at the top of the screen.
+C FX · SEL · ENV · LFO · EDIT ·
+GLO
+Families of pages. FX (tapped again and again) goes through the effects, including TAPE
+ECHO.
+D HOME · SAVE · ARP · SEQ HOME goes through HOME › MIXER › CLOCK › the six ANDROMEDA pages. SAVE keeps
+your music (hold it to undo). SEQ: the steps.
+E PLAY / STOP · REC Start and stop the music. REC records what you play.
+F OCT− · OCT+ On ANDROMEDAʼs pages OCT+ is the action (ALIGN, BACK, APPLY…) and OCT− goes back.
+Elsewhere: the keyboardʼs octave.
+G Keys Play the selected track. With KEYS = SHIFT, a note outside the scale moves the whole song
+to a new scale.
+A B
+C
+D E
+F
+G
+A N D R O M E D A  ·  F M - 1  ·  E N C O N T R O L S 03
+I N S T A L L  ·  1  O F  3
+Get ready
+Five minutes of care make the installation safe. Read the whole page once before you start.
+MIDI Studio
+FM-1
+fig. 3 — simplified drawing: the FM-1 sharp in MIDI Studio means the Mac sees it.
+Windows: no extra step. If Chrome later says it found no device, try another USB port and cable.
+Charge the FM-1. At least half the battery. Turn it on.1
+Use a data cable, plugged directly into the computer (no hub, no adapter if you can avoid it). Many cheap
+cables only charge: if the computer doesnʼt see the FM-1, try another cable first.
+2
+Close every app that uses MIDI: Ableton, GarageBand, the M-VAVE app, and other browser tabs with music
+sites.
+3
+On a Mac, check that the computer sees it: open Audio MIDI Setup ( ⌘  + Space, type it), menu Window ›
+Show MIDI Studio. The FM-1 icon must be there and look sharp (not grey).
+4
+Download the installer: open github.com/drophlex/ANDROMEDAFM1/releases/latest and download
+ANDROMEDA-FM1-Installer.html (it is in “Assets”). The firmware is inside this one file.
+5
+IAC Driver
+Network
+A N D R O M E D A  ·  F M - 1  ·  E N I N S T A L L 04
+I N S T A L L  ·  2  O F  3
+Install ANDROMEDA
+file:// wants to
+Control and reprogram your MIDI devices
+Block Allow
+fig. 4 — Chrome’s question. Press Allow.
+ANDROMEDA · FM-1 Installer
+A N D R O M E D A
+an ambient instrument
+FIRMWARE 1.8.2-an1 FOR M-VAVE FM-1 · POL ARIS SOUND L AB
+Install
+✓  Starting
+✓  Verifying
+✓  Switching to update mode
+› Writing ████████░░  72%
+· Restarting
+· Done
+fig. 5 — simplified drawing of the installer while it writes.
+fig. 6 — the FM-1 starting with ANDROMEDA.
+Double-click ANDROMEDA-FM1-Installer.html. If
+it opens in Safari, right-click it →  Open With →
+Google Chrome (or Edge).
+1
+Press INSTALL .2
+Chrome asks to control and reprogram your MIDI
+devices: press Allow. Without it, nothing can be
+installed.
+3
+Watch the steps go by. Do not unplug the cable
+or turn off the FM-1 while it says “Writing”. It
+takes about a minute.
+4
+The FM-1 restarts by itself and draws the
+harmonograph: ANDROMEDA is installed.
+5
+A N D R O M E D A  ·  F M - 1  ·  E N I N S T A L L 05
+I N S T A L L  ·  3  O F  3
+If something goes wrong, and the way
+back
+W H A T  Y O U  S E E W H A T  T O  D O
+“No FM-1 found” / nothing happens Another data cable, directly into the computer; quit MIDI apps; reload the installer page;
+on a Mac check MIDI Studio (page 4).
+Chrome never asked about MIDI Click the icon at the left of the address bar →  Site settings →  MIDI devices →  Allow.
+Reload.
+It stopped in the middle Donʼt panic. Keep the FM-1 connected and press Install again: the installer can resume.
+The FM-1ʼs own update loader is never touched.
+The FM-1 is stuck With it on, hold OCT− and OCT+ for five seconds until it says UPDATE MODE, then run
+the installer again. If the screen stays black, see Feluccaʼs recovery tool (FM-1-
+transporter).
+Back to the official firmware
+At your own risk. ANDROMEDA is free software, not an official M-VAVE product. It was tested on the computer
+(hundreds of automatic tests of the screens, the sound and the memory). If anything strange happens, write to Polaris
+Sound Lab.
+Get the official FM-1.fwsc (V15 or V16) from M-VAVEʼs website or app.1
+Open the installer, open Return to official firmware and choose that file.2
+It saves a complete backup of your music first, then installs it.3
+A N D R O M E D A  ·  F M - 1  ·  E N I N S T A L L 06
+Q U I C K  S T A R T
+Your first piece in one minute
+Keep it. Press SAVE  until you reach PROJECT, choose
+a slot and press OCT+ (stop the music first). Hold SAVE
+anywhere to undo the last change.
+fig. 7 — ALIGN: the mood, its colour of sound, its key.
+fig. 8 — HOME: the sound’s wave and a small harmonograph.
+Press HOME  four times: HOME →  MIXER →
+CLOCK →  ALIGN.
+1
+Turn KNOB 1 to choose a MOOD. Try GLASS
+(music box) or DRIFT (no drums).
+2
+Press OCT+ . The four tracks are written: beat,
+bass, pad, bells. The screen says ALIGNED.
+3
+Press PL AY . It plays.4
+Press HOME once more: AUTO. Turn KNOB 1 to
+ON. Now it keeps growing by itself.
+5
+Play the keys. Then HOME again to KEYS, MODE
+= SHIFT, and play a “wrong” note: listen to the
+whole song change key.
+6
+A N D R O M E D A  ·  F M - 1  ·  E N Q U I C K  S T A R T 07
+F I N D I N G  Y O U R  W A Y
+Every screen, the same shape
+fig. 9 — a page, from top to bottom.
+1 The track (T1–T4), play state and tempo, battery.
+Messages appear here (ALIGNED GLASS…).
+2 Four cards: KNOB 1 to KNOB 4. The value you just
+turned lights up.
+3 The strip: what the page does, drawn (the visions, the
+tape, the parts…).
+4 OCT+ and its action, OCT− BACK.
+5 The selected trackʼs engine and sound; the page and its
+number (SKY 6/8).
+T H E  H O M E  R O U N D
+HOME › MIXER › CLOCK › ALIGN › AUTO › KEYS › SKY › SPACE
+TAPE › VISION › HOME. On a page, SELECT also moves between
+pages.
+O T H E R  F A M I L I E S  ( F E L U C C A )
+FX: FX › SLICER › INSERT › INSERT 2 › DLY › TAPE ECHO ›
+REVERB › CHORUS. SEQ: STEP › DETAIL › AUTOMATION. EDIT:
+the engineʼs own pages. SAVE: USER › PRESETS › PHRASES ›
+PROJECT › TOOLS. GLO: SONG.
+MENU: hold HOME. In MENU › COLOR choose
+COSMOS for ANDROMEDAʼs colours (it is the default).
+1
+2
+3
+4
+5
+A N D R O M E D A  ·  F M - 1  ·  E N F I N D I N G  Y O U R  W A Y 08
+A L I G N
+Thirteen moods, one press
+K N O B W H A T  I T  D O E S
+K1 MOOD the mood (list on the right)
+K2 KEY the key: C to B
+K3 CHAOS low = calm and bare, high = more notes and
+richer chords
+K4 KEEP NONE, SOUND (your sounds stay), TEMPO
+(your tempo stays), BOTH
+OCT+ ALIGN: writes the four tracks. While it plays,
+the music starts again from the top. Hold SAVE
+to undo.
+W H A T  A L I G N  W R I T E S
+T1 a worn, soft beat, or a texture in the moods without
+drums
+T2 the bass: one held note under each chord
+T3 the pad: four open chords that lead into each other, two
+bars each in most moods
+T4 a short figure with silence round it, or a ring of notes that
+never meets the bar
+It also sets the tempo, the tuning, the echo and a big dark room.
+Notes are a little off the grid on purpose; to put them on it, turn
+QUANTIZE on for that track.
+M O O D S O U N D S  L I K E
+DRIFT floating clouds, no drums
+TIDAL warm soft pulse
+HAZE a tune behind a wall
+GLASS glass that breathes
+PULSE two chords, for hours
+RUST machines left on
+BREATH choirs and sighs, no drums
+LULLABY a small music box, a bit worn
+ORBIT rings that never line up
+ABYSS deep and very slow
+CHROME cold bowed metal
+DAWN sunrise
+STATIC fireflies and radio
+A N D R O M E D A  ·  F M - 1  ·  E N A L I G N 0 9
+S T A R S
+Sixty sounds, one sky
+The page after ALIGN. Every star is a sound of ANDROMEDA 2, rebuilt for the FM-1. Neighbours
+sound alike.
+K N O B W H A T  I T  D O E S
+K1 ACROSS to the next star left (dark) or right (light)
+K2 DOWN to the next star up (held sounds) or down
+(struck ones)
+K3 LIGHT how much of the top is heard
+K4 TUNING seven tunings, from equal to pure and
+stretched ones
+OCT+ NEARBY: another star close to this one, by
+chance
+W H I C H  T R A C K  C H A N G E S
+The one you have selected: T2 bass, T3 pad, T4
+melody. T1 keeps its drums. You hear each star as you
+reach it, playing or stopped; volume and echo stay as
+they were.
+Try this. ALIGN a mood, press PLAY, choose T3 and
+walk with K1: the chord goes on while its sound
+changes.
+The ringed star is the one you hear; the line joins the sounds of
+your tracks.
+S H A P E  A  S T A R
+On the EDIT pages the engine is called ANDRO:
+RES / COLOR the edge of the filter, or how many
+overtones
+DRIFT pitch and colour wander, like old tape
+AIR breath and bow noise
+WIDE detune and beating
+OPEN how far each note opens
+SUB / RING / GRAIN an octave below, how long it rings, or
+the size of its grains
+A N D R O M E D A  ·  F M - 1  ·  E N S T A R S ✦
+A U T O
+Music that keeps going
+Turn AUTO on and ANDROMEDA takes what is playing
+as a seed. Every few bars it changes one part a little,
+using the seedʼs own intervals and rhythms: the bells
+wander, the bass moves, the pad turns its chord (same
+notes, another voicing), the beat grows a ghost note.
+Notes on strong beats land on the chord, so it is always in
+key. Every four bars ENERGY decides which parts play;
+the pad never leaves.
+K N O B W H A T  I T  D O E S
+K1 AUTO OFF / ON. Turning it ON takes the seed from
+what is there now.
+K2 AMOUNT how much it changes: 20% gentle, 80% far
+K3 ENERGY how many parts play: low = the pad almost
+alone, high = all four
+K4 EVERY a change every 2, 4 or 8 bars
+OCT+ BACK: your pattern again, every part in
+fig. 10 — AUTO: what changed last, the four parts (lit: playing),
+the bars until the next change.
+Your own music too. AUTO works on anything:
+program your own steps with SEQ, then turn AUTO
+on. It never rewrites your seed: BACK always returns
+it.
+AUTO pauses while a SONG (the chain) plays, and changes
+nothing while stopped.
+A N D R O M E D A  ·  F M - 1  ·  E N A U T O 10
+K E Y S
+The keys move the key
+K N O B W H A T  I T  D O E S
+K1 MODE RAW: your notes as you play them. SNAP:
+every key lands in the scale (no wrong notes).
+SHIFT: see right.
+K2 KEY the key
+K3 SCALE MAJ · MIN · DOR · MIX · LYD · PHRY · HARM
+K4 ANSWER ON: the bells answer the phrase you play
+OCT+ APPLY: every track into this key and scale (the
+notes move to the nearest of the scale)
+SHIFT
+Play a note that is not in the scale. ANDROMEDA looks for
+the closest scale that contains it — the one that shares
+the most notes with the current one — and on the next
+beat moves the whole song there: every note that
+doesnʼt fit slides to its neighbour. You hear your
+intervention, and the music goes on.
+Example: C major, you play F# →  G major (only F becomes F#). Then
+C# →  D major. Stopped, it happens at once.
+fig. 11 — KEYS: the key, the twelve notes (the scale lit, the root in
+cyan).
+ANSWER
+With ANSWER on, play a short phrase (3 to 8 notes) and stop. At
+the next bar the bells (T4) play it back turned around, an octave
+up, landing on your first note. Turn AUTO on too and it keeps
+evolving from there.
+MIDI: a keyboard on USB or TRS MIDI IN works
+exactly like the FM-1ʼs keys, SHIFT and ANSWER
+included.
+A N D R O M E D A  ·  F M - 1  ·  E N K E Y S 11
+S K Y
+Four knobs for the whole sky
+K N O B W H A T  I T  D O E S
+K1 DRIFT the tapeʼs wobble and the chorusʼ depth: up =
+seasick, nostalgic
+K2 HAZE a little grit and dust over everything
+K3 BLOOM everything into the echo and the reverb: up = a
+huge space
+K4 GRAVITY one knob, two filters: left LOW (underwater),
+right HIGH (thin, far away), centre off
+OCT+ ECLIPSE: drums and bass sink into the echoes
+and the reverb. Press again: they return
+SKY uses the same engine as the FX layerʼs knobs (FX held + KNOB
+1–3): moving those changes the same values.
+fig. 12 — SKY: the tracks as planets, the four macros as bars (D
+H B G).
+fig. 13 — ECLIPSE on.
+A N D R O M E D A  ·  F M - 1  ·  E N S K Y 12
+S P A C E  T A P E
+The tape echo, played
+A loop of tape passes a recording head and three
+playback heads; each head reads the sound later, so
+you hear echoes that darken, wobble and never run
+away. The spring reverb shakes inside.
+K N O B W H A T  I T  D O E S
+K1 MODE the 12-position selector (table)
+K2 RATE time between echoes, in note values (1/16 … 4
+bars, dotted)
+K3 INTENS how many repeats; high: the tape sings by
+itself
+K4 WOW wow, flutter and tape saturation
+OCT+ FREEZE: the last moment held as a drone;
+again: thaw
+How much each track sends to the echo: its DLY value (FX page of
+the track); ALIGN sets them for you. FX › TAPE ECHO shows the
+same echo with Feluccaʼs controls.
+fig. 14 — SPACE TAPE: the loop running, REC (amber) and the
+heads playing (cyan), the spring.
+M O D E H E A D S
+1 H1 short
+slapback
+2 H2 medium
+echo
+3 H3 long
+echo
+4 H2 +
+H3
+a rhythm
+5 H1 +
+spring
+6 H2 +
+spring
+M O D E H E A D S
+7 H3 +
+spring
+8 H1 +
+H2 +
+spring
+galloping
+9 H2 +
+H3 +
+spring
+classic
+dub
+10 H1 +
+H3 +
+spring
+11 all +
+spring
+a cloud
+12 spring
+only
+no echo
+A N D R O M E D A  ·  F M - 1  ·  E N S P A C E  T A P E 13
+V I S I O N
+Mathematics that listens
+The whole strip becomes a figure drawn from the music: K1 or OCT+ chooses it. Each one also
+appears small on the other ANDROMEDA pages. K4 (LANG) switches the whole screen between
+English (EN) and Spanish (ES).
+SAND · cymatics — sand on a vibrating plate; each
+chord of the pad draws another figure, it trembles with
+the volume.
+LINES · harmonograph — two pendulums tracing the
+ratio of the chord’s notes, slowly drifting.
+CHAOS · attractor — a strange attractor breathing
+with the bar.
+ORBIT · orrery — the four tracks as planets, bright
+when they play.
+A N D R O M E D A  ·  F M - 1  ·  E N V I S I O N 14
+S O U N D S  A N D  S A V I N G
+Make it yours
+C H A N G E  A  S O U N D
+Choose the track with ALGORITHM (T1–T4) and turn PRESETS. Hold
+SAVE to undo. ALIGN with KEEP = SOUND will keep your choice
+next time.
+A N D R O M E D A ʼ S  N E W  S O U N D S
+A N A L O G
+POLAR PAD slow detuned saws
+PWM DREAM a breathing pulse-width pad
+GLASS PAD glassy, square
+WARM PULSE round, warm bass
+SUB GRAVITY deep sine sub
+DREAM SAW a soft saw lead
+Plus a 32-voice FM bank on FM6 (SLOT B1–B32): DARK BELL,
+CRYSTAL, VELVET EP, MARIMBA, FOG PAD, EMPTY CHOIR, GLASS
+PAD, MUTANT BELL… and every Felucca engine: PHYS (bells, harp,
+bowed metal), VOICE (choirs), GRAIN (clouds), NOISE (wind, rain)
+and more.
+S A V E  Y O U R  M U S I C
+The FM-1 also keeps the last session by itself (autosave) and brings
+it back at power-on.
+S C E N E S  A N D  S O N G S
+GLO › SONG chains scenes into a song (Felucca). For a set: ALIGN a
+different mood into each project slot (A–D) and load them one after
+another.
+The rest of the FM-1 is Felucca 1.8.2 as it is: its own
+documentation covers every engine, the FX layer, MIDI
+and the editor.
+Stop the music (PLAY/STOP).1
+Press SAVE until the page says PROJECT.2
+KNOB 1 picks the slot (A–D); turn KNOB 4 (SAVE)
+and press OCT+.
+3
+A N D R O M E D A  ·  F M - 1  ·  E N S O U N D S 15
+R E C I P E S  A N D  H E L P
+Four ideas, and help
+Rain cathedral
+ALIGN BREATH · AUTO ON, ENERGY 30% · SKY BLOOM 80% ·
+SPACE TAPE mode 12 · after a while OCT+ FREEZE and play slow
+notes.
+Old cassette
+ALIGN LULLABY · SKY DRIFT 70%, HAZE 50%, GRAVITY a little
+LOW · SPACE TAPE WOW 80%.
+Talking to the machine
+Any mood · KEYS SHIFT, ANSWER ON · AUTO ON · play a short
+phrase with one “wrong” note, then listen.
+The beat that leaves
+ALIGN ORBIT · PLAY · SKY OCT+ ECLIPSE for 4 bars · OCT+
+again on the next downbeat.
+P R O B L E M S O L U T I O N
+A page doesnʼt react to OCT+ A SONG chain is playing: stop it (ALIGN, AUTOʼs BACK and KEYSʼ APPLY wait for it). SKY,
+SPACE TAPE and VISION work anyway.
+Everything is quiet but the pad AUTOʼs ENERGY is low, or ECLIPSE is on. Raise ENERGY or press OCT+ on SKY.
+The song changed key by itself KEYS is on SHIFT and a note outside the scale was played (also from MIDI). Choose SNAP or
+RAW.
+Sounds crunchy SKY HAZE up, or a trackʼs DIST. Lower HAZE.
+Still stuck? Write to Polaris Sound Lab on Instagram @polaris.sound.lab. The computer versions (web, Mac app, Ableton
+plug-in) have their own manual.
+A N D R O M E D A  ·  F M - 1  ·  E N H E L P 16
+A N D R O M E D A
+an ambient instrument for the M-VAVE FM-1
+D A R K  F U N K  D U R C A L  D E S I G N
+C R E A T E D  A T  P O L A R I S  S O U N D  L A B  ·  M É R I D A ,  Y U C A T Á N ,  M É X I C O
+instagram.com/polaris.sound.lab  ·  youtube.com/@PolarisSoundLab
+github.com/drophlex/ANDROMEDAFM1
+♥  S U P P O R T  A N D R O M E DA  ·  D O N AT E  W I T H  PAY PA L
+ANDROMEDA 1.8.2-an1 is based on Felucca 1.8.2 by Hügelton Instruments, free software under the GPL-3.0 licence, with
+no warranty; its full source code is in the repository. M-VAVE and FM-1 are trademarks of their respective owners; this
+firmware is not an official M-VAVE product. Install it at your own risk following this manual. The FM-1 drawing on page 3
+comes from Feluccaʼs documentation.

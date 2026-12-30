@@ -1,0 +1,81 @@
+Source: https://uendeligh.github.io/noeulim-fm1-source/guide/
+Firmware: Noeulim (noeulim)
+Licence: GPL-3.0
+
+NOEULIM Playing guide
+
+Noeulim
+Overview
+Guide
+Emulator
+Install
+한국어
+
+Playing guide
+
+The LCD screens were captured over USB from an FM-1: the Grove screen on the 1.0.1 beta, the others on a development build. The panel illustration comes from the emulator.
+
+Your first notes
+In your browser, open the
+emulator
+and switch it on. On hardware, power up the FM-1.
+Turn PRESETS to choose a scene. Tap PLAY to start.
+Turn ALGORITHM to change the mood and SELECT to adjust how often notes sound. The white keys follow the scene’s scale.
+PRESETS · Select Grove, then press PLAY to start.
+Panel layout · PRESETS is on the left. PLAY/STOP is above the keys on the right.
+
+Panel controls
+
+EDIT · Shape one track.
+ENV · Balance the tracks.
+LFO · Adjust the effects.
+
+PRESETS
+Select a scene, a track in track mode, or the Play strip in the mixer
+
+ALGORITHM
+Mood
+
+SELECT
+Activity
+
+FX · SEL
+Previous page · next page
+
+PLAY
+Tap to play or stop. Hold to draw a new picture
+
+HOME
+Return home. Hold for the landscape alone
+
+EDIT
+Track mode
+
+LFO
+Effects
+
+ENV
+Mixer
+
+GLO
+Global settings
+
+SEQ
+Toggle the scene’s musical response to the keys
+
+SAVE
+Tap to save. Hold for three seconds to open the reset confirmation
+
+Keys
+White keys play with the scene. Black keys trigger notes and events such as birds, chimes and meteors
+
+MIDI input
+GLO → MIDI In · Track Ch above K4 sets the first scene track’s MIDI channel.
+Download the full Korean manual (.md)
+Version 1.1.
+NOEULIM
+
+Noeulim
+· Uendeligh ·
+Check out my YouTube to learn Noeulim
+FM-1 · 1.1 · GPL-3.0

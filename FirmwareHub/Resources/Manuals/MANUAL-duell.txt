@@ -1,0 +1,234 @@
+Source: https://oscillr.github.io/DUELL/cheatsheet/
+Firmware: DUELL (duell)
+Licence: GPL-3.0
+
+DUELL FM-1 Cheat Sheet
+
+Emulator
+Editor
+Manual
+Patreon
+Try
+
+Install
+
+Menu
+Emulator
+Editor
+Manual
+Patreon
+Try L/RRY
+
+FM-1 Cheat Sheet
+
+DUELL 1.6.2 ·
+SMK-37 Cheat Sheet
+
+Print
+
+Part marker
+
+Getting around
+
+Turn
+SELECT
+Switches between the pages of a module; in lists and SETTINGS it moves the row.
+
+Tap
+FX
+/
+SEL
+/
+ENV
+/
+LFO
+/
+EDIT
+/
+GLO
+/
+ARP
+/
+SEQ
+Switches between the modules.
+
+Tap
+HOME
+MORPH page; turn
+SELECT
+for MACROS 1/2 and 2/2.
+
+Hold
+HOME
+Opens SETTINGS:
+SELECT
+moves,
+OCT+
+opens,
+OCT-
+goes back,
+HOME
+closes.
+
+Press
+ALGORITHM
+Selects the part you edit. On MORPH, MACROS and PERFORM: PART 1, BOTH, PART 2; each multi remembers it.
+
+Hold
+EDIT
+/
+LFO
+/
+ENV
+/
+ARP
+/
+GLO
+/
+SEQ
+/
+REC
+Quick page: the four knobs become performance controls. Let go to go back.
+
+Hold
+FX
+PERFORM page: knob 1 is DEPTH, knobs 2, 3 and 4 are your picks (SETTINGS > PERFORM). Tap
+FX
+to leave.
+
+Hold
+SEL
+QUICK MACRO: the four knobs play four macros, picked in SETTINGS > PERFORM. Let go to go back.
+
+Hold
+OCT-
++ turn a knob
+Resets that knob's card to its default. In a dialog or SETTINGS
+OCT-
+means back / no,
+OCT+
+do it / yes.
+
+Playing
+
+Tap
+OCT-
+/
+OCT+
+Octave down / up of the keys. Both together reset the octave to 0.
+
+Tap
+REC
+(not on sequencer pages)
+HOLD for both parts. Tap again to release.
+
+Tap
+PLAY/STOP
+Stopped: starts when you let go. Running: stops at once.
+
+Hold
+PLAY/STOP
+, or press it twice
+STOP ALL: silences everything, delay, chorus and reverb tails too.
+
+Hold
+GLO
++
+OCT-
+/
+OCT+
+Mutes / unmutes part 1 / part 2.
+
+Mod wheel (CC1)
+Moves the MORPH fader.
+
+Sound
+
+MORPH page
+Knob 1 glides from End A to End B. Knob 2 ROLL: turn left to roll End A, right to roll End B. Knob 3 UNDO goes back up to 2 rolls. End B is saved exactly as it sounds, with the patch.
+
+MACROS
+TIMBRE, ENV MACRO, FILTER MACRO, CHARACTER and MOTION, with MORPH, SPACE and KILL. The middle is the sound as saved; loading a sound puts them back. MIDI CC 56 to 62.
+
+UNISON (
+EDIT
+, VOICE 1/3)
+2x or 3x on every note, chords too. 4x and 5x in MONO and LEGATO: one note on 4 or 5 voices. UNISON DETUNE spreads them.
+
+Chords in POLY
+Velocity, key, random and the envelopes move each note on its own.
+LFO
+, TRIGGER at EACH NOTE: every note has its own LFO.
+
+Sequencer / patterns
+
+ARP
+page 1/3, MODE SEQUENCE
+ORDER plays the steps FORWARD, REVERSE, PING-PONG or RANDOM.
+
+Turn a knob with
+REC
+armed
+Records a parameter lock. Tap
+SEQ
+, turn
+SELECT
+to PARAMETER LOCKS to change or delete them.
+
+Hold
+SEQ
+QUICK SEQ tools on the white keys from F3.
+
+Saving & loading
+
+Tap
+SAVE
+Opens the page that fits: PATTERNS on a sequencer page, otherwise MULTIS in LAYER and PATCHES in DUEL and STEREO.
+SELECT
+moves between PATCHES, PATTERNS, MULTIS, TOOLS.
+
+Hold
+SAVE
+Overwrites the slot your sound came from;
+OCT+
+yes,
+OCT-
+no. On the MORPH page with TARGET BOTH, each part goes over its own slot.
+
+MIDI program change
+LAYER: program 0 to 15 on part 1's channel loads multis M01 to M16 (bank 0). DUEL and STEREO: bank 0, program n loads entry n of the PATCHES list; bank 1, program n loads patch slot n.
+
+Backup (installer page or editor Backup page)
+Saves patches, multis, patterns, user wavetables and settings. A flash keeps your saved data; back up before every flash. Room for 128 patches, 16 multis (M01 to M16), 32 patterns (P01 to P32).
+
+Good to know
+
+The
+PATCH LEVEL
+is saved with the patch; the
+PART LEVEL
+on the mixer is yours.
+
+KEY VELOCITY
+and
+AFTERTOUCH
+are on by default; switch them off in SETTINGS > PLAYING.
+
+CHORDS
+(SETTINGS > MODULES) OFF: no patch plays its chord, every key plays one note.
+
+The
+FM-1 Big Screen
+and
+FM-1 Live
+apps show DUELL's screen over USB.
+
+MIDI PRESET
+(SETTINGS > MIDI) sets DUELL up for Novation Circuit Tracks or Akai MPC / Force; the first start asks.
+
+Teach a CC with SETTINGS > MIDI > MIDI LEARN. CC1 mod wheel, CC11 expression, CC64 sustain pedal are inputs.
+
+USB HOST
+(SETTINGS > MIDI): a USB MIDI keyboard plays DUELL with no computer, through a powered USB hub.
+
+DUELL 1.6.2

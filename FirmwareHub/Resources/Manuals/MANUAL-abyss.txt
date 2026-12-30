@@ -1,0 +1,393 @@
+Source: https://tentacletunes.github.io/abyss/docs/cheatsheet.html
+Firmware: ABYSS (abyss)
+Licence: GPL-3.0
+
+ABYSS cheat sheet
+
+CHEAT SHEET
+Experimental noise synth for the M-VAVE FM-1
+
+version 1.4
+github.com/Tentacletunes/abyss
+inspired by the APTBS x Death By Audio Synthesizer
+
+Controls
+
+K1–K4
+the page's four parameters (the one turned shows big)
+
+SELECT
+turn through the 22 pages
+
+ALGORITHM
+filter cutoff, on every page
+
+PRESETS
+30 factory sounds, then your saved ones (load as you land, each with its own scene)
+
+MASTER
+output level
+
+HOME
+next page
+
+EDIT
+FILTER → MIDI (settings)
+
+ENV
+ENVELOPE page
+
+LFO
+LFO 1 → LFO 2 → RANDOM → ENV MOD
+
+FX
+DRIVE → … → REVERB → FX CHAIN → TAPE
+
+SAVE
+PRESETS page (SAVE breathes); there K1 picks USER 1–10, SAVE again stores
+
+GLO
+performance mode: the value last turned stays big
+
+PLAY
+DRONE on / off; then a key tap turns its note on, a second tap off
+
+REC
+TAP: plays the note while held
+
+OCT− · OCT+
+octave; both together: back to 0
+
+Keys
+MONO: last note wins · VOICES 2–4: chords
+
+At power-on, hold…
+
+REC
+the boot log (any button: on)
+
+SAVE
+erase the memory (user sounds, last sound, MIDI settings): SAVE again erases, any other button keeps
+
+OCT−
++
+OCT+
+3 s countdown, then update mode (black screen) for installers and the rescue tool. Let go early: plays as usual
+
+Remembered
+The sound last chosen (as saved, not unsaved edits), MIDI CH, BEND, CLOCK and CC OUT come back at power-on. A changed sound shows
+EDITED
+.
+
+The pages
+
+Page
+K1
+K2
+K3
+K4
+
+1
+OSC 1
+FREQUENCY
+WAVE
+LEVEL
+SUB OSC
+
+2
+OSC 2
+TUNE
+WAVE
+LEVEL
+DETUNE 2/3
+
+3
+OSC 3
+TUNE
+WAVE
+LEVEL
+PULSE WIDTH
+
+4
+NOISE
+LEVEL
+TYPE
+CHAOS
+–
+
+5
+TEXTURE
+TYPE
+MOTION
+TONE
+LEVEL
+
+6
+CROSS
+FM 2 › 1
+X-MOD 1‹›3
+RING 1×2
+SYNC
+
+7
+FILTER
+CUTOFF
+RESONANCE
+ENV AMOUNT
+LP / BP / HP
+
+8
+ENVELOPE
+ATTACK
+DECAY
+SUSTAIN
+RELEASE
+
+9
+DRIVE
+TYPE
+DRIVE
+TONE
+MIX
+
+10
+DELAY 1
+TIME
+FEEDBACK
+WOBBLE
+PAN
+
+11
+DELAY 2
+TIME
+FEEDBACK
+WOBBLE
+PAN
+
+12
+DELAYS
+WET / DRY
+X-FEEDBACK
+TONE
+SERIES / PAR.
+
+13
+REVERB
+SIZE / FREEZE
+TONE
+MOD
+MIX
+
+14
+FX CHAIN
+ORDER
+SHIMMER
+–
+–
+
+15
+TAPE
+SATURATE
+WOBBLE
+WEAR
+DAMAGE
+
+16
+LFO 1
+RATE
+DEPTH
+WAVE
+TARGET
+
+17
+LFO 2
+RATE
+DEPTH
+WAVE
+TARGET
+
+18
+RANDOM
+RATE
+DEPTH
+SMOOTH
+TARGET
+
+19
+ENV MOD
+TARGET
+AMOUNT ±
+VELOCITY
+–
+
+20
+VOICE
+MONO / 2–4
+SPREAD
+GLIDE
+–
+
+21
+MIX
+OSC
+NOISE
+TEXTURE
+LOOP
+
+22
+OUTPUT
+WIDTH
+–
+–
+–
+
+EDIT ×2
+MIDI
+MIDI CH
+BEND
+CLOCK
+CC OUT
+
+Targets
+(LFO, RANDOM, ENV MOD): pitch · OSC 2 · cutoff · resonance · level · FM · noise · drive · delay time · feedback · reverb mix.
+
+Noise
+: white · pink · brown · digital · metal · crackle.
+Drive
+: soft · hard · fold · fuzz · crush · decimate.
+
+Texture
+: feedback · shred · howl · hum · cable (cuts the sound) · static · scrape · motor (feedback, motor: follow the key).
+LOOP
+(MIX): the output back into the input; CUTOFF / RESONANCE pick the howl.
+TAPE
+: always last, after the reverb and the loop.
+
+FEEDBACK
+above 100 % runs away into a roar.
+WIDTH
+0 % mono, 50 % normal, 100 % extra wide.
+VELOCITY
+0 %: every note full.
+
+REVERB
+SIZE all the way: FREEZE (it rings on).
+SHIMMER
+: the tail an octave up.
+ORDER
+: drive, delays, reverb in any of 6 orders.
+
+CLOCK ON
++ a MIDI clock: LFO and RANDOM rates become 8 BARS … 1/32 and delay times 1/32 … 1/1 (dotted and triplets too). START restarts the LFOs on the beat; no clock for 0.6 s: back to Hz and ms.
+
+MIDI · TRS (type A) + USB
+
+Notes
+with velocity · channel: MIDI › MIDI CH
+
+Pitch bend
+± BEND semitones (0–24)
+
+Program 0–29
+factory 1–30; 30+ your saved sounds
+
+Clock · START
+tempo for CLOCK sync
+
+CC 16–19
+K1–K4 of the page shown
+
+CC 64
+sustain
+
+CC 1 · 5
+LFO 1 depth · glide
+
+CC 20–31
+OSC 1, 2, 3: tune, wave, level, sub / detune / PW
+
+CC 46–62
+LFO 1, LFO 2, RANDOM, ENV MOD, voices, spread, width
+
+CC 70–74
+drive · resonance · release · attack · cutoff
+
+CC 75–89
+noise, cross mod, filter, envelope, drive
+
+CC 91
+delay wet / dry
+
+CC 102–112
+DELAY 1, DELAY 2, delays
+
+CC 113–118
+REVERB size, tone, mod, mix, shimmer, FX order
+
+CC 35–44
+MIX osc, TEXTURE, LOOP, TAPE
+
+CC 120 · 123
+all sound · notes off
+
+USB audio
+an audio input, ABYSS FM-1: record it into any computer
+
+CC OUT on (MIDI page): turning a knob sends its CC. Full list in the README.
+
+Factory sounds
+
+INDUSTRIAL DRONE
+METALLIC MACHINE
+BROKEN OSC
+FEEDBACK STORM
+DARK AMBIENT
+DIGITAL COLLAPSE
+NOISE BURST
+mono
+
+RADIO INT
+SUBHARMONIC
+CHAOTIC MACHINE
+GHOST CHOIR
+ACID TUNNEL
+mono
+BROKEN CHORDS
+FM BELLS
+STATIC WALL
+harsh
+SHORTWAVE
+harsh
+CIRCUIT BENT
+harsh
+BUZZ GATE
+harsh
+FEEDBACK WHISTLE
+harsh
+HARSH WALL
+harsh
+AMP FEEDBACK
+texture
+NO INPUT
+mono
+DEAD RADIO
+GROUND LOOP
+DYING CABLE
+STEEL SCRAPE
+POWER DRILL
+mono
+SHRED WALL
+HOWLROUND
+INIT
+blank start
+
+Four voices each, but those marked mono.
+
+Saving a sound
+SAVE → turn K1 to a USER slot (EMPTY or REPLACES) → SAVE. The sound then appears after the factory ones on the PRESETS knob.
+
+ABYSS · GPL-3.0 · built on felucca-bsp
+Install, recovery, boot log:
+docs/INSTALL.md
+·
+PDF to print

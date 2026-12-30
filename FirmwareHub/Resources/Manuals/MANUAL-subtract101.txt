@@ -1,0 +1,1342 @@
+Source: https://bestchickcorea.github.io/subtract-101/manual/
+Firmware: Subtract 101 (subtract101)
+Licence: MPL-2.0
+
+Subtract 101 Guide
+
+Quick start
+
+The panel
+
+Reading the screen
+
+Choosing sounds
+
+Shaping a sound
+
+The pages
+
+Compare and save
+
+Playing
+
+The rhythm generator
+
+Learning Hub, Ear Trainer
+
+Settings
+
+Signal flow
+
+MIDI
+
+Accessibility
+
+The emulator
+
+Install, back up, go back
+
+If something goes wrong
+
+Coming next
+
+Specifications
+
+Subtract 101
+
+A two-oscillator subtractive synthesizer for the M-VAVE FM-1, with chorus, ping-pong delay and reverb, a Learning Hub of 15 sound-design chapters and an Ear Trainer. Every main control is one knob away. Guide for firmware 0.1.11-beta.
+
+Beta.
+Subtract 101 0.1.11-beta is in early testing: it has run on an FM-1, in the host simulator and in the browser emulator. Try it in the emulator first, and back up your FM-1 before you install it. It is unofficial: not made or endorsed by M-VAVE.
+
+Quick start
+
+Try it first.
+Open
+Subtract 101 Emulator.html
+in Chrome or Edge and click the screen. The computer keyboard plays the keys (
+A
+to
+'
+); see
+The emulator
+.
+
+Play.
+The keys play the current patch, six notes at a time.
+MASTER
+is the volume.
+
+Choose a sound.
+Turn
+SELECT
+: F01–F64 are the factory patches, U01–U64 are yours. SEL + SELECT jumps between the two.
+
+Look at Home.
+It draws the whole synth as a chain, sound flowing left to right, lit as you play. Under each block is the button that opens it.
+
+Shape it.
+
+PRESETS
+and
+ALGORITHM
+pick the two oscillators' waves. On Home,
+KNOB 1
+mixes them,
+KNOB 2
+detunes,
+KNOB 3
+opens and closes the filter,
+KNOB 4
+makes it ring. The screen names what you turned and says in plain words what it does.
+
+Go deeper.
+The buttons open pages:
+EDIT
+oscillators,
+ENV
+the filter and the envelopes,
+LFO
+,
+FX
+effects,
+SEQ
+voice. Press a button again for its next page;
+HOME
+brings you back.
+
+Keep it.
+Press
+SAVE
+, turn
+SELECT
+to a U slot, press
+SAVE
+again.
+
+The panel
+
+Every encoder turns endlessly, so a value always continues from where it is: nothing jumps when you touch a knob. KNOB 1–4 work the
+page
+that is open; the other controls always do the same job.
+
+Control
+Turn
+
+MASTER
+Volume
+
+SELECT
+Patch: F01–F64, then U01–U64. SEL + SELECT: the other bank at the same number (F12 ↔ U12). On the save screen: the slot
+
+PRESETS
+OSC 1's wave: Sine → Triangle → Saw → Square, with blends between
+
+ALGORITHM
+OSC 2's wave: Sine, Triangle, Saw, Square, Noise
+
+KNOB 1–4
+The open page's four settings: see
+The pages
+
+Button
+Press
+SEL + press
+
+OCT− / OCT+
+Octave −2 to +2; both together: back to 0
+Transpose a semitone
+
+SEL
+With a button: its second job. Tap alone:
+the screen read aloud
+. Hold alone 1 s: the page's curve as sound (Sonify on). Double-tap: latch it; tap again to release
+—
+
+HOME
+Home, from anywhere: leaves a page, releases SEL, cancels a save
+The Learning Hub
+
+EDIT
+The Oscillators page
+—
+
+ENV
+Filter (1/3) → Filter Envelope (2/3) → Amp Envelope (3/3) → Filter …
+—
+
+LFO
+The LFO page
+—
+
+FX
+Delay and Chorus (1/2) ↔ Reverb (2/2)
+Compare
+: the patch as it was (A) or your edit (B)
+
+SEQ
+The Voice page
+—
+
+GLO
+Hold 1.5 s:
+Zoom
+(large print) on or off
+Settings
+
+SAVE
+The save screen; press again to store
+Load the Init patch (nothing is written)
+
+ARP
+The rhythm generator
+: Arpeggio (1/4) → Chords → Euclid → Turing (4/4)
+Note latch on/off: hear a sound without holding the keys
+
+PLAY/STOP
+Start or stop the generator on screen. In lessons: play the step's sound
+Tap the tempo (twice). In lessons: say the step again
+
+REC
+— (not used)
+—
+
+A page button never takes you Home by surprise: pressed again, it goes to its next page or stays. The 27 keys (F3 to G5) always play notes; no key is a shortcut, so a stray key never changes a setting.
+
+Reading the screen
+
+Top line:
+the slot (F09) and the patch's name; for a moment after you turn a knob or press a button, what changed (
+CUTOFF 853 Hz
+). At the right:
+EDITED
+when you have changed the patch and not saved it,
+A: BEFORE
+while you compare,
+SEL
+while it is held (white when latched), and the battery (a bolt on USB power).
+
+The page's name
+and, at the right, its button and place (
+ENV 1/3
+); then OSC 1's and OSC 2's waves (PRESETS, ALGORITHM).
+
+Home's chain:
+the oscillators, the mix, the filter, the amp, the effects, out. A block lights as sound passes through it: the oscillators while notes play, the filter and amp as their envelopes rise and fall, the effects while their tail rings. The block of the knob you turn gets a white frame. The LFO's dotted line pulses at its speed into what it moves. Under each block is its button.
+
+On the other pages,
+a curve of what the page shapes: one cycle of the wave, the filter's response, an envelope, two seconds of the LFO, the echoes, the glide.
+
+Four cells:
+KNOB 1–4, left to right, each with its value in real units and a bar for where it sits in its range. The cell you just turned lights up.
+
+In plain words:
+what the knob you turned does (or what the page is for), then the sound itself, live: its wave at the left and its
+spectrum
+at the right, 16 bars from 80 Hz to 10 kHz, the harmonics you hear. Then the status line: octave, voices, the processor's load.
+
+Turning KNOB 3 on Home: the header names it, the filter block is framed, and the line under the cells says what cutoff does. The screen reader says it too, the first time.
+
+Text is kept small so the chain or curve and the four settings fit together. For large print, hold
+GLO
+for 1.5 seconds:
+Zoom
+.
+
+Choosing sounds
+
+Turn
+SELECT
+. There are 64 factory patches (F01–F64) and 64 slots of your own (U01–U64). The factory patches are levelled to the same loudness, so you can compare them fairly. They are a starting point to change. Hold
+SEL
+and turn
+SELECT
+to jump to the other bank at the same number: F12 to U12 and back.
+
+F01–F16 are the patches the lessons use. F17–F64 are grouped: basses (F17–F24), leads (F25–F32), pads (F33–F40), keys (F41–F48), plucks for the arpeggiator (F49–F54), and drums and effects (F55–F64).
+
+Slot
+Name
+What it is
+
+F01
+INIT SAW
+One saw, filter open: the blank page.
+
+F02
+SUB BASS 80
+Triangle with a square an octave below; mono, a little glide. Use headphones: the speaker loses the low end.
+
+F03
+ACID 303
+Square through a resonant, driven 24 dB filter with a snappy envelope; mono with glide.
+
+F04
+MOOG PLUCK
+Two detuned saws, a closing filter, a short pluck.
+
+F05
+SYNC LEAD
+Hard-sync saw a fifth up, filter sweep, vibrato; mono with glide.
+
+F06
+FIFTH STACK
+Two saws a fifth apart, chorus.
+
+F07
+SILK SINE
+Sine and triangle, a soft mono lead with vibrato.
+
+F08
+PWM SOLINA
+Pulse waves moved by the LFO, slow swell, chorus II.
+
+F09
+WARM PAD
+Two saws 18 cents apart, slow attack and release, the LFO breathing on the cutoff, a hall.
+
+F10
+GLASS CHOIR
+Cross-FM sines through a band-pass filter.
+
+F11
+BRASS SWELL
+Saws with a filter envelope that swells open.
+
+F12
+FM EP BELL
+Cross-FM bell over a quick decay: an electric piano.
+
+F13
+POLY CLAV
+Pulse and saw through a high-pass filter, short and percussive.
+
+F14
+S&H STEPPER
+Resonant filter stepped at random by the LFO's sample and hold.
+
+F15
+ARP SPARKLE
+Triangle and sine an octave up, plucked, with a rhythmic ping-pong delay.
+
+F16
+WIND & SURF
+Noise through a resonant band-pass, swept slowly: an effect pad.
+
+F17
+REESE BASS
+Two saws beating against each other through a low filter, the LFO slowly moving the cutoff.
+
+F18
+FM BASS
+A sine bent by cross-FM, with a short pluck on the filter; mono.
+
+F19
+PICK BASS
+Saw and a square an octave down, a quick pick at the start of each note.
+
+F20
+DEEP SUB
+A saw with a sub-octave square, the filter low: mostly felt. Use headphones.
+
+F21
+GROWL BASS
+Driven square and saw, a resonant filter wobbled by the LFO; mono.
+
+F22
+ROUND BASS
+Triangle and sub-octave, soft and short.
+
+F23
+ACID SQUARE
+A square through a very resonant 24 dB filter with a snappy envelope and glide.
+
+F24
+DUB BASS
+Sine and triangle an octave apart, a slow filter wobble, delay and reverb.
+
+F25
+SQUARE LEAD
+Square and a square an octave up, vibrato, glide, delay.
+
+F26
+CHIP LEAD
+One square, filter open, quick vibrato: a game console.
+
+F27
+SAW LEAD
+Two detuned saws, glide, vibrato, chorus and delay.
+
+F28
+WHISTLE
+A pure sine with a slow attack, glide and vibrato.
+
+F29
+HOLLOW LEAD
+Triangle and square an octave up: hollow, like a recorder.
+
+F30
+SCREAMER
+Hard sync driven through a resonant filter, the LFO moving the shape.
+
+F31
+BRASS LEAD
+Detuned saws, the filter envelope opening as each note starts.
+
+F32
+FLUTE
+A triangle with breath noise and a little vibrato.
+
+F33
+STRING MACH
+Detuned saws, slow attack and release, chorus II: a string machine.
+
+F34
+SWEEP PAD
+Square and saw, a long filter envelope sweeping each chord open.
+
+F35
+DARK DRONE
+Saws an octave apart under a closed filter, slowly breathing, long reverb.
+
+F36
+VOX PAD
+Saws through a resonant band-pass: a vowel.
+
+F37
+AIR PAD
+Mostly noise through a high-pass filter: air.
+
+F38
+SHIMMER PAD
+Gentle cross-FM an octave up, long delay and reverb.
+
+F39
+GLASS PAD
+Cross-FM sines through a band-pass, chorus II.
+
+F40
+CHOIR AAH
+Pulse waves through a band-pass, slight vibrato: voices.
+
+F41
+ORGAN
+Sines with a sub-octave, no envelope shape: an organ that holds.
+
+F42
+PERC ORGAN
+Organ sines with a short click on the filter at the start.
+
+F43
+MARIMBA
+Sine and triangle an octave up, a wooden decay.
+
+F44
+HARP PLUCK
+Triangle and saw, a long pluck that rings on.
+
+F45
+KALIMBA
+Cross-FM sines, short and bright: a thumb piano.
+
+F46
+TOY PIANO
+Stronger cross-FM, short: a toy.
+
+F47
+VIBES
+Sines an octave apart with a long decay and a slight wobble.
+
+F48
+BELL TONES
+Strong cross-FM, slightly out of tune: long bells.
+
+F49
+PLUCK SEQ
+A resonant saw pluck with delay: for the arpeggiator.
+
+F50
+BLIP
+A very short square blip with ping-pong delay.
+
+F51
+FIFTH STAB
+Saws a fifth apart, short: a chord stab from one key.
+
+F52
+PIZZ
+A short triangle pluck: plucked strings.
+
+F53
+DIGI PLUCK
+Hard sync, short and bright.
+
+F54
+BELL ARP
+Cross-FM bells with delay: for arpeggios.
+
+F55
+KICK BOOM
+A low sine, short: a kick drum. Play low notes.
+
+F56
+SNARE
+Noise and a sine, short: a snare.
+
+F57
+HI-HAT
+Noise through a high-pass filter, very short.
+
+F58
+OPEN HAT
+Noise through a high-pass filter, longer.
+
+F59
+CLAP
+Bright noise, short, in a room.
+
+F60
+RISER
+Noise swelling through a band-pass as the filter opens: hold a key.
+
+F61
+LASER ZAP
+Strong cross-FM with a falling filter: a zap.
+
+F62
+RAIN
+Noise through a band-pass, the cutoff jumping at random: drops.
+
+F63
+UFO
+Cross-FM moved by a fast LFO, delay and reverb.
+
+F64
+ALARM
+A square switched between two pitches by the LFO.
+
+Your own patches live in U01–U64. A slot never saved holds INIT SAW.
+
+Shaping a sound
+
+Oscillators
+
+OSC 1
+morphs: Sine at the far left, Triangle, Saw, Square at the far right, with blends between (PRESETS, on every page). The named waves sit at exact positions, and the screen names them.
+
+OSC 2
+has five waves: sine, triangle, saw, square, noise (ALGORITHM, on every page). Mix it in with KNOB 1 on Home and detune it with KNOB 2; set its interval on the Oscillators page (KNOB 3).
+At mix 0 you won't hear it
+(F01 and F03 start there): the screen then says
+OSC2 SILENT: RAISE MIX
+when you turn its controls. In X-FM mode it bends OSC 1 even at mix 0.
+
+Oscillator mode
+(Oscillators page, KNOB 1):
+Mix
+blends the two.
+Sync
+restarts OSC 2 with each cycle of OSC 1: turn Mod Depth (KNOB 2) for the tearing sync sweep.
+X-FM
+lets OSC 2 bend OSC 1's phase for bells and metal: Mod Depth is how much.
+Sub
+adds a square one or two octaves down (KNOB 4): Mod Depth is its level.
+
+Filter
+
+Cutoff
+and
+resonance
+are on Home (KNOB 3 and 4). At high resonance the filter rings at the cutoff.
+
+The Filter page
+(ENV 1/3):
+type
+(KNOB 1: LPF 24 steep and dark, LPF 12 gentler, BPF a band, HPF removes the lows),
+envelope amount
+(KNOB 2: how far the filter envelope moves the cutoff, up or down, up to six octaves),
+keytrack
+(KNOB 3: the filter follows the keys) and
+drive
+(KNOB 4: warms and saturates the sound before the filter).
+
+Envelopes
+
+Two envelopes shape every note, each on its own page with attack, decay, sustain and release on KNOB 1–4: the
+Filter Envelope
+(ENV 2/3, the cutoff's movement) and the
+Amp Envelope
+(ENV 3/3, the loudness). Times run from 1 ms to 6 s.
+
+LFO
+
+Rate
+(KNOB 1) 0.1–20 Hz,
+depth
+(KNOB 2).
+
+Wave
+(KNOB 3): sine, triangle, square, sample & hold (a new random value each cycle).
+
+Destination
+(KNOB 4):
+Pitch
+(vibrato, up to ±2 semitones),
+Cutoff
+(wah and movement, up to ±3 octaves),
+Shape
+(pulse width in Mix and Sub mode, the sync sweep in Sync, the FM depth in X-FM).
+
+The pages
+
+Each page gives KNOB 1–4 one part of the synth, and draws it above the four cells. A setting with a few choices (a type, a wave, a mode) moves one choice per click. Every knob has one place, and SEL changes none of them.
+
+Page (button)
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+
+Home
+(HOME)
+Mix
+Detune
+Cutoff
+Resonance
+
+Oscillators
+(EDIT)
+Mode
+Mod depth
+Semitone
+Sub octave
+
+Filter
+(ENV 1/3)
+Type
+Env amount
+Keytrack
+Drive
+
+Filter Envelope
+(ENV 2/3)
+Attack
+Decay
+Sustain
+Release
+
+Amp Envelope
+(ENV 3/3)
+Attack
+Decay
+Sustain
+Release
+
+LFO
+(LFO)
+Rate
+Depth
+Wave
+Destination
+
+Delay and Chorus
+(FX 1/2)
+Delay time
+Delay mix
+Chorus
+—
+
+Reverb
+(FX 2/2)
+Size
+Mix
+—
+—
+
+Voice
+(SEQ)
+Poly / Mono
+Glide
+Retrigger
+Level
+
+Only KNOB 1–4 change meaning. PRESETS, ALGORITHM, SELECT, MASTER and the keys always do their usual job.
+
+The open page's button is lit, and the screen names the page and its place (
+ENV 2/3
+).
+
+To leave, press
+HOME
+or another page's button. Nothing times out on its own, unless you turn on
+Page auto-exit
+.
+
+Oscillators (EDIT)
+The curve is one cycle of the mixed wave. KNOB 2, mod depth, is the sync sweep, the FM depth or the sub's level, by mode.
+
+Filter and envelopes (ENV)
+ENV goes through them in the order the sound flows: the filter, how the filter moves over a note, how the loudness moves. Times are shown in ms or s.
+
+LFO (LFO)
+The curve is the LFO's movement over two seconds.
+
+Effects (FX)
+Delay time 40–350 ms, delay mix and feedback together, chorus Off, I (slow, subtle) or II (faster, deeper); FX again for the reverb's size and mix. The delay bounces between left and right, and its repeats darken as they fade.
+
+Voice (SEQ)
+Poly (six voices) or mono, glide time, retrigger (mono), and the patch's level, −50 to +13.5 dB, to match it with your other patches (drive makes a patch louder).
+
+Compare and save
+
+Compare (SEL + FX)
+While you edit, the
+EDITED
+tag shows and SAVE is lit. Hold
+SEL
+and press
+FX
+to hear the patch as it was (
+A: BEFORE
+); again for yours. Turning any knob while on A goes back to your edit first, so the stored patch is never changed by accident.
+
+Save (SAVE)
+
+Press
+SAVE
+. The screen shows the slot it will store to, what is in it now, and the name, starting as the patch's own.
+
+Turn
+SELECT
+to choose U01–U64.
+
+Name it:
+KNOB 1
+moves along the eleven places,
+KNOB 2
+changes the letter (A–Z, 0–9, space, - + & . /),
+KNOB 3
+clears it. The reader says each letter.
+
+Press
+SAVE
+again to store, or
+HOME
+to cancel.
+
+The patches are kept through power-off, and storing one also keeps your octave and transpose.
+SEL + SAVE
+loads the Init patch to start from scratch; it writes nothing.
+
+Playing
+
+Six voices
+, or
+mono
+(Voice page, KNOB 1). In mono the last key held plays; let it go and the note still held comes back. A seventh note takes a voice that has been let go, or else the oldest one.
+
+Glide
+(Voice page, KNOB 2) works in both: in mono between notes that overlap, in poly each new note slides from the last one played.
+
+Retrigger
+(Voice page, KNOB 3), for mono: on, each overlapping note restarts the attack; off, the envelope carries on (legato).
+
+Note latch
+(SEL + ARP): notes keep sounding after you let go. A new chord replaces them; SEL + ARP again lets them go.
+
+Octave
+(OCT− / OCT+, −2 to +2) and
+transpose
+(SEL + OCT, ±12 semitones). Both OCT buttons together go back to 0.
+
+The keys have no velocity on a stock FM-1: every note plays at the same level.
+
+Signal flow
+
+OSC 1 (morph) ─┐
+├─ MIX / MODE ─ DRIVE ─ FILTER ─ AMP ──┐  × 6 voices
+OSC 2 (5 waves)┘   (Mix, Sync,    ▲      ▲      ▲     │
+SUB (−1/−2 oct)    X-FM, Sub)     │      │      │     ▼
+FILTER ENV ─────┘    AMP ENV   CHORUS → PING-PONG DELAY → REVERB → LEVEL → OUT
+LFO → pitch / cutoff / shape
+
+The Learning Hub (SEL + HOME)
+
+Fifteen short chapters on sound design, on the same knobs you play with. Every parameter and every option of the synth is taught in one of them. Each step is shown and spoken, and tells you what to do; most ask you to reach a sound, and the screen shows where you are against where to go.
+
+Control
+In the Hub
+In a lesson
+
+SELECT
+Pick a chapter
+Only when the step is about browsing
+
+OCT+
+Start the chapter (at the first step not done)
+Next step, or skip this one; in a challenge, check your score
+
+OCT−
+—
+The step before
+
+PLAY/STOP
+—
+Hear the step's sound: where the targets lead, or the patch to rebuild
+
+SEL + PLAY/STOP
+—
+Say the step again
+
+SEL + FX
+—
+Compare the sound the chapter started from (A) with yours (B)
+
+HOME
+Leave the Hub: your patch from before comes back
+Release SEL or go Home first; on Home, back to the Hub
+
+Keys, MASTER, ARP
+Always play
+
+Lessons use the same
+pages
+you play with, so what you learn is where you will find it. The page's curve shows the target as a
+dotted cyan
+ghost, your sound as a white line over it; a cell with a target has a cyan frame and its target value under yours. On Home, the block a step is about has a cyan frame. The step's instruction is below.
+
+When a target is on another page, the bottom line says where (
+FILTER: FILTER PAGE, ENV 1
+).
+
+A target is reached when every value is within reach of it for a second and a half: the screen says
+ON TARGET
+, then
+DONE
+, and the next step begins.
+
+Knobs a step doesn't use are locked: the screen says
+LOCKED IN THIS STEP
+. Page buttons always work.
+
+Steps marked
+HEADPHONES
+have low notes the speaker can't play.
+
+Your progress is kept: saved at the end of each chapter and when you leave the Hub, so turning off loses at most the chapter you are in. A chapter you finished shows
+DONE
+. A step passed by with
+OCT+
+before you reached it stays open: the chapter ends saying which step is left, and opens there next time. Pressing
+OCT+
+while it says
+ON TARGET
+counts the step.
+
+The challenges (chapter 14) start from Init each time; press OCT+ for your score. 85 % passes.
+
+The Ear Trainer
+
+After the chapters in the Hub's list come three Ear Trainer tiers. Each round deals a sound from Init; you rebuild it by ear. The curve stays hidden until the round ends; then the page of what differed opens, with the target in cyan.
+
+One thing:
+the wave, OSC 2's wave, the filter's type, cutoff or resonance, attack and release, the LFO's wave or where it goes.
+
+Two or three:
+things from one part of the synth together: detune, interval and resonance; mode and mod depth; both envelopes and the amount; the LFO's wave, destination and rate.
+
+Whole patch:
+one of the factory patches, effects and all.
+
+PLAY/STOP
+plays the target, then the same on your sound.
+OCT+
+checks: three tries, and 85 % earns a star (kept; the Hub's list shows them). After three tries the target is shown and said, with your sound drawn over it.
+OCT−
+deals another sound;
+SEL + FX
+compares yours with where you started.
+
+Getting Around
+The Raw Wave
+The Second Oscillator
+Tuning Two Oscillators
+Oscillator Modes
+The Filter
+Filter Character
+The Amp Envelope
+The Filter Envelope
+LFO Waves
+LFO Destinations
+Playing Styles
+Delay
+Chorus and Reverb
+Patch Design Challenge
+
+The rhythm generator (ARP)
+
+Four ways to make Subtract 101 play by itself, so you can shape a sound while it plays music rather than one held note.
+ARP
+opens them and steps through them; the one on screen is the one that plays.
+PLAY/STOP
+starts and stops it;
+SEL + PLAY
+twice taps the tempo (also in Settings). While it plays, the keys you press feed it instead of sounding. It only plays the synth's own six voices, so it costs the synth next to nothing.
+
+Page
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+The keys
+
+Arpeggio
+(ARP 1/4)
+Pattern: up, down, up-down, random, as played
+Rate: 1/4 to 1/32, T triplets
+Octaves: 1–4
+Gate
+The notes held, in turn (latch them with SEL + ARP)
+
+Chords
+(ARP 2/4)
+Progression: pop, jazz, rock, doo-wop, epic, minor, sad pop, blues
+Voicing: triad, seventh, open, power
+Rhythm: whole, half, quarter, eighths, offbeat, push
+Key
+A key sets the key
+
+Euclid
+(ARP 3/4)
+Steps: 1–16
+Hits, spread as evenly as they fit
+Rotate
+Rate
+The notes held play on each hit
+
+Turing
+(ARP 4/4)
+Length: 2–16 steps
+Change: 0 locks the melody, more lets it wander
+Range: 1–3 octaves
+Rate
+The last key is the root (a major pentatonic over it)
+
+Each page shows what it will play, with the step now lit, and the tempo. The generator's settings are kept (when it stops); they are not part of a patch.
+
+Settings (SEL + GLO)
+
+Hold
+SEL
+and press
+GLO
+. Turn
+SELECT
+to pick a setting (the list scrolls, six at a time; the bar at the right shows where you are) and
+KNOB 1
+to change it. Under the list, what the setting does; the screen reader says each one.
+HOME
+leaves and keeps your changes (they survive power-off). The keys keep playing, so you can hear Master Tune as you turn it.
+
+Setting
+Choices
+What it does
+
+MIDI channel
+Omni, 1–16
+The channel Subtract 101 listens on (Omni: all), and sends its keys on (Omni sends on 1).
+
+Local Control
+On, Off
+Off: the keys only send MIDI, and the synth plays only what comes in by MIDI. For a computer that plays the notes back.
+
+Master Tune
+−50 to +50 cents
+Tunes everything, shown as A's pitch (440 Hz at 0) to match another instrument.
+
+Tempo
+40–240 BPM
+The rhythm generator's speed (SEL + PLAY taps it too).
+
+Zoom
+Off, On
+Large print (also GLO held 1.5 s): see
+Accessibility
+.
+
+Low-Motion
+Off, On
+Nothing moves by itself: no live wave or spectrum, nothing pulses.
+
+Earcons
+Off, Detents only, Full
+Short tones: a knob's middle; with Full also its ends, pages, and a lesson target reached.
+
+Sonify
+Off, On
+Hold SEL alone a second: the page's curve as a rising and falling pitch.
+
+Theme
+Amber, High Contrast, Gruvbox, Nord, Solarized, Phosphor
+The screen's colours. Each pairs its colour with a lesson-target colour across the colour wheel from it (amber with cyan, green with magenta), so targets always stand out.
+High Contrast
+is the easiest to read: bright labels, yellow values, pure black.
+
+Button glow
+Off, Low, High
+How brightly the buttons in use glow when they are not lit. A lit button shows a state (a page open, SEL latched, latch on, unsaved changes); REC does nothing and never glows.
+
+Page auto-exit
+Off, after 8 s
+Goes back Home by itself when nothing has been turned or pressed for 8 seconds. Off: a page stays until you leave it.
+
+Ear comfort
+Off, On
+For long sessions: softens the top end above about 6 kHz, keeps resonance below a whistle, and plays 3 dB quieter. Off by default: what you hear is then exactly the patch.
+
+Rest reminder
+Off, after 20, 30 or 45 min
+After that much playing, the screen and the reader suggest a short break for your ears. Five quiet minutes count as a rest. Off by default.
+
+MIDI
+
+In:
+notes from USB and from the TRS MIDI jack play Subtract 101, on any channel (or the one set in
+Settings
+). All Notes Off and All Sound Off release every note.
+
+Out:
+the keys go out over USB as notes on channel 1 (or the one set in Settings). TRS is MIDI in only on the FM-1.
+
+The channel and Local Control are in
+Settings
+.
+
+Accessibility
+
+Screen reader.
+Subtract 101 talks to
+fm1-reader
+: every change you make is said (
+CUTOFF 853 Hz
+,
+FILTER ENV 1 OF 3
+,
+STORED U01
+); the first time you turn each control it also says what that control does, and the whole screen is read when the reader asks.
+
+In the emulator
+, what the firmware says appears under the panel as live text (screen readers announce it), and
+Speak the screen
+says it aloud with the browser's voice. Every knob and button can be reached with Tab.
+
+Zoom
+(hold GLO 1.5 s, or Settings): the same pages in large print, a few things at a time. Turn a knob and it fills the screen: its name, its value in large digits, a bar of 16 segments for where it sits, its target in a lesson, which knob it is, and what it does in plain words. Otherwise the page's four knobs, one per row. In a lesson the step's instruction fills the screen, in the largest letters it fits (up to 23 px), with yours and the target below; the Learning Hub's list, the Ear Trainer's hints and the settings' explanations grow the same way. It stays on until you turn it off, through power-off, and works in lessons and the Ear Trainer.
+
+SEL reads the screen.
+Tap SEL on its own and the screen reader says where you are and what is on it: the page and its four knobs with their values, a lesson's step and its targets, the setting picked, or the save screen.
+
+Sonify
+(Settings, off by default): hold SEL alone for a second and the page's curve plays as a pitch line, rising and falling with it, 330 Hz to 1.3 kHz: the envelope's shape, the filter's slope, the LFO's movement, one cycle of the wave.
+
+Earcons
+(Settings: Off, Detents only, Full): short tones above 400 Hz, so the speaker plays them. A tick when a knob reaches its middle (detune 0, mix 50/50, envelope amount 0, level 0 dB); with Full also a double tick at a knob's end, a step up opening a page and down going Home, and a rising triad when a lesson's target is reached.
+
+Low-Motion
+(Settings): nothing moves by itself. No live wave or spectrum, Home's blocks simply on or off, no pulsing LFO line or moving generator step; the screen changes when you do.
+
+Readable colours.
+The High Contrast theme, and every theme's target colour set across the colour wheel from its own (Settings).
+
+Easy on the ears
+(both optional): Ear comfort for long sessions, and a rest reminder. Lessons play short phrases rather than held drones.
+
+No accidental changes.
+Keys only play notes, and the panel's only hold gestures are deliberate (SEL, GLO).
+
+coming
+High-Contrast Zoom, Low-Motion, musical earcons and curve sonification (all off unless you switch them on), and key lights that show what to play in lessons.
+
+The emulator
+
+Subtract 101 Emulator.html
+runs the firmware itself, compiled to WebAssembly: the same code draws the screen, lights the panel and makes the sound. It opens from your disk with a double-click; Chrome or Edge is best.
+
+Computer key
+FM-1
+
+A
+
+S
+
+D
+
+F
+
+G
+
+H
+
+J
+
+K
+
+L
+
+;
+
+'
+White keys from F3 (the letters are on the keys)
+
+W
+
+E
+
+R
+
+Y
+
+U
+
+O
+
+P
+
+[
+The sharps
+
+Shift
+(held)
+SEL
+
+Z
+
+X
+OCT− / OCT+
+
+Space
+·
+M
+·
+Esc
+·
+Enter
+PLAY/STOP · ARP · HOME · SAVE
+
+←
+
+→
+·
+↑
+
+↓
+·
+,
+
+.
+SELECT · PRESETS · ALGORITHM
+
+1
+
+2
+·
+3
+
+4
+·
+5
+
+6
+·
+7
+
+8
+KNOB 1 · 2 · 3 · 4 (down, up)
+
+Tab
+, then arrows or
+Space
+Any knob or button
+
+Drag a knob up or down, or use the mouse wheel.
+Connect MIDI keyboard
+plays it from a MIDI keyboard.
+
+Your U patches are kept in the browser.
+Back up
+saves them to a file,
+Restore
+loads one,
+Factory reset
+clears them.
+
+The emulator runs on one core of your computer, with no FM-1 timing. The CPU figure on its screen is not the FM-1's.
+
+Install, back up, go back
+
+Back up the FM-1 first
+, with
+M-Flasher
+: a full image of its flash, your way back whatever happens.
+
+Install
+with
+Subtract 101 Installer.html
+(it comes with this guide, the firmware inside it: no internet needed) or from
+the install page
+, in Chrome or Edge on a computer. Connect the FM-1 with a USB cable that carries data, straight to the computer (no hub), and close other music apps. Press
+Connect
+, allow MIDI, then
+Install
+: it takes about a minute, and the FM-1 restarts into Subtract 101. If the install is cut off, press Install again: it carries on where it stopped.
+
+Updates
+install the same way, from the same page, and keep your U patches. Back them up first all the same: with
+Subtract 101 Installer.html
+(its "Back up first" section) or
+the backup page
+, or with
+python3 base/tools/fm1_backup.py
+. A backup is a
+.s101bak
+file; restoring it asks on the FM-1 first, and SEL says yes.
+
+From a terminal
+: download the package from the site or the release and run
+python3 base/tools/fm1_install.py subtract-101-X.Y.fwsc
+in fm1-base.
+
+Going back
+: the install page puts M-VAVE's official firmware back (
+Back to the stock firmware
+), and any other firmware's installer writes over Subtract 101. Another firmware may use the part of the flash where your U patches live, so back them up first.
+
+If it won't start
+: hold
+REC
+while you switch on. The FM-1 goes to its update mode, and the install page can install it again. See the fm1-dev wiki's
+Recovery
+page.
+
+Controls from a computer
+
+The installer page has a second tab,
+Controls
+: the FM-1 on one screen, live over USB, laid out as the FM-1 is. Plug the FM-1 in, open the tab in Chrome or Edge, press
+Connect
+and allow MIDI.
+
+Along the top
+, always there, as on Home: PRESETS (OSC1 WAVE), ALGORITHM (OSC2 WAVE) and KNOB 1 to 4 (OSC MIX, DETUNE, CUTOFF, RESONANCE).
+
+The picture
+is the FM-1's Home screen. Choose a block to open what its button opens (the button is named under it): OSC 1 and 2 are EDIT, FILTER is ENV 1 and 2, AMP is ENV 3, and so on. If the FM-1 opens a page, the tab opens it too (turn this off under Settings).
+
+The editor
+shows that button's pages, with the same names and order (ENV 1/3, 2/3, 3/3), KNOB 1 to 4 in the same places, and under each control the FM-1's own explanation, word for word. The envelopes are drawn and can be dragged; the filter's drawing is an illustration of its shape, not a measurement. RETRIGGER (SEQ, KNOB 3) is a setting kept in the FM-1, not in the sound, so it is set on the FM-1 itself.
+
+Anything you move is heard at once and shows on the FM-1. Turn a knob on the FM-1 and the page follows. A control that changes nothing you can hear says so, as the FM-1 does (OSC2 SILENT: RAISE MIX).
+
+↺
+beside a control (or double-click it) puts it back to the sound as loaded or saved.
+Undo
+(or Ctrl+Z) takes back the last change; a whole drag is one step.
+A/B Compare
+is the FM-1's SEL + FX: A is the sound as saved, press again for yours, and your edits are kept.
+
+Sound
+loads any of the 128 slots.
+Save
+stores the sound in a U slot, with a name, and asks first. Nothing is kept until you save, as on the FM-1.
+
+All controls
+shows every control in one list.
+Settings
+(⚙) can hide the explanations and reads the FM-1's screen in words, as SEL reads it aloud.
+
+Everything works with the keyboard: Tab between controls, arrows to move them (Shift for bigger steps on a drawing), Enter on a block of the picture.
+
+In a lesson, the controls the step locks stay as they are, as on the FM-1.
+
+Before you connect, the tab shows F01 as the firmware inside the page sets it, so you can look around first.
+
+On the emulator page
+the same Controls are under the emulated FM-1. Turning the emulator on connects them (no USB, no MIDI permission). Use whichever you like: turn its knobs and press its buttons, or use the Controls; each follows the other, as with a real FM-1.
+
+Learning and checking with Claude.
+
+Subtract-101.mcpb
+(beside this guide, and with each release) lets Claude, in the Claude desktop app, work with the FM-1 over the same connection. For learning: ask it about the lesson you are in (the idea in plain words, what to listen for, where it is heard in music, what to try after), ask for a hint when a step won't go on (which knob, which way, about how far), or what a word means. It guides rather than turning the knobs for you, unless you ask. For checking: it can read the screen, set controls by name, press buttons, turn knobs, play notes, and run checks that every page opens as it should, every control takes its whole range, every factory patch loads and every lesson can be done. Double-click the file and choose Install. On Windows, close the installer page while Claude uses the FM-1: one program at a time can use its MIDI port. The source is in
+tools/subtract-mcp
+.
+
+If something goes wrong
+
+What you see
+What to do
+
+The emulator makes no sound
+Click the screen to turn it on. Check that the tab isn't muted and MASTER isn't at zero.
+
+A knob does something unexpected
+Look under the top line: another page may be open, or SEL latched (white badge). Press HOME.
+
+Notes keep sounding
+The generator plays (PLAY lit): press PLAY/STOP. Note latch is on: press SEL + ARP. Or a release is long: Amp Envelope (ENV 3/3), KNOB 4 left.
+
+No sound from the speaker on bass patches
+The FM-1's speaker gives almost nothing below about 250 Hz. Use headphones.
+
+"SAVE FAILED"
+The flash write did not go through. Try again; if it keeps failing, back up and report it with your FM-1's flash chip (M-Flasher shows it).
+
+The screen shows wrong colours
+Some newer FM-1 screens need a slower setting; report it with a photo.
+
+The FM-1 won't start
+Hold REC while switching on and reinstall (
+above
+).
+
+Coming next
+
+Key lights in lessons:
+the keys to play, lit (with GLO > Key LEDs).
+
+More settings:
+velocity (with the Velo mod), and the accessibility switches as they arrive.
+
+A spectrum
+beside the scope.
+
+Specifications
+
+Voices
+6, or mono legato; glide in both
+
+Oscillators
+OSC 1 morphing (sine–triangle–saw–square), OSC 2 sine/triangle/saw/square/noise, band-limited; sub square −1/−2 oct; modes Mix, Sync, X-FM, Sub
+
+Filter
+Zero-delay-feedback state-variable: LPF 24 / 12 dB, BPF, HPF; resonance, keytrack, drive
+
+Envelopes
+2 × ADSR (Amp, Filter), 1 ms – 6 s
+
+LFO
+Sine, triangle, square, sample & hold; 0.1–20 Hz; to pitch, cutoff or shape
+
+Effects
+Chorus I/II, stereo ping-pong delay 40–350 ms, reverb
+
+Patches
+64 factory, 64 user; 64 bytes each, checked on load
+
+Sound
+44.1 kHz stereo, 32-bit float inside, soft limit at the output
+
+Subtract 101 0.1.11-beta · built 24 Dec 2026 from 1f8d117 · An unofficial firmware for the M-VAVE FM-1, not made or endorsed by M-VAVE.
+Built on fm1-base and felucca-bsp (MPL-2.0); hardware facts from the
+fm1-dev wiki
+(CC BY-SA 4.0).
+Screen fonts: Barlow (SIL Open Font License).

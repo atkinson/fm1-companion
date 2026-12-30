@@ -1,0 +1,111 @@
+Source: https://evanyerburgh.github.io/niagara-drift/cheatsheet/niagara-drift-cheatsheet.pdf
+Firmware: Niagara Drift (niagara)
+Licence: GPL-3.0
+
+NIAGARA DRIFTGetting started  ·  0.5
+The first five minutes
+1Tap [PLAY]: the drones fade in. Nothing sounds until you do.
+2Tap white keys 1–8: a preset on each, and the sound glides there.Two drones you play by shaping them, each with an optional partner and sub. An
+LFO with two waves keeps them unfolding, Swell breathes them, and Drift never lets
+them sit still. Around them, a delay, a reverb and strings that ring in sympathy.
+3Hold a gesture key (keys 9–16), then let go and listen to it unwind.
+4Turn KNOB  1– 4 : each drone's level and cutoff.
+The white keys aren't a piano: each holds a whole sound, not a note. You move
+between those sounds and play gestures over them. There's no sequencer, and it
+isn't generative: it moves on its own, but you shape every part of it.
+5To keep it: hold [ SE L] and tap one of your banks (keys 3 – 8 ), then
+hold [ S A VE ] and tap a key 1– 8 .
+H ow  it ' s l aid o utMAS T ER SELEC T KNOB1 KNOB2 KNOB3 KNOB 4
+W hite keys 1–8: soundsT HE  P AG E
+E ach holds a preset or a sound of yours. Tap one and the drones move there.what you'r e
+changing, as yo u
+change it
+V olume L FO  rate D rone I D rone II
+W hite keys 9 –1 6 : gesturesPRESE T S AL G ORI T HM FX SEL EN V L F O E D I T G LO
+S pace F ine N oise S ends O sc S etup Several settings moving at once, over your sound, and back.
+top  line:  which
+page,  which  sound
+HOME SA V E ARP SE Q PLA Y REC
+B lack keys: switchesG esture time M o v ement D rones S tore S well Partner O n / o ff Loop
+E ach drone's partner, sub and fi lter, and the links between them. A tap shows the
+choices ;  the ne x t taps change it.
+B uttons: pagesPitc h
+lock
+L F O
+reset
+Pitc h
+link
+H ar d
+syncPartner S ub F ilter Partner S ub F ilter X- mod
+Tap for a page, again for the ne x t. Hold one to peek: turn, let go, you're back.S ounds: presets and your scenes G estures: press G estures: hold
+KNOB  1– 4 : what the page shows
+The four on the left keep their j obs on every page.
+1 2 3 4 5 6 7 8 Tick C hord S narl S tutter W eight S hi f t C lean W ash
+The L FO[ SE L] +  : bank 1–8 ( Presets 1– 2 , yours 3 –8 )
+Two waves moving the drones. S E L EC T sets their rate, O C T −  /  O C T +  each one's
+shape, AL G O RI TH M  how much they move. [ LFO ]  for where they go.
+D r o nes o n and o ff S c enes Gestures S aving SEL L oo p ing
+[PLAY]: both drones fade in,
+or out.
+Tap a key 1– 8 : the sound
+glides there, over the Scene
+time.
+Tick, C hord, S narl, S tutter
+(keys 9–1 2 ): as deep as you
+press.
+A *  at the top right means
+you've changed the sound
+since its scene.
+H old +  turn a pitch, cuto ff  or
+resonance knob: fi ne steps.
+[ R E C ]: it records your moves:
+knobs, gestures, scenes. Not
+audio.[ H OME ] +  [PLAY]: drone I
+alone.
++  a knob: its second j ob,
+where the screen shows
+[ SE L] above the values (the
+engines on Osc, the delay's
+type on Details).
+Press harder: crossfade by
+hand, as far as you press. Let
+go: it unwinds back to where
+you were.
+W eight, S hi f t, C lean, W ash
+(keys 1 3 –16): in while you hold,
+out as slowly as you held.
+To save it, tap [ S A VE ], then a
+white key 1–8. I f the key
+already holds a sound, tap
+[ S E L ]  to replace it.
+[ R E C ] again: what you did
+plays back, round and round.
+P lay over it.[ SE L] +  [PLAY]: drone II  alone.
+Tap one in to stay ;  tap again
+and it goes. H olding one, tap
+[ SE L]: it stays at that level.
+[ R E C ] once more: stop. U p to
+fi ve minutes.Stopped, these start that drone alone. Pressing, tap [ SE L]: the blend stays. For another of your banks, hold [ SE L] and tap a key 3 –8
+fi rst.
++  keys 1, 2 : the P resets .
++  keys 3 –8: your banks, to
+save into and play.[ H OME ] +  key 1, from any
+bank: B are, one plain drone to
+build on. [ S E L ]  +  [ P LAY ]
+brings in the second.
+[ SE L] +  [ S A VE ]: undo, back
+to before your last tap. Again:
+redo.
+H old one and turn SE L E C T: it
+stays at that amount, and
+gets there at the G esture time
+( P RE S E TS knob).
+Then tap [ G # 4 ] to name it:
+K NO B  1 picks letters, K NO B  2
+moves, [ S E L ]  when done.
+Everything  else,  with  sounds  and  an  FM-1  to  play  in  the  browser:   evanyerburgh.github.io/niagara-drift
+L FO  I  wa v e
+OC T −
+L FO  II  wa v e
+OC T +
+Niagara  Drift  0.5   ·   GPL-3.0

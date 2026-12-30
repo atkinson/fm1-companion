@@ -1,0 +1,672 @@
+Source: https://thatsoundshot.com/wt-2/cheat-sheet/
+Firmware: WT-2 (wt2)
+Licence: GPL-3.0
+
+WT-2 hardware cheat sheet | That Sounds Hot
+
+That Sounds Hot
+WT-2 for FM-1
+
+WT-2
+
+WT-2 Editor
+
+Producer Tools
+
+TSH Visualizer
+
+QFloat
+
+Books
+
+About
+
+Support
+
+Overview
+
+Web editor
+
+Manual
+
+Cheat sheet
+
+Restore and update
+
+Firmware rc41 · M-Vave FM-1
+
+WT-2 hardware cheat sheet
+
+Every button, knob, hold list, and sequencer combo on one page. Keep this open while you play. Print it, or save a PDF from the print dialog, if you want a paper copy.
+
+Print / Save PDF
+
+Chrome web editor
+
+Full manual
+
+WT-2 home
+
+Buttons
+
+Knobs
+
+Navigate
+
+Sound
+
+Tables
+
+Sequencer
+
+FX
+
+Global
+
+Save
+
+Mirror
+
+Help
+
+Front panel buttons
+
+SEL
+is a shift key. Hold it and press another button or turn a knob. A tap of SEL alone does nothing, except in STEP EDIT, where it steps the knob pages.
+
+Button
+Tap
+Hold or combo
+
+EDIT
+Oscillator ring: OSC A, A WARP, A TABLE, A TUNE, OSC B, B WARP, B TABLE, B TUNE, SUB, SUB 2, NOISE, NOISE 2. On STEPS, GRID opens STEP EDIT. In STEP EDIT, EDIT returns to STEPS.
+Hold: list of OSC B through NOISE 2. On A TABLE or B TABLE: the table list.
+SEL
++ EDIT jumps to OSC B.
+
+HOME
+FILTER, F1 SETUP, FILTER 2, F2 SETUP, FLT ROUTE. On BATTERY, returns to the page you came from.
+Hold: 13-row list. Keys 1–5 are the filter pages; keys 6–13 are OSC A through B TUNE.
+
+ENV
+AMP ENV, ENV 2, ENV 3, ENV HOLD, ENV DELAY, ENV 2 GOES TO, ENV 3 GOES TO.
+Hold: list of 6. With a step held on STEPS: accent on or off.
+
+LFO
+LFO 1, LFO 1 GOES TO, LFO 2, LFO 2 GOES TO, SHAPE DRAW, SHAPE CURVE. Double tap opens MOD 1–8.
+Hold: list of 9. With a step held: slide on or off.
+SEL
++ LFO opens
+GENERATE
+.
+
+ARP
+ARP, ARP 2.
+Hold: list of 2. With a step held, also hold ARP: K4 sets chance.
+
+FX
+SYNTH FX, SYNTH FX 2, CHORUS, COMPRESS, DELAY, DELAY 2, TAPE, REVERB, REVERB 2, EQ, EQ 2, FX RESET, CLIPPER, FX LEVELS, REVERB 3.
+Hold: first page of each effect.
+SEL
++ FX opens
+SCULPT
+.
+
+SEQ
+STEPS, SCULPT, GENERATE, PATTERN, PATTERN LENGTH, REMOVE BARS, PATTERN 2, PLAY SETUP, METRONOME. Closes a pop-up and leaves STEP EDIT or STEP ENTRY.
+Hold: shortcut list.
+SEL
++ SEQ is ACCENT on STEPS, or the metronome pop-up on any other page.
+
+GLOBAL
+PERFORM, MOD MATRIX, VOICE, UNISON, SCALE, MIDI, SYNC, PERFORMANCE, BATTERY, LEVELS, ABOUT.
+Hold: list of 10. BATTERY is not on that list: tap GLOBAL or turn ALGORITHM.
+
+SAVE
+Opens SAVE. On SAVE, the first press asks to confirm; SAVE again is YES. Turning K1–K4 is NO.
+With a step held on STEPS: clear the step.
+
+PLAY
+Start or stop. Double tap: PANIC, everything stops.
+SEL
++ PLAY: transpose pop-up.
+
+REC
+On STEPS while stopped: STEP ENTRY. While playing: record live. On any other page from stop: record, after 4 beats if count-in is on.
+SEL
++ REC in STEP EDIT clears the step or its locks, depending on the knob page.
+
+OCT − / OCT +
+Keyboard octave, −3 to +3. With a step held: that note down or up an octave. In STEP EDIT: turn the three knob pages.
+SEL
++ OCT on a SEQ page: previous or next pattern. In STEP EDIT, SEL + OCT is the keyboard octave. Both OCT buttons held for 5 s: update mode.
+
+Knobs and keys
+
+Control
+What it does
+
+K1–K4
+The four values on screen, left to right. PERFORM shows the four macros in a column.
+
+SELECT
+A cursor, not a page knob. On STEPS (GRID, REC off), one click opens STEP EDIT. In STEP EDIT and STEP ENTRY it moves the step cursor and never toggles a step. In ACCENT it pages the steps. When a jump list or a held button list is open, it moves the highlight. It does not turn pages.
+
+ALGORITHM
+Steps the current button’s pages. Tap that button, or turn ALGORITHM. It does not load patches. On an effect page,
+SEL
++ ALGORITHM clockwise is ON, counter-clockwise is OFF. On STEPS with SEL held, it shifts every note one step.
+
+PRESETS
+Next or previous patch: 13 factory patches, then U1–U18. Empty slots are skipped. It never changes the pattern or the wavetable.
+
+VOLUME
+The pot at the top left. Speaker and line out only. USB OUT on GLOBAL, MIDI sets the level sent to the computer.
+
+Most pages: the 27 keys play the synth. On STEPS, white keys 1–16 are the steps on screen, and black keys queue patterns 1–11. Hold a page button: white key
+n
+opens row
+n
+of that list.
+
+Page navigation
+
+Tap
+A page button opens its first page. Tap again for the next page. It wraps.
+
+Hold
+Hold a page button for a moment. The list opens. Press a lit white key, or turn SELECT to move the highlight and let go.
+
+ALGORITHM
+Steps the current button’s pages. SELECT does not turn pages.
+
+Hold the button, press the white key
+
+Hold
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+EDIT
+OSC B
+B WARP
+B TABLE
+B TUNE
+SUB
+SUB 2
+NOISE
+NOISE 2
+
+HOME
+FILTER
+F1 SETUP
+FILTER 2
+F2 SETUP
+FLT ROUTE
+OSC A
+A WARP
+A TABLE
+A TUNE
+OSC B
+
+HOME 11–13
+B WARP
+B TABLE
+B TUNE
+
+ENV
+AMP ENV
+ENV 2
+ENV 3
+ENV HOLD
+ENV DELAY
+ENV 2 GOES TO
+
+LFO
+LFO 1
+LFO 1 GOES TO
+LFO 2
+LFO 2 GOES TO
+SHAPE DRAW
+SHAPE CURVE
+MOD 1
+MOD 2
+MOD 3
+
+ARP
+ARP
+ARP 2
+
+FX
+SYNTH FX
+CHORUS
+COMPRESS
+DELAY
+REVERB
+EQ
+FX RESET
+CLIPPER
+FX LEVELS
+REVERB 3
+
+SEQ
+STEPS
+PATTERN
+PATTERN LENGTH
+REMOVE BARS
+GENERATE
+PLAY SETUP
+METRONOME
+
+GLOBAL
+PERFORM
+MOD MATRIX
+VOICE
+UNISON
+LEVELS
+SCALE
+MIDI
+SYNC
+PERFORMANCE
+ABOUT
+
+SCULPT is
+SEL
++ FX, or tap SEQ until SCULPT. GENERATE is
+SEL
++ LFO, hold SEQ + key 5, or tap SEQ. Not on a hold list: ENV 3 GOES TO, PATTERN 2, BATTERY, MOD 4–8, and the second pages of the effects. Tap the button again, or turn ALGORITHM, from the page before. For BATTERY, tap GLOBAL or turn ALGORITHM.
+
+Sound pages
+
+Oscillators
+
+Page
+K1
+K2
+K3
+K4
+
+OSC A
+WT POS
+DETUNE
+UNISON
+LEVEL
+
+A WARP
+WARP
+AMOUNT
+FM FROM B
+PD FROM B
+
+A TABLE
+TABLE
+MORPH TO
+MORPH
+PHASE
+
+A TUNE
+OCTAVE
+SEMITONE
+FINE
+PAN
+
+OSC B
+OSC B on/off
+WT POS
+UNISON
+LEVEL
+
+B WARP
+WARP
+AMOUNT
+FM FROM A
+PD FROM A
+
+B TABLE
+TABLE
+MORPH TO
+MORPH
+DETUNE
+
+B TUNE
+OCTAVE
+SEMITONE
+FINE
+PAN
+
+SUB
+ON
+WAVE
+PULSE W
+LEVEL
+
+SUB 2
+OCTAVE
+COARSE
+PAN
+
+NOISE
+ON
+COLOUR
+LEVEL
+STEREO
+
+NOISE 2
+FILTER
+PAN
+SAMPLE
+SMP LEVEL
+
+WARP modes: OFF, BEND, SYNC, MIRROR, ASYM, QUANT, PWM. UNISON stacks up to 5 voices. In the web editor,
+Between frames
+sets Step, Linear, or Spectral for each oscillator.
+
+Filters
+
+FILTER: TYPE, CUTOFF, RESONANCE, DRIVE. Types: OFF, LP12, LP24, HP12, BP12, NOTCH, VOWEL. VOWEL turns CUTOFF into a sweep from A through E, I, O and U. FLT ROUTE sends OSC A, OSC B, SUB and NOISE to DIRECT, F1, F2, or F1 + F2.
+
+Envelopes and LFOs
+
+AMP ENV, ENV 2 and ENV 3: K1–K4 are attack, decay, sustain, release. ENV HOLD and ENV DELAY have their own pages. Each LFO has SHAPE, RATE, SYNC TO TEMPO and RESTART. SHAPE walks the 7 plain shapes, the 8 drawn shapes, and the 10 built-in shapes. Draw on SHAPE DRAW and SHAPE CURVE: hold LFO, white key 5 or 6. Black keys add, delete, reset, flip, flatten, bend, and assign the shape to LFO 1 or LFO 2. Save drawn shapes with WHAT = SETUP+SHAPES or ALL.
+
+Mod matrix and macros
+
+GLOBAL twice, or hold GLOBAL + key 2, opens MOD MATRIX. Eight slots. K1 SLOT, K2 SOURCE, K3 DEST, K4 AMOUNT. Sources: LFO1, LFO2, ENV2, ENV3, VEL, NOTE, MAC1–MAC4, RAND, MOD, ACCENT. PERFORM holds the four macros. If GOES TO stays at NONE, the matrix is full: set a slot’s SOURCE to NONE.
+
+Wavetables, including your own
+
+32 factory tables sit in slots 0–31. You can load up to 32 of your own into FM-1 slots
+U32–U63
+. A patch stores the slot number, not the table itself. Empty user slots are skipped when you turn TABLE. The keyboard list counts from 1, so the first user table is 33 on that list. The editors call the same slot U32.
+
+Group
+Tables
+
+Classic
+BASIC SHP, FOLD-SINE, ODD-EVEN
+
+Analog
+PWM, SAW SYNC, SQR SYNC, TRI FOLD, OCT STACK, SINE DRIVE, TILT SAW, RESO SAW, COMB SAW, ADD SAW, HARM 1-8, PRIMES, ORGAN, PLUCK
+
+FM + Digital
+FM 1-1, FM 1-2, FM 1-3, FM FEEDBK, FM BELL, FM TINE, PD RESO, BIT SINE, GLASS, METAL BAR
+
+Vocal
+FORMANT, VOWELS, CHOIR AH, GROWL, SCREECH
+
+User
+U32–U63, sent from the Chrome web editor or the iOS / iPadOS app
+
+Load a .wav or .wtb from the Chrome web editor
+
+Open the
+WT-2 editor
+in Chrome or Edge and click Start audio.
+
+Connect the FM-1 with USB-C, click Connect, and allow MIDI.
+
+Open Library. User wavetables lists U32–U63. Click Refresh to read the keyboard again.
+
+Click Import .wav or .wtb…, or drop a file on an oscillator well.
+
+Choose U32–U63, set the name if you want, and click Send to keyboard. Leave the cable in until RECEIVING A TABLE finishes.
+
+Delete a table from that same User wavetables list. The editor asks first.
+
+Load from the iOS / iPadOS app
+
+Put the .wav or .wtb in Files or iCloud Drive, connect the FM-1 over USB-C or Bluetooth MIDI, then Library → User wavetables. Choose Table 32–Table 63 and import the file. Custom wavetable loading and FM-1 patch transfer are part of the optional Pro upgrade. The app does not flash firmware.
+
+Pick a user table on the FM-1
+
+Press EDIT until A TABLE or B TABLE. Turn K1 TABLE or K2 MORPH TO past the factory tables. Or hold EDIT on A TABLE or B TABLE to open the list. If a patch names an empty user slot, the knob reads NO TABLE, the screen says NO SUCH TABLE, and the oscillator plays BASIC SHP.
+
+BUILDING means the table is still being made. NO ROOM FOR A 4TH TABLE means BASIC SHP, FOLD-SINE and ODD-EVEN together fill table memory: let one of them go.
+
+Sequencer and arpeggiator
+
+16 patterns, up to 64 steps. Pattern 1 starts with a built-in bass line. Patterns 2–16 start empty. Nothing saves by itself.
+
+SEL + FX = SCULPT
+Shows the pattern as chords. K1 NOTES, K2 SLIDES, K3 SUSTAIN, K4 ACCENTS reshape the pattern.
+
+SEL + LFO = GENERATE
+Writes a pattern from K1 ROOT, K2 SCALE, K3 RHYTHM and K4 ROLL.
+
+Change pattern
+SEL + OCT on any SEQ page. Black keys P1–P11 on STEPS. PATTERN 2 K1 reaches 12–16.
+
+STEPS modes
+
+Mode
+How you enter
+What the controls do
+
+GRID
+SEQ, STEPS
+Nothing held: K1 PAT LEN, K2 RATE, K3 BPM, K4 METRONOME. Tap a white key to toggle a step. Hold a white key (1–16) to edit that step without entering STEP EDIT. ENV accent, LFO slide, SAVE clear.
+
+STEP EDIT
+EDIT, or SELECT one click in GRID. Works while playing or stopped. REC must be off.
+Title becomes STEP EDIT. The 16-step view stays on the cursor. SELECT picks a step and never toggles it. A key replaces the note; up to 4 keys together write a chord. K1–K4 edit the step. OCT − / OCT + or a SEL tap turn the three knob pages. Page 1/3: NOTE, VEL, GATE, COND. Page 2/3: NOTE LEN, SLIDE, TIE, LOCK. On page 2/3, K4 sets the locked value and SEL + K4 picks the parameter. Page 3/3: this step’s CUTOFF, RESO, DRIVE, WT POS. SEL + REC clears the step. On pages 2/3 and 3/3, SEL + REC clears only the locks. EDIT or SEQ returns to STEPS.
+
+STEP ENTRY
+REC while stopped
+Each key writes a note and moves on. SELECT moves the cursor. OCT − writes a rest, OCT + a tie. SEQ or EDIT leaves.
+
+ACCENT
+SEL + SEQ on STEPS
+White keys switch accents. SELECT pages the steps. K1 sets the accent amount.
+
+REC LIVE
+REC while playing
+Keys write the nearest step.
+
+STEP EDIT, step by step: press SEQ for STEPS, then EDIT or one SELECT click. Turn SELECT to the step, press a key to set the note, turn K1–K4, and use OCT − / OCT + for the other knob pages. SEL + REC clears the step. EDIT or SEQ leaves. The
+manual
+has the full walkthrough, including while a pattern is playing.
+
+A filled cell is a note. A red box is accent, a white connector is a tie, a small square is chance or condition, and a lower-right dot is a parameter lock. 64 locks per pattern. A lock needs a note on that step.
+
+ARP: MODE UP, DOWN, UP-DOWN, DOWN-UP, RANDOM, PLAYED, CHORD. RATE 1/4 to 1/32. ARP 2 has GATE, SWING and LATCH. SCALE, HOLD SEQ TO IT can keep sequencer notes in the chosen scale.
+
+Effects
+
+Page
+Knobs
+
+SYNTH FX
+DISTORT, DRIVE, DELAY SEND, REVERB SEND
+
+SYNTH FX 2
+CLIP THRESH, MIX
+
+CHORUS
+MIX, RATE, DEPTH, HYPER
+
+COMPRESS
+AMOUNT, MIX
+
+DELAY / DELAY 2 / TAPE
+Send, time, feedback, tempo; lo cut, hi cut, return, type; wear, ping-pong
+
+REVERB / 2 / 3
+Send, SPACE (11 rooms), decay, return; pre-delay, tone, cuts; return lo cut
+
+EQ / EQ 2
+LOW, MID, HIGH; frequencies and MID Q
+
+CLIPPER
+DRIVE, THRESHOLD, MIX, OUTPUT. Sits before delay and reverb.
+
+FX LEVELS
+SYNTH LEVEL, FX OUTPUT
+
+FX RESET
+Turn K1 past halfway to restore every effect to the init patch.
+
+Every effect page except FX RESET and FX LEVELS has an ON/OFF pill. Hold
+SEL
+and turn ALGORITHM: clockwise ON, counter-clockwise OFF.
+
+Global, MIDI, audio, battery
+
+Page
+What it holds
+
+PERFORM
+MACRO 1–4
+
+VOICE
+MODE (POLY, MONO, LEGATO, POLY 2–7), GLIDE, BEND RANGE, TUNE
+
+UNISON
+TOP NOTE ONLY
+
+SCALE
+SCALE, ROOT, HOLD SEQ TO IT
+
+MIDI
+IN CHANNEL, OUT CHANNEL, USB AUDIO, USB OUT
+
+SYNC
+CLOCK FROM (INTERNAL, MIDI IN, USB), START / STOP
+
+BATTERY
+LOW ALERT. A red dot at the top right means the battery is low. Not on the GLOBAL hold list: tap GLOBAL or turn ALGORITHM.
+
+LEVELS
+VELOCITY, MASTER, CPU MODE (FULL, AUTO, SAVE), 2ND CORE
+
+ABOUT
+Firmware version and package identity
+
+USB OUT is the level sent to the computer, 0–100%, default 50%. It works only while USB AUDIO is on. Save MIDI, USB audio, USB OUT, scale, clock, metronome and battery alert with WHAT = SETUP+SHAPES or ALL. If you hear crackle or see LIMIT, use POLY 3 or POLY 4, lower UNISON, turn on TOP NOTE ONLY, or set CPU MODE to AUTO or SAVE.
+
+Save and load
+
+PRESETS loads a sound. SAVE stores it. K1 SLOT, K2 WHAT, K3 PLACE, K4 LETTER.
+
+WHAT
+Saves
+
+PATCH
+The current sound, into U1–U18
+
+PATTERN
+The pattern you are editing, into P01–P16
+
+ALL PATTERNS
+All 16 patterns
+
+SETUP+SHAPES
+MIDI, USB audio, USB OUT, scale, clock, metronome, battery alert, drawn LFO shapes
+
+ALL
+Everything above
+
+ERASE
+Empties a patch slot
+
+SAVE opens a confirm. NO is on the left, YES on the right. SAVE again is YES. Turning any knob is NO. Saved patterns, setup and shapes come back at power-on.
+
+Hardware Screen Mirror
+
+The Chrome web editor has a Mirror tab that shows the FM-1’s 240×240 screen, scaled with nearest-neighbour pixels.
+
+Open the
+web editor
+in Chrome or Edge and click Start audio.
+
+Connect the FM-1 over USB-C and click Connect.
+
+Open the
+Mirror
+tab. Until the keyboard is connected, the tab shows a local preview of this editor.
+
+Use 480, 720, or Full Screen. Page ‹ › steps the mirrored page while you are in local preview.
+
+On iPhone or iPad, the live 240×240 mirror is part of the optional Pro upgrade in the WT-2 Editor app. The firmware itself does not need the mirror to play.
+
+If something goes wrong
+
+Problem
+What to try
+
+No sound
+VOLUME pot, LEVELS MASTER, oscillator LEVEL, CUTOFF. In SAFE MODE press PLAY.
+
+Stuck notes
+Double tap PLAY.
+
+Knobs ignore the page
+A pop-up is open: press SEQ. A table list is open: press any button.
+
+An effect does nothing
+Hold SEL and turn ALGORITHM clockwise so the pill says ON.
+
+Keys toggle steps
+You are on STEPS. Change page, enter STEP EDIT, or use STEP ENTRY or REC.
+
+Keys play notes, not steps
+You are in STEP EDIT. Press EDIT or SEQ to return to STEPS.
+
+User table will not send
+Chrome or Edge, USB-C, Start audio first. The file must be .wav or WT-2 .wtb.
+
+NO SUCH TABLE
+That user slot is empty. Send the table again, or pick another table.
+
+Drawn shapes vanished
+Save with WHAT = SETUP+SHAPES or ALL.
+
+Keyboard crashed twice
+SAFE MODE: no sound, USB stays on. Press PLAY. If it repeats, install factory firmware, then WT-2.
+
+Hold OCT− and OCT+ together for 5 seconds to enter update mode. Let go sooner to cancel. Longer install notes are in the
+manual
+.
+
+Print / Save PDF
+
+Chrome web editor
+
+Full manual
+
+WT-2 home
+
+THAT SOUNDS HOT
+
+© 2026
+
+WT-2
+
+Producer Tools
+Mac
+
+TSH Visualizer
+Mac
+
+QFloat
+Mac
+
+Books
+
+About
+
+Newsletter
+
+Instagram
+
+Music
+
+Support
+
+Privacy

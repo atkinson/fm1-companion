@@ -1,0 +1,1226 @@
+Source: https://grimmbient.github.io/grimm/GRIMM-V3.0-manual.pdf
+Firmware: GR!MM (grimm)
+Licence: GPL-3.0
+
+VISUAL MANUAL
+FOR THE M-VAVE FM-1
+Unofficial firmware. Not made or supported by M-VAVE. Install at your own risk and back up your
+sounds first. You can always go back to the stock firmware.
+GR!MM V3.0 MANUAL · 2
+HOW TO READ THIS MANUAL
+Every page of GR!MM is shown as it looks on the FM-1's screen, with a table of what its four knobs do. The four
+tiles at the bottom of the screen always belong to KNOB 1-4, left to right.
+Tap a button: open its page. Tap again: its next page. The page changes when you let go.
+Hold a button: its second function (written as held).
+A + B: hold A, then press B.
+F3 ... G5: the 27 keys from left to right. White keys F3-F4 and black keys F#3-A#4 are used for shortcuts.
+T1-T4: the four tracks. Turn ALGORITHM to pick one; most pages show the selected track.
+NEW marks what is new in V3.0.
+The screens are shown in the EYE theme; SYSTEM 3's THEME shows the other two looks.
+GR!MM V3.0 MANUAL · 3
+01
+Getting around
+GR!MM has four tracks that play at the same time and share six voices. ALGORITHM picks the track you are
+editing, PRESETS loads a sound into it, and the buttons open the pages. These controls work on every page.
+Every page No button needed
+Control On screen What it does Range /options Default
+ALGORITHM T1-T4 in the
+header
+Selects the track (no wrap). T1-T4 T1
+PRESETS header: the
+sound's name
+Loads the next / previous sound of the track's category (factory first, then
+yours; past the end, the next category).
+44 factory +
+64 user
+sounds
+MASTER knob Output volume.
+OCT- / OCT+ header OCTAVE -1
+/ +1
+Keyboard octave (OCT- lit below 0, OCT+ above). -2 ... +2 0
+OCT- + OCT+
+together
+header CPU PEAK
+RESET
+Resets SYSTEM 2's CPU PEAK.
+keys F3-G5 (27) Play the selected track (snapped to SCALE; chord mode: its chord; ARP on:
+arpeggiated).
+LATCH ON: keys A key starts its note, the same key again stops it.
+REC on: keys Stopped: write the note into the cursor's step, cursor on. Playing: onto the
+nearest step (ARP on: the arp's notes).
+PLAY: tap PLAY lit Starts / stops all four sequences (a song with MODE on; following a clock: at
+the next pulse).
+REC: tap REC lit Record on/off. On the SONG page: arms song record (playing: from now) or
+ends it.
+REC: hold ~1 s header T1
+CLEARED
+Clears the selected track's pattern (undoable); REC goes back to what it was.
+EDIT held +
+OCT- / OCT+
+header UNDO /
+REDO / NOTHING
+TO UNDO /
+NOTHING TO
+REDO
+Undo / redo the last edit (one level).
+SEL held + OCT+ header LATCH ON
+/ LATCH OFF
+The selected track's LATCH on/off from any page.
+six voices NEW header VOICES
+FULL / NOTE
+TAKEN
+The four tracks share six voices; a track never takes a voice another track is
+sounding. A chord's 2nd and further notes may take another track's fading
+note. VOICES FULL: a note found no voice. NOTE TAKEN: a track with no voice
+took one. SYSTEM 2 shows VOICES n/6.
+GR!MM V3.0 MANUAL · 4
+Buttons: tap and hold What each button opens
+Control On screen What it does Range /options Default
+EDIT: tap EDIT Opens SOUND, then the next page each tap (FM: SOUND, FM ALGO, FM OP,
+SOURCE; PHASE: SOUND, SOURCE, LINE 2, PHASE ENV; others: SOUND,
+SOURCE). Page changes on release.
+SEL: tap SEL SCALE, then CHORD. Page changes on release.
+SEL: hold ~0.6
+s, let go NEW
+header CHORD ON
+/ CHORD OFF
+The selected track's chord mode on/off (no page change; not if a knob or OCT
+was used while held). The SEL light shows it (see lights).
+OFF / ON OFF
+GLO: tap GLO Opens SONG. Page changes on release.
+HOME: tap NEW HOME HOME, MIXER 1, MIXER 2, LEVELS. Page changes on release. On a SYSTEM
+page: SYSTEM, SYSTEM 2, SYSTEM 3, SYSTEM.
+HOME: hold
+~0.6 s
+SYSTEM Opens SYSTEM.
+SAVE: tap NEW SAVE SOUNDS, then PROJECTS, then GENERATE. Page changes on release.
+ARP: tap ARP Opens ARP. Page changes on release.
+ARP: hold ~0.6 s header ARP ON /
+ARP OFF
+The selected track's arp on/off (no page change). OFF / ON OFF
+SEQ: tap SEQ GRID, then PATTERN SETTINGS. Page changes on release.
+FX: tap FX TAPE, GRAIN, DELAY, SPACE, MASTER, DRIVE. Page changes on release.
+FX: hold ~0.3 s PERFORM Shows PERFORM while held; let go: back to the page you were on.
+PLAY: tap PLAY lit Starts / stops all four sequences (a song with MODE on; following a clock: at
+the next pulse).
+REC: tap REC lit Record on/off. On the SONG page: arms song record (playing: from now) or
+ends it.
+ENV, LFO: tap ENV / LFO Open their page (on press: no hold function).
+GR!MM V3.0 MANUAL · 5
+02
+Home and the mixer
+HOME shows the four tracks with their candles and levels. Tap HOME again for MIXER 1 (level and effect sends),
+MIXER 2 (pan and the track filter) and LEVELS (all four tracks' levels). Hold GLO to mute and solo.
+HOME Tap HOME
+Control On screen What it does Range /options Default
+KNOB 1 VOLUME (slabs
+show T1-T4
+LEVEL)
+The selected track's LEVEL (header says
+T1 VOL 079).
+0-100 % 79 %
+(100)
+KNOB 2 CUTOFF The track filter's cutoff (MIXER 2's TYPE;
+open = bypassed).
+LP 30 Hz ...
+OPEN
+OPEN
+KNOB 3 RESONANCE The track filter's resonance. 0-100 % 0 %
+KNOB 4 FX Scales all five of the track's sends (DLY,
+REV, TAPE, GRAIN, DRIVE) together.
+0-200 % 100 %
+tag under a
+track's name
+NEW
+CHD A small red CHD under the track's name:
+its chord mode is on (above CUT or DRY
+when those show too).
+KNOB 1 or
+ALGORITHM
+NEW
+the eye (EYE
+theme)
+The eye's pupil glides to the track's
+candle (T1 far left to T4 far right), stays
+about 2 s, then goes back to looking
+about. Only in the EYE theme.
+SELECT header > 120 The tempo (not while following a MIDI
+clock: header EXT).
+20-300 BPM 120
+A small red CUT under a track's name: its filter is closed. DRY: its FX is at 0, so it gets no effects. CHD: its chord mode is on.
+GR!MM V3.0 MANUAL · 6
+MIXER 1 Tap HOME twice
+Control On screen What it does Range /options Default
+SELECT tile outline Picks the tile KNOB 1 sets. LEVEL, DELAY,
+REVERB, TAPE,
+GRAIN, DRIVE
+LEVEL
+KNOB 1 (tile
+LEVEL) NEW
+LEVEL The track's level (the bar is a live meter,
+its colour follows the level; a notch
+marks the setting).
+0-100 % 79 %
+(100)
+KNOB 1 (tile
+DELAY)
+DELAY Send to DELAY. 0-100 % 0 %
+KNOB 1 (tile
+REVERB)
+REVERB Send to SPACE. 0-100 % 79 %
+(100)
+KNOB 1 (tile
+TAPE)
+TAPE Send through a tape of its own (TAPE
+page's WOW, SATURATION, TONE),
+back in the middle.
+0-100 % 0 %
+KNOB 1 (tile
+GRAIN)
+GRAIN Send to GRAIN. 0-100 % 0 %
+KNOB 1 (tile
+DRIVE) NEW
+DRIVE Send into the DRIVE (a send effect like
+GRAIN): how much of this track goes
+into the drive. What is heard is the
+DRIVE page's AMOUNT, TYPE, TONE
+and MIX; the driven sound joins the mix
+in the middle.
+0-100 % 0 %
+KNOB 2-4 Nothing.
+MIXER 2 Tap HOME three times
+Control On screen What it does Range /options Default
+KNOB 1 PAN The track's pan. L64 ... C ... R63 C
+KNOB 2 TYPE The track filter's type. LP / HP / BP LP
+KNOB 3 POS PRE: the sends hear the filtered sound;
+POST: only the dry sound is filtered.
+PRE / POST PRE
+GR!MM V3.0 MANUAL · 7
+LEVELS Tap HOME four times
+Control On screen What it does Range /options Default
+KNOB 1 NEW T1 T1's LEVEL (the same value as HOME's
+VOLUME and MIXER 1's LEVEL). The
+header says T1 VOL 079.
+0-100 % 79 %
+(100)
+KNOB 2 NEW T2 T2's LEVEL (the same value as HOME's
+VOLUME and MIXER 1's LEVEL). The
+header says T2 VOL 079.
+0-100 % 79 %
+(100)
+KNOB 3 NEW T3 T3's LEVEL (the same value as HOME's
+VOLUME and MIXER 1's LEVEL). The
+header says T3 VOL 079.
+0-100 % 79 %
+(100)
+KNOB 4 NEW T4 T4's LEVEL (the same value as HOME's
+VOLUME and MIXER 1's LEVEL). The
+header says T4 VOL 079.
+0-100 % 79 %
+(100)
+the meters
+NEW
+Beside each LEVEL bar, a live meter of
+what the track adds to the mix (after its
+LEVEL, PAN, filter and TAPE and DRIVE
+sends). Green: all four tracks could play
+this loud without the output limiter;
+yellow: they could not all; red: the limiter
+starts to work.
+GR!MM V3.0 MANUAL · 8
+03
+Sound: the seven sources
+Each track plays one of seven sources. EDIT opens the SOUND page of the selected track's source; tap EDIT again
+for SOURCE, where you pick the source, LATCH, the choir TYPE and GLIDE. FM tracks get two extra pages (FM
+ALGO, FM OP), PHASE tracks get LINE 2 and PHASE ENV.
+SOUND - VA: virtual analog Tap EDIT
+Control On screen What it does Range /options Default
+KNOB 1 WAVE Oscillator shape. SAW / SQR / SUPER
+(supersaw)
+SAW
+KNOB 2 DTUNE Detune between the oscillators
+(supersaw: its spread).
+0-100 % (0-127) 8 % (10)
+KNOB 3 CUTOFF The VA source's own low-pass
+filter.
+0-100 % 71 % (90)
+KNOB 4 RES That filter's resonance. 0-100 % 24 % (30)
+SOUND - FM: six operators Tap EDIT
+Control On screen What it does Range /options Default
+KNOB 1 PATCH Loads a built-in patch into the
+track's own FM patch (undoable).
+BELL / ORGAN /
+SOFT PAD / REED
+BELL
+KNOB 2 BRIGHT Brighter or darker than the patch
+as made.
+-64 to +64 (slab 0-
+100 %)
+0 (slab 50
+%)
+KNOB 3 DEC Shorter or longer decays than the
+patch as made.
+-64 to +64 (slab 0-
+100 %)
+0 (slab 50
+%)
+KNOB 4 DTUNE Detunes the operators against
+each other.
+0-127 (slab 0-100
+%)
+16 % (20)
+SOUND - SAMPLE: your four samples Tap EDIT
+Control On screen What it does Range / options Default
+KNOB 1 SLOT Which of the four sample
+slots plays (its name in the
+picture).
+1-4 (factory: URCHIN,
+LEAVE, NIKOLAI, M-
+SOFT)
+1
+KNOB 2 START Where in the sample the
+loop starts.
+0-100 % 0 %
+KNOB 3 LENGTH The loop's length. a few ms to the whole
+sample, in seconds
+the whole
+sample
+KNOB 4 REV Plays the loop backwards. OFF / ON OFF
+GR!MM V3.0 MANUAL · 9
+SOUND - VOICE: formant voice and choirs Tap EDIT
+Control On screen What it does Range /options Default
+KNOB 1 VOWEL Morphs through the vowels. A, A-E, E ... O-
+U, U
+A
+KNOB 2 SHIFT Formant shift; on a choir TYPE the
+singers' spread (-12 unison, +12 twice
+as wide).
+-12 to +12 0
+KNOB 3 BUZZ The tone: dark and soft to open and
+bright.
+0-100 % 50 %
+KNOB 4 BREATH Breath noise (on a choir, a whisper at
+the top).
+0-100 % 8 %
+SOUND - WHEEL: tonewheel organ Tap EDIT
+Control On screen What itdoes Range / options Default
+KNOB 1 BARS Drawbar
+registration.
+FLUTE, MELLO, HOLLW, SMOOT, 3BAR,
+BLUES, GOSPL, ROCK, TOPS, CLARI,
+REED, STRNG, CHAPL, BRITE, BASS,
+FULL
+3BAR
+KNOB 2 PERC Percussion
+harmonic.
+OFF, 2ND, 3RD, 2SOFT, 3SOFT, 2SLOW,
+3SLOW
+OFF
+KNOB 3 CLICK Key click. 0-100 % 31 %
+KNOB 4 DRIVE Organ
+overdrive.
+0-100 % 0 %
+SOUND - PHYS: physical models Tap EDIT
+Control On screen What it does Range /options Default
+KNOB 1 MODEL The physical model. MODAL / STRING /
+MEMB (membrane)
+/ SYMP
+(sympathetic)
+MODAL
+KNOB 2 STRUCT
+(MEMBRANE:
+HARM; SYMPATH:
+CHORD)
+The model's structure (MODAL:
+harmonic to inharmonic; STRING:
+buzzy to stiff; MEMBRANE: ideal
+to tuned head; SYMPATH: the
+sympathetic strings' chord).
+0-100 %; SYMPATH:
+OCT, 5TH, 4TH,
+MAJ, MIN, SUS,
+7TH, ROOT
+50 %
+KNOB 3 DAMP How long it rings. 0-100 % 63 %
+KNOB 4 BOW
+(MEMBRANE:
+BEND; SYMPATH:
+BUZZ)
+Excitation: 0 struck/plucked, up
+bowed by tiny hits or noise
+(MEMBRANE: pitch drop;
+SYMPATH: bridge buzz).
+0-100 % (0:
+STRUCK)
+50 %
+GR!MM V3.0 MANUAL · 10
+SOUND - PHASE: phase distortion Tap EDIT
+Control On screen What it does Range / options Default
+KNOB 1 WAVE Line 1's phase-distortion
+wave.
+SAW, SQR, PLS, DSIN,
+SPLS, RSAW, RTRI, RTRP
+SAW
+KNOB 2 WAVE2 A second wave every other
+cycle.
+- (none), SAW ... RTRP -
+KNOB 3 DCW The bend: a sine at 0, the
+full wave at the top.
+0-100 % 47 % (60)
+KNOB 4 DTUNE Brings in line 2, this many
+cents up (0: one line).
+0-127 cents (slab 0-100
+%)
+0 (OFF)
+SOURCE Tap EDIT twice (FM: four times)
+Control On screen What it does Range / options Default
+KNOB 1 SOURCE The track's sound source; its
+notes fade over, each
+source's settings are kept.
+VA, FM, SAMPLE, VOICE,
+WHEEL, PHYS, PHASE
+VA
+KNOB 2 LATCH OFF: a note sounds while
+held. ON: a key starts its
+note, again stops it.
+OFF / ON OFF
+KNOB 3 TYPE VOICE's type: one
+synthesized voice, or a choir
+of six real singers a note.
+SOLO / GREG
+(GREGORIAN) / NUNS /
+CATHED (CATHEDRAL)
+SOLO
+KNOB 4 GLIDE Portamento: each note
+slides from the track's last
+note.
+OFF, 10 MS - 2.5 S OFF
+FM ALGO FM tracks: tap EDIT twice
+Control On screen What it does Range /options Default
+KNOB 1 ALGO The FM algorithm (the operators'
+wiring, drawn).
+01-32 05 (from
+BELL)
+KNOB 2 FDBK Operator feedback. 0-7 from the
+PATCH
+KNOB 3 OP Picks the operator that FINE and
+the FM OP page edit.
+1-6 1
+KNOB 4 FINE The selected operator's fine ratio. 1.00-1.99 x the
+ratio
+from the
+PATCH
+GR!MM V3.0 MANUAL · 11
+FM OP FM tracks: tap EDIT 3 times
+Control On screen What it does Range /options Default
+KNOB 1 RATIO The selected operator's
+frequency ratio.
+0.50-31.0 from the
+PATCH
+KNOB 2 LEVEL Its output level. 0-99 from the
+PATCH
+KNOB 3 ATK Its envelope attack. 0-99 from the
+PATCH
+KNOB 4 DEC Its envelope decay. 0-99 from the
+PATCH
+LINE 2 PHASE tracks: tap EDIT 3 times
+Control On screen What it does Range / options Default
+KNOB 1 WAVE Line 2's own wave (SAME:
+line 1's, WAVE2 too); brings
+line 2 in.
+SAME, SAW, SQR, PLS,
+DSIN, SPLS, RSAW, RTRI,
+RTRP
+SAME
+KNOB 2 DCW Line 2's own bend (SAME:
+line 1's DCW); brings line 2
+in.
+SAME, 1-100 % SAME
+KNOB 3 RING Line 1 x line 2 (ring
+modulation) instead of their
+mix.
+OFF / ON OFF
+KNOB 4 NOISE Noise roughens line 2; brings
+line 2 in.
+OFF / ON OFF
+PHASE ENV PHASE tracks: tap EDIT four times
+Control On screen What it does Range /options Default
+KNOB 1 DCW (DCW ENV) How much more bend each note
+starts with (decays back).
+OFF, 1-100 % OFF
+KNOB 2 D DEC (DCW
+DECAY)
+How fast the DCW envelope falls
+back.
+10 MS - 9.7 S 10 MS
+KNOB 3 PITCH (PITCH
+ENV)
+Each note starts this many semitones
+away and slides back.
+-64ST ... OFF ...
++63ST
+OFF
+KNOB 4 P DEC (PITCH
+DECAY)
+How fast the pitch envelope slides
+back.
+10 MS - 9.7 S 10 MS
+GR!MM V3.0 MANUAL · 12
+04
+Envelope and LFO
+ENV shapes how each note starts and fades. LFO slowly moves one setting of the track. Every track has its own.
+ENV Tap ENV
+Control On screen What it does Range / options Default
+KNOB 1 ATK Attack time. 1 MS - 9.6 S 5 MS
+KNOB 2 DEC Decay time to SUSTAIN. 10 MS - 9.7 S 1.0 S
+KNOB 3 SUS Sustain level. 0-100 % 100 %
+KNOB 4 REL Release time. 10 MS - 19 S 2.0 S
+LFO Tap LFO
+Control On screen What it does Range / options Default
+KNOB 1 RATE LFO speed (free-
+running, never
+restarts).
+60 S a cycle - 20.0 HZ 1.7 S
+KNOB 2 DEPTH LFO amount (0 =
+off).
+0-100 0
+KNOB 3 DEST What it moves. PITCH, VOLUME, PAN, the source's
+four knobs by name, REV SEND,
+GRAIN SEND, TRK CUTOFF
+PITCH
+KNOB 4 SHAPE LFO wave. SIN, TRI, SAWUP, SAWDN, SQR,
+RND, DRIFT
+SIN
+GR!MM V3.0 MANUAL · 13
+05
+Scales and chords
+SCALE keeps every key, MIDI note and recorded step in key. With chord mode on, one key plays a whole chord. In
+SCALE MODE SOLO every track has a scale of its own.
+SCALE Tap SEL
+Control On screen What it does Range / options Default
+KNOB 1 NEW ROOT The scale's root (MIX: all
+tracks; SOLO: the selected
+track's own).
+C ... B C
+KNOB 2 NEW SCALE Keys, MIDI in and recording
+snap to it; GRID's NOTE steps
+through it (MIX: all tracks;
+SOLO: the selected track's
+own; OFF on a SOLO track = it
+plays exactly its notes).
+OFF (chromatic),
+MINOR, MAJOR,
+DORIAN, PHRYG,
+LYDIAN, MIXO, LOCRIA,
+HARMIN, PHRDOM,
+HUNGMI, DBLHAR,
+MINPEN, MAJPEN
+OFF
+KNOB 4 NEW MODE MIX: every track follows the
+one ROOT and SCALE. SOLO:
+every track has its own (KNOB
+1-2 show the selected track's;
+the header says SCALE SOLO).
+The first switch to SOLO
+copies the shared scale to
+every track that has none.
+MIX / SOLO MIX
+CHORD Tap SEL twice. Hold SEL: chord mode on/off
+Control On screen What it does Range /options Default
+KNOB 1 CHORD (CHORD
+TYPE)
+The chord a key plays in chord
+mode.
+SCALE (in key),
+MIN, MAJ, SUS2,
+SUS4, FIFTH,
+MIN7, MAJ7, DIM,
+ADD9, CLUSTR
+SCALE
+KNOB 2 VOICNG
+(VOICING)
+How the chord is spread. CLOSE, OPEN,
+SPREAD, +OCT,
+DROP
+CLOSE
+hold ~0.6 s, let
+go NEW
+header CHORD ON
+/ CHORD OFF
+The selected track's chord mode
+on/off (no page change; not if a
+knob or OCT was used while held).
+The SEL light shows it (see lights).
+OFF / ON OFF
+SEL light NEW the SEL button's
+light
+Lit and steady: the selected track's
+chord mode is on, on every page. A
+slow blink: the SCALE or CHORD
+page is open and chord mode is
+off. Dark: neither. HOME shows
+CHD under every track in chord
+mode.
+GR!MM V3.0 MANUAL · 14
+06
+Arpeggiator
+Hold ARP to switch it on for the selected track, then hold a few keys or a chord.
+ARP Tap ARP. Hold ARP: on/off
+Control On screen What it does Range / options Default
+KNOB 1 MODE Arp order. UP, DOWN, UPDN, RAND,
+PLAYED, CHORD
+UP
+KNOB 2 RATE Arp speed. 1/1, 1/2, 1/4, 1/8, 1/16,
+1/32, 1/4T, 1/8T, 1/16T
+1/16
+KNOB 3 OCTAVE
+(OCTAVES)
+Octaves it spans. 1-4 1
+KNOB 4 GATE Note length. 10-100 % 50 %
+hold ~0.6 s header ARP ON /
+ARP OFF
+The selected track's arp
+on/off (no page change).
+OFF / ON OFF
+GR!MM V3.0 MANUAL · 15
+07
+Sequencer
+Every track has a pattern of up to 64 steps. Press REC and play to record; stopped, each key writes its note into
+the selected step. Hold SEQ and press a key for the tools, and F#3 for the metronome.
+GRID Tap SEQ
+Control On screen What it does Range /options Default
+KNOB 1 NOTE The selected step's note (all down:
+OFF).
+OFF, notes (in the
+SCALE)
+OFF
+KNOB 2 CHNC (CHANCE) The step's chance to play. 0-100 100
+KNOB 3 RATCH (RATCHET) Hits within the step. 1-4 1
+KNOB 4 LEN (LENGTH) Note length in steps. 1-64 1
+SELECT STEP nn Moves the cursor (the selected
+step).
+1-64 1
+PRESETS BPM The tempo (not while following a
+MIDI clock).
+20-300 BPM 120
+KNOB 1-4 the source's four
+knobs (locks in the
+accent)
+Locks that value to the selected
+step (a mark in the grid).
+the source's
+ranges
+no lock
+PATTERN SETTINGS Tap SEQ twice
+Control On screen What itdoes Range / options Default
+KNOB 1 STEPS Pattern length. 1-64 16
+KNOB 2 DIV (DIVISION) Step length. 1/4, 1/4T, 1/8, 1/8T, 1/16, 1/16T,
+1/32, 1/32T
+1/16
+KNOB 3 SWING Swing. 0-100 % 0
+KNOB 4 PLAY (PLAY
+MODE)
+Direction. FWD, BWD, PONG, RND FWD
+GR!MM V3.0 MANUAL · 16
+Tools and CLICK Hold SEQ + keys
+Control On screen What it does Range /options Default
++ SELECT STEPS The pattern's length (no page change). 1-64 16
++ F3 header CLEARED CLEAR the selected track's pattern
+(undoable).
++ G3 header RANDOM RANDOM the selected track's pattern
+(undoable).
++ A3 header SHIFTED
+LEFT
+SHIFT LEFT the selected track's pattern
+(undoable).
++ B3 header SHIFTED
+RIGHT
+SHIFT RIGHT the selected track's pattern
+(undoable).
++ C4 header COPIED COPY the selected track's pattern
+(undoable).
++ D4 header PASTED PASTE the selected track's pattern
+(undoable).
++ E4 header DOUBLED DOUBLE the selected track's pattern
+(undoable).
++ F4 header MUTATED MUTATE the selected track's pattern
+(undoable).
++ F#3 NEW header CLICK ON /
+CLICK OFF
+CLICK, a metronome: a click on every beat,
+a higher one on beat 1, whenever the
+sequencer plays (REC or not); follows the
+tempo or an external clock; no count-in;
+uses no voice, is never recorded, goes
+under the MASTER knob. F#3 lights while
+you hold SEQ if CLICK is on, and flashes
+with every click while it plays.
+OFF / ON OFF
++ OCT- header LOCKS
+CLEARED
+Clears the selected step's locks (works on
+every page, not only SEQ's).
+GR!MM V3.0 MANUAL · 17
+08
+Effects
+Six effect pages. TAPE works per track: its page holds the tape's settings, and each track's TAPE tile on MIXER 1
+sends it through the tape. DELAY, SPACE, GRAIN and, since 3.0, DRIVE get their sends on MIXER 1 too; HOME's
+FX knob turns all of a track's sends up or down together.
+TAPE Tap FX once
+Control On screen What it does Range /options Default
+KNOB 1 WOW Pitch wobble. 0-100 % 0 %
+KNOB 2 SAT
+(SATURATION)
+Tape saturation. 0-100 % 0 %
+KNOB 3 TONE Tape darkening. 0-100 % 0 %
+KNOB 4 HISS Tape hiss (whole mix
+only).
+0-100 % 0 % (all four at 0:
+bypassed)
+GRAIN Tap FX twice
+Control On screen What it does Range / options Default
+KNOB 1 SIZE Grain size. 10 MS - 392 MS 101 MS
+KNOB 2 DENS (DENSITY) Grains a second. 1/S - 98/S 18/S
+KNOB 3 SCAT (SCATTER) Grain position spread. 0-100 % 24 %
+KNOB 4 MIX GRAIN's return level. 0-100 % 79 %
+DELAY Tap FX 3 times
+Control On screen What it does Range / options Default
+KNOB 1 TIME Delay time. 20 MS - 3.5 S 717 MS
+KNOB 2 FDBK (FEEDBACK) Repeats. 0-110 % 55 %
+KNOB 3 WEAR Darker, wobblier repeats. 0-100 % 39 %
+KNOB 4 MIX DELAY's return level. 0-100 % 79 %
+GR!MM V3.0 MANUAL · 18
+SPACE Tap FX 4 times
+Control On screen What it does Range / options Default
+KNOB 1 SIZE Reverb decay. 0.4 S - ~32 S, INF 6.4 S
+KNOB 2 DAMP High damping. 0-100 % 38 %
+KNOB 3 MIX SPACE's return level. 0-100 % 79 %
+KNOB 4 PREDLY (PRE-
+DELAY)
+Pre-delay. 0 MS - 250 MS 31 MS
+MASTER Tap FX 5 times
+Control On screen What it does Range /options Default
+KNOB 1 CUTOFF The master filter's cutoff (stereo). 30 Hz ... OPEN OPEN
+(bypassed)
+KNOB 2 RES
+(RESONANCE)
+Its resonance. 0-100 % 0 %
+KNOB 3 TYPE Its type. LP / HP / BP LP
+KNOB 4 POS (POSITION) Where it sits: before the effects
+return, after the reverb, or at the
+very end.
+PRE / POST /
+END
+END
+DRIVE Tap FX 6 times
+Control On screen What it does Range /options Default
+KNOB 1 NEW AMT (AMOUNT) How hard the tracks' DRIVE sends are
+driven (0: no drive heard anywhere,
+whatever the sends).
+OFF, 1-100
+%
+OFF
+KNOB 2 NEW TYPE Character (SOFT: warm, FUZZ: lopsided,
+CLIP: hard, FOLD: wavefolder); about
+equally loud.
+SOFT / FUZZ
+/ CLIP /
+FOLD
+SOFT
+KNOB 3 NEW TONE Darkens the driven sound. 0-100 %,
+OPEN
+OPEN
+KNOB 4 NEW MIX The return level of the driven sound into
+the mix (0: none heard). A send effect:
+the picture says which tracks are driven,
+or why nothing is (AMOUNT 0, MIX 0, no
+send up).
+0-100 % 100 %
+A send effect since 3.0: raise a track's DRIVE send on MIXER 1 to drive that track. Projects from 2.0 load, but DRIVE sounds different in them.
+GR!MM V3.0 MANUAL · 19
+09
+Perform and GENERATE
+Hold FX and the keys become a performance layer: the white keys are tricks, the black keys run GENERATE, which
+plays a track by itself in its own SCALE. FX + OCT- locks the layer open.
+PERFORM tricks Hold FX + white keys
+Control On screen What it does Range /options Default
+KNOB 1-4
+(display only)
+FILT, REV, ECHO,
+PITCH
+Show the tricks' state: filter cutoff (H:
+high-pass), REV and ECHO throw, TAPE
+STOP pitch / BACK / STUT; the knobs do
+nothing.
++ F3 NEW FREEZE Holds GRAIN's cloud (tap on, tap off;
+header right FREEZE on FX pages).
+Letting go fades the cloud out over 0.8 s
+(what it fed SPACE rings on).
+off
++ G3 REV THROW Every track's REV send full while held. off
++ A3 ECHO THROW Every track's DLY send full while held. off
++ B3 TAPE STOP The output slows to a stop (~1 s); let go:
+back up to speed.
+off
++ C4 REVERSE The last beat backwards, looping, while
+held.
+off
++ D4 FILTER DOWN A low-pass closing over ~2 s while held. off
++ E4 FILTER UP A high-pass opening over ~2 s while held. off
++ F4 STUTTER The last 1/16 looping while held. off
+FX LOCK Hold FX + OCT-
+Control On screen What it does Range /options Default
++ OCT- NEW header FX
+LOCKED / FX
+UNLOCKED; the
+FX light blinks
+FX LOCK: the FX layer stays open without
+holding FX (the PERFORM screen stays;
+the white keys' tricks, GENERATE's black
+keys and FREEZE work as if FX were held;
+keys play no notes; OCT- / OCT+ do
+nothing). HOME unlocks it and opens
+HOME.
+off
+GR!MM V3.0 MANUAL · 20
+GENERATE Hold FX + black keys
+Control On screen What it does Range /options Default
++ F#3 tapped header T1
+GENERATE
+<MODE> / T1
+GENERATE OFF
+GENERATE on/off for T1 (switches on
+release; not if another key was pressed
+meanwhile).
+on / off off
++ G#3 tapped header T2
+GENERATE
+<MODE> / T2
+GENERATE OFF
+GENERATE on/off for T2 (switches on
+release; not if another key was pressed
+meanwhile).
+on / off off
++ A#3 tapped header T3
+GENERATE
+<MODE> / T3
+GENERATE OFF
+GENERATE on/off for T3 (switches on
+release; not if another key was pressed
+meanwhile).
+on / off off
++ C#4 tapped header T4
+GENERATE
+<MODE> / T4
+GENERATE OFF
+GENERATE on/off for T4 (switches on
+release; not if another key was pressed
+meanwhile).
+on / off off
++ D#4 header T1 PULSE /
+ALL STORM
+GENERATE MODE of the tracks whose
+black key is held (none held: all four, set
+to the next after the first's).
+DRIFT,
+PULSE,
+STORM
+DRIFT
++ F#4 / G#4 header T1 OCT -1
+/ ALL OCT +1
+GENERATE OCTAVE down / up (held
+tracks, or all).
+-3 ... +3 (0:
+from C3)
+0
++ A#4 header T1 RANGE
+2 OCT
+GENERATE RANGE (held tracks, or all). 1, 2, 3 OCT 2 OCT
+GR!MM V3.0 MANUAL · 21
+10
+Saving and song mode
+Your work saves itself when you stop. Save single sounds into 64 sound slots, whole set-ups into project slots A-
+D, the tracks' GENERATE into four generative slots, and chain the slots into a song.
+SOUNDS Tap SAVE
+Control On screen What it does Range / options Default
+KNOB 1 SLOT One of your 64 sound slots
+(in TYPE's list).
+001-064 001
+KNOB 2 CAT (CATEGORY) The category a SAVE files it
+under.
+DRONE, PAD, BELL,
+ORGAN, KEYS, BASS,
+TEXTURE, VOICE, OTHER
+DRONE
+KNOB 3 TYPE Shows all slots, or only one
+source's sounds.
+ALL, VA, FM, SAMPLE,
+VOICE, WHEEL, PHYS,
+PHASE
+ALL
+KNOB 4 DO (ACTION) What OCT+ does: LOAD into
+the track, SAVE the track's
+sound, CLEAR the slot.
+LOAD / SAVE / CLEAR LOAD
+PROJECTS Tap SAVE twice
+Control On screen What it does Range /options Default
+KNOB 1 SLOT Slot A-D. A-D A
+KNOB 2-3 CAT, TYPE ('-') Nothing.
+KNOB 4 NEW DO (ACTION) What OCT+ does: LOAD, SAVE, ERASE the
+slot, or NEW (empty tracks and patterns).
+A slot saved by hand while the sequencer
+plays or a track generates is written when
+everything is silent (the header says so).
+LOAD / SAVE
+/ ERASE /
+NEW
+LOAD
+OCT+ / OCT-
+NEW
+OCT+ does the ACTION; OCT- goes back
+to the page you came from. On
+GENERATE too.
+tap NEW SAVE SOUNDS, then PROJECTS, then
+GENERATE. Page changes on release.
+GENERATE Tap SAVE 3 times
+Control On screen What it does Range /options Default
+KNOB 1 NEW SLOT One of four generative slots A-D, each the
+four tracks' GENERATE (on or off, MODE,
+OCTAVE, RANGE) and nothing else. The
+picture lists the tracks each switches on
+(T1 T3, ALL OFF) or EMPTY.
+A-D A
+KNOB 2-3 NEW - (empty) Nothing.
+KNOB 4 NEW DO (ACTION) What OCT+ does: LOAD (tracks start or
+stop generating at once), SAVE (at once,
+also while tracks generate and the
+sequencer plays; a used slot asks again),
+ERASE. Project slots never touch
+GENERATE.
+LOAD /
+SAVE /
+ERASE
+LOAD
+GR!MM V3.0 MANUAL · 22
+Slots A-D Hold SAVE + white keys
+Control On screen What it does Range /options Default
++ white keys F3,
+G3, A3, B3
+header SLOTS A B
+- D
+Recall slot A-D (playing: at the next
+bar).
++ white keys C4,
+D4, E4, F4
+header SAVED A /
+AGAIN:
+OVERWRITE A
+Save into slot A-D (used: press
+again within 3 s).
+SONG Tap GLO
+Control On screen What it does Range /options Default
+KNOB 1 SECT Which chain step the other knobs edit. 01-16 01
+KNOB 2 PATT That step's slot, or the chain's END. A, B, C, D,
+END
+END
+KNOB 3 REPEAT How many times that step plays. 01-16 01
+KNOB 4 NEW MODE OFF: PLAY loops the slot; SONG: the
+chain once; LOOP: the chain repeats.
+MODE back to SONG or LOOP while it
+plays: the chain carries on where it was.
+OFF / SONG
+/ LOOP
+(SONG
+LOOP)
+OFF
+a pass,
+REPEATS NEW
+A pass is the longest pattern's length; the
+song only counts passes for the next
+chain step. It never restarts a track: each
+track wraps at its own length (only PLAY
+or a MIDI START set it to step 1). At the
+next chain step the new slot's patterns
+come in with each track keeping its place.
+tap GLO Opens SONG. Page changes on release.
+Mute and solo Hold GLO + white keys
+Control On screen What it does Range / options Default
++ white keys F3,
+G3, A3, B3
+Mute / unmute T1-T4 (no page change). on / off off
++ white keys C4,
+D4, E4, F4
+Solo / unsolo T1-T4. on / off off
+GR!MM V3.0 MANUAL · 23
+11
+System and MIDI
+Hold HOME for SYSTEM; tap HOME again for SYSTEM 2 and SYSTEM 3. These settings are kept for everything you
+do.
+SYSTEM Hold HOME
+Control On screen What it does Range / options Default
+KNOB 1 COLOUR The accent colour
+everywhere.
+RED, AMBER, TEAL, VIOLET RED
+KNOB 2 MIDI (MIDI
+CHANNEL)
+Which MIDI channels
+play which track (in and
+out).
+1-4 ... 13-16 (T1-T4 on 4
+channels), ALL (ALL > SEL),
+CH1>S ... CH16>S (one
+channel, the selected track)
+1-4
+KNOB 3 TUNE Master tuning, every
+source.
+-50 ... +50 cents +00
+KNOB 4 SCREEN (SCREEN
+OFF)
+Darkens the screen after
+this long untouched; the
+first touch only wakes it.
+NVR (never), 1M, 5M, 15M,
+30M
+NVR
+SYSTEM 2 Hold HOME, then tap HOME
+Control On screen What it does Range /options Default
+KNOB 1 LEARN (MIDI
+LEARN)
+LEARN: turn a knob, then move a CC
+to link them (32 at most); CLEAR ALL
++ OCT+: every link gone.
+OFF / LEARN /
+CLEAR
+OFF
+KNOB 2 SEQOUT (SEQ
+MIDI OUT)
+Sends the sequencer's, arp's and
+GENERATE's notes out over USB on
+each track's channel.
+OFF / ON OFF
+KNOB 3 SAMPLE
+(SAMPLES)
+RESTORE + OCT+ writes the four
+factory samples back; OCT- keeps
+yours.
+KEEP / RESTORE KEEP
+KNOB 4 CLOCK Where the tempo comes from: own,
+own + clock out over USB, or a MIDI
+clock in.
+INT, I+OUT
+(INT+OUT), USB,
+TRS
+INT
+display NEW VOICES 4/6 The voices in use of six: notes held,
+latched notes and releases still
+sounding.
+0-6
+OCT- / OCT+ header LEARN
+CANCELLED / ALL
+LINKS CLEARED /
+NOT CLEARED
+OCT- cancels LEARN or CLEAR ALL;
+on CLEAR ALL, OCT+ clears every
+link.
+OCT+ / OCT- header
+RESTORING
+SAMPLES /
+SAMPLES KEPT
+OCT+ restores the factory samples
+(stopped and silent only); OCT-
+keeps yours.
+GR!MM V3.0 MANUAL · 24
+SYSTEM 3 Hold HOME, then tap HOME twice
+Control On screen What it does Range /options Default
+KNOB 1 LATCH SOUND: a loaded sound brings its own
+LATCH; OFF: a loaded sound sets
+LATCH off.
+SOUND (FROM
+SOUND) / OFF
+(ALWAYS OFF)
+SOUND
+KNOB 2 VELO (VELOCITY) ON: a MIDI note plays as loud as it was
+played (keys, sequencer, arp,
+GENERATE stay at full).
+OFF / ON OFF
+KNOB 3 NEW THEME How the screens look: EYE (GR!MM's
+pixel-art look), BRUTAL (black, red,
+concrete), MINIMAL (black, grey, one
+amber accent). Every page and the
+start-up screen are drawn in all three;
+the pages work the same.
+EYE / BRUTAL /
+MINIMAL
+EYE
+KNOB 4 NEW GLOW MINIMAL only (the knob is empty in
+EYE and BRUTAL): a dim halo round the
+light lines and text.
+OFF / ON OFF
+THEME: EYE, BRUTAL, MINIMAL SYSTEM 3, KNOB 3
+Every page, the start-up screen and the header messages are drawn in all three looks, and the pages work the same in each. HOME and
+LEVELS below; every other screen in this manual is EYE. MINIMAL has a GLOW switch (KNOB 4).
+EYE
+BRUTAL
+MINIMAL
+
+GR!MM V3.0 MANUAL · 25
+MIDI in and out USB, and the 3.5 mm TRS jack (MIDI in only)
+What happens
+in: notes Note-on / note-off on the tracks' channels (MIDI CHANNEL) play that track like its keys; snapped to SCALE;
+LATCH ON: a note-on toggles.
+in: channels 1-4 ... 13-16: T1-T4 on four channels; ALL > SEL: any channel plays the selected track; CH n > SEL: only
+channel n, the selected track (other channels' notes and CCs ignored).
+in: velocity Ignored unless SYSTEM 3 VELOCITY ON: then volume = (velocity/127) squared.
+in: CC Moves the parameter MIDI LEARN linked to it (any channel; CH n > SEL: that channel only).
+in: CC 120 / 123 ALL SOUND OFF / ALL NOTES OFF: notes MIDI holds let go (latched notes stay).
+in: repeated note-on A note-on again before its note-off (a DAW loop): the note goes on, the late off is passed over.
+in: clock CLOCK USB or TRS: follows F8 (24 a beat), FA START (from step 1), FB CONTINUE, FC STOP; no pulse for 0.5
+s: own tempo.
+in: TRS jack 3.5 mm jack = MIDI IN (TRS-to-DIN adapter); notes and CCs as USB; SysEx from the jack ignored.
+in: SysEx (USB) The web editor's protocol (sounds, slots, settings, samples), written only while stopped and silent.
+in: our own notes echoed back Ignored (a computer's MIDI thru).
+out: key notes The selected track's key notes on its channel (USB only), velocity 100; ALL > SEL / CH n > SEL: channels 1-4.
+out: SEQ MIDI OUT Steps', arps' and GENERATE's notes on their tracks' channels.
+out: clock CLOCK INT+OUT: F8 24 a beat (also stopped), FA with PLAY at the next pulse, FC on stop; USB only.
+out: other No CC, no velocity, no program change, nothing on the TRS jack.
+GR!MM V3.0 MANUAL · 26
+12
+Reference
+How the sound flows, what the lights mean, and every message the header can show.
+Signal chain From key to output
+1. Sources
+Each track plays one source. 6 voices
+shared by the four tracks; a track never
+takes another track's sounding voice.
+2. Tape (per track)
+Tracks with their TAPE tile up: WOW slips
+their notes, SAT and TONE crossfade in.
+3. Track filter and mix
+CUTOFF, RESONANCE, TYPE, POS; LEVEL
+and PAN; sends to DELAY, REVERB, GRAIN
+and DRIVE.
+4. GRAIN
+A grain cloud from the GRAIN sends; it also
+goes into SPACE.
+5. DELAY
+Tape echo from the DELAY sends; it also
+goes into SPACE.
+6. SPACE
+The big reverb, from the REVERB sends,
+GRAIN and DELAY.
+7. DRIVE and HISS
+NEW
+DRIVE is a send: the tracks' DRIVE sends go
+through the DRIVE page's drive and come
+back into the mix. HISS while any track uses
+the tape.
+8. MASTER filter
+On the whole mix, at PRE, POST or END.
+CLICK (the metronome) is added after it.
+9. Out
+Headroom, MASTER volume and a safety
+limiter, then speaker, headphones and USB.
+Saves fade the sound out and in around the
+flash write.
+Lights Keys and buttons
+What it shows
+keys, normal The selected track's notes on the keys they came from: held keys, MIDI notes by number, step notes, the
+arp's list (GENERATE's notes are not shown).
+keys, SEQ held The eight tool keys F3-F4 lit (with the notes).
+keys, GLO held Only F3-B3 lit for muted tracks, C4-F4 for soloed tracks.
+keys, SAVE held Only F3-B3 lit for slots A-D that are used.
+keys, FX held The eight white keys and eight black keys glow; FREEZE (F3) and each trick lit while on; F#3, G#3, A#3, C#4
+lit while T1-T4 generate.
+buttons The open page's button lit; OCT- lit at octave < 0, OCT+ at > 0; PLAY lit while playing; REC lit while recording
+or song record is armed.
+SEL button Lit and steady: the selected track's chord mode is on (every page). A slow blink (lit about 0.8 s, dark about
+0.8 s): the SCALE or CHORD page is open and chord mode is off. Dark: neither. Follows ALGORITHM. NEW
+FX button Blinks slowly while FX LOCK is on. NEW
+F#3 key, SEQ held / playing F#3 lit while you hold SEQ and CLICK is on; flashes with every click while the sequencer plays (a note's
+steady light wins). NEW
+latched note, octave changed A latched hand-played note keeps its key lit; at another octave its key blinks. A lit key pressed again
+switches its own note off. NEW
+HOME candles One candle per track: only the wick while the track is silent; the flame lights when it sounds and grows with
+its level, then shrinks and goes out.
+GR!MM V3.0 MANUAL · 27
+Header The top of the screen
+Where What
+HOME, right > 120 (the tempo) and the battery; EXT 120.4 while following a MIDI clock
+pages, right n/m: the page's place in its button's round; HOLD on pages outside it (PERFORM)
+GRID, right 16 ST: the pattern's steps
+SEL pages, SOUNDS page, right T1: the track
+PROJECTS, right A: the slot in use
+FX pages, right FREEZE while GRAIN is frozen
+ARP, right LATCH when the track is latched
+SYSTEM pages, right V3.0 (a release; a dev build shows its whole stamp)
+FM ALGO / FM OP, right OP 1-6: the selected operator
+SONG, right 1/0: the chain step playing / the chain's length
+any page, right SONG / SONG LOOP while a song MODE is on (no tempo, no battery)
+left button chip, page name, T1 and the source (or HOME: the sound's name); CHORD / ARP / CHORD ARP when
+on
+SEL pages, left SCALE / SCALE CHORD (chord mode on) / SCALE SOLO (MODE SOLO); CHORD ON / CHORD OFF NEW
+SAVE held, left SLOTS A B - D (- empty)
+MIDI LEARN, left TURN A KNOB, then MOVE A CC, then CC 21 > T1 CUTOFF; 32 LINKS: FULL
+GR!MM V3.0 MANUAL · 28
+Header messages Shown at the top of the screen
+Message When
+CHORD ON / CHORD OFF SEL held and let go
+ARP ON / ARP OFF ARP held
+LATCH ON / LATCH OFF SEL held + OCT+
+LOCKS CLEARED SEL held + OCT-
+STEP OFF: NO LOCK a lock on a step with no note
+UNDO / REDO / NOTHING TO UNDO / NOTHING TO REDO EDIT held + OCT- / OCT+
+OCTAVE -2 ... +2 OCT- / OCT+
+CPU PEAK RESET OCT- + OCT+
+T1 CLEARED REC held ~1 s
+CLEARED / RANDOM / SHIFTED LEFT / SHIFTED RIGHT /
+COPIED / PASTED / DOUBLED / MUTATED
+SEQ held + white keys
+NOTHING COPIED / 64 STEPS: FULL PASTE with nothing copied / DOUBLE at 64 steps
+SAVED A / AGAIN: OVERWRITE A / LOADED A / NEXT BAR: A /
+NEXT PASS: A / EMPTY
+SAVE held + white keys, PROJECTS LOAD/SAVE
+LOADED / SAVED / CLEARED / NOT DONE / EMPTY / SAVES ON
+STOP / SAVES WHEN SILENT
+SOUNDS page actions
+GEN A SAVED / GEN B LOADED / GEN C EMPTY / GEN A ERASED
+/ NOT SAVED / NOT ERASED / AGAIN: OVERWRITE GEN A NEW
+SAVE's GENERATE page
+A: SAVES WHEN SILENT / A: SAVES ON STOP, then SAVING
+WHEN SILENT / SAVING ON STOP in the header till it is written
+NEW
+a slot saved by hand while the sequencer plays or a track generates (PROJECTS)
+ERASED / NEW PROJECTS ERASE / NEW
+GR!MM V3.0 MANUAL · 29
+Header messages, continued Shown at the top of the screen
+Message When
+<the sound's name> / NO SOUNDS PRESETS
+T1 VOL 079 / T1 CUTOFF 2.4K / T1 RES 040 / T1 FX 140% HOME's knobs
+FX LOCKED / FX UNLOCKED NEW FX held + OCT-; HOME while locked
+CLICK ON / CLICK OFF NEW SEQ held + F#3
+VOICES FULL / NOTE TAKEN NEW the voices run out
+VOICES FULL: a note found no voice and was not played. NOTE TAKEN: a track
+with no voice took one from the track holding the most. At most once every 1.5
+s.
+T3 VOL 079 NEW LEVELS' knobs
+SAVES WHEN SILENT (2 s) autosave waiting until the output has been quiet for a second (or 60 s after the
+hands rest)
+SAVING NEW the flash being written while something sounds (the sound fades out and in)
+SAVE ERROR: RETRYING autosave failed
+OCT+: CLEAR ALL LINKS / LEARN CANCELLED / ALL LINKS
+CLEARED / NOT CLEARED
+MIDI LEARN
+OCT+: RESTORE SAMPLES / SAMPLES KEPT / STOP AND
+SILENCE FIRST / RESTORING SAMPLES / SAMPLES RESTORED /
+RESTORE FAILED
+SYSTEM 2 SAMPLES
+T1 GENERATE DRIFT / T1 GENERATE OFF / T2 PULSE / ALL
+STORM / T1 OCT -1 / ALL RANGE 2 OCT
+FX held + black keys
+EDITOR: SETTINGS SAVED / EDITOR: SLOT A SAVED / EDITOR:
+SOUND 5 SAVED / EDITOR: REFUSED
+the web editor
+SLOT DATA LOST: A / SOUNDS: n MOVED, n LOST / WATCHDOG
+RESET
+at power-on
+INSTALLING SAMPLES (boot screen) first start, empty sample slots

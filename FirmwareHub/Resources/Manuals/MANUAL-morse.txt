@@ -1,0 +1,389 @@
+Source: https://daviddwlee84.github.io/fm1-morse/web/cheatsheet.html
+Firmware: MORSE (morse)
+Licence: GPL-3.0
+
+MORSE Cheatsheet
+
+MORSE cheatsheet
+
+Firmware 0.8, every page and button. Learn on the device, key on its piano keys, read what you sent.
+
+MORSE on the web
+·
+try it in the browser
+·
+
+source and install
+·
+
+print
+
+Anywhere
+
+HOME
+the menu; on the menu, back where you were
+
+ALGO
+knob
+the next or previous page
+
+SAVE
+0.8: save the settings now; otherwise they save 3 s after the last change, and a power-off before that loses it. Lit, with an amber
+*
+after the page's name: not saved yet
+
+FX
+sound on / off; off,
+FX
+lights and you read the key lights
+
+K1
+hearing speed: characters at 5–40 WPM (20)
+
+K2
+spacing (Farnsworth): letters and words pulled apart, 5 up to the hearing speed (8)
+
+K3
+pitch 300–1200 Hz (600); what it receives sounds a major third higher
+
+K4
+sending speed 5–40 WPM (10): the keyer, where KEY's decoder starts, RHYTHM's target
+
+MASTER
+volume
+
+Turning a speed shows what it means (SEND 10 WPM DIT 120MS DAH 360MS). Settings save themselves
+3 s after the last change, or at once with
+SAVE
+. Not sure? SETTINGS > PRESET.
+
+PRACTICE: flash cards
+
+PLAY
+start a round; after the prompt, hear it again
+
+SELECT
+on the start page: a round, or TEST (a placement test: the next two groups once each, what you get right can be marked known)
+
+E4
+
+F4
+
+G4
+
+A4
+pick one of four: the four lit keys are the choices on the screen, left to right
+
+SELECT
++
+SEL
+or turn to a choice (it blinks) and press SEL
+
+piano keys
+cards that ask you to key it: when
+your turn
+shows, key with the keyer you set; judged by your own rhythm (a dah about three dits), any speed
+
+SEL
+on a keyed card: don't know (counted wrong, the answer shows)
+
+any piano key
+a new letter: next card once seen and heard; an answer: go on without waiting
+
+SEQ
+learning by sound: a peek at the code of a new letter or an answer (hidden again on the next card; never on hear-and-choose)
+
+HOME
+leave; what you answered is kept
+
+A keyed card's result: RIGHT / ALMOST / NO, a grade, READ AS (what the decoder read), and
+SHOULD (the standard rhythm) over YOU (what you pressed), the mark that flipped in red. ALMOST neither moves
+the card up nor back to the start; it comes again at the end of the round. NEXT GROUP WAITS ON: the letters
+holding back the next group.
+
+LISTEN: endless practice
+
+PLAY
+start / stop
+
+SELECT
+program: KOCH GROUPS, WORDS, QSO, ABBREVIATIONS, SAYINGS
+
+SEQ
+show / hide the text being played (hidden, a line shows once it has played)
+
+SEL
+hidden: a peek at this line
+
+KEY: send, it reads you
+
+piano keys
+straight key: any key. Iambic: the left half (F3–F4) dit, the right half (F♯4–G5) dah; SETTINGS > PADDLES swaps them
+
+SEQ
+view: TEXT → CODE (your dits and dahs under each letter) → TIMING (every mark drawn to length)
+
+OCT-
+clear the screen
+
+White is what you sent, amber what came in (MIDI, or text from the computer). The top line: the
+speed the decoder hears, the dah:dit ratio (3.0 is standard) and the gap inside a letter (1.0); amber when far
+off. TIMING: the grey bars are the target dit and dah, a red line a pause long enough to split a letter in two.
+With a computer connected, the keying goes out over USB-MIDI or Bluetooth MIDI in the
+
+Vail
+format.
+
+RHYTHM: short and long
+
+piano keys
+key to the target
+
+SELECT
+drill: DITS, DAHS, DIT DAH, SOS, FREE
+
+PLAY
+start again (the counts cleared)
+
+K4
+the target speed
+
+The frame is the target length, the bar what you pressed: green good, yellow off, red the other
+kind. The tip below looks at the last 16 marks.
+
+TYPE: the keys are letters
+
+OCT-
+/
+OCT+
+page: letters → digits and signs → phrases
+
+REC
+delete the last character; held 0.6 s, the whole line
+
+PLAY
+play the line; while playing, stop
+
+SEL
+LIVE (each key plays and goes out) / COMPOSE (silent until PLAY sends the line)
+
+SEQ
+the code on the keys (a lookup table)
+
+page
+white keys
+black keys
+
+letters
+A–P
+Q–Z, then space
+
+signs
+1–9 0 . , ? / = +
+- ( ) ' " : ; @ ! & $
+
+phrases
+CQ DE K <KN> <AR> <SK> <BT> 73 TU RST 5NN QTH NAME OP UR ES
+GM GE FB R QRZ? QSL <BK> HW? PSE AGN QRS
+
+SETTINGS > TYPE KEYS changes the layout: A–Z left to right, or Koch order. A phrase's meaning
+shows on the screen.
+
+CHART: how far you are
+
+SELECT
+move
+
+PLAY
+/
+SEL
+hear this letter
+
+REC
+EDIT (a copy: the title says
+EDIT *
+once changed)
+
+In EDIT
+
+OCT-
+/
+OCT+
+,
+K1
+this letter's level 0–5; 0 is forgotten: it comes again as new
+
+K2
+groups open ±1
+
+FX
+everything one box back (rusty)
+
+SEL
+held 2 s
+everything back to new
+
+PLAY
+/
+REC
+/
+SAVE
+asks SAVE CHANGES?
+
+Colours: dark red just learnt, yellow halfway, green known; nearly black, not open yet.
+
+SETTINGS
+
+SELECT
+the item,
+OCT-
+/
+OCT+
+(or
+SEL
+) the value.
+The list scrolls past the screen.
+
+PRESET
+START (hear 20/8, send 10), BUILDING, QSO, FAST; CUSTOM when the speeds match none
+
+HEAR SPEED
+as
+K1
+
+SPACING
+as
+K2
+
+SEND SPEED
+as
+K4
+
+PITCH
+as
+K3
+
+KEYER
+STRAIGHT, IAMBIC A, IAMBIC B
+
+PADDLES
+LEFT DIT (left dit, right dah) or LEFT DAH
+
+SOUND
+ON, or OFF (the lights)
+
+CARDS
+10–30 a round
+
+LEARN BY
+SOUND (best) or SIGHT (the code shows)
+
+JUDGING
+BY RHYTHM (your own ratio) or STRICT (at the send speed)
+
+TYPE KEYS
+TYPE's layout
+
+BLUETOOTH
+ON or OFF, kept; beside it NOT CONNECTED, CONNECTED, or TALKING (a MORSE program or page on Bluetooth)
+
+START PAGE
+0.7: the page it starts on: MENU (default), PRACTICE, LISTEN, KEY, RHYTHM, TYPE, CHART
+
+On the screen and the lights
+
+PC
+a program that answers MORSE is connected (the
+morse
+host or MORSE on the web, USB or Bluetooth). Vail only listens, so it does not light it
+
+BT
+grey: Bluetooth on, waiting; blue: connected
+
+MUTE
+the sound is off
+
+*
+after the page,
+SAVE
+lit
+a setting not saved yet
+
+all keys lit / half lit
+you are sending / a signal is coming in
+
+four keys lit, one blinking
+pick one of four; the blinking one is SELECT's
+
+PLAY
+green
+a program on the computer is connected
+
+Questions that change your progress (SAVE CHANGES?, MARK THESE KNOWN?, LOAD THIS BACKUP?) take
+only
+PLAY
+(yes) and
+HOME
+(no).
+
+Prosigns
+
+Letters run together with no gap. Some share a punctuation sign's code, so decoders name them
+differently.
+
+prosign
+code
+means
+also
+
+<AR>
+·−·−·
+end of message
++
+
+<KN>
+−·−−·
+over, only you
+(
+
+<BT>
+−···−
+new paragraph, pause
+=
+
+<SK>
+···−·−
+end of contact
+Vail: <VA>; the FM-1's decoder:
+*
+
+<BK>
+−···−·−
+break, back to you
+
+With a computer
+
+MORSE on the web
+(Chrome or Edge, nothing to install): see what the FM-1 reads, send it
+text to play, back up and restore your progress and, from 0.7, your settings. Over USB, or Bluetooth MIDI
+(0.5+: on a Mac, Audio MIDI Setup → Show MIDI Studio → Bluetooth → Connect
+FM-1 XXXX
+, again after the
+FM-1 restarts), or the page's own
+Over Bluetooth, directly
+.
+
+Vail
+takes the keying as it is. The Python host
+(
+morse type
+,
+morse send
+,
+morse backup
+/
+restore
+) is in
+
+M-VAVE_FM-1
+.

@@ -1,0 +1,650 @@
+Source: https://jpa67.github.io/Gabare/aide.html
+Firmware: Gabare (gabare)
+Licence: GPL-3.0
+
+Gabare — aide-mémoire
+
+Gabare
+· aide-mémoire
+
+GABARE
+sur le FM-1, en une page
+
+Les gestes du tracker de KAWA, et ce que Gabare y ajoute (en vert). Le détail est dans le
+
+manuel de Gabare
+et le
+README de Gabare
+.
+
+Les quatre potards :
+K1
+rouge,
+K2
+jaune,
+
+K3
+vert,
+K4
+bleu. La ligne du bas de l'écran dit toujours ce qu'ils font.
+« Tenu » : garder le bouton enfoncé. Ctrl+P imprime la page.
+
+Les encodeurs
+
+ALGORITHM
+la
+piste
+(sur la CHAINE : la case ; sur MIX : jusqu'au master)
+
+SELECT
+le
+curseur
+: la ligne (PISTES), la page de 16 pas (GRILLE), le menu (PROJETS) ; sur EDIT, LFO, ENV, FX, GLO : la page du groupe
+
+PRESETS
+sur PISTES, GRILLE, MAGIE : le
+motif
+(P01 à P32) ; sur SON : le
+son d'usine
+; sur la CHAINE : le motif de la case
+
+K1
+…
+K4
+les réglages de la page
+
+MASTER
+le volume général
+
+Les boutons et leurs pages
+
+Bouton
+Un appui
+Encore
+
+HOME
+PISTES (le tracker)
+tenu : l'aide
+
+SEQ
+GRILLE (16 pas)
+retour aux pistes
+
+EDIT
+SON de la piste
+SON 2, OPÉRATEUR…, EFFET, TABLE
+
+ENV
+ENVELOPPE
+MIX
+
+LFO
+LFO
+MODULATION
+
+SCL
+GAMME (K3 : le verrou, libre par défaut)
+ARPÈGE
+, ARPÈGE 2, MAGIE, puis les pistes
+
+GLO
+CHAINE
+GROOVE, puis OPTIONS
+
+FX
+ENVOIS
+LIVE ; tenu : LIVE tant que tenu
+
+SAVE
+PROJETS (dont
+MODE PC
+: le FM-1 en clavier pour Fm1Studio ;
+HOME
+tenu 2 s pour revenir)
+tenu : les outils
+
+ARP
+efface sous le curseur
+tenu : « majuscule » d'un geste
+
+OCT−
+
+OCT+
+l'octave ; selon la page : pas de la grille, cases de la chaîne, retour / OK
+
+Écrire un motif
+
+ALGORITHM
+choisit la piste,
+HOME
+montre le tracker.
+
+REC
+(curseur rouge), puis joue les touches : chaque note s'écrit à la ligne du curseur.
+
+REC
+tenu +
+SELECT
+: de combien de lignes le curseur saute (2 : croches, 4 : noires).
+
+Retoucher une case :
+SELECT
+la ligne, puis
+K1
+la note,
+K2
+le volume,
+K3
+l'effet,
+K4
+sa valeur.
+
+ARP
+efface la case ; une case
+OFF
+arrête la note d'avant :
+K1
+d'un cran vers la gauche sur une case vide.
+
+ARP
+tenu +
+SELECT
+: insère / ôte une ligne de la piste ; +
+ALGORITHM
+: du motif entier.
+
+Batterie :
+SEQ
+, les 16 touches blanches sont les pas ;
+K1
+la percussion ; un pas tenu +
+ARP
+l'efface ;
+OCT−
+/
+OCT+
+: 16, 32 ou 64 pas.
+
+Les sons
+
+ALGORITHM
+la piste, puis
+EDIT
+: la page SON.
+
+PRESETS
+: les sons d'usine de la piste.
+
+ARP
+tenu +
+PRESETS
+: le
+moteur
+suivant / précédent.
+
+K1
+…
+K4
+règlent le son ;
+SELECT
+passe à SON 2, EFFET, TABLE…
+
+Un son retouché a une étoile ;
+PRESETS
+montre alors le son d'usine en doré :
+OCT+
+le charge,
+OCT−
+garde le tien.
+
+Le son appartient à la piste pour tout le morceau. Les volumes, panos et envois :
+ENV
+deux fois (MIX).
+
+Les 21 moteurs
+GABARE
+
+KAWA
+CARRÉ, ONDE, FM, KIT
+
+Skiff
+ANALOG, PHASE, LOFI, VOIX, TRIO, ORGUE, PHYS
+
+JIANT
+CORDE, ADD
+
+SLOOP
+BRUIT (NOISE), FM4
+
+Clipper
+ACID, JUNO, ENSEMBLE, VPS, MACRO
+
+Guru-600
+P600
+
+FM : une seule piste
+à la fois (« FM : UNE SEULE PISTE ») : sur les autres, PRESETS saute ses sons.
+
+PRESETS
+passe les sons moteur après moteur, dans l'ordre de la bande ;
+ARP + PRESETS
+saute au moteur suivant, dans le même ordre (0.13).
+
+PHYS, ACID, JUNO et P600 : quatre pistes au plus
+, à eux quatre (« MOTEURS LOURDS : 4 MAX »).
+
+ACID
+: une note au volume F fait l'accent, l'effet GLIDE sur une note qui sonne la fait glisser.
+JUNO
+: le réglage CHORUS (I, II, I+II).
+
+P600
+(0.14) : trois pages de plus après SON 2,
+ENV FILTRE
+(l'enveloppe de son filtre),
+OSC 2
+(PW A, PW B, B FIN, SYNC) et
+POLY MOD
+(PM ENV, PM B, sa destination, le suivi du clavier) ; un son d'usine les charge. Le LFO sur FORME balaie les largeurs d'impulsion, sur FILTRE le filtre.
+
+Leurs 8 réglages sont sur SON 1 et SON 2 ; l'enveloppe, les effets et les envois de KAWA s'appliquent autour.
+
+La piste FM : SON FM
+GABARE
+
+Sur la page SON de la piste FM,
+K1
+
+SON FM
+passe, dans l'ordre :
+
+les
+12 sons de KAWA
+(PIANO TINE … KALIMBA) ;
+
+les
+128 voix d'origine du FM-1
+(M-VAVE), par groupes de quatre : PIANO, ORGAN, SYN LEAD, SYN PAD 1, puis 2… ; BASS, SYN BASS 1 à 8 sont les voix 35 à 64 ;
+
+les
+32 voix de ta banque DX7
+, si tu en as envoyé une (
+dx7.html
+ou Fm1Studio).
+
+La voix n° N d'origine est au cran 11 + N depuis PIANO TINE (BASS 1, n° 35 : 46 crans). PRESETS, lui, ne parcourt que les 12 sons de KAWA.
+
+Les motifs et la chaîne
+
+PRESETS
+(sur PISTES) : passer d'un motif à l'autre.
+
+Copier un motif :
+MAGIE
+, touche 12
+CLONER
+(dans le prochain motif vide, ajouté à la chaîne).
+
+GLO
+: la CHAINE.
+ALGORITHM
+choisit la case,
+PRESETS
+son motif.
+
+Sur le « + » au bout : une touche blanche ajoute ce motif (touche 1 : P01…).
+OCT+
+copie la case,
+OCT−
+l'enlève.
+
+K3
+: répétitions ×1 à ×16 ;
+K1
+tempo,
+K2
+swing,
+K4
+longueur du motif.
+
+ARP
+: BOUCLE (le motif affiché) ou
+CHAINE
+(le morceau).
+
+REC
+sur une case : après la dernière, la chaîne
+revient ici
+au lieu de la première (une intro jouée une fois) ; une barre rouge la marque.
+REC
+encore : retour à la première.
+
+Jouer le morceau
+: mode CHAINE, curseur sur la première case,
+PLAY
+
+sur la page CHAINE
+. Sur les autres pages,
+PLAY
+joue en boucle le motif affiché ; le départ MIDI (START) joue le morceau.
+
+Les outils : SAVE tenu
+
+Tiens
+SAVE
+(la barre OUTILS se remplit).
+
+SELECT
+: OPTIONS, ANNULER, REFAIRE,
+EFFACER
+,
+COPIER
+,
+COLLER
+, HASARD.
+
+K3
+: sur la piste du curseur (« SUR 2 FM ») ou le motif (« SUR MOTIF »).
+
+Lâche
+SAVE
+: c'est fait.
+
+SAVE
+tenu +
+OCT−
+/
+OCT+
+: annuler / refaire aussitôt (10 étapes). Copier une piste : COPIER sur elle, curseur sur l'autre piste ou un autre motif, COLLER (les notes, pas le son).
+
+Sauver
+
+SAVE
+, SAUVER ou SAUVER SOUS…,
+OCT+
+;
+SELECT
+ou une touche blanche 1 à 7 : l'emplacement.
+
+Le nom :
+SELECT
+la lettre,
+K1
+la change,
+K2
+un nom au hasard.
+
+Ensuite :
+SAVE
+puis
+OCT+
+resauve au même endroit.
+
+Nouveau morceau :
+SAVE
+, NOUVEAU MORCEAU,
+OCT+
+.
+
+Sept emplacements (0.12), plus AUTO, où Gabare sauve tout seul quand rien ne joue.
+
+Les scènes
+GABARE 0.11
+
+Page PISTES, curseur sur une piste :
+ARP
+tenu +
+PRESETS
+. La colonne joue celle d'un autre motif (ceux où cette piste n'est pas vide), jusqu'à revenir à
+SA COLONNE
+.
+
+L'en-tête de la piste :
+∞ 03
+en or, elle joue la colonne du motif 03 ;
+∞
+seul, ce motif prête la sienne.
+
+Une case changée dans une colonne partagée change dans tous les motifs qui la jouent ; annuler aussi.
+
+MIX, touches noires : muet dans le motif affiché seulement ;
+ARP
++ noire : solo. En lecture, chaque motif garde ses muets.
+
+Un morceau sauvé en 0.11 ou après ne se lit plus sous KAWA ni sous Gabare 0.10 : garde-le dans Fm1Studio avant d'y revenir.
+
+OPTIONS et les deux cœurs
+GABARE 0.10
+
+Y aller :
+GLO
+trois fois (CHAINE, GROOVE, OPTIONS), ou
+SAVE
+tenu, OPTIONS.
+
+En bas :
+2 COEURS
+en vert (le second cœur rend une partie des pistes),
+1 COEUR
+en gris (éteint), en rouge s'il a été arrêté après un problème.
+
+Dessous :
+CPU
+(la charge du moment) et
+MAX
+(la plus haute depuis l'allumage). Au-delà de 70 %, le régulateur allège le son (
+ECO
+).
+
+ARP
+tenu +
+PRESETS
+: à gauche 1 cœur, à droite 2 cœurs (tout de suite si le FM-1 a démarré sur deux cœurs, sinon au prochain allumage). Le choix est gardé.
+
+ALGORITHM
+: le métronome ;
+PRESETS
+: son volume.
+
+Le son est le même à l'octet près sur un ou deux cœurs ; deux cœurs laissent plus de marge (un morceau avec deux PHYS : 74 % → 53 %).
+
+L'arpégiateur au clavier
+GABARE
+
+SCL
+deux fois : la page ARPÈGE.
+
+K1
+le mode (OFF, MONTE, DESCEND, MONTE+DESC, HASARD, COMME JOUÉ, REPETE, DESC+MONTE, MONTE+8VE, CONVERGE, DIVERGE, HAUT ALTERNE, BAS ALTERNE, BALADE, ACCORD),
+K2
+la vitesse (1/32 à 1/4),
+K3
+les octaves,
+K4
+la durée.
+
+Tiens des touches (jusqu'à 8) : elles s'arpègent sur la piste choisie, au tempo.
+
+ARP
+(sur cette page) : garde les notes une fois lâchées.
+
+REC
+pendant la lecture : l'arpège s'écrit dans le motif.
+
+SCL
+encore : ARPÈGE 2,
+K1
+swing,
+K2
+chance,
+K3
+tenue du clavier.
+
+Les accords : l'effet ACC
+GABARE 0.6
+
+Sur une case :
+K3
+un cran à gauche de « --- » :
+ACC
+(icône ∞) ;
+K4
+l'accord.
+
+Jusqu'à 4 notes ensemble, qui partagent l'enveloppe et les effets de la piste ; l'accord tient jusqu'à la note suivante.
+
+Sur CARRÉ, ONDE, FM, FM4, ANALOG, PHASE, LOFI, TRIO ; les autres moteurs jouent la note seule.
+
+Chaque note de plus coûte presque une piste : quand le FM-1 sature, elles partent en premier.
+
+Les 14 accords (ARP et ACC) : MAJ, MIN, OCT, 5TE, SUS, 7, MA7, MI7, DIM, AUG, 2OC, AD9, TRI, BAS.
+
+Les effets de case
+
+K3
+l'effet,
+K4
+sa valeur ;
+ARP
+tenu +
+K3
+
+K4
+: le second effet de la case (les deux jouent).
+
+ARP
+arpège d'un accord
+
+GLI
+glisse depuis la note d'avant
+
+VIB
+vibrato
+
+ROL
+roulé, la note rejouée 2 à 32 fois
+
+BND
+plie la hauteur
+
+CHN
+chance : une fois sur N
+
+RET
+retarde la note dans la ligne
+
+CUT
+coupe la note dans la ligne
+
+HAU
+±12 demi-tons pour cette note
+
+FOR
+forme d'onde de cette note
+
+ECR
+écrase les bits
+
+VOL
+glissé de volume sur la ligne
+
+PAN
+pano de cette note
+
+SAU
+saut : la suite reprend à la ligne N
+
+FIN
+le motif finit après cette ligne
+
+ACC
+accord, ses notes ensemble
+
+La MAGIE
+
+SCL
+quatre fois avec Gabare (GAMME, ARPÈGE, ARPÈGE 2, MAGIE). Une touche blanche lance l'outil ;
+K1
+sa force,
+K2
+le dé,
+K3
+la piste ou le motif. Tout s'annule (
+SAVE
+tenu +
+OCT−
+).
+
+1 HACHOIR (temps)
+2 BEAT
+3 MÉLODIE
+4 BASSE
+
+5 ARPÈGE
+6 EUCLIDE
+7 VARIER
+8 ROULÉS
+
+9 NUANCES
+10 DOUBLER
+11 DÉCALER
+12 CLONER
+
+13 TRANSPO
+14 COPIER
+15 COLLER
+16 EFFACER
+
+Raccourcis utiles
+
+HOME
+tenu
+l'aide de la page
+
+HOME
++
+PLAY
+panique : tout s'arrête
+
+FX
+tenu + touches
+effets live tant que tu tiens
+
+ARP
+tenu + touche noire
+solo de la piste (MIX)
+
+SEQ
++
+OCT−
+/
+OCT+
+motif de 16, 32 ou 64 pas
+
+Avec Fm1Studio
+PC
+
+Onglet FM-1, « Connecter » : le panneau « Banques FM-1 » montre les sons de Gabare, joués sur le PC (double-clic).
+
+« Envoyer une banque DX7… » écrit une banque dans le FM-1, après confirmation.
+
+« Importer le morceau » (Gabare 0.7) : les motifs, la chaîne, le tempo, les sons des pistes et les effets des cases,
+dans Fm1Studio. Rien n'est écrit dans le FM-1.
+
+« Envoyer le morceau… » (Gabare 0.8) : le morceau de Fm1Studio part vers le FM-1, après confirmation (séquenceur
+arrêté). Le sien est d'abord gardé sur le PC. Le FM-1 affiche « MORCEAU RECU ! » :
+SAVE
+pour le garder.
+
+Onglet Tracker : deux colonnes d'effets par piste, les mêmes que sur le FM-1 (une lettre choisit l'effet, les chiffres sa valeur).
+
+Ferme Fm1Studio avant de flasher : un seul programme à la fois sur le port MIDI.
+
+Gabare :
+l'installer
+·
+envoyer une banque DX7
+·
+
+le manuel de Gabare
+. GPL-3.0.

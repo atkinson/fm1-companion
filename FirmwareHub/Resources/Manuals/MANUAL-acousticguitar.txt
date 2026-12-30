@@ -1,0 +1,108 @@
+Source: https://saeen007.github.io/Acoustic-Guitar/cheatsheet.html
+Firmware: Acoustic Guitar (acousticguitar)
+Licence: MPL-2.0
+
+Acoustic Guitar cheat sheet
+
+Acoustic Guitar cheat sheet
+
+PLAY
+starts and stops.
+HOME
+stops everything and damps the strings.
+SAVE
+keeps settings and lists; it is lit when something changed.
+MASTER
+is the volume.
+
+SEL
+swaps chords and notes.
+SEQ
+opens the chord list.
+FX, ENV, LFO
+and
+EDIT
+each give the four knobs another job; press again to go back.
+
+Chords
+F3 to E4
+Pick and strum a chord
+F4 G4 A4 B4 C5 D5
+The six strings, low to high. Lit: used by the chord
+E5, F5, G5
+Strum down, strum up, muted hit
+Black keys from F#4
+m, 7, maj7, m7, sus4, sus2. Again: major
+ARP
+Chord keys strum, or stay silent
+OCT- / OCT+
+Capo, 0 to 7
+
+Notes: SEL
+All 27 keys
+Single notes, six at once
+Lean on a key
+Vibrato (F3 to C5)
+ARP
+Let notes ring
+OCT- / OCT+
+Octave
+
+The knobs
+SELECT
+Tempo
+PRESETS
+Strumming or picking pattern
+ALGORITHM
+Jumbo, Parlor or Nylon
+K1 to K4
+Pluck position, tone, sustain, room
+Patterns: Folk, Ballad, Rock, Country, Waltz, Chuck, Travis, Arpeggio, Bass+Arp
+
+Chord list: SEQ
+F3 to E4
+Add a chord after the selected one
+K1, K2
+Select a chord; its length, half a bar to 8 bars
+K3, K4
+Click volume; which of 8 lists
+REC
+Remove the chord. Hold: clear the list
+PLAY
+Count-in, then it loops
+Stop it to change its chords. Each list has its own pattern, tempo and capo.
+
+Keys and scales: LFO
+K1
+Key note
+K2
+Scale
+K3
+Left: the circle of chords. Right: the scale on a neck
+Lit keys belong. On the neck, orange is the key note, white the chord's notes, brown the rest.
+Scales: Major, Minor, Minor pentatonic, Blues, Major pentatonic, Dorian, Mixolydian, Harmonic minor, Lydian, Phrygian
+
+Drums: ENV
+K1
+Off, Soft, Pop, Rock, Shuffle, Country, Funk
+K2, K3
+Volume, swing
+K4
+A fill every fourth bar
+
+Effects: FX
+K1, K2
+Chorus, echo in time
+K3, K4
+Reverb, EQ (left warm, right bright)
+
+Volumes: EDIT
+K1
+Chords and patterns
+K2
+Single strings and notes
+GLO shows the processor load.
+
+About Acoustic Guitar
+·
+Play in your browser

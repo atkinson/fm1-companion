@@ -1,0 +1,2733 @@
+Source: https://hitosu.github.io/zxfm/manual/
+Firmware: ZX/FM (zxfm)
+Licence: GPL-3.0
+
+ZX/FM OWNER'S MANUAL
+
+☰
+ZX/FM
+OWNER'S MANUAL
+VERSION 1.0
+DOWNLOAD PDF MANUAL
+PDF
+
+START
+ZX/FM OWNER'S MANUAL
+About this manual
+How this manual writes things
+1
+ZX/FM at a glance
+What it does
+What it needs
+2
+Installing ZX/FM
+The install page
+The Spectrum's ROMs
+Update mode
+3
+The panel
+The buttons
+The knobs
+The screen
+The lights
+4
+First steps
+Send a program
+Load it
+Play it
+Save and load the moment
+USING ZX/FM
+5
+The menu
+Using it
+The rows
+6
+Tapes
+How tapes load
+The TAPE overlay
+Recording a tape
+7
+Snapshots
+The slots
+The SNAPSHOT overlay
+Snapshot files
+8
+Keys, joysticks and key maps
+The note keys' pages
+Key maps
+Macros
+Recording a macro on the FM-1
+The MAPS screen
+9
+The screen
+FIT
+FILTER, AFTERGLOW, PALETTE
+10
+Sound
+OUTPUT
+CHIP
+TURBOSOUND
+Recording on a computer
+11
+Machines and disks
+The machines
+ZX/FM's own ROM
+Disks
+The ZX Printer
+12
+The library
+Files on the FM-1
+The install page's LIBRARY
+The emulator page
+The interface page
+13
+PT/FM/ZX, the AY tracker
+Starting it
+The pattern's page
+Writing notes
+The song: positions and patterns
+Copy, paste, undo
+Commands
+Instruments
+Six tracks on TurboSound
+Saving and loading songs
+REFERENCE
+A
+Key maps: the text
+The lines
+Kinds
+Actions
+Macros
+BASE
+B
+Messages
+C
+Troubleshooting
+D
+Specifications
+E
+Every shortcut
+Everywhere
+GLO's menu
+The TAPE overlay
+The SNAPSHOT overlay
+The MAPS screen
+Credits and licences
+
+ZX/FM OWNER'S MANUAL
+
+A ZX SPECTRUM FOR THE M-VAVE FM-1
+
+The M-VAVE FM-1 with ZX/FM
+
+VERSION 1.0, 2026-12-02
+
+BY HITOSU
+
+About this manual
+
+ZX/FM is a firmware for the M-VAVE FM-1. It turns the FM-1 into a ZX Spectrum: the 16K, the 48K, the 128K, the +2, the
++2A / +3 and the Pentagon 128, with their sound (the beeper, the AY, TurboSound), tapes, snapshots and +3 disks. The
+note keys are the Spectrum's keys or a joystick, the knobs and buttons drive ZX/FM's own menu and overlays, and every
+input can be given another job by a key map.
+
+Read chapters 1 to 4 first: what ZX/FM is, how to install it, the panel, and a first program loaded and played.
+Chapters 5 to 12 explain each part in detail. The rest is for looking things up: the key maps' text, the messages,
+troubleshooting and the specifications.
+
+In a hurry?
+Install ZX/FM (
+chapter 2
+), send it a tape from the install page, and go
+to
+chapter 4
+.
+
+How this manual writes things
+
+Written
+Means
+
+GLO
+a button or a knob of the FM-1, by the name printed on the panel.
+PLAY
+is the
+button printed PLAY / STOP,
+SEL
+the button printed SEL,
+SELECT
+the knob.
+
+01
+a note key by its number, 01 to 27 from the left (the black keys among them):
+01 is the lowest key, F3; 27 the highest, G5.
+
+ENTER
+a key of the Spectrum's keyboard.
+
+GLO
+held
+held down half a second (a hold); a press let go sooner is a tap.
+
+TAPE IN
+a message ZX/FM shows at the foot of the screen for two seconds (a
+toast).
+
+KEYS > MAP
+a row of GLO's menu: the KEYS submenu, its MAP row.
+
+The note keys by number:
+01
+, the lowest, is
+F3;
+27
+, the highest, G5. On the web page, a key or a row of a key table pointed at lights on the FM-1
+drawn beside the text.
+
+ZX/FM at a glance
+
+What ZX/FM does, and what it needs.
+
+What it does
+
+Six machines:
+the 16K, the 48K, the 128K, the +2, the +2A / +3 and the Pentagon 128, each with its own ROMs (yours: ZX/FM
+includes none,
+chapter 2
+) and
+timing. A switch is a reset (
+chapter 11
+).
+
+Sound:
+the beeper, the AY sound chip of the 128K models or Yamaha's YM2149, TurboSound (a second chip), mono
+or stereo (ABC, ACB); the FM-1 is also a recording device for a computer over USB (
+chapter 10
+).
+
+Tapes
+(
+.tap
+,
+.tzx
+): loaded at once, or played as their real signal for the
+programs that load their own way; a tape can be recorded too (
+chapter 6
+).
+
+Snapshots
+(
+.sna
+,
+.z80
+): eight slots a program, saved and loaded with a tap
+(
+chapter 7
+).
+
+Disks:
++3 disks (
+.dsk
+), saved to as on a real +3, and the Pentagon's TR-DOS disks
+(
+.trd
+,
+.scl
+) (
+chapter 11
+).
+
+The keys:
+the note keys are a game's keys, a joystick or the whole keyboard, page by page; key maps give
+any input any job, and macros type whole commands (
+chapter 8
+).
+
+The library:
+your tapes, snapshots, disks and key maps live in the FM-1's flash, sent from a computer,
+kept through power-off and installs (
+chapter 12
+).
+
+What it needs
+
+An M-VAVE FM-1.
+
+A computer with Chrome or Edge (they speak MIDI to the FM-1 over USB): to install ZX/FM and to send it programs.
+The FM-1 works on its own after that.
+
+Programs for the Spectrum, as
+.tap
+,
+.tzx
+,
+.sna
+,
+.z80
+or
+
+.dsk
+,
+.trd
+or
+.scl
+files (or a
+.zip
+of them).
+
+The FM-1's speaker plays one channel only. ZX/FM sends the same sound to both at first (SOUND >
+OUTPUT: MONO), so everything is heard on it. A cable in the output jack mutes the speaker.
+
+Installing ZX/FM
+
+ZX/FM is installed from a web page, over the FM-1's USB cable. Your library on the FM-1 stays as it
+is.
+
+The install page
+
+Connect the FM-1 to the computer with its USB cable and switch it on.
+
+Open the install page in Chrome or Edge, and allow it to use MIDI devices when it asks.
+
+Press
+INSTALL
+. The page shows each step: the FM-1 restarts into its update mode, the firmware is written
+(about a minute), and the FM-1 restarts with ZX/FM.
+
+Keep the cable in until the page says the install is done. An install cut short leaves the FM-1 in
+its update mode; start the install again from the page.
+
+The same page's
+LIBRARY
+sends programs to the FM-1 and lists what it holds (
+chapter
+12
+).
+
+The Spectrum's ROMs
+
+Every Spectrum ran its own system software, its ROMs: BASIC, the tape loader, the 128's menu, +3DOS. They are
+Amstrad's, and
+ZX/FM does not include them
+. Until you send yours, every machine runs
+ZX/FM's own ROM
+,
+written from scratch for ZX/FM: its own BASIC and the system routines programs call, enough for most tapes
+(
+chapter 11
+). For everything a Spectrum ran, send the originals: most Spectrum emulators
+come with them, as files of 16 KB.
+
+Open the install page's
+LIBRARY
+and add the
+.rom
+files: the 48K's; the 128K's two (the Pentagon
+uses them too); the +2's two; the +2A / +3's four. A file may hold several in a row (a 32 KB 128K, a 64 KB +3).
+
+The FM-1 takes each part it knows (
+ROM IN: name
+) and refuses a file with none
+(
+NOT A SPECTRUM ROM ZX/FM KNOWS
+). The machine running goes on (
+ROMS IN: RESET
+STARTS ON THEM
+); a reset, or the machine picked in GLO's MACHINE list, starts it on them.
+
+No ROM sent yet: ZX/FM's own
+
+The ROMs stay in the library like any file (FILES lists them); a machine without its ROMs is marked
+
+ZX/FM ROM
+in GLO's MACHINE list. The emulator page takes the same files, dropped on it once.
+
+Update mode
+
+Hold
+OCT-
+while switching the FM-1 on: it starts in its update mode, before any firmware runs, and an
+install page can write a firmware. This always works, whatever the firmware does; it is the way back if something
+goes wrong, and the way to another firmware: use that firmware's own install page.
+
+The panel
+
+What each of the FM-1's controls does in ZX/FM, as BASE, the built-in key map, has them.
+
+The
+knobs and buttons ZX/FM uses, numbered as in the tables below.
+
+The buttons
+
+Button
+Tap
+Held
+
+8
+GLO
+the menu (
+chapter 5
+); in the menu, back, or closed
+the MAPS
+screen: what every input does now (
+chapter 8
+)
+
+9
+SAVE
+the machine saved into the current snapshot slot
+the SNAPSHOT overlay, to
+save into another slot (
+chapter 7
+)
+
+10
+ARP
+the current slot loaded
+the SNAPSHOT overlay, to load another
+
+11
+SEL
+the Spectrum's
+ENTER
+, held while held
+
+12
+OCT+
+the Spectrum's
+ENTER
+too
+
+13
+PLAY
+the TAPE overlay: the tapes and their blocks (
+chapter
+6
+)
+
+14
+REC
+recording started or stopped: 48 BASIC's SAVE goes to a new tape (
+chapter 6
+)
+
+15
+HOME
+2 s: RESET (from 0.4 s
+HOLD HOME: RESET
+says it is
+coming, so a touch does nothing)
+
+16
+EDIT
+in the menu, an action row run; in the TAPE overlay, AUTOLOAD from the block; in the
+SNAPSHOT overlay, the save, load or delete done
+
+17
+OCT-
+the Spectrum's
+BREAK
+(
+CAPS SHIFT
++
+SPACE
+),
+held while held
+while switching on: the FM-1's update mode (
+chapter 2
+)
+
+The other buttons do nothing in BASE; a key map can give them jobs.
+
+The knobs
+
+Knob
+Turned
+
+1
+MASTER
+the volume
+
+2
+SELECT
+in the menu and the overlays, a row; on the MAPS screen, an input; otherwise the cursor up
+and down, as K4
+
+3
+PRESETS
+the note keys' pages (
+chapter 8
+): a click, the next page, and
+a picture of the keys shows what each now is
+
+4
+ALGORITHM
+in the menu, a value; in the TAPE overlay, a block; on the MAPS screen, the page;
+otherwise, in the CROP and ZOOM fits, the picture panned left and right (
+chapter 9
+)
+
+5
+K1
+in the menu, a value; in the TAPE overlay, a block
+
+6
+K3
+the cursor left and right, a step a click; from the third quick click in a row the key is
+held, so the Spectrum repeats it till you stop turning
+
+7
+K4
+the cursor up and down, the same way; in the SNAPSHOT overlay, its mode: SAVE INTO, LOAD
+FROM, DELETE
+
+The screen
+
+The Spectrum's picture fills the screen as FIT says (
+chapter 9
+). ZX/FM's own things come over
+it: the menu and the overlays in a blue box (the machine stands still meanwhile), the keys' picture at the foot after
+a page change, and toasts: a line at the foot for two seconds saying what was just done.
+
+A toast: a snapshot just saved
+
+The lights
+
+With the menu or an overlay open, the lit buttons are the ones that do something there
+, and only those:
+
+GLO
+always (back, or closed); in the menu
+EDIT
+on a row it runs,
+REC
+on a row it opens;
+in the TAPE overlay
+PLAY
+,
+EDIT
+and
+SEL
+; in the SNAPSHOT overlay
+EDIT
+and the
+mode's
+SAVE
+or
+ARP
+.
+
+Otherwise: a note key lights while it is down, and while the keys' picture shows, the keys with a job on the page
+glow.
+SAVE
+and
+ARP
+glow while the current slot holds a snapshot,
+PLAY
+while a tape is in
+(blinking while its signal plays),
+REC
+lights while recording,
+GLO
+glows always.
+
+First steps
+
+A program from the computer to the FM-1, loaded, played, saved and loaded again.
+
+Send a program
+
+On the install page, open LIBRARY and press CONNECT.
+
+Drop a tape (
+.tap
+or
+.tzx
+) on the card, or press ADD FILES. The FM-1 takes it into its
+library, puts it in, and says
+TAPE IN
+.
+
+Load it
+
+Press
+PLAY
+: the TAPE overlay lists your tapes, the one in first, with its blocks.
+
+Press
+PLAY
+again: with BASIC or the 128K's menu waiting, ZX/FM types the load for you (48K:
+
+LOAD ""
+; 128K: Tape Loader) and the tape loads.
+
+The TAPE overlay: the tape in, its blocks
+
+ZX/FM's own demo, loaded
+
+Most tapes load at once (TAPE LOADS: INSTANT). A program that loads its own way plays the tape's
+real signal, fast and silent;
+chapter 6
+tells more.
+
+Play it
+
+The note keys start on the GAME page: QAOP under the right hand, the cursor keys in the middle, SPACE, M, Z, X and
+SYMBOL SHIFT under the left, ENTER on
+26
+. A game that uses a joystick: turn
+PRESETS
+
+one click to the JOYSTICK page. To type, turn on to the keyboard's rows (
+chapter 8
+).
+
+The GAME page's keys, shown after a page change
+
+Save and load the moment
+
+Tap
+SAVE
+: the moment is saved into slot 1 of this program (
+SAVED: name 1.Z80
+).
+
+Play on; tap
+ARP
+to go back to that moment.
+
+Hold
+SAVE
+to pick another of the eight slots (
+chapter 7
+).
+
+The menu
+
+GLO
+opens it, and closes it. The machine stands still while it is open, and goes on when it
+closes.
+
+GLO's menu, its title the machine
+
+A submenu: SCREEN
+
+Using it
+
+Key
+Does
+
+GLO
+the menu opened; in a submenu, back; at the top, closed
+
+SELECT
+a row picked (eight show at once; a longer list scrolls,
+^
+and
+v
+
+in the title say so)
+
+K1
+,
+ALGORITHM
+a value row's value changed at once, a step a click
+
+EDIT
+an action row run, or the row picked in a list taken; the menu closes
+
+REC
+a submenu opened (a row with
+>
+)
+
+The three lines at the foot say which of these do something on the row picked, and so do the buttons' lights: only
+those that do something are lit.
+Values and lists:
+a short setting is a value, turned with
+K1
+and seen
+at once (JOYSTICK, OUTPUT, FIT ...). A choice that resets the machine, or one of many, is a list: a row each, the one in
+use marked
+IN USE
+, the list opening on it, and
+EDIT
+takes the row picked: the machines, the files, the
+key maps.
+
+The options are kept:
+when the menu closes with one changed, the machine, the key map, the joystick, the sound,
+TURBOSOUND, TAPE LOADS and the screen's options are written to the library, and the next power-on starts with them.
+
+The rows
+
+Row
+What
+
+FILES >
+the library's files, the newest first:
+EDIT
+loads the one picked,
+REC
+
+opens its own rows, LOAD (or AUTOLOAD, USE ...) and DELETE (
+chapter 12
+)
+
+TAPE >
+AUTOLOAD (a reset, then the load typed:
+LOAD ""
+on the 48K, the menu's Tape Loader
+on the 128K; with no tape in, the library's newest goes in first), TAPES AND BLOCKS (the TAPE overlay), TAPE TO ITS
+START, TAPE SIGNAL, TAPE LOADS, RECORDING (
+chapter 6
+)
+
+DISK >
+EJECT THE DISK, NEW DISK (
+chapter 11
+)
+
+SNAPSHOTS >
+SAVE and LOAD (the current slot, as
+SAVE
+and
+ARP
+do), SLOT (which is
+current), ALL SLOTS (the SNAPSHOT overlay) (
+chapter 7
+)
+
+MACHINE >
+16K, 48K, 128K, +2, PENTAGON, +2A/+3:
+EDIT
+starts the one picked (a reset); then RESET,
+NMI, FAST (the machine as fast as it goes, silent), PAUSE and ZX PRINTER (
+chapter 11
+)
+
+KEYS >
+MAP > (the key maps:
+EDIT
+puts the one picked in use), JOYSTICK (the joystick the
+JOYSTICK page is), MAPS (the MAPS screen) (
+chapter 8
+)
+
+SOUND >
+OUTPUT (MONO, STEREO ABC, STEREO ACB, MUTED), CHIP (AY-3-8912, YM2149), TURBOSOUND (
+chapter 10
+)
+
+SCREEN >
+FIT, FILTER, AFTERGLOW, PALETTE (
+chapter 9
+)
+
+Every job a button does is in the menu too, so a key map that gives
+SAVE
+,
+ARP
+,
+REC
+
+or
+HOME
+other jobs loses nothing.
+
+MACHINE: the machines, the one running IN USE
+
+Tapes
+
+A tape is a
+.tap
+or
+.tzx
+file of the library. One is in at a time, as in a
+cassette player.
+
+A tape made for the 128K (its BASIC uses PLAY or SPECTRUM), put in or AUTOLOADed on the 16K or the 48K, shows
+
+THIS TAPE NEEDS A 128K
+: the 48K would stop at those words with C Nonsense in BASIC, as a real
+one does. MACHINE > 128K, or another 128K-class machine, plays it.
+
+How tapes load
+
+GLO's TAPE >
+TAPE LOADS
+says how:
+
+TAPE LOADS
+
+INSTANT
+the Spectrum's own loader takes each block at once (the default). A program that loads
+its own way still gets the tape's real signal, played fast and silent while it loads.
+
+REAL
+every block as its real signal, fast and silent: the loading stripes as they were, in
+seconds.
+
+REAL+SOUND
+the real signal at its own speed, heard: the whole experience.
+
+The signal starts by itself when a program listens for it (AUTO PLAY), and stops when nothing has listened for a
+while; it goes on from where it stopped. TAPE > TAPE SIGNAL starts or stops it by hand, for a loader AUTO PLAY does
+not see. TAPE TO ITS START winds it back.
+
+The TAPE overlay
+
+PLAY
+opens it: the library's tapes, the one in first, the others newest first; the tape's blocks below,
+
+>
+at the one it stands at: the block being played, with how far into it (
+42%
+), else the
+next.
+
+The TAPE overlay
+
+Key
+Does
+
+SELECT
+another tape
+
+ALGORITHM
+,
+K1
+another block
+
+PLAY
+that tape from that block: with a loader waiting, put in there and the load goes on;
+with BASIC or the 128K's menu idle, the load typed for you; with a program running, put in for its next load
+
+EDIT
+a reset, the tape in, and the load typed (AUTOLOAD) from that block
+
+SEL
+FAST FORWARD
+: the load under way as fast as it goes (no reset)
+
+GLO
+closed; a signal it stopped goes on
+
+Recording a tape
+
+Tap
+REC
+(
+REC: SAVE GOES TO A NEW TAPE
+), then
+SAVE
+from BASIC as on
+a real Spectrum: each block saved goes into a new tape file of the library, named after the first program saved. Tap
+
+REC
+again to stop (
+REC STOPPED: name
+). The tape can be loaded again, or read back
+to the computer from the install page. With TAPE LOADS REAL (or REAL+SOUND) the SAVE takes its real time, its stripes
+on the border; BREAK in its data stops it and nothing of that block is recorded
+(
+SAVE STOPPED: NOT RECORDED
+).
+
+REC catches 48 BASIC's SAVE (and the programs that save through it). A program with its own saving
+routine is not recorded yet.
+
+Snapshots
+
+A snapshot is the whole machine at a moment. ZX/FM keeps eight a program, in its slots.
+
+The slots
+
+The slots are files of the library named after the program: its tape's name (else its disk's, else the name of
+the snapshot you loaded), without the extension, and the slot's number:
+THE_LAST 3.Z80
+; with nothing in,
+SLOT 1.Z80
+. One slot is
+the current one (slot 1 at power-on).
+
+Tap
+SAVE
+:
+the machine saved into the current slot (
+SAVED: name
+). The
+machine freezes at the press: the snapshot is the moment you pressed.
+
+Tap
+ARP
+:
+the current slot loaded, the machine switching to its model if it must.
+
+A snapshot keeps the tape:
+the tape that was in, and where it stood, come back with it. A game that loads its
+levels from the tape finds its next level; a load saved halfway goes on. On the +2A / +3 running a disk, the snapshot
+keeps the disk instead: loading it puts the disk back in the drive.
+
+The SNAPSHOT overlay
+
+Hold
+SAVE
+or
+ARP
+half a second: the eight slots, each with its size, the picked one's screen
+beside them.
+SELECT
+picks a slot,
+K4
+switches SAVE INTO / LOAD FROM / DELETE, and
+SAVE
+,
+
+ARP
+or
+EDIT
+does it; the slot picked becomes the current one.
+GLO
+closes.
+
+GLO's SNAPSHOTS > does the same from the menu: SAVE, LOAD, SLOT (the current one) and ALL SLOTS (the overlay).
+
+SAVE held: the slots of ZXFM-DEMO
+
+Key
+Does
+
+SAVE
+the machine saved into the current slot
+
+ARP
+the current slot loaded
+
+SAVE
+held
+the overlay, to SAVE INTO a slot
+
+ARP
+held
+the overlay, to LOAD FROM a slot
+
+SELECT
+in the overlay, a slot
+
+K4
+in the overlay, SAVE INTO, LOAD FROM or DELETE
+
+SAVE
+,
+ARP
+,
+EDIT
+in the overlay, done; the slot becomes the current one
+
+GLO
+the overlay closed
+
+Snapshot files
+
+A
+.sna
+or
+.z80
+sent to the FM-1 is loaded at once and kept in the library; the machine
+follows it (a 128K snapshot switches to the 128K). GLO's FILES lists it:
+EDIT
+loads it again. The slots are
+
+.z80
+files: the install page's LIBRARY reads them back to the computer, for any emulator.
+
+Keys, joysticks and key maps
+
+The note keys are the Spectrum's keys or a joystick, page by page. A key map says what every input
+does; BASE, built in, is what this manual describes elsewhere.
+
+The note keys' pages
+
+PRESETS
+turns the pages:
+GAME
+(at power-on),
+JOYSTICK
+, then the keyboard's four rows. A page
+change shows the keys' picture until you press a key or a button or turn a knob: each key with what it now is (CS CAPS SHIFT, SS
+SYMBOL SHIFT, EN ENTER, SP SPACE, DL DELETE, BK BREAK;
+< v ^ >
+a direction, F fire).
+
+GAME
+
+JOYSTICK (here a Kempston)
+
+The first of the keyboard's rows
+
+Page
+The keys
+
+GAME
+01
+SPACE,
+02
+M,
+03
+Z,
+
+04
+X,
+06
+SYMBOL SHIFT; the cursor keys:
+08
+and
+
+10
+left,
+11
+up,
+12
+down,
+13
+and
+
+15
+right;
+20
+and
+22
+O,
+23
+Q,
+
+24
+A,
+25
+and
+27
+P,
+26
+ENTER
+
+JOYSTICK
+GAME's places: the directions where QAOP are (
+20
+,
+22
+
+left;
+23
+up;
+24
+down;
+25
+,
+27
+
+right), fire on every key GAME uses left of them, ENTER on
+26
+
+the rows
+the ten lowest white keys a row of the keyboard: 1-0, Q-P, A-ENTER, CAPS SHIFT-SPACE; on
+every row page
+02
+CAPS SHIFT,
+04
+SYMBOL SHIFT,
+19
+ENTER,
+
+20
+SPACE,
+22
+DELETE,
+24
+BREAK
+
+KEYS >
+JOYSTICK
+says which joystick the JOYSTICK page is: KEMPSTON (the default), SINCLAIR 1 (6-0),
+SINCLAIR 2 (1-5), CURSOR (5-8, 0) or QAOP SPACE. Pick the one the game asks for.
+
+Key maps
+
+A key map is a text file,
+.zxmap
+: each line an input and what it does. Send one to the FM-1 like a
+tape: it is in use at once (
+MAP: NAME
+), and KEYS >
+MAP
+lists BASE and the
+library's maps:
+EDIT
+puts the one picked in use; the choice is kept. A map usually takes everything from BASE and changes a few lines:
+
+MAP KNIGHT LORE
+PARENT BASE
+20 KEMPSTON LEFT
+22 KEMPSTON LEFT
+25 KEMPSTON RIGHT
+27 KEMPSTON RIGHT
+23 KEMPSTON UP
+24 KEMPSTON DOWN
+01 KEMPSTON FIRE
+
+A program's own map:
+a map named as the program (its tape's or snapshot's name without the extension) is in use
+by itself while that program is in, and the map chosen comes back when it goes out.
+Appendix A
+has the
+whole text: taps and holds, toggles, autofire, knobs as joysticks or a mouse, combinations, layers, macros.
+
+Macros
+
+A macro is a list of steps a key runs: text typed, keys pressed, waits, a joystick, ZX/FM's functions. One key can
+load a tape, type a cheat or start a demo:
+
+MACRO LOAD TAPE
+TYPE LOAD ""
+KEY ENTER
+MAP MINE
+PARENT BASE
+OCT+ MACRO "LOAD TAPE"
+
+Recording a macro on the FM-1
+
+GLO's KEYS > MACROS >
+RECORD
+: the menu closes and everything you type on the Spectrum's keys (through the
+note keys, the knobs, the computer) is recorded with its pauses,
+RECORDING MACRO 1: GLO STOPS
+
+showing meanwhile.
+GLO
+stops it; then press the note key or button the macro should be on
+(
+MACRO 1 ON 05
+), or
+GLO
+again for none. Your macros are kept in the library as
+
+MY MACROS.ZXMAP
+, a map like any other (its text editable on the computer), and giving one a key puts that
+map in use. KEYS > MACROS lists them with the key each is on:
+EDIT
+plays one;
+REC
+opens PLAY,
+GIVE IT A KEY and DELETE.
+
+The MAPS screen
+
+Hold
+GLO
+(or KEYS > MAPS): the map in use and its parents, the page, the note keys as the page makes
+them, and every input that does something with its line, coloured by where it comes from: red a map of yours,
+blue the page's, black BASE's.
+SELECT
+picks one (its whole line below),
+ALGORITHM
+turns the page,
+
+GLO
+closes.
+
+Key
+Does
+
+GLO
+held
+the MAPS screen
+
+SELECT
+an input picked: its whole line below
+
+ALGORITHM
+the next page
+
+GLO
+closed
+
+PRESETS
+(outside the MAPS screen) the note keys' next page
+
+The MAPS screen
+
+KEYS: the map, the joystick
+
+The screen
+
+The Spectrum's picture is 256 x 192 dots with a border round it; the FM-1's screen is 240 x 240. GLO's
+SCREEN > says how one goes on the other.
+
+FIT
+
+FIT
+
+FIT
+the picture's width at 15/16, its height whole, the border's strips above and below (the
+default)
+
+STRETCH
+the screen filled: the width as FIT, the height at 1.25, no border
+
+CROP
+dot for dot: 240 of the 256 columns, 8 cut at each side
+
+ZOOM
+1.25 both ways: the middle of the picture, big
+
+BORDER
+everything at 3/4, the side borders too, as a television showed it
+
+FIT
+
+STRETCH
+
+CROP
+
+ZOOM
+
+BORDER
+
+The pan:
+CROP and ZOOM leave part of the picture's width out. Turn
+ALGORITHM
+(outside the menu)
+to move it left or right, 8 pixels a click (
+PAN: THE LEFT EDGE
+at the end). It is back in the
+middle at the next power-on.
+
+FILTER, AFTERGLOW, PALETTE
+
+FILTER
+, how a scaled picture is made:
+SHARP
+(the default: one column in a group blended, the rest as
+they are),
+AVERAGE
+(each dot the mix of what it covers: smooth),
+NEAREST
+(a column dropped: crisp,
+uneven).
+
+AFTERGLOW
+: each picture drawn over the one before it at 15, 25, 50 (the default) or 75 percent, as a CRT's
+glow: the flicker some games use for more colours or more sprites becomes steady. OFF for sharp moving edges.
+
+PALETTE
+: SPECTRUM's colours, or a monochrome monitor's: GREYSCALE, GREEN, AMBER.
+
+Sound
+
+The beeper on every machine, the AY sound chip on the 128K ones, TurboSound's second AY when asked.
+
+OUTPUT
+
+SOUND > OUTPUT
+
+MONO
+the same sound on both channels (the default): everything heard on the FM-1's speaker,
+which plays one channel
+
+STEREO ABC
+the AY's channel A to the left, C to the right, B and the beeper in the middle: for
+headphones
+
+STEREO ACB
+A to the left, B to the right, C in the middle: the other way music was mixed
+
+MUTED
+silent
+
+The
+MASTER
+knob is the volume. While the menu or an overlay is open the machine stands, silent.
+
+CHIP
+
+SOUND > CHIP: the
+AY-3-8912
+the 128K had, or the
+YM2149
+, Yamaha's version of it that the later
+models and many clones used. Music sounds the same in its notes; the YM's envelopes rise and fall in twice as many,
+smaller steps, so buzzing basses and slow fades are smoother.
+
+TURBOSOUND
+
+SOUND > TURBOSOUND ON gives the machine a second AY on the same ports, as the TurboSound card had it: music
+written for two chips plays all six channels. OFF, the one AY of the 128K.
+
+Recording on a computer
+
+Over its USB cable the FM-1 is also a sound input for the computer (on Windows "Line (FM-1 ZX/FM)"): record it with
+any recording program, and you get what the speaker plays, in stereo with STEREO ABC.
+
+Machines and disks
+
+GLO's MACHINE > lists the Spectrums:
+EDIT
+on one starts it (a reset). A snapshot or a disk switches by itself to the
+machine it needs.
+
+The machines
+
+MACHINE
+
+16K
+the 1982 Spectrum with 16 KB of memory (about 9 KB of it free for a program, the screen
+taking the rest): the 48K's ROM, for the games made to fit it
+
+48K
+the 1982 Spectrum: 48 BASIC, the beeper (the default)
+
+128K
+the 1985 Spectrum 128: its menu, 128 BASIC, the AY, 128 KB of memory
+
++2
+the grey +2: the 128K with its own ROMs and the built-in tape recorder
+
+PENTAGON
+the Pentagon 128, the Russian clone many demos were made for: its own timing (no
+contended memory, a longer frame), the AY at 1.75 MHz
+
++2A/+3
+the Amstrad +2A and +3: four ROMs, the special paging modes, and the +3's disk drive
+when a disk is in
+
+The picture's title in GLO's menu names the machine running. Each machine runs on its own ROMs, which you send into
+the library (
+chapter 2
+); one without them runs ZX/FM's own ROM instead, marked
+ZX/FM
+ROM
+in the list (
+ZX/FM ROM: 128K
+when picked).
+
+The 48K
+
+The 128K's menu
+
+ZX/FM's own ROM
+
+The last two rows of GLO's MACHINE list choose the ROM the machines run:
+OWNER'S ROMS
+(yours when sent, else
+ZX/FM's; marked NOT SENT without them) or
+ZX/FM'S ROM
+(always ZX/FM's, yours kept in the library); EDIT picks it
+(a reset), and it is kept with the settings.
+
+Until the Spectrum's ROMs are in the library, every machine runs ZX/FM's own: a ROM written from scratch for ZX/FM,
+free like the rest of it. It starts with
+@ ZX/FM v1.0
+at the foot of the screen and answers as the 48K
+does: the same system variables, channels and streams, the routines at the addresses programs call (printing, the
+keyboard, the beeper, loading and saving on tape), the reports with their codes and words.
+
+Its BASIC is the 48K's: the keywords as the keyboard gives them (K mode at a statement's start, E mode for the
+functions, G for graphics, EDIT and the cursor keys on the listing), every statement of 48 BASIC with its functions,
+arrays, strings and their slices, READ and DATA, DEF FN, INPUT, SAVE, LOAD, VERIFY and MERGE on tape, the maths, the
+numbers printed as the 48K prints them, and the same pace as the original's. That loads and starts tapes: a loader in
+BASIC, then machine code.
+
+On the 128K, the +2, the Pentagon and the +2A / +3 it starts at the 128's menu, as the originals do: the cursor
+keys move, ENTER takes
+Tape Loader
+(LOAD ""; AUTOLOAD takes it for you),
+128 BASIC
+, the
+
+Calculator
+(type a sum, ENTER: its value, and the next sum starts from it),
+48 BASIC
+or, on the 128K and
+the Pentagon, the
+Tape Tester
+(a marker on a bar follows the tape's signal: the middle mark for a normal
+loading tone; any key goes back). 128 BASIC has keywords typed as words, PLAY on the AY (its notes, lengths, tempo,
+volume, envelope and repeats), the RAM disk (
+SAVE !
+,
+LOAD !
+,
+CAT !
+,
+
+ERASE !
+) and SPECTRUM to go to 48 BASIC. It edits on the whole screen, as the 128K does: the program
+listed, the cursor keys moving through it, a line changed where it stands and kept when you press ENTER or leave it, a
+command run from where you type it. EDIT opens its Options: back to 128 BASIC,
+Renumber
+(the lines from 10 in
+tens, GO TO and GO SUB following them),
+Screen
+(editing at the foot of the screen instead, and back) or
+
+Exit
+to the menu, the program kept. NEW goes back to the menu. One difference: a line with a mistake is kept as
+typed (the 128K refuses it), and the mistake shows when it runs.
+
+On the +2A / +3 with a disk in, it has its own +3DOS: the menu's foot says
+Drives A: and M: available.
+,
+the Loader starts a bootable disk or its DISK program, and +3 BASIC keeps its files on drive A as the +3 does:
+
+SAVE "name"
+(the old one kept as
+.BAK
+),
+LOAD
+,
+CAT
+,
+
+ERASE
+,
+MOVE "a" TO "b"
+,
+COPY "a" TO "b"
+(or
+TO "m:"
+, the RAM disk),
+
+FORMAT "a:"
+;
+"t:"
+before a name is the tape,
+LOAD "t:"
+makes it the default.
+Programs that call +3DOS from machine code find it where the +3 has it. A disk ZX/FM's ROM writes reads on a real +3,
+and the other way round.
+
+Not yet: the
+scroll?
+question (the screen scrolls on), the RS232. A program that needs what is
+missing, or that runs
+pieces from inside the original ROMs, stops with a report or goes wrong: send the originals for it.
+
+Disks
+
+A
+.dsk
+file sent to the FM-1 goes into the +3's drive A: the machine becomes the +2A / +3, starts with
+the disk in, and its menu's Loader runs the disk (
+DISK IN: name
+).
+EDIT
+on a disk in
+GLO's FILES does the same; DISK > EJECT THE DISK takes it out.
+
+A new disk:
+DISK > NEW DISK makes a blank +3 disk in the library and puts it in the drive (
+NEW
+DISK IN: DISK 12.DSK
+): format nothing, save straight onto it.
+
+Writing to a disk:
+a program or +3 BASIC saves to the disk as on a real +3. The disk's file in the library
+stays as it was sent; what is written is kept beside it, and written to the flash a second after the drive's motor
+stops (
+DISK: CHANGES KEPT
+), so switch the FM-1 off only after that. The next time the disk goes
+in, the changes are there, and the install page's GET reads the disk back with them in. A disk sent again from the
+computer is a fresh disk: its changes go.
+
+TR-DOS disks:
+a
+.trd
+or
+.scl
+file goes into the Pentagon's drive A: the machine
+becomes the Pentagon and its Beta 128 disk interface boots the disk (TR-DOS runs its
+boot
+). With no
+TR-DOS ROM sent, ZX/FM's own TR-DOS boots it, beside ZX/FM's own ROM:
+boot
+, and from BASIC
+
+RANDOMIZE USR 15619: REM : LOAD "name" CODE
+(or
+RUN
+, a BASIC file, CODE at an address of
+your own), the machine-code calls games' loaders make, and its prompt:
+RANDOMIZE USR 15616
+(or a disk with
+no
+boot
+) shows
+A>
+, where
+CAT
+,
+LIST
+,
+LOAD
+,
+
+RUN
+,
+SAVE
+,
+ERASE
+,
+NEW
+(
+NEW "new","old"
+: a file renamed),
+
+MOVE
+and
+RETURN
+work as on TR-DOS (the ones that write as on 5.03), also from a program with
+
+RANDOMIZE USR 15619: REM :
+before them.
+FORMAT "name"
+empties the disk's catalogue (the
+sectors of the files that were there are left, unlisted). COPY, MERGE and its other commands are not there yet. For all of TR-DOS, send the real one as a
+.rom
+file (versions 5.04 and 5.03, with the
+128K's ROMs): it is used whenever it is in the library. Writes are kept as on a +3 disk. Not yet: SAVE on TR-DOS 5.04
+hangs (5.03 saves).
+
+The ZX Printer
+
+The 16K, the 48K, the 128K and the +2 have Sinclair's ZX Printer plugged in:
+COPY
+,
+LPRINT
+
+and
+LLIST
+print on it at its own pace (a line of text takes most of a second, COPY about 15 seconds;
+
+BREAK
+stops it), and so do programs that drive the printer themselves.
+
+What it prints goes into the library: a second after the printer stops, the paper so far is kept as
+
+PRINTED: PRINTOUT 1.PRN
+; printing again soon after adds to the same printout, ten seconds later
+starts a new one. To read it on the FM-1, pick it in FILES and press
+EDIT
+: the paper fills the screen,
+
+SELECT
+scrolls it,
+ALGORITHM
+turns a page,
+GLO
+closes it. The install page's
+GET
+(and
+the emulator page's) gives a printout back as a picture, a PNG 256 pixels wide.
+
+MACHINE >
+ZX PRINTER
+unplugs it (OFF): then the printing commands do nothing, as on a Spectrum without
+one. 128 BASIC and +3 BASIC print to the RS232 or parallel printer, which is not there: the command waits until you
+press
+BREAK
+, as on the real machines; 48 BASIC on the 128 prints on the ZX Printer.
+
+The library
+
+Your files live in the FM-1's flash: about 400 KB, kept through power-off and installs.
+
+Files on the FM-1
+
+Tapes, snapshots (your slots among them), disks, key maps and the machines' ROMs, each as it was sent. GLO's FILES > lists them,
+a row each, the newest first:
+SELECT
+picks one.
+
+Key
+Does
+
+EDIT
+the file taken: a tape put in and loaded, a snapshot loaded, a disk put in the +3's drive,
+a map put in use
+
+REC
+the file's own rows, its name the title: LOAD (AUTOLOAD for a tape, START THE +3 WITH IT
+for a disk, USE for a map, START ITS MACHINE for a ROM) and DELETE (gone from the library; back to the files, the menu open, to delete more)
+
+A disk goes out of the drive with DISK > EJECT THE DISK; DISK > NEW DISK makes a blank one.
+
+FILES
+
+A file is 307 KB at most. When the room is there but in pieces, ZX/FM moves files to make it (
+MAKING ROOM
+);
+when it is not,
+NO ROOM: DELETE A FILE
+.
+
+The install page's LIBRARY
+
+CONNECT finds the FM-1 running ZX/FM. The page lists its files with their sizes and shows how the flash is used;
+ADD FILES (or files dropped on it) sends tapes, snapshots, disks, key maps and
+.zip
+files of them; GET
+reads a file back to the computer (a recorded tape, a slot as a
+.z80
+); DELETE, pressed twice, deletes
+it.
+
+The emulator page
+
+ZX/FM also runs in a browser: the emulator page is ZX/FM's own firmware on a drawn FM-1, with sound. Its library
+is kept by the browser. Try a program there before sending it.
+
+The interface page
+
+The interface page works the FM-1 from the computer over USB: CONNECT finds it; files dropped there (or SEND FILES)
+go into its library and nothing starts; its files can be read back (GET; a printout as a picture) or deleted; AUTOLOAD,
+RESET, 48K, 128K and GET A SNAPSHOT do as their names say; CAPTURE SCREEN shows the FM-1's screen as it is now, at
+twice its size, and SAVE PNG keeps it as a picture. With KEYBOARD TO IT on, the computer's keyboard and a
+gamepad are the FM-1's; a Spectrum's keyboard on the page sends its keys too, CAPS SHIFT and SYMBOL SHIFT staying down
+till clicked again.
+
+PT/FM/ZX, the AY tracker
+
+PT/FM/ZX is a tracker for the 128K that comes with ZX/FM: songs for the AY sound chip, written on
+the FM-1 itself, three tracks or six on TurboSound, saved on tape.
+
+Starting it
+
+The install page's ADD THE DEMO TAPES puts
+PTFMZX.TAP
+and its key map
+PTFMZX.ZXMAP
+into the
+library. Pick the 128K (GLO's MACHINE >), put the tape in from FILES > and AUTOLOAD it. The map is PT/FM/ZX's own:
+it is in use while its tape is in (
+MAP: PTFMZX
+), so the note keys play notes and the knobs change
+values. PT/FM/ZX starts with a song in it, the one ZX/FM's demo plays: press
+PLAY
+to hear it.
+
+The pattern's page
+
+The song playing
+
+The pattern's page
+
+The top line is the song: its name, PLAY or STOP, the position and its pattern (POS, PAT), the speed (SPD, frames a
+row), the octave and the instrument. The next line names the tracks, and STEP the rows an entry moves the cursor on.
+The bottom lines show the keys, or what was done last (
+TRACK COPIED
+,
+SAVED
+
+...).
+
+Between them are the pattern's rows, the three tracks side by side. A cell is nine characters, for example
+
+C-401F310
+: the note (
+C-4
+), the instrument (
+01
+), the volume (
+F
+) and
+a command with its byte (
+310
+), each in its own colour. The cursor's row is on blue, every fourth row is
+bright, and the field under the cursor is black on white. While the song plays the page follows it.
+
+Writing notes
+
+The note keys from C4 (
+08
+) up are a piano of two octaves, from the octave shown; a note is entered at the cursor and
+heard on its track. The cursor then moves on by the step.
+
+On the FM-1
+Does
+
+08-27
+(C4 to G5)
+a note (the Spectrum's Z S X D C V G B H N J M, Q 2 W 3 E R 5 T)
+
+01
+(F3)
+OFF: the note ends
+
+03
+(G3)
+the field under the cursor cleared
+
+OCT-
+
+OCT+
+the octave
+
+SELECT
+the cursor's row
+
+K1
+the cursor's field (note, instrument, volume, command, its byte), and on to the next track
+
+K2
+the instrument entered with notes
+
+PRESETS
+the step: 0 to 15 rows an entry moves the cursor on
+
+PLAY
+the song from the cursor's position, or stop
+
+SEL
+the cursor's pattern played again and again
+
+A note takes the instrument shown (
+K2
+) and full volume. The instrument, volume and command fields take hex
+values, 0-9 and A-F, from a Spectrum keyboard: the interface page's, or the computer's with KEYBOARD TO IT.
+
+The song: positions and patterns
+
+A song is an order of positions, each playing a pattern; it plays them in order and goes back to its loop position
+at the end. A pattern has 1 to 64 rows; the editor keeps 16 patterns (8 with six tracks).
+
+On the FM-1
+Does
+
+K3
+the position
+
+K4
+the pattern at this position
+
+ALGORITHM
+the speed (frames a row)
+
+LFO
+a new position after this one, its pattern the next free one
+
+FX
+the song loops back here at its end
+
+Copy, paste, undo
+
+On the FM-1
+Does
+
+02
+(F#3)
+the mark at the cursor's row (again on its row: cleared)
+
+ARP
+tap: the cursor's track copied (with a mark: the rows from it to the cursor); held: the whole pattern
+copied; two taps: the track cut
+
+HOME
+tap: pasted at the cursor (a track into the cursor's track, a pattern over this one); held 2 s: RESET
+
+04
+(G#3)
+undo: the pattern as it was before its last change; again: the change again
+
+05
+(A3)
+a row inserted in the cursor's track (the rest moves down)
+
+07
+(B3)
+the cursor's row taken out of its track (the rest moves up)
+
+Commands
+
+A cell's command acts while its row plays:
+
+Command
+Does
+
+0xy
+arpeggio: the note, then +x and +y semitones, a frame each
+
+1xx
+
+2xx
+slide up / down by xx a frame
+
+3xx
+glide to the note at xx a frame (the instrument is not restarted)
+
+4xy
+vibrato: speed x, depth y
+
+8xx
+
+9xx
+the AY's hardware envelope: its shape, its period
+
+Fxx
+the speed
+
+Instruments
+
+ENV
+opens the instrument's page (and goes back). An instrument is a list of steps, one a frame, each
+with a volume (0-15), tone, noise and the buzz on or off, the noise period, a semitone offset and a fine offset; it
+plays them in order and loops from its loop step, or holds its last. The buzz puts the track on the AY's envelope, a
+saw wave at the note's own pitch: the bass that sounds like the AY.
+
+On the FM-1
+Does
+
+SELECT
+
+K1
+the step, the field
+
+K4
+the field's value
+
+FX
+the loop starts at this step
+
+K2
+the instrument
+
+ENV
+back to the pattern
+
+The instrument's page
+
+Six tracks on TurboSound
+
+Hold
+LFO
+to switch between three tracks and six (the song stops). With six, tracks A-C play on the first AY
+and D-F on the second: switch on TurboSound in GLO's SOUND > to hear them. Three tracks are shown at a time, the ones
+the cursor is in;
+K1
+moves on from C to D. Nothing is lost either way: going back to three, D-F become patterns
+of their own.
+
+Saving and loading songs
+
+A song is saved onto tape, as a Spectrum would: press
+REC
+first (a new tape in the library), then
+
+EDIT
+saves the song, named after it (
+SAVED
+).
+SEQ
+loads the next song from
+the tape that is in: put a song's tape in from GLO's TAPE > and PT/FM/ZX keeps running, its map still in use.
+PTFMZX-DEMO-SONG.TAP
+holds the demo's song on its own.
+
+Key maps: the text
+
+Everything a
+.zxmap
+file can say. A map is plain text: a line a thing, words split by
+spaces,
+"..."
+one word, a line starting with
+#
+a comment, any case.
+
+The lines
+
+Line
+
+MAP name
+a map begins (23 characters at most); its lines follow
+
+PARENT name
+every input this map does not name comes from that map (and its parents); a map
+to be used needs pages, its own or a parent's:
+PARENT BASE
+gives BASE's
+
+TITLE text
+the keys' picture's title on this page
+
+PAGES name ...
+the note keys' pages, turned by PAGE+ / PAGE- (8 at most)
+
+input [kind] action ...
+what an input does
+
+MACRO name
+a macro begins; its steps follow (
+below
+)
+
+Inputs:
+the note keys
+01
+-
+27
+(or F3, F#3 ... G5); the buttons
+OCT- OCT+ FX SEL
+ENV LFO EDIT HOME SAVE ARP SEQ PLAY REC
+(GLO is always the menu); the knobs
+SELECT ALG K1 K2 K3 K4
+PRESETS
+; two keys or buttons joined by
++
+for a combination.
+
+Kinds
+
+Line
+
+01 KEY Q
+PRESS (the kind when none is written): held while held; a function at the press.
+
+PRESS a HOLD b
+adds b at 0.5 s;
+LONG c
+at 2 s
+
+SAVE TAP a HOLD b LONG c DOUBLE d
+let go before 0.5 s: a; held: b; 2 s: c; two taps:
+d. Any part may be left out:
+HOME LONG RESET
+
+02 TOGGLE KEY Y
+a press latches it, the next lets it go
+
+03 REPEAT 10 KEMPSTON FIRE
+autofire: pressed and let go 1-50 times a second while
+held
+
+K1 KNOB JOY LEFT JOY RIGHT
+a knob's left and right turns; with keys or a joystick
+
+PULSE ms
+(each click holds it, 100 ms),
+LEVER
+(a click away holds it, a click back lets it go),
+
+MOTION ms
+(held while turning) or
+STEP
+(each click a press of its own, as a cursor wants:
+40 ms down, 100 ms up, the clicks waiting their turn).
+STEP REPEAT n
+: from the n-th quick click in a
+row (each within 0.15 s of the last) the key is held instead, so the Spectrum repeats it, till 0.15 s after the last
+click
+
+K1 MOUSE X 2
+the knob moves a Kempston mouse (X or Y; a step of 1-64 a click, either
+sign);
+MOUSE LEFT
+,
+MOUSE RIGHT
+are its buttons. Art programs that take a mouse find one while
+such a map is in use
+
+MOUSE AMX
+a line of its own: this map's mouse (and its children's) is an AMX mouse instead, for
+AMX Art and the programs made with AMX Control;
+MOUSE LEFT
+is its EXECUTE,
+MOUSE MIDDLE
+its MOVE,
+
+MOUSE RIGHT
+its CANCEL
+
+05+07 COMBO KEY BREAK
+both within 50 ms: this; each alone does its own
+
+09 DUAL KEY ENTER KEY CAPS
+a tap: the first; held with another key: the second
+
+16 ONESHOT KEY SYM
+that key goes with the next key pressed
+
+01 NONE
+nothing (the parent's line taken away)
+
+Actions
+
+Action
+
+KEY k
+,
+KEY CAPS+5
+the Spectrum's keys, three at most: A-Z, 0-9, ENTER, SPACE,
+CAPS, SYM; and LEFT, DOWN, UP, RIGHT, DELETE, BREAK, EDIT, CAPSLOCK, TRUEVIDEO, INVVIDEO, GRAPH, EXTEND (CAPS SHIFT
+with their key)
+
+JOY d
+the joystick KEYS > JOYSTICK names; d is LEFT, RIGHT, UP, DOWN or FIRE
+
+KEMPSTON d
+,
+SINCLAIR1 d
+,
+SINCLAIR2 d
+,
+CURSOR d
+,
+
+QAOP d
+that joystick
+
+PAGE name
+,
+PAGE+
+,
+PAGE-
+the note keys' page
+
+LAYER name
+that map over the rest while held (latched with TOGGLE)
+
+MACRO name
+run a macro (pressed again while it runs, it stops); with REPEAT, again and again
+while held
+
+a function
+MENU
+,
+TAPE
+(the TAPE overlay),
+REC
+,
+FAST
+
+(as fast as the machine goes, silent, till the next),
+SAVE
+,
+LOAD
+(the current slot),
+
+SAVE-SLOTS
+,
+LOAD-SLOTS
+(the SNAPSHOT overlay),
+SLOT+
+,
+SLOT-
+,
+
+PAUSE
+,
+RESET
+,
+NMI
+,
+MUTE
+,
+AUTOLOAD
+,
+PAN-
+,
+PAN+
+(CROP's and ZOOM's pan)
+
+Which line an input takes: the layers held first, then the map in use and its parents up to the one with the pages,
+then the page now, then the rest. A program's own map is the map in use while its tape is in.
+
+Macros
+
+Step
+
+TYPE text
+typed as the machine's editor wants it (the 48K's keywords by its mode); the rest
+of the line as written, quotes too
+
+KEY k [frames]
+held 2 frames (or those given), then 2 let go
+
+WAIT frames
+50 frames a second
+
+KEMPSTON UP [frames]
+...
+a joystick's direction held
+
+a function, a page
+done at once
+
+BASE
+
+MAP BASE
+# the buttons and the knobs everywhere; the note keys by page
+PAGES GAME JOYSTICK ROWS1 ROWS2 ROWS3 ROWS4
+PRESETS KNOB PAGE- PAGE+
+ALG     KNOB PAN- PAN+
+SELECT  KNOB KEY UP KEY DOWN STEP REPEAT 3
+K3      KNOB KEY LEFT KEY RIGHT STEP REPEAT 3
+K4      KNOB KEY UP KEY DOWN STEP REPEAT 3
+SAVE    TAP SAVE  HOLD SAVE-SLOTS
+ARP     TAP LOAD  HOLD LOAD-SLOTS
+SEL     KEY ENTER
+OCT+    KEY ENTER
+OCT-    KEY BREAK
+PLAY    PRESS TAPE
+REC     PRESS REC
+HOME    LONG RESET
+
+MAP GAME
+# QAOP for the right hand, the cursor keys in the middle, the usual action keys for the left
+01 KEY SPACE
+02 KEY M
+03 KEY Z
+04 KEY X
+06 KEY SYM
+08 KEY LEFT
+10 KEY LEFT
+11 KEY UP
+12 KEY DOWN
+13 KEY RIGHT
+15 KEY RIGHT
+20 KEY O
+22 KEY O
+23 KEY Q
+24 KEY A
+25 KEY P
+26 KEY ENTER
+27 KEY P
+
+MAP JOYSTICK
+# GAME's places: the directions where QAOP are, fire on every key GAME uses left of them
+01 JOY FIRE
+02 JOY FIRE
+03 JOY FIRE
+04 JOY FIRE
+06 JOY FIRE
+08 JOY FIRE
+10 JOY FIRE
+11 JOY FIRE
+12 JOY FIRE
+13 JOY FIRE
+15 JOY FIRE
+20 JOY LEFT
+22 JOY LEFT
+23 JOY UP
+24 JOY DOWN
+25 JOY RIGHT
+26 KEY ENTER
+27 JOY RIGHT
+
+MAP ROWS
+# the keyboard's rows on the ten lowest white keys, a row a page; the black and the upper keys the same on each
+02 KEY CAPS
+04 KEY SYM
+19 KEY ENTER
+20 KEY SPACE
+22 KEY DELETE
+24 KEY BREAK
+
+MAP ROWS1
+PARENT ROWS
+TITLE KEYS: 1 2 3 4 5 6 7 8 9 0
+01 KEY 1
+03 KEY 2
+05 KEY 3
+07 KEY 4
+08 KEY 5
+10 KEY 6
+12 KEY 7
+13 KEY 8
+15 KEY 9
+17 KEY 0
+
+MAP ROWS2
+PARENT ROWS
+TITLE KEYS: Q W E R T Y U I O P
+01 KEY Q
+03 KEY W
+05 KEY E
+07 KEY R
+08 KEY T
+10 KEY Y
+12 KEY U
+13 KEY I
+15 KEY O
+17 KEY P
+
+MAP ROWS3
+PARENT ROWS
+TITLE KEYS: A S D F G H J K L ENT
+01 KEY A
+03 KEY S
+05 KEY D
+07 KEY F
+08 KEY G
+10 KEY H
+12 KEY J
+13 KEY K
+15 KEY L
+17 KEY ENTER
+
+MAP ROWS4
+PARENT ROWS
+TITLE KEYS: CS Z X C V B N M SS SP
+01 KEY CAPS
+03 KEY Z
+05 KEY X
+07 KEY C
+08 KEY V
+10 KEY B
+12 KEY N
+13 KEY M
+15 KEY SYM
+17 KEY SPACE
+
+Messages
+
+The toasts ZX/FM shows at the foot of the screen, in order.
+
+Message
+Means
+
+ZX/FM 48K
+switched on
+
+DELETED: name
+,
+NOT DELETED: name
+a file deleted (or the flash failed)
+
+DISK IN: name
+a disk in the +3's drive, the +3 started with it
+
+NEW DISK IN: name
+DISK > NEW DISK: a blank +3 disk made and in the drive
+
+DISK: CHANGES KEPT
+what was written on the disk, kept in the flash
+
+PRINTED: PRINTOUT 1.PRN
+the ZX Printer's paper so far kept in the library (the install page's GET gives it as a picture)
+
+NO ROOM: PRINTOUT NOT KEPT
+,
+PRINTOUT NOT KEPT: name
+the library is full, or the flash failed: that paper is lost
+
+ZX PRINTER: ON
+,
+ZX PRINTER: OFF
+,
+ZX PRINTER: NOT ON THIS MACHINE
+MACHINE > ZX PRINTER changed (the +2A / +3 and the Pentagon take none)
+
+DISK: NO ROOM FOR ITS CHANGES
+the library is full: delete a file, or what was written is lost at power-off
+
+EMPTY: name
+SEL on a slot with nothing saved
+
+FAST ON
+,
+FAST OFF
+a map's FAST
+
+FAST FORWARD
+the TAPE overlay's SEL: the load under way, fast
+
+HOLD HOME: RESET
+keep holding: a long hold's action is coming
+
+ITS TAPE IS GONE: name
+a snapshot loaded whose tape is no longer in the library
+
+LOADED: name
+a snapshot loaded
+
+MACHINE: 128K
+the machine changed
+
+MACRO: NAME
+a macro started
+
+RECORDING MACRO 1: GLO STOPS
+KEYS > MACROS > RECORD: the keys you type are recorded
+
+MACRO 1: PRESS A KEY FOR IT
+,
+MACRO FULL: PRESS A KEY FOR IT
+a macro recorded (full: it stopped at 120 steps): the next note key or button gets it, GLO none
+
+MACRO 1 ON 05
+,
+MACRO 1 KEPT, NO KEY
+its key given, or none
+
+NOTHING RECORDED
+,
+NO ROOM FOR A MACRO
+,
+MACRO NOT KEPT
+no key typed while it recorded; 16 macros or 256 steps already; the library full
+
+MAKING ROOM
+files moved to make room in one piece
+
+MAP: NAME
+a key map in use
+
+MAP LINE 3: NOT AN INPUT
+a line of a map just sent was refused (the first; the
+rest of the map works)
+
+MUTED
+,
+SOUND ON
+a map's MUTE
+
+NO FILES: SEND ONE FROM A PC
+,
+NO TAPES: SEND ONE FROM A PC
+the library has none
+
+NO ROOM: DELETE A FILE
+the library is full
+
+NO TAPE IN
+,
+NO DISK IN
+nothing to play or eject
+
+NOT A TAPE
+,
+NOT A SNAPSHOT
+,
+NOT A DISK (.DSK, .TRD, .SCL)
+a file sent that ZX/FM cannot read: not kept
+
+NOT LOADED: name
+a snapshot for a machine this build does not have, or damaged
+
+NOT SAVED
+the flash failed: try again
+
+PAUSED
+,
+GOING ON
+a map's PAUSE
+
+RECEIVING name
+a file coming from the computer
+
+ROM IN: name
+a ROM file taken into the library
+
+ROMS IN: RESET STARTS ON THEM
+the ROMs of the machine running (on ZX/FM's own) came: a reset starts it
+on them
+
+NOT A SPECTRUM ROM ZX/FM KNOWS
+a
+.rom
+with no part ZX/FM knows: refused
+
+ZX/FM 48K: ZX/FM'S OWN ROM
+,
+ZX/FM ROM: 128K
+,
+RESET, ZX/FM
+ROM: 48K
+the machine runs ZX/FM's own ROM: its own ROMs are not in the library (
+chapter
+11
+)
+
+REC: SAVE GOES TO A NEW TAPE
+,
+REC STOPPED: name
+recording started; stopped, the tape made
+
+SAVING
+,
+SAVED: name
+a snapshot being written, written
+
+SAVE STOPPED: NOT RECORDED
+REC with TAPE LOADS REAL: a SAVE broken off (BREAK), that block not recorded
+
+SETTINGS NOT SAVED
+the menu's options could not be kept (the library full)
+
+SLOT: name
+a map's SLOT+ / SLOT-: the current slot
+
+TAPE IN
+a tape put in
+
+THE LOAD GOES ON
+the TAPE overlay's PLAY on the block a loader waits for
+
+THE UPLOAD STOPPED
+a file from the computer cut short: nothing kept
+
+THIS TAPE NEEDS A 128K
+a tape whose BASIC uses PLAY or SPECTRUM, put in on the 16K or the 48K:
+MACHINE > 128K plays it (the 48K stops at them, as a real one does)
+
+WAIT: A FILE IS COMING IN
+a save while a file is coming: after it
+
+Troubleshooting
+
+What happens
+What to do
+
+BASIC says @ ZX/FM v1.0, and a program stops with a report or does not start
+The machine runs ZX/FM's
+own ROM, which has not everything the originals have yet (
+chapter 11
+): send the
+Spectrum's ROMs from the install page's LIBRARY (
+chapter 2
+), then reset.
+
+No sound from the speaker
+A cable in the output jack mutes it. SOUND > OUTPUT: MONO (the speaker plays
+one channel), not MUTED. Turn
+MASTER
+up.
+
+The keys do nothing in a game
+Turn
+PRESETS
+: the page may be the wrong one. A joystick game:
+the JOYSTICK page, and KEYS > JOYSTICK the kind the game asks for. Hold
+GLO
+to see what each key does
+now.
+
+A tape does not load
+Try TAPE > TAPE LOADS: REAL. A loader that waits for the tape by hand: TAPE >
+TAPE SIGNAL: PLAYING. The tape may need the 128K, or the 48K: MACHINE.
+
+A key map does nothing
+A map needs pages, its own or a parent's:
+PARENT BASE
+. The toast
+after sending it names a line it refused.
+
+The install page does not find the FM-1
+Use Chrome or Edge, allow MIDI, and close other programs that
+use the FM-1's MIDI port. Unplug and plug the cable again.
+
+The FM-1 does not start, or hangs
+Switch it off; hold
+OCT-
+while switching it on: its update
+mode. Install again from the page (
+chapter 2
+).
+
+Specifications
+
+Machines
+ZX Spectrum 48K, 128K, +2, +2A / +3; Pentagon 128. A Z80 written for ZX/FM, exact to the
+T-state, contended memory and the floating bus as the machines have them.
+
+Picture
+256 x 192 and the border on the FM-1's 240 x 240: FIT, STRETCH, CROP, ZOOM, BORDER; 50 frames a
+second, only the rows that change sent to the screen
+
+Sound
+16-bit at 44.1 kHz; the beeper's edges band-limited; the AY-3-8912 or the YM2149 (1.7734 MHz, the
+Pentagon's 1.75); TurboSound; mono, ABC or ACB stereo; the FM-1 as a USB sound input
+
+Tapes
+.tap
+,
+.tzx
+: the ROM's loads at once, others as the real signal (fast
+and silent, or at their own speed and heard); recording 48 BASIC's SAVE
+
+Snapshots
+.sna
+(48K, 128K),
+.z80
+(versions 1-3); 8 slots a program, saved as
+
+.z80
+
+Disks
+.dsk
+(standard and extended) in the +3's drive A;
+.trd
+,
+.scl
+in the Pentagon's (TR-DOS the owner's ROM, else ZX/FM's own); writes kept beside the image
+
+Library
+about 412 KB of the FM-1's flash; a file 307 KB at most
+
+Key maps
+32 maps, 400 lines, 16 macros, 256 steps
+
+Every shortcut
+
+Every key and hold, place by place, as BASE has them: the key tables of the chapters, gathered in one
+place. On the web page, point at a row and its keys light on the FM-1.
+
+Everywhere
+
+Button
+Tap
+Held
+
+8
+GLO
+the menu (
+chapter 5
+); in the menu, back, or closed
+the MAPS
+screen: what every input does now (
+chapter 8
+)
+
+9
+SAVE
+the machine saved into the current snapshot slot
+the SNAPSHOT overlay, to
+save into another slot (
+chapter 7
+)
+
+10
+ARP
+the current slot loaded
+the SNAPSHOT overlay, to load another
+
+11
+SEL
+the Spectrum's
+ENTER
+, held while held
+
+12
+OCT+
+the Spectrum's
+ENTER
+too
+
+13
+PLAY
+the TAPE overlay: the tapes and their blocks (
+chapter
+6
+)
+
+14
+REC
+recording started or stopped: 48 BASIC's SAVE goes to a new tape (
+chapter 6
+)
+
+15
+HOME
+2 s: RESET (from 0.4 s
+HOLD HOME: RESET
+says it is
+coming, so a touch does nothing)
+
+16
+EDIT
+in the menu, an action row run; in the TAPE overlay, AUTOLOAD from the block; in the
+SNAPSHOT overlay, the save, load or delete done
+
+17
+OCT-
+the Spectrum's
+BREAK
+(
+CAPS SHIFT
++
+SPACE
+),
+held while held
+while switching on: the FM-1's update mode (
+chapter 2
+)
+
+Knob
+Turned
+
+1
+MASTER
+the volume
+
+2
+SELECT
+in the menu and the overlays, a row; on the MAPS screen, an input; otherwise the cursor up
+and down, as K4
+
+3
+PRESETS
+the note keys' pages (
+chapter 8
+): a click, the next page, and
+a picture of the keys shows what each now is
+
+4
+ALGORITHM
+in the menu, a value; in the TAPE overlay, a block; on the MAPS screen, the page;
+otherwise, in the CROP and ZOOM fits, the picture panned left and right (
+chapter 9
+)
+
+5
+K1
+in the menu, a value; in the TAPE overlay, a block
+
+6
+K3
+the cursor left and right, a step a click; from the third quick click in a row the key is
+held, so the Spectrum repeats it till you stop turning
+
+7
+K4
+the cursor up and down, the same way; in the SNAPSHOT overlay, its mode: SAVE INTO, LOAD
+FROM, DELETE
+
+GLO's menu
+
+Key
+Does
+
+GLO
+the menu opened; in a submenu, back; at the top, closed
+
+SELECT
+a row picked (eight show at once; a longer list scrolls,
+^
+and
+v
+
+in the title say so)
+
+K1
+,
+ALGORITHM
+a value row's value changed at once, a step a click
+
+EDIT
+an action row run, or the row picked in a list taken; the menu closes
+
+REC
+a submenu opened (a row with
+>
+)
+
+The TAPE overlay
+
+Key
+Does
+
+SELECT
+another tape
+
+ALGORITHM
+,
+K1
+another block
+
+PLAY
+that tape from that block: with a loader waiting, put in there and the load goes on;
+with BASIC or the 128K's menu idle, the load typed for you; with a program running, put in for its next load
+
+EDIT
+a reset, the tape in, and the load typed (AUTOLOAD) from that block
+
+SEL
+FAST FORWARD
+: the load under way as fast as it goes (no reset)
+
+GLO
+closed; a signal it stopped goes on
+
+The SNAPSHOT overlay
+
+Key
+Does
+
+SAVE
+the machine saved into the current slot
+
+ARP
+the current slot loaded
+
+SAVE
+held
+the overlay, to SAVE INTO a slot
+
+ARP
+held
+the overlay, to LOAD FROM a slot
+
+SELECT
+in the overlay, a slot
+
+K4
+in the overlay, SAVE INTO, LOAD FROM or DELETE
+
+SAVE
+,
+ARP
+,
+EDIT
+in the overlay, done; the slot becomes the current one
+
+GLO
+the overlay closed
+
+The MAPS screen
+
+Key
+Does
+
+GLO
+held
+the MAPS screen
+
+SELECT
+an input picked: its whole line below
+
+ALGORITHM
+the next page
+
+GLO
+closed
+
+PRESETS
+(outside the MAPS screen) the note keys' next page
+
+Credits and licences
+
+ZX/FM, copyright (C) 2026 Vasily Kazantsev, is free software under the GNU General Public License, version 3: you
+may run it, study it, share it and change it under that licence's terms. Its emulation is written from scratch.
+
+The ROMs.
+ZX/FM includes none: the machines run on the copies you send. The Sinclair and Amstrad ROMs are
+copyright Amstrad, who allow their distribution but keep the
+copyright: you may not sell the ROMs or build them into hardware, although a product containing them may be sold, as
+long as the charge is for the product, not for the ROMs.
+
+The FM-1's layer
+(its start, its update loader, its USB) comes from PT/FM, by the same author, and through it
+from the FM-1's open firmware lineage; their licences are on the install page.
+
+HIDE THE FM-1
+Point at a key in the text, or a row of a key table: it lights here.

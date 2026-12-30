@@ -1,0 +1,1103 @@
+Source: https://frasilsynth.com/cheatsheet
+Firmware: FRASIL (frasil)
+Licence: MPL-2.0
+
+Cheat sheet · FRASIL
+
+Skip to content
+
+Overview
+
+Guide
+
+Cheat sheet
+
+VST3/AUv3 plugin
+
+Discord
+
+Menu
+
+Overview
+Guide
+Cheat sheet
+VST3/AUv3 plugin
+Try in browser
+Nothing to install
+Play on FM-1
+Install the firmware
+Play on SMK-37
+Install the firmware
+Play on iPad
+Coming soon
+Play in DAW
+VST3 · AU
+Play on MPC Live II
+Coming soon
+FRASIL River
+Back up & share your scenes
+FRASIL Perform
+Realtime second screen for your FM-1
+FRASIL Editor
+Shape a scene, track by track
+FRASIL Learn
+Lessons beside your FM-1
+FRASIL SOURCE
+Nature plays, you conduct
+FRASIL Radio
+Coming soon
+Discord
+3.5 · out now
+
+Cheat sheet
+FRASIL 3.5
+
+US Letter · 11 × 8.5 in · landscape · one page
+
+How to play it,
+at a glance.
+
+FM-1
+SMK-37
+
+Every button on a tap and on a hold, the knobs, the five tracks, the gestures held together, scenes.
+
+FRASIL 3.5
+on one page, to keep by the
+FM-1
+SMK-37
+.
+
+Download PDF
+↓
+
+PNG
+3300 × 2550
+
+Download PDF
+↓
+
+PNG
+3300 × 2550
+
+Or print this page: it prints as the sheet, US Letter landscape, edge to edge.
+
+Quick sheet
+
+Firmware 3.5 ·
+M-VAVE FM-1
+
+Tap
+
+·
+
+hold
+
+·
+
+A
++
+B
+: hold A, then press B
+
+frasilsynth.com
+
+The guide · play it in the browser
+
+The panel
+
+Pages
+
+HOME
+SOUND
+·
+KEYS
+·
+MIXER
+K4 LEAD
+·
+CLOUD SEND
+·
+TRACKS LINK
+·
+PERFORM
+·
+VISUALIZER
+
+EDIT
+DRONE TONE
+·
+DRONE MOTION
+·
+CHOIR
+×3
+·
+PARTIALS
+×2
+·
+BREATH
+×2
+
+EDIT
+GLINT
+I
+·
+II
+·
+DELAY
+BASS
+I
+·
+II
+·
+TONE
+LEAD
+I
+·
+II
+·
+III
+·
+DELAY
+MIDI
+OUT
+·
+CC
+×2
+
+ENV
+DRONE SHAPE
+or
+GLINT ADSR
+or
+BASS ADSR
+or
+LEAD ADSR
+·
+LEAD FILTER
+
+LFO
+LFO 1
+·
+TARGETS
+·
+LFO 2
+·
+TARGETS
+·
+LFO 3
+·
+TARGETS
+·
+MACROS
+×2
+
+ARP
+GLINT
+BASS
+MIDI
+ARP
+ON · OFF
+·
+ARP II
+DRONE
+LEAD
+none
+
+SEQ
+SEQ
+ON · OFF
+·
+SEQ II
+the steps
+·
+SEQ III
+LEAD
+none
+
+FX
+GENERATIVE FX
+·
+CLOUD
+·
+CLOUD II
+·
+CLOUD III
+K4 LEVEL
+·
+MASTER FILTER
+·
+LOFI TAPE
+×2
+·
+PUMP
+·
+PUMP II
+
+GLO
+GLOBAL
+TEMPO (EXT) · ARP SNAP
+·
+MIDI
+×2
+·
+MASTERING
+·
+MASTER EQ
+×2
+·
+ROUTING
+·
+SCREEN
+·
+RECORD
+TUNE A4
+
+SAVE
+LOAD › SCENES
+or
+SAVE › WHAT · INTO · NAME IT
+SEL
+HARMONY
+
+The five tracks
+
+SELECT
+A
+
+EDIT
+
+ENV
+
+ARP
+
+SEQ
+
+REC
+act on the track
+
+DRONE
+A
+1
+
+Tap
+it stays
+·
+
+another
+in its place
+·
+
+again
+it fades
+
+press in
+it swells
+
+Layers
+1
+Choir
+2
+Partials
+3
+Breath
+
+mixed on
+HOME
+SOUND
+·
+
+SEQ
+: its chords
+·
+no ARP
+
+GLINT
+A
+2
+
+Hold
+notes, through ARP
+·
+
+press in
+louder, vibrato
+
+ARP
+or
+SEQ
+: one on, the other off
+·
+32 steps
+
+BASS
+A
+3
+
+Tap
+a low note
+·
+
+another
+it glides
+·
+
+again
+it lets go
+
+ARP
+or
+SEQ
+: one on, the other off
+·
+32 steps
+
+LEAD
+A
+4
+
+Hold
+it sounds
+·
+
+let go
+it fades
+·
+
+press in
+brighter
+
+MONO
+glides
+·
+
+POLY
+chords
+·
+level: MIXER
+K4
+
+MIDI
+keys out, USB
+·
+
+C
+RETURN
+A
+5
+
+Hold, then
+
+OCT−
++
+A
+keys play another track, the screen stays
+
+OCT−
++
+B
+a preset unheard
+
+GLO
++
+C
+master filter’s
+CUTOFF
+
+OCT−
++
+EDIT
+COMPARE
+: the scene as saved
+
+OCT−
++
+REC
+CLEAR
+the sequence, on
+SEQ
+
+EDIT
+held
+F♯ G♯ A♯: the track’s pages
+
+LFO
++
+K
+that setting onto an
+LFO
+or a macro
+
+SEL
++ key
+a single note
+
+SEL
+alone
+CHORD
+or
+SINGLE NOTE
+
+OCT−
++
+K1
+on
+ENV
+:
+ATTACK SHAPE
+,
+LINE
+or
+CURVE
+
+page +
+A
+its pages, one a detent
+
+Scenes · presets
+
+SAVE
+
+LOAD
+· 16 slots ·
+K1
+picks ·
+PLAY
+loads
+
+SAVE
+·
+K1
+
+WHAT
+: scene or preset ·
+K2
+
+INTO
+
+NAME IT
+·
+SAVE
+stores ·
+FX
+back ·
+SAVE
+lit: changed
+
+Play
+
+PLAY
+sequences and arpeggios
+STOP
+, or
+START
+from the top · drones play on
+
+in silence
+the whole
+SCENE
+plays
+
+PLAY
+twice
+RELEASE ALL
+
+PLAY
+held
+RELEASE ALL
+, drones too · again:
+RESTORE
+
+OCT−
++
+PLAY
+CUT
+: silence at once, tails too
+
+GLO
++
+PLAY
+TAP
+in time: the
+TEMPO
+
+OCT−
++
+OCT+
+ANCHOR
+· again: glides back · hold: at once
+
+OCT−
++
+K
+MACRO 1–4
+·
+OCT+
+: 5–8
+
+The River
+
+river.frasilsynth.com
+
+Back up over USB, Chrome or Edge
+
+Each scene a
+shard
+· share them, find others’
+
+MIDI
+
+1
+DRONES
+2
+GLINT
+
+3
+BASS
+
+GLO
+› MIDI
+
+Quick sheet
+
+Firmware 3.5 ·
+M-VAVE
+SMK-37
+
+Tap
+
+·
+
+hold
+
+·
+
+A
++
+B
+: hold A, then press B
+
+frasilsynth.com
+
+The guide · play it in the browser
+
+The panel
+
+Pages
+
+PATCH
+SOUND
+·
+KEYS
+·
+MIXER
+K4 LEAD
+·
+CLOUD SEND
+·
+TRACKS LINK
+·
+PERFORM
+·
+VISUALIZER
+
+PARA
+DRONE TONE
+·
+DRONE MOTION
+·
+CHOIR
+×3
+·
+PARTIALS
+×2
+·
+BREATH
+×2
+
+PARA
+GLINT
+I
+·
+II
+·
+DELAY
+BASS
+I
+·
+II
+·
+TONE
+LEAD
+I
+·
+II
+·
+III
+·
+DELAY
+MIDI
+OUT
+·
+CC
+×2
+
+CHORD
+DRONE SHAPE
+or
+GLINT ADSR
+or
+BASS ADSR
+or
+LEAD ADSR
+·
+LEAD FILTER
+
+NOTE REPEAT
+LFO 1
+·
+TARGETS
+·
+LFO 2
+·
+TARGETS
+·
+LFO 3
+·
+TARGETS
+·
+MACROS
+×2
+
+ARP
+GLINT
+BASS
+MIDI
+ARP
+ON · OFF
+·
+ARP II
+DRONE
+LEAD
+none
+
+SEQ
+SEQ
+ON · OFF
+·
+SEQ II
+the steps
+·
+SEQ III
+LEAD
+none
+
+FX
+GENERATIVE FX
+·
+CLOUD
+·
+CLOUD II
+·
+CLOUD III
+K4 LEVEL
+·
+MASTER FILTER
+·
+LOFI TAPE
+×2
+·
+PUMP
+·
+PUMP II
+
+GLOBE
+GLOBAL
+TEMPO (EXT) · ARP SNAP
+·
+MIDI
+×2
+·
+MASTERING
+·
+MASTER EQ
+×2
+·
+ROUTING
+·
+SCREEN
+·
+RECORD
+TUNE A4
+
+BT
+LOAD › SCENES
+or
+SAVE › WHAT · INTO · NAME IT
+SCALE
+HARMONY
+
+The five tracks
+
+K6
+6
+
+or
+
+9
+–
+13
+
+PARA
+
+CHORD
+
+ARP
+
+SEQ
+
+SEQ REC
+act on the track
+
+DRONE
+6
+1
+9
+
+Tap
+it stays
+·
+
+another
+in its place
+·
+
+again
+it fades
+
+CHORD held
+it swells
+
+Layers
+1
+Choir
+2
+Partials
+3
+Breath
+
+mixed on
+PATCH
+SOUND
+·
+
+SEQ
+: its chords
+·
+no ARP
+
+GLINT
+6
+2
+10
+
+Hold
+notes, through ARP
+
+ARP
+or
+SEQ
+: one on, the other off
+·
+32 steps
+
+BASS
+6
+3
+11
+
+Tap
+a low note
+·
+
+another
+it glides
+·
+
+again
+it lets go
+
+ARP
+or
+SEQ
+: one on, the other off
+·
+32 steps
+
+LEAD
+6
+4
+12
+
+Hold
+it sounds
+·
+
+let go
+it fades
+·
+
+MOD
+vibrato
+
+MONO
+glides
+·
+
+POLY
+chords
+·
+
+PITCH
+±2
+
+MIDI
+keys out
+·
+
+7
+RETURN
+6
+5
+13
+
+Hold, then
+
+OCTAVE−
++
+6
+keys play another track, the screen stays
+
+OCTAVE−
++
+5
+a preset unheard
+
+GLOBE
++
+7
+master filter’s
+CUTOFF
+
+OCTAVE−
++
+PARA
+COMPARE
+: the scene as saved
+
+OCTAVE−
++
+SEQ REC
+CLEAR
+the sequence, on
+SEQ
+
+PARA
+held
+F♯ G♯ A♯: the track’s pages
+
+NOTE REPEAT
++
+K
+onto an
+LFO
+or a macro
+
+SCALE
++ key
+a single note
+
+OCTAVE−
++
+K1
+on
+CHORD
+:
+ATTACK SHAPE
+,
+LINE
+or
+CURVE
+
+page +
+6
+its pages, one a detent
+
+Scenes · presets
+
+BT
+
+1
+
+LOAD
+· 16 slots ·
+K1
+picks ·
+2
+loads
+
+2
+
+SAVE
+·
+K1
+
+WHAT
+: scene or preset ·
+K2
+
+INTO
+
+NAME IT
+·
+BT
+stores ·
+FX
+back ·
+BT
+lit: changed
+
+<
+>
+cursor ·
+K1
+A–Z ·
+K2
+0–9 ·
+K3
+space ·
+K4
+clear
+
+Play
+
+SEQ PLAY
+sequences and arpeggios
+STOP
+, or
+START
+from the top · drones play on
+
+in silence
+the whole
+SCENE
+plays
+
+SEQ PLAY
+twice
+RELEASE ALL
+
+SEQ PLAY
+held
+RELEASE ALL
+, drones too · again:
+RESTORE
+
+OCTAVE−
++
+SEQ PLAY
+CUT
+: silence at once, tails too
+
+GLOBE
++
+SEQ PLAY
+TAP
+in time: the
+TEMPO
+
+OCTAVE−
++
+OCTAVE+
+ANCHOR
+· again: glides back · hold: at once
+
+OCTAVE−
++
+K
+MACRO 1–4
+·
+OCTAVE+
+: 5–8
+
+MIDI
+
+1
+DRONES
+2
+GLINT
+
+3
+BASS
+
+GLOBE
+› MIDI
+
+Drone textures frozen in motion.
+A custom firmware for the
+M-VAVE FM-1
+,
+by Styves Goupil.
+
+This site
+
+FRASIL
+
+The guide
+
+Play in the browser
+
+Screen mirror
+
+Cheat sheet
+
+Changelog
+
+Install on
+FM-1
+
+River library
+
+FRASIL River
+
+Credits
+
+Privacy
+
+Cookies
+
+Elsewhere
+
+Download
+
+Discord
+
+DONATE
+
+The
+FM-1
+Firmware Hub
+
+Licence: MPL-2.0
+
+© 2026 Styves Goupil. FRASIL is free software under the
+
+MPL-2.0
+.
+M-VAVE
+and
+FM-1
+are trademarks of their owners; FRASIL is
+not affiliated with
+M-VAVE
+.

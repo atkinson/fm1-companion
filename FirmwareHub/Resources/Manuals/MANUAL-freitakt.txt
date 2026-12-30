@@ -1,0 +1,339 @@
+Source: https://github.com/StripedBear/freitakt/blob/main/docs/cheatsheet/FREITAKT_cheatsheet_EN.pdf
+Firmware: FREITAKT (freitakt)
+Licence: GPL-3.0
+
+FREITAKT 1.1.0 · cheat sheet
+Legend: "+" — hold the first button and press the second. "tap" — short press. "0.4 s" — hold that long. "step" — a white key while SEL is unlit (KEYS off).
+"black 1–6" — black keys from left to right. FX , GLO , SAVE  and SEQ  act on release, so they can be held for combos. EDIT  and LFO  act immediately
+on press.
+GENERAL
+HOME HOME ⇄  TRACKS (mixer)
+HOME 0.7 s Device menu
+EDIT SOUND pages (again — next page)
+EDIT 0.4 s Preset list
+ENV Envelopes (ENV 1 / 2)
+ARP (tap) ARP 1 / ARP 2
+FX (tap) FILTER → FX → INSERT 1/2 → COMP
+1/2
+FX 0.4 s PERFORM (while held; with menu
+PERFORM=PAGE it stays open)
+LFO 3 LFO pages. OCT+ on LFO: RATE
+mode SYNC→HZ→TIME
+SEQ (tap) PATTERN: LEN / DIV / SWG / MLEN
+GLO (tap) MIDI OUT → DLY 1/2 → REVERB →
+CHORUS
+SAVE (tap) PROJECT → TOOLS → COPY
+SELECT Page forward/back; on TRACKS —
+BPM
+PRESETS Next/previous preset into the
+selected track
+ALGORITHM KEYS on: select track. KEYS off: NOTE
+of the track or of held steps
+SEL + black 1–6 Select track
+SEL (tap) KEYS on/off (lit = keys play notes)
+OCT- / OCT+ In KEYS — octave; on
+PATTERN/TRACKS — step bank
+OCT- in knob popup Undo the turn (restore the value)
+PLAY Start / stop
+OCT+ / OCT- in a dialog YES / NO
+LOAD, SAVE, PASTE, TOOLS Two knob clicks within 1.5 s (the first
+shows AGAIN:)
+SEQUENCER
+tap step Step on/off (off erases its locks)
+step 0.3 s Held step: knobs edit the step's properties
+step + KNOB 1 PROB: probability, 1-SHOT, A/B (1/2…8/8),
+FILL, !FILL
+(on PATTERN and TRACKS)
+step + KNOB 2 RATCH: 1–4 hits per step
+step + KNOB 3 SLIDE: right — ON, left — off. The step's
+locks glide to the next step's values (notes
+and PITCH too, every machine)
+step + KNOB 4 NUDGE: shift ±50 % of a step
+step(s) + ALGORITHM Note of the steps (C-1…G9)
+OCT+ + step Accent on/off. While OCT+ is held only
+accents are lit
+REC 0.4 s FILL while held
+Parameter lock / machine lock
+step + any knob Lock on that step (any page: EDIT, ENV, FX,
+LFO, ARP). Shows LOCK STEP n
+step + MODEL Machine lock — another machine on the step
+(MLOCK STEP n )
+step + OCT- (tap) Clear the step's locks on this page's 4 knobs
+step + OCT- 0.6 s Clear all locks of the step
+Copy / clear
+step(s) + REC Copy steps (from lowest to highest held)
+step + PLAY Paste starting at this step
+several steps + PLAY Fill the range with the copy
+SAVE + REC / PLAY Copy / paste track
+GLO + REC / PLAY Copy / paste pattern (current variation)
+REC + SEL 5 s Clear track (release early — cancel)
+SAVE → COPY Pattern to another letter A–D
+Length/grid (SEQ): LEN 1–64, DIV 4BAR…1/32 and FIT: F4BR F2BR
+FBAR F1/2 (all LEN steps fit exactly into 4 / 2 / 1 bar / half a bar),
+SWG track swing, MLEN common restart of all tracks (in 1/16).
+Global swing — HOME, KNOB 2.
+PATTERNS · VARIATIONS · CHAINS
+4 patterns A–D × 8 variations. While playing they switch at the end
+of the longest track (or at the MLEN boundary); when stopped —
+immediately.
+GLO + white 1–4 Queue pattern A–D
+GLO + black 1–8 Queue variation 1–8
+same key again Switch on the next step
+key of the playing one Cancel the queue
+SAVE 0.4 s Switching map (top shows CUE A1* )
+GLO + A, b1, B, b3, A, b2 Chain A1 B3 A2 : starts when GLO is
+released
+Chain: up to 16 links, loops, shown on HOME (CH … ). Ends on stop,
+LOAD or a single switch. Not saved. Map lighting: lit — has content,
+winks — playing/loaded, blinks — queued, breathes — unsaved
+edits.
+MUTE · SOLO · RECORDING
+SEQ + black 1–6 Mute (immediately or on the bar — menu
+MUTE MODE)
+ARP + black 1–6 Solo
+ARP + F#5 (black 11) Solo: TOGGLE ⇄  MOMENTARY
+ARP + white (KEYS on) Live note retrigger
+REC on TRACKS Arm the selected track
+REC on other pages REC ALL — all tracks
+Recording only runs while playing. Play: white 1–6 on TRACKS, notes
+in KEYS, or external MIDI. Quantize — menu REC QUANT. Knob
+moves are recorded (motion) when the track is armed and playing.
+MIDI · BLUETOOTH
+GLO → MIDI OUT OUT destination · T1CH…T6CH track
+channel · KBD · LOCL
+KBD = TRK / 1–16 MIDI keyboard mode, OCT ±4; LOCL
+OFF — FM-1 silent
+Menu CLOCK, MIDI SYNC, MIDI CHANNEL,
+MIDI ROUTE, MIDI THRU
+SAVE → COPY, KNOB 4 LEARN ON → touch the target →
+send a CC. OCT- clear, OCT+ done
+HOME 0.7 s → BLUETOOTH OCT+ OPEN: on/off, role, autostart,
+devices
+OCT- + OCT+ at power-on Skip BT autostart
+Over Bluetooth the FM-1 appears as Felucca FM-1 .
+MENU (HOME 0.7 s)
+SELECT — items, KNOB 1 or OCT+ — value, OCT- — exit.
+COLOR Screen colour
+SPEAKER EQ FLAT / LOWCUT / BASS+ for the
+speaker
+USB LEVEL USB audio follows MASTER knob or
+fixed
+PERFORM HOLD (while FX held) / PAGE
+ACCEL Knob acceleration
+BACKLIGHT Key backlight
+CLOCK Tempo source INT / USB / TRS / BLE
+MIDI SYNC Send clock and start/stop
+MIDI CHANNEL Input channel
+MIDI ROUTE NOTE — by tracks' MNOTE; SEL — to
+the selected track; TRACK — channels
+1–6 = tracks 1–6
+METRONOME Click on beats
+MUTE MODE NOW / BAR
+MIDI THRU Pass input to output
+REC QUANT Recording quantize
+HARDWARE CALIBRATION Calibrate buttons and knobs
+PERFORM (FX 0.4 s)
+KNOB 1–4 FILT (left LPF, right HPF), CRUSH, THROW
+(send burst into DLY/REV), DEPTH /
+SHIMR
+black 1–10 REPEAT 1/8, 1/16, 1/32, REVERSE, TAPE
+STOP, LPF, HPF, FREEZE, OCT UP, OCT DN
+white 1–6 REPEAT STEP of track 1–6
+white 13–16 Repeat rate 1/4…1/32
+FX + turn SELECT Reset the last-turned FX knob to 0
+FX + turn PRESETS Reset all FILT, CRUSH, THROW, DEPTH
+FX + OCT+ SCENE A: store every track's sound and
+the FX knobs (RAM only)
+FX + REC SCENE B: store the second scene (RAM
+only)
+FX + turn ALGORITHM Crossfader A ↔ B: smooth knobs blend;
+machine, filter type, ARP mode stay
+FX + OCT− RELOAD A: back to scene A (steps, locks,
+mutes untouched)
+in project FILT, CRUSH, THROW, DEPTH are saved
+with SAVE, restored on LOAD
+POWER-ON
+hold SEQ SAFE START (no audio, ready for USB update)
+hold OCT- + OCT+ Calibration
+any key Skip the splash
+SCREEN ABBREVIATIONS
+HOME line and messages
+P1 V2 T6 L1 Pattern (1–4 = A–D) · variation · selected track ·
+step bank
+CH A1 B3 Chain (current link inverted)
+CPU CPU load
+CUE A1* Switching map, * — queued
+LOCK STEP n Setting a lock on step n
+MLOCK Machine lock
+REC ALL / ARMED All tracks / track armed
+LOCKS FULL Lock memory full (1024 per pattern)
+SLOT A EMPTY Pattern A is empty
+AGAIN: Click the knob once more to confirm
+Common track knobs (SOUND)
+MODEL Machine (sound type)
+NOTE Track / step note (C#4)
+NLEN Note length in steps (1…64, INF)
+PITCH Machine tuning, ±24 semitones
+DECAY Decay
+LVL Track level
+PAN Pan
+MNOTE Track MIDI note (for drums in MIDI OUT and ROUTE NOTE)
+CHOKE Choke group 1–4: a hit on one track silences the others in
+the group (open ↔ closed hat)
+PRIO Voice priority HIGH/LOW when voices run out
+ENV
+ATK / ATTACK Attack (rise)
+SUS Sustain level
+REL Release after note-off
+FDEC Filter envelope decay (Filter DECay)
+ARP
+MODE OFF · RTRG (retrigger one note) · ARP1 (chord from the
+step's note) · ARP2 (from held keys)
+RATE Repeat rate (4T, 8T, 16T — triplets)
+GATE Length of each repeat, %
+FADE Repeats get quieter (−) or louder (+)
+DIR Direction: UP, DOWN, UPDN (up-down), RND (random)
+CHORD ARP1 chord: OCT, 5TH, MAJ, MIN, SUS4, MAJ7, MIN7,
+DOM7
+RANGE Range, octaves
+Track FX
+TYPE (filter) LP low-pass, BP band-pass, HP high-pass, NOT
+notch
+CUT / RESO Cutoff / resonance
+ENV How much the envelope (FDEC) moves the
+cutoff
+DST CHO DLY REV Sends: distortion, chorus, delay, reverb
+TYPE (insert) SOFT/HARD — overdrive, FOLD — wavefolder,
+FUZZ, CRUSH — bitcrusher, PHASR — phaser,
+FLANG — flanger, CHOR — chorus
+A / B / C Insert knobs: DRIVE TONE LEVEL · BITS RATE LPF
+· RATE DEPTH FDBK
+MIX Insert dry/wet
+SRR Sample Rate Reduction
+COMP (global, sidechain)
+SRC Ducking source track (T1–T6)
+THRSH Threshold
+RATIO Compression ratio
+ATK / REL Attack / release
+KNEE Knee HARD / SOFT
+MKUP Make-up gain after compression
+GHOST Muted source: MUTE — no ducking, KEEP — still
+ducks, HIDE — never heard, only ducks
+DUCK White 1–6: which tracks get ducked
+LFO
+WAVE SQUAR, SAW, RSAW (reverse saw),
+SINE, TRI, S&H (steps), WANDR
+(wander), EXP+/EXP−, RWALK
+(random walk)
+MORPH Waveform shape change
+PHASE Start phase
+TRIG FREE — free-running; HIT — restart
+on hit; PLAY — restart on PLAY
+MODE SYNC (to tempo) · HZ · TIME
+SLOT / SRC / DEST / DEPTH Assignment 1–4 · source · target
+(F.CUT, F.RES…) · depth
+GLO
+OUT MIDI OUT: OFF / USB / BLE / BOTH
+T1CH…T6CH Track MIDI channel
+KBD MIDI keyboard: channel (TRK — track channel)
+LOCL Local: OFF — FM-1 itself is silent
+TIME FDBK Delay: time, feedback
+COLR Colour (tone) of delay repeats
+MODE Delay NORM / PING (ping-pong)
+TYPE SIZE DAMP Reverb: ROOM/SPRNG (spring)/HALL, size, high
+damping
+CRT CDP Chorus: Chorus RaTe — speed, Chorus DePth —
+depth
+SEQ / step
+LEN DIV SWG Track length · grid · track swing
+MLEN Master Length — common restart
+F1/2 FBAR F2BR F4BR FIT: all steps exactly in ½ / 1 / 2 / 4 bars
+PROB RATCH SLIDE NUDGE Probability · ratchet · parameter slide ·
+timing shift
+Machine knobs (after PITCH and DECAY)
+TONE Timbre / brightness
+SWEEP Depth of the pitch drop at the start of
+a hit (kicks, FM)
+SWPT Sweep Time — duration of that drop
+(K909)
+SDEC Sweep time (BDTRX); on RSEFM —
+second tone decay
+DIP Pitch dip (K808)
+CLICK / CLIC Attack click
+DRIVE · DIST · CLIP Overdrive · distortion · hard clipping
+PUNCH Dense attack (first cycle as a pulse)
+SUB Subharmonics (BDTRX)
+NOISE / NOIS Noise level
+NDEC Noise decay
+RAMP Pitch rise in the attack (B2TRX, BDEFM,
+TMEFM, TMTRX, CGTRX)
+RDEC Ramp DECay — how fast that rise
+fades
+HOLD Full-level hold before the decay
+TICK Short click (B2TRX)
+DIRT Roughening (quantizing) the sine
+MOD FM modulation depth
+MFRQ Mod FReQuency — modulator
+frequency
+MDEC Mod DECay — modulation decay
+MFB / FB / FBK FeedBack (grit, noise)
+INDEX · RATIO FM: depth · frequency ratio
+VEL How much hit velocity adds to INDEX
+(FM)
+SNAP Snare wires noise / sharpness
+BODY Snare body (S909)
+NTONE Noise TONE — snare noise timbre
+BUMP Short pitch bump in the attack
+BENV Bump ENVelope — BUMP time
+(SDTRX)
+CLPS Number of clap bursts (CPEFM)
+CDEC Burst spacing / decay
+CLPY "Clappiness" — level of the first bursts
+(CPTRX)
+HARD Hardness / resonance (CPTRX, SHTRX)
+ROOM RSIZ RTUN Built-in clap room: level, size, tone
+SPRD SPReaD — burst spread (C909)
+TAIL Tail (clap, cowbell)
+ATT · REV · RATL Shaker (SHTRX): attack · second
+"bounce" · rattle
+DAMP Damping / graininess
+SNAR SPTC SMOD RSEFM second tone: level · pitch ·
+modulation
+HPF · LPF Low cut · high cut
+TREM · TFRQ Tremolo: depth · rate (HHEFM)
+GAP Decay after the hold (TRX hats)
+MTAL Metal ↔ noise (TRX hats)
+RICH TOP TTUN SIZE PEAK CYTRX cymbal: richness · top · its
+frequency · size · peak
+BRITE · BAL Brightness · balance (808 hats/cymbal)
+DUAL ENH TUNE2 CLTRX claves: 2nd tone delay ·
+emphasis · 2nd tone pitch
+ENH · PTCH CBTRX cowbell: resonance · own fine
+tuning
+DTYP Distortion type (TMTRX, CGTRX)
+DROP Pitch drop (TOM, CONGA, RIM, CLAVE)
+SLAP Slap (CONGA)
+HEAD POS BEND STICK SKIN: membrane type · strike position ·
+pitch bend · stick sound
+CUTOF RESO ENVMD ACCNT ACID: cutoff · resonance · env mod
+depth · accent amount
+WAVE Waveform (SAW/SQR/SIN)
+INV CHORD: chord inversion
+DETUNE CHORD: note detune
+SET SLOT START END SAMPL: set · sample · start · end
+PLAY CUT LOOP SAMPL: KEY/CHOP · cutoff · loop
+OFF/FWD/PING
+Machines (MODEL)
+…TRX Digital classics (909-like): BD kick, SD
+snare, TM tom, CG conga, CP clap, RS
+rim, CB cowbell, CH/OH closed/open hat,
+CY cymbal, SH shaker, CL claves, B2
+second kick
+…EFM The same instruments, FM synthesis
+K/S/C 808, 909 Kick / snare / clap
+HATC HATO CYMB COWB Closed / open hat, cymbal, cowbell (808)
+BOOM PUNCH SNAP CRACK Analog / synthetic kick, analog /
+synthetic snare
+METAL HISS SKIN Metal, noise hat, membrane
+FM ACID CHORD SAMPL FM percussion, 303 bass, chords,
+sampler

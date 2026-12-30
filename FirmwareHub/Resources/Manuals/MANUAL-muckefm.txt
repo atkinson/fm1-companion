@@ -1,0 +1,2650 @@
+Source: https://marcvannuffel.github.io/MuckeFM/guide/
+Firmware: MUCKE FM (muckefm)
+Licence: MPL-2.0
+
+MuckeFM user guide – every page and key on the FM-1
+
+MuckeFM
+FM-1
+
+live firmware
+for the FM-1
+
+user guide
+
+firmware alpha
+
+website
+cheatsheet
+installer
+companion
+FM-1 in the browser
+
+hold
+press or turn
+
+index
+
+00
+how-to films, a minute each
+
+01
+before you start
+
+02
+the controls
+·
+what is what
+
+03
+tracks and the mixer
+
+04
+instruments and sounds
+
+05
+playing and recording
+
+06
+the sequencer
+
+07
+steps: locks, length, menu
+
+08
+sound pages
+
+09
+effects and buses
+
+10
+scenes and the song
+·
+how it all fits together
+·
+from the step to the speaker
+·
+your first song
+·
+edit a song
+·
+a sound for a pattern
+·
+another instrument in one part
+·
+by keys
+
+11
+live mode
+
+12
+live fx
+
+13
+tools, dice and undo
+·
+song dice
+
+14
+saving and loading
+
+15
+settings
+
+16
+midi and usb audio
+
+17
+companion, archiv, browser
+
+18
+claude and the mcp
+
+19
+when something goes wrong
+
+a song from scratch: groove, arrange, mix, record →
+
+how-to films
+
+back to index
+
+One thing a film, a minute each, sound on. New to the FM-1? Start with the
+big picture
+, then the
+first steps
+.
+
+00 · the big picture
+The way of a sound, stop by stop, from the note to the speaker.
+read: from the step to the speaker →
+
+01 · song dice
+Tap a beat, whistle a melody, roll a whole song.
+read: song dice →
+
+02 · play live
+Into the live mode, its keys, effects while it plays.
+read: live mode →
+
+03 · loop to song
+Three scenes out of one loop, put in order.
+read: your first song →
+
+04 · first steps
+Track, instrument, preset, knobs, mixer: find your way.
+read: the controls →
+
+05 · sequencer
+From empty steps to a beat and a bass line; one step alone, odd lengths, Groove.
+read: the sequencer →
+
+06 · the keys
+27 keys, nine jobs: notes, steps, scenes, solo, effects, the song.
+read: playing and recording →
+
+07 · arpeggiator
+Hold three keys, the FM-1 plays the line: mode, rate, octaves, gate, hold, chance.
+read: sound pages →
+
+08 · effects
+Two on every track, a reverb and a delay for all: pick one, its presets, how much, ducking, the sends.
+read: effects and buses →
+
+09 · stier
+The bass, what it can do: 20 presets, the filter and its bite, two saws, drive, glide, short or long.
+read: instruments and sounds →
+
+10 · mops
+The lead, what it can do: 19 presets, the filter and its bite, glide, three oscillators, the wobble.
+read: instruments and sounds →
+
+11 · kiesel
+The drums, what they can do: 9 kits, one drum at a time, fewer hits, a snare with its own echo.
+read: instruments and sounds →
+
+12 · mutter
+The drum synth, what it can do: 20 presets, the drop, metal, one pitch or the notes, filter, seven steps against sixteen.
+read: instruments and sounds →
+
+13 · nebel
+The pads and chords, what they can do: 17 presets, the filter that breathes, swell and tail, ensemble, second voice, sub.
+read: instruments and sounds →
+
+14 · one step
+Advanced: what a single step can do on its own: chance, every other time, only in a fill, up to four hits, length, strength, its own tone and echo.
+read: steps: locks, length, menu →
+
+15 · automation
+Advanced: the FM-1 turns the knobs and faders for you: a filter, the volume, an echo, recorded with REC.
+read: playing and recording →
+
+16 · swap a synth
+Advanced: another instrument, but only in one part of the song.
+read: scenes and the song →
+
+17 · two kicks
+Advanced: a sound of its own for a pattern: the kick thin in one, fat in the next, on the same track.
+read: scenes and the song →
+
+18 · midi
+Advanced: knobs from outside, a channel a track, and a CC of your own set up by asking Claude.
+read: midi and usb audio →
+
+19 · companion
+Advanced: the page in your browser that explains the FM-1, backs up its songs, records it and masters the take.
+read: companion, archiv, browser →
+
+20 · ask claude
+Advanced: change the song while it plays, by typing or speaking to Claude; it lands on the bar.
+read: claude and the mcp →
+
+21 · steps and notes
+What a tap, a hold, the last black key and REC do, on the steps and on the piano roll. Start here once the first beat runs.
+read: steps: locks, length, menu →
+
+before you start
+
+back to index
+
+install
+
+Everything is installed from one page, in Chrome or Edge, on a computer or an Android phone. Use a USB
+data
+cable: a
+charging-only cable connects nothing.
+
+Install everything
+at the top does it all in one go: the firmware (skipped when it is current), the instruments, the
+first songs. It finds the FM-1 again after each restart (at most about two) and makes room for the instruments itself (other
+plugins may be switched off and erased). Stopped? Press it again: it goes on where it stopped. Or the steps one by one:
+
+firmware.
+Connect, tick
+at my own risk
+, install. Do not unplug while it writes.
+
+instruments.
+Mutter, Stier, Kiesel, Mops and Nebel, all at once, about a minute. The FM-1 restarts by itself.
+
+first songs.
+Listen and pick: each goes into a free song slot, the first is loaded: press
+PLAY
+.
+
+companion.
+Opens and connects by itself.
+
+On Android a list of devices opens at the top: tap
+MuckeFM
+there before
+connect
+lights up. If Android asks which
+app should handle the FM-1, cancel.
+
+open the installer →
+
+what MuckeFM is
+
+MuckeFM turns the FM-1 into a four-track groovebox for long live sets. Each track has an instrument, a 16-step sequencer with
+eight patterns A–H and two insert effects. A mixer with two effect buses sits over all four.
+
+Sixteen
+scenes
+say which pattern each track plays; the
+song
+is a chain of scenes. A
+live mode
+gives every
+control one job on stage, and sixteen
+live fx
+are always under one hand.
+
+Five instruments are MuckeFM's own:
+Mutter
+(drum synth),
+Stier
+(bass),
+Kiesel
+(drum kit),
+Mops
+
+(mono synth) and
+Nebel
+(pads). What each one is for:
+line-up on the website
+.
+
+back to the stock firmware
+
+M-VAVE's download center,
+PC firmware
+, FM-1, installed with their updater. Back up your songs first (companion, tab 5).
+
+the FM-1 says when the instruments are missing
+
+After the boot logo, with none of MuckeFM's five on it:
+ADD THE INSTRUMENTS
+and a QR code to the installer. Scan it with
+a phone: the five instruments and the demo songs, about a minute. With one missing or older than the firmware wants:
+
+UPDATE THE INSTRUMENTS
+, at every start until they are current (also when you removed one on purpose). A key closes it.
+
+With none installed,
+SEL
+and
+HOME
+say
+No instruments
+with the same code. Fune's built-in engines
+wait in the bin (
+SEL
++
+ALGORITHM
+). The companion shows a banner too:
+add the
+instruments
+, or
+update
+with which (
+Mops 8 → 9
+).
+
+none of ours: add them
+
+one missing or old: update
+
+SEL without them
+
+the controls
+
+back to index
+
+on film: first steps →
+
+knobs
+
+K1
+–
+K4
+the four values of the row in hand. Slowly one step a detent, fast up to eight.
+
+SELECT
+moves through the rows of a page.
+HOME
+held + SELECT: the track.
+
+ALGORITHM
+the instrument on a sound page, the effect on FX, the pattern A–H on a sequencer page.
+
+PRESETS
+the next or the previous sound of the track in hand.
+
+MASTER
+the headphone and line level.
+
+buttons
+
+SEQ
+
+GLO
+
+HOME
+
+SEL
+
+EDIT
+
+ENV
+
+LFO
+
+FX
+
+ARP
+pages. A press opens the first page of the family, the next press the next one.
+
+PLAY
+play from the start of the bar / stop.
+HOME
++ PLAY: on from where it stopped.
+
+REC
+arm recording (notes and knob moves).
+
+SAVE
+songs and sounds; in a question: OK.
+
+OCT-
+
+OCT+
+the track before or after. The octave: hold the last black key and press OCT.
+
+the 27 keys
+
+The
+16 white keys
+are the steps of the track in hand, on every page but ROLL. On ROLL they play notes.
+
+HOME
++
+SEQ
+switches them to notes on every page (to play the arp, say), again back to steps. A drum track and STEP keep their steps.
+The
+last black key
+does the same on a synth track; on ROLL and STEP it switches between those two pages, on SONG between the knobs and the keys. Its light pulses gently wherever it can switch: dimmer in the first view, brighter in the second.
+
+The
+black keys
+play notes (the last one switches, above), and the steps you tap next get the note you played, until you touch another step; on a drum track black keys 1–8 pick and play the lanes.
+
+With a button held, the keys get other jobs: scenes with
+GLO
+, live fx with
+FX
+,
+the track length with
+SEQ
+. In the live mode every key has a fixed job.
+
+rules that hold everywhere
+
+SAVE
+is OK,
+HOME
+is cancel. Every question is a box with both at its foot.
+
+HOME
++
+K1–4
+: that value back to its default.
+
+HOME
++
+REC
+: undo. Held 0.6 s: redo.
+
+A page button held a moment raises a strip at the foot of the screen: what that button does with the others.
+
+Hold
+HOME
+until its list shows, let go,
+HOME
+again: the settings. Or turn
+SELECT
+: the keys of the page you are on.
+
+Tips (a hidden combination for four seconds as a page opens, a page's keys as a status) are off; settings, display,
+tips
+: on.
+
+what is what on the screen
+
+Every page is built the same: one line at the top, the page's picture, four knobs at the foot. No footer: what a page's keys
+do is in this guide and on the cheatsheet.
+
+the track
+in hand, its number in its colour. It breathes slowly when the song has changes not saved yet; orange: a save waits for the stop; red: the battery is low.
+
+the instrument's sign
+: Kiesel a rock, Stier a bull, Mutter a nut, Mops a pug, Nebel fog; Fune's engines two letters,
+RE
+for Retro. It moves on the beat while it plays, still when stopped; green with a song, grey without. After it the song chain's step (it pulses while one step loops). In white corners: only this scene plays it here. A white dot: a cue from Claude waits.
+
+the scene pill
+: the scene and the track's pattern now › next,
+2A › 3B
+; orange while it waits for the bar; a rest sign: the track rests there.
+
+the page's words
+: on SEL, EDIT, ENV and LFO only the instrument (the lit page button says which page); elsewhere a short subtitle:
+Insert 1
+,
+Levels
+,
+Scale
+,
+Reverb
+, a pattern's letter. SAVE, the settings, PAGES and the live mode keep their name.
+
+tempo, level, battery
+: the level is a slim upright bar.
+
+the step line
+, while it plays: with the song chain it fills over the scene's steps (a gap at each bar, the empty rest is the time to the next scene); otherwise the steps of the track's pattern.
+
+the signal chain
+(sound pages): the instrument's stages as small icons in a column, top to bottom; the one the knobs set now lit in the track's colour.
+
+the preset
+: its name;
+INIT
+when there is none (a fresh instrument), a
+*
+after it when you changed it.
+
+the lit stage and its rows
+: its name and a dot a row of four values; filled: the row in hand, rings: the others.
+SELECT
+goes to the next row.
+
+a status
+, for a moment just above the knobs:
+Saved
+, errors,
+Preset: FAT SAW
+,
+Mops · MuckeFM
+,
+Oct +1
+. Questions (
+Erase song 3?
+
+HOME
+cancel,
+SAVE
+OK) stay until answered.
+
+the knob band
+: K1–K4, left to right; grey with – where a knob does nothing.
+A knob you turn glows
+in the track's colour for a second, then fades. While it plays, a knob a lock or a recorded move changes glows softer, and the band shows the value the playing step locks.
+
+the sub-pages
+: where a page button has two or three pages (SEQ, GLO, ENV, ARP), small stacked bars left of the tempo, the one shown white.
+
+1
+2
+3
+4
+5
+6
+
+7
+8
+9
+10
+11
+
+SEL on Stier: K1 just turned (it glows), OCT+ just pressed (the status)
+
+12
+
+STEP: SEQ's second of three pages
+
+tips
+
+Off out of the box. Settings, display,
+tips: on
+: each page you open shows one of its hidden combinations for four
+seconds, and a page's keys show as a status (FX:
+ALGORITHM picks the effect
+; the tracker:
+PRESETS picks the column
+;
+a step held:
+SELECT step · ALGORITHM pattern
+).
+
+A page button held a moment always shows its strip of combinations, tips on or off.
+
+HOME held: what it does with each control. Let go and the list stays: SELECT shows the keys of the page you are on, HOME again opens the settings, any other key closes it
+
+tracks and the mixer
+
+back to index
+
+four tracks
+
+Every track has its own colour, instrument, patterns, effects and length. Most pages show the
+track in hand
+.
+
+change the track
+
+HOME
++ turn
+SELECT
+on any page: the page stays. On HOME and the mixer SELECT alone.
+
+mute and solo
+
+GLO
++ black key 1–4: the track off in the scene that sounds, again: on. That is the song itself: SAVE keeps it. In the
+live mode
+black 1–4 mute without touching the song.
+GLO
++ black key 6–9: solo it (the same layout an
+octave up). Again: back. Solo leaves the mutes alone.
+
+Tune one instrument while the song runs:
+
+GLO
++ its solo key, let go,
+OCT+
+to its track,
+SEL
+, turn. Solo stays on while you change pages, and nothing of the
+song changes but the sound you turn. Several tracks can be solo at once.
+GLO
++ the same key: all of them again.
+
+HOME
+
+HOME
+opens the
+mixer
+: a row a track with level, pan and the sends to bus 1 and bus 2.
+HOME
+again:
+the four tracks as tiles, each with its four
+macros
+, its most-used values.
+
+The buses only sound for a track whose send is up. The sends are here, on the mixer:
+B1
+and
+B2
+.
+
+mixer: level, pan, B1, B2
+
+HOME again: the tracks
+
+GLO held: black keys 1–4 mute, 6–9 solo tracks 1–4
+
+instruments and sounds
+
+back to index
+
+on film: nebel →
+
+on film: mutter →
+
+on film: kiesel →
+
+on film: mops →
+
+on film: stier →
+
+an instrument per track
+
+On the sound page (
+SEL
+) turn
+ALGORITHM
+: MuckeFM's five first, then Fune's built-in engines and other plugins, round; a status
+names each,
+Mops · MuckeFM
+.
+SEL
++ ALGORITHM goes through Fune's and the plugins only.
+
+Where the installer had room, three plugins from Fune wait in the bin too:
+Acid
+(a 303),
+Macro
+(eight models
+after Plaits: stabs, chords, FM, noise) and
+Vector
+(moving wavetable pads).
+
+Each track remembers its sound per instrument: turning back brings it again.
+
+sounds (presets)
+
+PRESETS
+steps through the sounds of the track's instrument: its own, then the ones you saved from it,
+round. It never changes the instrument (that is ALGORITHM). Kiesel's are kits, one for each Groove style.
+
+A fresh instrument says
+INIT
+: its plain default sound. Turn PRESETS, shape it, or roll the dice (chapter 13).
+
+your own presets, for every song
+
+A sound you like goes into one of 24 slots of the FM-1 itself, not of the song. It holds the instrument with all its values
+(SEL, EDIT, ENV, LFO, FX; Kiesel: the whole kit), not the steps.
+
+keep
+on SEL, EDIT, ENV, LFO or FX
+SAVE
+, an empty slot with SELECT,
+SAVE
+
+SAVE
+
+use
+in any song, on any track:
+SAVE
+, the slot,
+SAVE
+, SELECT to
+load
+,
+SAVE
+. Or turn PRESETS: yours come after MuckeFM's
+
+name
+SAVE
+, the slot,
+SAVE
+,
+name
+; K1 the cursor, K2 the letter,
+SAVE
+
+change
+with your preset on the track,
+SAVE
+on its page asks:
+SAVE
+again overwrites it
+
+Take an empty slot
+(–). On a used one it asks first:
+SAVE
+overwrites,
+HOME
+keeps what is there.
+
+If SAVE opens on
+Song
+, or asks to overwrite and you want another slot:
+HOME
+, then
+SAVE
+on a SEQ
+page and ALGORITHM to
+Sound
+. A song keeps its own copy: changing a preset later leaves your songs as they are.
+
+Stier: Fat Saw
+
+Nebel: Deep Chord
+
+Kiesel: a sound per lane
+
+Kiesel is a drum kit of eight lanes:
+BD B2 SD S2 CH OH LT RS
+(analog and synthetic kick, analog and synthetic snare,
+closed and open hat, tom, rim). Each lane has its own sound.
+
+Pick the lane with its
+black key
+.
+
+On the sound page
+K1
+TONE,
+K2
+DCAY (length),
+K3
+CHAR,
+
+K4
+TUNE. The next row: LVL and DENS (under 100 % hits are left out by chance).
+
+CHAR is the snare's noise (more sizzle), the kick's attack and drive, the hat's noise. PRESETS turns through Kiesel's kits:
+Classic
+, then one for each of Groove's styles (Techno, DnB, Prog, Goa, Dub,
+Jungle, Ambient, Balearic), all eight lanes at once – the beat from Groove, the kit to go with it.
+
+Kiesel, lane 1 BD: tone, decay, char, tune
+
+playing and recording
+
+back to index
+
+on film: automation →
+
+on film: the keys →
+
+play
+
+The keys play the track in hand.
+OCT-
+
+OCT+
+pick the track; hold the last black key and press
+OCT
+to move the octave (also the note a new step gets).
+
+The keys play at 100 unless the setting
+velocity
+is Keys or Soft: then as hard as you press.
+
+record notes
+
+REC
+, then
+PLAY
+. Notes land on the nearest step; a note's length is how long you held it. One pass, from REC
+on until REC goes off, is one undo step:
+HOME
++
+REC
+.
+
+enter notes step by step
+
+Stopped, on ROLL:
+REC
+, then a key writes its note on the step in hand (the box) and the box moves on once it is let go. A chord: hold the first key and add
+the others, in your own time; it is written when all are up.
+SELECT
+moves the box (a rest: move on), the last black key held +
+OCT-
+
+OCT+
+the
+keys' octave.
+REC
+again: done.
+
+take a note away
+: its key again on its step (on a chord: only that note).
+
+the length
+: hold the key, the note is as long as you held it (at the song's tempo); or hold it and turn
+
+SELECT
+, a step a detent. The box goes on past the note.
+
+LEN and VEL
+turned while entering stay for the next notes.
+
+PRESETS
+switches what the keys give, and it is kept:
+knobs
+(LEN and VEL as turned),
+length
+
+(the time held),
+velocity
+(how hard you press),
+both
+.
+
+Count-in and the metronome: settings, tab
+metro
+. The metronome only sounds while recording.
+
+record knob moves
+
+With
+REC
+on while it plays, a value you turn (of the sound, the level or pan) is kept as locks on the steps that play
+meanwhile. A filter sweep plays back over held notes too.
+
+Each pattern keeps its own moves. Only the steps that play while you turn take the value, the others keep the track's: for a whole pattern go on turning a little for one round.
+
+A song holds 116 such values, one a knob and step: a knob over all 16 steps takes 16. Not recorded: ENV 2, the LFO and the inserts' knobs.
+
+To take one off: hold the step,
+HOME
++ the knob.
+
+Live fx are not recorded. To keep them, store them in a scene (chapter 12).
+
+tap tempo
+
+SEQ
++ tap
+PLAY
+in time. From the second tap the tempo follows; a pause of 2 s starts again.
+
+the sequencer
+
+back to index
+
+on film: sequencer →
+
+SEQ
+
+SEQ
+opens the piano roll of the track in hand (a drum track: DRUM). Each further press: the next view.
+
+ROLL
+a piano roll. SELECT moves through steps and chord notes; K1–K4 time, pitch, length, velocity. The keys only sound, until
+REC
+is on; the key of a note on the step in the box also selects that note, to change it alone. All notes of the pattern are lit on their keys, the brighter the sooner their turn comes (on the other pages too, once the last black key has turned the white keys to notes); the box is on the step you selected last.
+
+STEP
+the 16 steps as bars; the white keys switch them.
+
+DRUM
+on a drum track: eight lanes. Black keys pick the lane, white keys set its steps.
+
+tracker
+all tracks as a table, a row per step. SELECT the row,
+PRESETS
+the column (the track); K1–K4 as the band says.
+
+patterns
+
+ALGORITHM
+picks the pattern A–H. Playing, the change waits for the next bar.
+
+length
+
+SEQ
++ white key N: the track plays N steps (1–16). Each track its own: 7 against 16, 5 against 8 … Also
+ARP
+twice, second row: LEN; beside it
+SPD
+, the track's speed (or
+SEQ
++ ALGORITHM).
+SEQ
++
+OCT-
+/
+OCT+
+: all the track's notes a semitone lower or higher.
+SEQ
++
+REC
+clears the pattern,
+SEQ
++ PRESETS lets Groove write a new one that fits the song,
+SEQ
++
+ARP
+one for every track that plays now;
+HOME
++
+REC
+brings the old ones back.
+
+a lane's mute
+
+On a drum track
+SEQ
++ the lane's black key.
+
+tempo, swing, clock
+
+On STEP, DRUM and the tracker K1–K4 are BPM, SWG, LEN (the track's length) and PROB (the step's condition). The clock: settings, tab MIDI,
+Clock: Follow
+takes an outside MIDI clock. The tempo at the top right is then green; grey while none comes; white is the FM-1's own.
+
+DRUM (Kiesel)
+
+STEP (Stier)
+
+ROLL
+
+tracker
+
+SEQ held + white key N: the track's length, N steps
+
+steps: locks, length, menu
+
+back to index
+
+on film: steps and notes →
+
+on film: one step →
+
+four rules
+
+A tap switches. A hold edits. The last black key deletes. Playing writes only with
+REC
+on.
+The same on every page whose white keys are steps, and on the piano roll.
+
+tap a step
+
+dark
+empty. Tap: on, with the note you played last (or that of the step you touched last).
+
+lit, dim
+on. Tap: selected.
+
+breathes
+selected. Tap: off.
+
+blinks, dim
+off, but all of it is kept: its notes, its sound, its reverb. Tap: back as it was, whatever you played in between. (A plain drum hit has nothing to keep: it goes dark.)
+
+Playing, the step whose turn it is is the brightest: full if it is on, half if it is empty. Of the empty ones only 1, 5, 9 and 13 have a trace of light, to count by.
+
+delete
+
+Hold the last black key and tap the step: empty at once, nothing kept. On the piano roll the last black key held + a key: that one note of the step in the box.
+HOME
++
+REC
+has the notes back.
+
+hold a step
+
+Hold a step's white key: the controls work on that step alone: the knobs and ALGORITHM on STEP and DRUM; the keys (length, copy) on every page whose white keys are steps. While you hold it the step shows alone on the keys, its note's length lit behind it; the others are back when you let go.
+
+K1
+–
+K4
+at once a value of the sound for this step only (STEP and DRUM: the last sound row you looked at;
+PRESETS
+with the step held: its level, pan, reverb and delay). The menu opens to show it. A locked step has a dot.
+
+HOME
++ K
+the lock off.
+
+SELECT
+the step's menu, all its values (right).
+
+ALGORITHM
+ratchet: 1–4 hits within the step.
+
+another step
+the note lasts up to there (shorter too; an earlier step: over the pattern's end, round to there; a drum track: a copy there).
+
+the note's last step
+one step long again.
+
+another step twice
+a copy there instead.
+
+let go, untouched
+held a moment, to see its length: it stays as it is.
+
+On a drum track K1 is the hit's strength: soft, mid, hard. In a new song (since 0.8.45) soft is really soft with Kiesel: for ghost notes.
+
+the values of a step
+
+Hold the step's key a moment, on every page whose white keys are steps: its menu opens and stays.
+SELECT
+shows the next four values.
+HOME
++ a knob: that value as on every other step.
+HOME
++ the step's own key: all its values so, the notes stay.
+HOME
+,
+SAVE
+or any step's key: done.
+
+K1
+condition: 100 %, 75 %, 50 %, 25 %, 1:2, 2:2, 1:4 … 4:4, 1st, !1st, Fill (only while the live fx
+fill
+is held), !Fill (only while it is not)
+
+K2
+velocity (a drum hit: its strength)
+
+K3
+length, up to 16 steps;
+max
+: the same note comes again there
+
+K4
+ratchet 1x–4x
+
+then
+TIME: a little earlier or later (twelfths of a step); every value of the instrument for this step alone; its level, pan, reverb and delay. Bright: this step's own; dim: the track's.
+
+1:2 plays every other pass, 1:4 one pass in four, 1st only the first pass. On a drum track the condition holds for every drum on that step.
+
+the values of step 5
+
+sound pages
+
+back to index
+
+on film: arpeggiator →
+
+SEL, EDIT, ENV, LFO
+
+SEL
+the instrument's main values in rows of four (the dots at the stage's name; SELECT walks them), its picture with the signal chain at the right.
+
+EDIT
+the rest of its values.
+
+ENV
+what the sound does over one note. ENV 1 shapes the loudness (Nebel: the filter). Stier and Mutter have their own: ENV opens them one after the other and says which (
+Filter envelope
+,
+Loudness envelope
+). SELECT goes the same way, a dot at the foot for each row. The last two are ENV 2, an extra that does nothing until you turn AMT and LVL. Kiesel: each sound's length is DCAY. In the picture the white dot is where the note is on the curve, the thin grey line the sound itself, as loud as it is now.
+
+LFO
+rate, wave, phase, fade. It goes nowhere until you send it: SELECT to
+Dest
+(how far on pitch, filter, shape, level) or
+More
+(
+TO
+the pan, a send or any value of the instrument,
+AMT
+how far;
+SYNC
+: the rate in the song's time, 8 bars to 1/32).
+
+What an instrument does not read has no knob. Neither the LFO nor the envelopes reach the effects themselves.
+
+The
+signal chain
+at the right shows the instrument's stages top to bottom (oscillators with their wave, filter, envelopes, amp); the stage the knobs set now is lit, its name at the foot with a dot a row. ENV says at the foot where the envelope goes and writes its times in the graph. A knob you turn glows for a second.
+
+EDIT
+
+LFO
+
+ENV
+
+the chain close up: FILTER lit, row 1 of 3
+
+ARP and SCL
+
+ARP
+: the arpeggiator (a drum track has none: ARP opens its length and speed). Mode, rate, oct (−3 … +3: octaves below or above), gate;
+SELECT
+, second row:
+hold
+(the keys you let go keep it going),
+prob
+(each note's chance),
+vel
+(played, fixed, accent),
+swg
+(swing). It plays the notes of your steps and the keys you hold: the black keys always, the white ones after
+HOME
++
+SEQ
+or the last black key (on ROLL always).
+
+ARP
+again:
+SCL
+, the scale. Root, scale, QNT and TRN (semitones).
+
+LOWS
+(second row,
+K3
+):
+Dry
+keeps the low end, under some 160 Hz, out of the track's effects, the reverb and the delay. The kick or the bass stays clean and strong while the rest gets the dirt.
+FX
+sends all of it through.
+
+SELECT
+, second row:
+K1
+
+LEN
+, the track's steps, and
+K2
+
+SPD
+, its speed: 1x, 1/2, 1/4, 1/8. At 1/4 sixteen steps last four bars: a pad over four bars while the drums play on. A slowed pattern starts at step 1 in the bar it begins in.
+
+QNT
+keys and MIDI in
+steps
+
+off
+as played
+as written
+
+snap
+the nearest note of the scale
+as written
+
+white
+white keys walk the scale from C4
+as written
+
+seq
+as snap
+snapped as they play
+
+seq+T
+as snap
+moved by TRN, then snapped
+
+ARP
+
+SCL
+
+SCL, second row: LEN, SPD, LOWS
+
+effects and buses
+
+back to index
+
+on film: effects →
+
+inserts: FX
+
+FX
+shows the track's
+two insert slots
+. They act on this track only, directly: no send needed.
+
+In an empty slot turn
+ALGORITHM
+: Dist, Cho, Dly, Rev, Gain, Filter, Fuzz, Wah, Crush, Phaser, Tremolo, Wobble, Noise, Pitch, Amp.
+
+K1
+–
+K4
+its values; K4 is the mix. An effect with more values has a second row:
+SELECT
+goes FX 1, its second row, then FX 2.
+
+PRESETS
+turns through the effect's presets (Room, Hall, Plate … for REV; Warm, Crunch, Hard for DIST …).
+
+one drum lane, its own way
+
+On a drum track not every sound has to go through the effects. Pick the lane, then
+EDIT
+(Drum: twice):
+
+K1
+
+FX
+:
+1+2
+through both slots,
+2
+through FX 2 alone,
+Dry
+past them.
+
+K2
+
+BUS1
+,
+K3
+
+BUS2
+: how much of this lane alone goes into the reverb and the delay. It leaves before the inserts.
+
+Dirt on the snare only: distortion in FX 1, the other lanes on
+Dry
+. There is no "FX 1 alone": what leaves FX 1 is one signal.
+
+One hit only
+: on the drum page hold its step and turn
+PRESETS
+. One click: its level, pan and sends (with what plays on the same step). Two clicks:
+K2
+
+FX
+for this hit alone.
+
+KANL
+, the channel strip: K1 a DJ filter, K2 low, K3 mid (all the way down: gone), K4 mix; SELECT, second row: high and the filter's resonance. At 0 it does nothing. (A new song starts with no effects at all.)
+
+NO CPU
+in red: the effects together take too much time. The picture then shows a bar of that time in the tracks' colours, and the knobs are the dearest effects:
+turn one left and it goes to MIX 0
+(its values kept), the new one comes in.
+
+NO ROOM
+in red: the effects' memory (80 KB) or the track's time is full. Take another effect, or one out elsewhere.
+A DLY takes 24 KB, a REV 10.5 KB, the others little.
+
+buses: BUS 1, BUS 2
+
+Two effects shared by all tracks:
+GLO
+twice is
+BUS 1
+, a reverb (size, decay, tone, return); three times
+
+BUS 2
+, a delay in time with the song (time as a note value, feedback, tone, return).
+
+A bus page has two rows. The first: the bus's own four values on K1–K4.
+SELECT
+goes to the second: there
+K1–K4 are the
+sends
+of tracks 1–4 to this bus, each in its track's colour.
+SELECT
+back: the bus again.
+
+A bus is silent until a track sends to it.
+New songs start with every send at 0. A bus page with no
+track sending says so; the bars at its foot show how much each track sends. The same sends are B1 and B2 on the mixer
+(
+HOME
+).
+PRESETS
+on a bus: its presets (BUS 1 Room, Hall, Plate, Big; BUS 2 1/16, 1/8, Dotted, Dub).
+
+MASTER
+
+GLO
+four times: a compressor on the whole mix.
+K1
+
+DRIV
+how hard (0 off), K2
+SPD
+how fast it lets go, K3
+SC
+:
+Self
+(the mix held together) or a track (the whole mix pumps on it, the drums usually), K4 mix.
+SELECT
+: the second row, an
+EQ
+before it: K1 low, K2 mid, K3 high, K4 a DJ filter (50: nothing); its picture draws the curve. A bar at the right of the compressor's picture shows live how far the mix is held down.
+
+DUCK
+
+An effect for a track's slot: the track gives way while another sounds. K1 the source track, or
+Kick
+: the bass drums alone, K2 how fast it comes back, K3
+Duck
+or
+Gate
+(it sounds only with the source), K4 how deep; a bar shows live how far the track is held down. On the bass with the drums as source: room for the kick.
+
+FX: two insert slots
+
+HOME: the sends B1, B2
+
+BUS 1: reverb
+
+BUS 2: delay
+
+SELECT: the tracks' sends
+
+scenes and the song
+
+back to index
+
+on film: two kicks →
+
+on film: swap a synth →
+
+how it all fits together
+
+Four things, each made of the one before it:
+
+instrument
+makes the sound. Each of the four tracks has one.
+
+pattern
+what it plays: 16 steps that go round. Each track has eight, A to H.
+
+scene
+what all four tracks play at once: a pattern each, or a rest. Sixteen, one on each white key.
+
+song
+scenes one after the other, each for so many bars.
+
+Within a scene each track goes round in one pattern.
+To change the pattern in the middle, make a second scene and let the song go to it.
+
+A scene names patterns, it does not copy them.
+Change a note in pattern A and it changes in every scene that plays A.
+
+what each one keeps
+
+the track
+its instrument and the sound of it, two effects, level, pan, sends, arpeggiator, scale, length and speed of its patterns
+
+the pattern
+notes or hits with their strength, timing and chances; the values on its steps, by hand (hold a step, turn a knob) or with
+REC
+; if you give it one, a
+sound of its own
+
+the scene
+a pattern or a rest for each track; if you choose one,
+another instrument
+on a track; the live fx locked as you kept it
+
+the song
+the order of the scenes and their bars, tempo, swing, the two buses, the master
+
+Not in a scene
+: levels, effects, sends, tempo. They stay as they are when the scene changes.
+
+Which sound plays: the scene's other instrument, if it has one; else the pattern's own sound; else the track's.
+
+how far it goes
+
+4
+tracks, 8 patterns each, 1–16 steps
+
+16
+scenes
+
+64
+steps in the song, 1–16 bars each
+
+64
+notes on a track, all of its patterns together (drum tracks: no limit)
+
+8
+more sounds in a song: patterns' own and scenes' other instruments together
+
+116
+values on steps in a song, one a knob and step
+
+31
+drum hits off their time or struck again
+
+6
+song slots, 24 of your own presets
+
+On a drum track the pattern's own sound is always the same drum: its steps are that drum's. Another instrument in a scene is for tracks that play notes.
+
+from the step to the speaker
+
+What happens to a note, and the button for each stop (
+on film →
+):
+
+Set it up in the same order: the instrument and a preset, the pattern, then ENV and LFO, then effects, at last levels and sends. What comes early changes everything after it.
+
+three views of one pattern
+
+SEQ
+goes from one to the next. They show the same notes: change one, the others follow.
+
+ROLL
+the piano roll: high and low, long and short; for melodies and chords
+
+STEP
+sixteen steps, one on each white key; for rhythm and for one step at a time
+
+tracker
+a list, row by row: note, length, velocity
+
+DRUM
+on a drum track instead: eight lanes, a sound each; the black keys pick the lane
+
+every step can be different
+
+Hold a step's key; what you turn is for this step alone:
+
+K1
+–
+K4
+values of the instrument, the last row you looked at
+
+PRESETS
+then K1–K4: its level, pan, reverb, delay
+
+SELECT
+a little earlier or later
+
+ALGORITHM
+struck 1 to 4 times
+
+held a moment
+its menu, all its values: chance, velocity, length, then the sound's
+
+Not a step's own: ENV 2, the LFO, the effects' knobs. More:
+steps
+.
+
+Small beats large.
+A step's value goes before the pattern's sound, and that before the track's.
+
+scenes
+
+A scene is what every track plays at once: a pattern A–H, or a rest. There are sixteen, one on each white key.
+
+GLO
++ white key
+launch that scene. Playing: at the next bar (again before the bar: let it go).
+
+GLO
++ empty key
+keep what plays now as a scene, with the locked live fx.
+
+GLO
++
+ALGORITHM
+another instrument for this track in the scene that sounds: the first click shows, the next choose. Shaped in one scene, it changes in every scene where this track plays it. (Not on drum tracks.)
+Step by step
+
+GLO
++
+PRESETS
+a sound of its own for the pattern in hand, drum tracks too.
+Step by step
+
+SONG's
+Store
+overwrite a used scene.
+
+While GLO is held the keys light the scenes: off empty, dim used, bright playing, blinking waiting. Held a moment: the same
+picture as a strip on the screen. The header says it too, after the instrument's sign: the scene playing with the pattern of the track in hand, and what comes,
+2A › 3B
+(orange
+while it waits for the bar).
+
+GLO held: the scenes as they lie on the keys
+
+the song
+
+GLO
+once opens
+SONG
+: a chain of scenes, each column a scene for so many bars (3x4: scene 3, four bars).
+
+To hear the whole song
+, press
+PLAY
+on SONG. PLAY on any other page loops what plays now.
+
+SELECT
+picks the entry,
+K1
+its scene,
+K2
+its bars (1–16).
+
+On the end's column K1 adds an entry, K2 picks stop or loop.
+
+Launching a scene while the song plays leaves the song: that scene loops.
+
+edit it step by step
+:
+GLO
++
+OCT+
+/
+OCT-
+on any page goes to the song's next or previous step (the header:
+Step 3/10  Scene 4
+).
+PLAY
+loops it: edit, record with REC,
+HOME
++
+SAVE
+; GLO + OCT again: the next one loops from the bar.
+GLO
++
+PLAY
+: the song goes on from there. A pattern changed is changed in every step that plays it;
+GLO
++
+SAVE
+first gives this step its own copy (
+Own pattern E
+), so only it changes.
+
+play it, then keep it
+: everything you launch after PLAY is remembered; SONG's tool
+Take
+makes it the chain.
+
+SONG's tools (
+GLO
++ SELECT): insert, duplicate, delete, take, store, dynamite, undo. At the song's end K3 adds the last scene again, K4 with every track's pattern copied (A A A A becomes B B B B): change the new part, the old one stays. The keys can do all of it too:
+the song by keys
+.
+
+SONG: Licht's chain of scenes
+
+your first song
+
+on film: loop to song →
+
+From nothing to a song in five steps. Each step is one thing to do; go on when it sounds right. The longer way, with Groove writing the skeleton:
+a song from scratch
+.
+
+A new song
+:
+SAVE
+, an empty slot,
+SAVE
+, SELECT to
+new
+,
+SAVE
+(or the settings,
+System
+,
+Clear all
+): four empty tracks.
+SEL
+, then turn ALGORITHM: Kiesel, the drums, for track 1. (The song that was there is gone unless it was saved.)
+
+The beat
+: track 1 is the drums.
+SEQ
+, then the white keys switch steps on and off; the black keys pick the lane (kick, snare, hats …).
+PLAY
+to hear it.
+
+A bass
+:
+HOME
++
+SELECT
+picks track 2.
+SEL
+and ALGORITHM: Stier.
+SEQ
+opens its ROLL;
+REC
++
+PLAY
+and play it on the keys, or enter it step by step (stopped: REC, a key a step).
+
+Scenes
+:
+GLO
++ an empty white key keeps what plays now as scene 1. An empty white key again: scene 2, the same so far. Change it: a track off with GLO + black 1–4. For another pattern turn ALGORITHM on SEQ, then keep that on the next empty key.
+
+The song
+:
+GLO
+once opens SONG.
+SELECT
+picks an entry,
+K1
+its scene,
+K2
+its bars; on the end's column K1 adds one.
+PLAY
+on SONG plays it all.
+SAVE
+keeps it in a slot.
+
+Stuck:
+HOME
++
+REC
+takes the last change back, the whole song too.
+
+edit a song
+
+Listen through, stop where something should change, change only that step, and go on.
+
+Listen
+:
+PLAY
+on SONG. The top line shows the song's step after the instrument's sign. Stop where you want to change something.
+
+Go to the step
+:
+GLO
++
+OCT+
+/
+OCT-
+, on any page, walks the song's steps (the header:
+Step 3/10  Scene 4
+).
+
+Only this step?
+A pattern changed is changed in every step that plays it.
+GLO
++
+SAVE
+on the track first gives this step its own copy (
+Own pattern E
+); then only it changes.
+
+Loop and change
+:
+PLAY
+loops the step (its number pulses in the top line). Edit the notes, the sound, or record into it with
+REC
+.
+
+Go on
+:
+GLO
++
+PLAY
+plays the song on from there;
+GLO
++
+OCT
+while it loops goes to the next step at the bar.
+HOME
++
+SAVE
+keeps the song.
+
+another instrument in one part
+
+Track 2 plays Stier, and in one part of the song it should be Nebel with notes of its own. That is a scene:
+
+The track
+:
+HOME
++
+SELECT
+to track 2. Let it
+PLAY
+.
+
+A free pattern
+:
+SEQ
+, then
+ALGORITHM
+to an empty one, C say.
+
+Keep it as a scene
+:
+GLO
++ an empty white key. The new scene plays C on track 2, the other tracks as they were.
+
+The instrument
+: hold
+GLO
+and turn
+ALGORITHM
+. The first click shows what plays, the next ones choose:
+Scene 5: Nebel, else Stier
+.
+
+Its sound and its notes
+:
+SEL
+,
+PRESETS
+for a sound;
+SEQ
+for the notes, heard with Nebel at once.
+
+Into the song
+:
+GLO
+once opens SONG,
+SELECT
+picks the entry,
+K1
+the new scene.
+
+Keep it
+:
+HOME
++
+SAVE
+.
+
+It comes in right on the bar. White corners round the sign in the top line: only in this scene. Back to the track's own: GLO held, ALGORITHM to it. Not on drum tracks (Kiesel, Drum); up to eight in a song.
+
+a sound of its own for a pattern
+
+The kick thin in pattern A and fat in pattern B, on the same track:
+
+Go to B
+:
+SEQ
+,
+ALGORITHM
+.
+
+Give it a sound
+: hold
+GLO
+and turn
+PRESETS
+. The first click shows what plays (
+B: Kiesel, the track's
+), the next makes a copy:
+B: Kiesel 2, a copy
+.
+
+Make it fat
+on
+SEL
+. A stays thin.
+
+The sound comes with the pattern, on the bar: in the song, in a scene, by hand. A small
+2
+on the sign says that the pattern plays its own; on SONG the cell reads
+B2
+. Another pattern takes the same one: GLO + PRESETS there. Back: turn left.
+
+It holds all of the sound, ENV and LFO too, on a drum track every lane. Effects, level and sends stay the track's. Up to eight in a song, together with the other instruments of scenes. On a track that plays notes
+ALGORITHM
+then gives this pattern another instrument.
+
+what to take for a change
+
+A knob turned on SEL changes the sound in every pattern that has none of its own. For a change in one place:
+
+a few values
+: turn them with
+REC
+on while it plays, or lock them on its
+steps
+. Each pattern keeps its own.
+
+the whole sound
+: GLO + PRESETS, above.
+
+another instrument
+: in a scene, as beside.
+
+The other instrument belongs to the scene, not to the pattern: the same pattern in another scene plays with the track's own instrument. Where a scene has one, it goes before the pattern's sound.
+
+the song by keys
+
+On SONG press the
+last black key
+: the white and black keys edit the song, the screen shows them where the knobs were. The same key brings the knobs back.
+
+white 9–16
+the song's step
+
+black 9, 10
+eight steps back, on (lit where there are some; a song has up to 64)
+
+black 1–4
+the track; again: off or on in this scene. While it plays, their light shows how loud each track sounds
+
+white 1–8
+the pattern A–H it plays there
+
+black 5
+the step's bars: 1, 2, 4, 8, 16
+
+black 6, 8
+the step's scene, down and up
+
+black 7
+a new step at the end
+
+K1–K4
+bars, track, pattern, scene
+
+So white 10, black 2, white 3: in step 2, track 2 plays pattern C. The lights tell the groups apart: the track's stands still, the step's breathes, the pattern's blinks.
+
+A pattern belongs to the scene: every step with that scene changes with it. For one step alone give it another scene (black 6, 8).
+
+SONG by its keys: track, pattern, step
+
+live mode
+
+back to index
+
+on film: play live →
+
+one job a control
+
+HOME
++
+GLO
+: on, the sign at the top takes the colour of the pitch you play (low warm, high cool).
+HOME
+alone: off (or any page button, onto that page). Nothing can be erased by mistake here.
+
+white 1–16
+launch scene 1–16
+
+black 1–4
+mute track 1–4
+
+black 5–8
+pick track 1–4
+
+black 9, 10
+the song slot before / after
+
+black 11
+load it (playing: at the stop)
+
+K1
+–
+K4
+the picked track's macros
+
+ALGORITHM
+its pattern A–H
+
+REC
+snapshot: the sound of all tracks kept; turn anything; REC again: all back
+
+FX
++ keys
+live fx (chapter 12)
+
+live mode: the scene, the set, a row a track
+
+live mode: white keys scenes 1–16; black 1–4 mute, 5–8 track, 9–10 set, 11 load
+
+live fx
+
+back to index
+
+FX held: white keys the effects, black 1–5 the rate, 6–11 the tracks, K1–K4 depth, rate, colour, mix
+
+punch in
+
+Hold
+FX
+and press a white key: the effect plays while you hold it. Tap it
+twice
+: locked, it goes on
+after you let go. Once more: off.
+
+1
+low
+2
+high
+3
+sweep
+4
+repeat
+
+5
+roll
+6
+stop
+7
+gate
+8
+crush
+
+9
+throw
+10
+echo
+11
+drop
+12
+kick
+
+13
+half
+14
+fill
+15
+wide
+16
+duck
+
+duck
+is the pump: the tracks dip on every kick.
+
+FX
++ black 1–5
+the rate: 1/4 · 1/8 · 1/16 · 1/32 · triplet
+
+FX
++ black 6–11
+the tracks: all · 1 · 2 · 3 · 4 · all but the drums
+
+FX
++
+K1–4
+the newest effect's depth · rate · colour · mix, as far as it has them (roll, stop, drop, kick, half, fill: none)
+
+The classic pump: duck, 1/4, all but the drums.
+
+keep them in a scene
+
+REC does not record live fx. A scene keeps them:
+
+Lock the effects (FX held, the key twice).
+
+GLO
++ an empty white key (a used scene: SONG's
+Store
+).
+
+Save the song.
+
+Whenever the scene plays, from a key or the song, its effects play with it and stop when the next scene comes.
+low
+and
+
+high
+fade in over the scene's bars: a riser before a drop.
+
+FX held: duck, 1/16
+
+tools, dice and undo
+
+back to index
+
+a page's tools
+
+A page button held +
+SELECT
+opens that page's tools (SEQ: also held half a second). K1–K4 set the tool's
+values, you hear the result at once;
+SAVE
+does it,
+HOME
+lets it go.
+
+On the sequencer: fill, euclid, random, shift, reverse, duplicate (the whole pattern; you are on the copy at once), dynamite (clear) and more.
+
+style: a sound at random
+
+The first tool of SEL and EDIT. K1 how far (100 %: new, less: a nudge), K2 the style: techno, dnb, prog, goa, dub, jungle,
+ambient, balearic.
+ALGORITHM
+rolls again; SAVE keeps.
+
+A whole song from a beat and a melody:
+song dice
+.
+
+groove: patterns to start from
+
+A tool of SEQ. K1 the style (the same, and trip hop); K2 what:
+A–D
+this track's four patterns as intro, main, break, build;
+this
+the pattern
+in hand;
+song
+every track, scenes 1–4 and a chain, at the style's tempo;
+part
+the patterns every track plays now. ALGORITHM rolls another take.
+
+one part of a song, rolled anew
+
+Hold
+SEQ
++ turn PRESETS: only this track's pattern.
+SEQ
++
+ARP
+: every track's, the part that sounds. Both go by the song's own key and chord; sounds, effects and all other
+patterns stay.
+HOME
++
+REC
+: all as it was before the first roll. Stop first, or stay on one scene, to choose the part.
+
+undo
+
+HOME
++
+REC
+: a step back (a value, a step, a tool, a recording pass, a preset turn). Keep REC held
+0.6 s: a step forward. The FM-1 keeps the last 32.
+
+SEQ held + SELECT: tools
+
+song dice: tap it, whistle it, roll it
+
+on film: song dice →
+
+HOME
++
+ARP
+(hold
+HOME
+a moment and the screen shows it): four steps from an idea to a whole song. Your song waits meanwhile;
+HOME
+brings it back as it was.
+
+Pick a genre
+: white 1–9 techno, dnb, prog, goa, dub, jungle, ambient, balearic, trip hop. Its name moves, nothing sounds. The same key again: on.
+
+Tap a beat
+with wooden sticks, in your own tempo: left low, the middle, right high (kicks, snares, hats in the song). Stop, and it goes round. A tap over it replaces only what stood exactly there; press a low and a high key together for both at once.
+K1
+:
+as you play
+keeps your timing,
+on the grid
+straightens it.
+
+Whistle a melody
+on the keys over your beat; it comes back each round; a note over it replaces only what it lands on. Three keys together are the chord: the key, major or minor. Without one the melody sets the key.
+K1
+its length: 2, 4 or 8 bars.
+K2
+stretches it, half or twice as fast.
+K3
+the sticks under it: soft, loud or none.
+
+The dice roll
+, and the song plays, from the melody's first entry.
+
+In steps 2 and 3 the last black key goes on and the one before it (
+CLEAR
+) starts afresh;
+OCT-
+goes a step back. You may leave a step out: the genre fills it in.
+
+the song
+
+It builds up layer by layer – beat, bass, chords, voice – falls into a break, tightens, drops, and comes back with a second, bigger drop: another theme, more drums. It goes on by itself and round again. Who plays is rolled too: beside the drums and the bass a voice, chords, a second drummer (perc), an acid line that opens over the song, or a drone, as the genre has it. The drums change as well: Kiesel through effects, a drum machine or a break, or Mutter as the kick. And every song has one to three surprises. The screen names who plays; what you whistled is always played.
+
+last black, ALGORITHM
+another song from the same idea
+
+black 1–4 (K1–K4)
+only the drums, the bass, or one of the other two anew. Their light goes with the sound: how loud each plays just now
+
+last black
++ white 1–7
+only that part of the song anew, all else stays
+
+last black
++ black 1–4
+only that track, in the part that sounds. Its name comes up big:
+Detroit Bass
+
+last black
++ white 8–16
+the next song, in that genre: it waits, and the part that sounds goes round. How far away? The genre that plays now stays near (
+Detroit
+on
+Detroit
+), PRESETS picks another kind of it, another key another genre. Tap the last black key: four bars over to it, and it comes in on the one, without a stop, and grows from there. A song of its own, only its key is near. So on, as long as the party lasts. BACK: not now
+
+black 6
+BACK
+the roll before this one; again: this one
+
+EDIT
+work on the song right away, unsaved; it plays on, and SAVE asks where to when you want to keep it. Until then SAVE breathes, and
+HOME
++
+ARP
+goes back to the dice, your beat and melody still there. Roll one part or one track then, and all else stays as you made it
+
+FX
++ black 1–4
+only that track's effects
+
+FX
++ white 1–7
+another live effect for that part of the song, heard at once
+
+black 8 or
+FX
+only other effects, as the genre wears them; the song plays on (in any song: the FX page's tools,
+Dice
+)
+
+white 1–7
+go to intro, main, voice, break, build, drop, outro (white 1: the song from the top)
+
+white 8–16
+the same idea in another genre
+
+PRESETS
+another way of the genre (each has four)
+
+SAVE
+into the next free slot, yours to go on with. All six full: white 1–6 picks the one to go, again replaces it, HOME lets it be.
+
+your own song on the dice
+
+Before you pick a genre, press the last black key (
+MY SONG
+): the song you had is on the table. White 1–16 are its scenes; a press and that one goes round, again: the whole song.
+last black
++ a scene rolls only that scene anew,
++ black 1–4 only that track in it, a tap on the last black key alone all of it (held and let go with nothing chosen: nothing). Each roll takes another way of the style. The rolls go by your song's key and chords; sounds, tempo and scenes stay. SELECT picks the style; with the last black key held it picks the next song's.
+HOME
+brings your song back as it was;
+SAVE
+puts the new one in a free slot.
+
+1 the genre
+
+2 your beat goes round
+
+3 a melody over it
+
+4 the song, and what the keys do
+
+saving and loading
+
+back to index
+
+six song slots
+
+SAVE
+opens the slots. SELECT picks one,
+SAVE
+its menu.
+ALGORITHM
+switches songs and sounds.
+HOME
+or any page key leaves it, nothing written.
+
+Only the sounds of a song:
+pick it,
+SAVE
+, SELECT to
+Sounds
+,
+SAVE
+.
+All tracks
+: each track takes its sound. Or one of the song's tracks: its sound goes onto the track you are on (
+HOME
++
+REC
+: the old one back). Notes, scenes, tempo and mixer stay yours.
+
+Saving onto another song
+asks first:
+SAVE
+overwrites it,
+HOME
+keeps it. Back into its own slot a song goes without a question.
+
+save
+SAVE
+
+SAVE
+
+SAVE
+; quick, from any page:
+HOME
++
+SAVE
+(into its own slot)
+
+load
+SAVE
+, the slot,
+PLAY
+(stopped)
+
+name
+SAVE
+
+SAVE
+,
+name
+; K1 the cursor, K2 the letter,
+SAVE
+
+erase
+SAVE
+
+SAVE
+,
+erase
+,
+SAVE
+; the song you are working on: a blank song after it
+
+new
+an empty slot,
+SAVE
+, SELECT to
+new
+,
+SAVE
+: a blank song for that slot (
+HOME
++
+SAVE
+writes it there)
+
+Power on
+brings back the song you were working on, as it was last saved; a new one comes back blank.
+
+Saving while playing
+waits: the track number breathes orange, written at the stop (the flash write would interrupt the sound).
+SAVE again before the stop cancels.
+
+The track number breathing: the song changed since it was saved (just playing it does not count). Red: the battery is low, save now.
+
+SAVE: the six song slots
+
+Sounds: all of them, or one onto your track
+
+settings
+
+back to index
+
+Hold
+HOME
+until its list shows and let go: the list stays.
+HOME
+again opens the settings, any other key or knob closes the list.
+
+tab
+rows
+
+display
+LEDs, screen off,
+tips
+(off out of the box; on: a hidden combination as each page opens, a page's keys as a status),
+hold
+(SEQ to its tools, a step to its menu: normal 0.8 s, long 1.2 s, short 0.5 s),
+scope
+(the oscilloscope's window),
+boot QR
+(the companion's QR code for two seconds after the logo; off: a faster start),
+companion
+(the QR code now; a key closes it)
+
+system
+restore last song at start (the one you were working on, as last saved: what was not saved is gone), clear all (a blank song: four empty tracks),
+keys
+(steps or notes: what HOME + SEQ switches),
+key
+(global or each track),
+stereo
+(normal, wide, mono), about,
+USB level
+(fixed or as the volume knob),
+velocity
+(fixed 100, keys, soft),
+USB audio
+(standard or companion)
+
+metro
+the metronome, its sound (beep, click, wood), count-in,
+step entry
+(what the keys give on ROLL: knobs, length, velocity, both; PRESETS there too)
+
+midi
+notes in: in hand or by channel; each track's channel in and out (off)
+
+midi and usb audio
+
+back to index
+
+on film: midi →
+
+midi
+
+in
+(USB and TRS): notes and pitch bend, the clock. CC 100 opens page N, CC 102 plays and stops.
+
+control change
+, to the same track as the notes, after the MIDI standard: 1 mod wheel (macro 1), 5 glide, 7 level, 10 pan, 16–19 the macros, 71 resonance, 72 release, 73 attack, 74 cutoff, 75 decay, 76 LFO rate, 77 LFO to pitch, 91 send to the room, 93 to the delay – where the instrument has the value. Up to eight of a track's own (kept in the song) through the MCP server.
+
+channels
+(settings, tab
+MIDI
+): notes in
+In hand
+(every channel to the track in hand) or
+By channel
+(each track its own channel: a computer plays all four); each track's channel in, and out or
+Off
+. Standard: track 1 on channel 1 … They stay when you load another song.
+
+out
+: the keys and the sequencer, a channel a track (as set); drum lanes as General MIDI notes (BD 36, SD 38, CH 42, OH 46 …).
+
+clock
+: set from a computer (Claude's
+fm1_midi_clock
+). Leading, the FM-1 sends clock, start and stop; following, it takes them.
+
+usb audio
+
+The FM-1 is a USB sound card. A computer records it at full level (setting
+USB level
+: fixed).
+
+device
+USB audio
+record in
+
+Android
+companion
+the Companion, tab 3: stereo, every sample
+
+computer
+standard
+any program, or the Companion
+
+iPhone, iPad
+standard
+as the system hands it over
+
+companion, archiv, browser
+
+back to index
+
+on film: companion →
+
+companion
+
+A page for the phone or computer beside the FM-1, over the cable. It says whether the firmware and the instruments are current.
+
+1
+connect
+
+2
+help that follows the page you are on
+
+3
+record what the FM-1 plays
+
+4
+takes: listen,
+master
+, MP3 or WAV, share
+
+5
+songs: pull, load, back up,
+add the demo sets
+, → FM-1
+
+6
+Claude:
+claude and the mcp
+
+The FM-1 shows its QR code after the boot logo, and in settings, display,
+companion
+: scan it with an Android phone. The first time tap Connect and pick MuckeFM; from then on it connects by itself when you plug in.
+
+open the companion →
+
+masters
+
+In tab 4, tapped while the take plays: it goes on at the same spot, so you hear before and after.
+
+RAW
+as recorded, no mastering
+
+CLEAR
+a light touch
+
+WARM
+rounder and a little louder
+
+CLUB
+the loudest, as far as it stays clean
+
+MATCH
+towards a song you like: pick one from your device. Its tone, loudness, density and width are measured, and your take goes most of the way there. Nothing is uploaded, the song is not kept.
+Other song
+picks another.
+
+A song in the same style works best for MATCH.
+
+archiv
+
+The FM-1's song and preset slots and a library in this browser: pull, push (also while it plays), back up all as a zip.
+
+open the archiv →
+
+Only one page can use the FM-1 at a time: close the other tab first.
+
+the FM-1 in the browser
+
+MuckeFM runs in the browser too, without a device:
+FM-1 in the browser
+. It opens Licht on SONG:
+press PLAY. Six demo songs go into the empty song slots.
+
+With a mouse you cannot hold a button and click a key: hold
+FX
+,
+GLO
+,
+SEQ
+or
+HOME
+half a second and it
+stays held (lit); click it again to let go. On a touch screen hold it with one finger and tap with another.
+
+EXPORT and IMPORT move songs as files; HELP shows the combinations.
+
+demo songs
+
+Licht, Rost, Brecher, Spirale, Beton, Nachtzug, Mucke Acid, Vier Mütter, Keller and Rauch: companion tab 5,
+add the demo sets
+, then → FM-1.
+
+listen on the website →
+
+On film:
+the how-to films →
+and two songs from the raw sounds to the master,
+Hochofen and Patina →
+
+claude and the mcp
+
+back to index
+
+on film: ask claude →
+
+what it is
+
+MuckeFM comes with an
+MCP server
+: a small program on your computer that lets an assistant such as Claude work on the
+FM-1 over the cable. You say what you want in plain words; Claude reads the song, changes it and loads it into the FM-1.
+
+It goes through Fune's own core, the same code the FM-1 runs, so what it sends is a song the FM-1 plays.
+
+what you can ask
+
+"What is on my FM-1?"
+– the song, its tracks, scenes and chain.
+
+"Track 1 Kiesel with a four-to-the-floor, track 2 Stier rolling in F, 132 BPM. Keep it in slot 4."
+
+"Make the hats on track 1 busier in pattern B."
+– notes, drum lanes, lengths, scenes, the chain.
+
+"Turn the reverb send of Nebel up and give Mops more resonance."
+– any value by its card name.
+
+"Keep this setup as a template"
+,
+"back up all my songs"
+,
+"put this song file on the FM-1"
+.
+
+"How do I solo a track?"
+,
+"what does this page do?"
+– answered from MuckeFM's own help.
+
+"Install the instruments"
+,
+"follow the MIDI clock from USB"
+,
+"start playing"
+.
+
+"Set up MIDI: by channel, track 1 Mutter on channel 10, track 3 Mops Acid Line on 3, CC 20 onto its EMPH, clock from USB; keep it as studio."
+– channels in and out, instruments, presets, CCs, the clock, in one go and as a template.
+
+Safe by default.
+A change that fails changes nothing. A used song slot is only written over when you
+say so. Changes are heard at once; they stay only when saved to a slot.
+
+on the beat, while it plays (cues)
+
+Talk to Claude while a song plays: the FM-1 makes the change itself at the moment you name, so it lands on the beat although
+Claude answers seconds later. A white dot at the sign at the top: something waits.
+
+"The bass duller and the drums harder at the next bar, for two bars"
+– together, and back two bars later.
+
+"A drop at the next scene, one bar long"
+– the Live FX Drop as the scene begins.
+
+"Let the reverb ring out over two bars, then short"
+– a value gliding, then a second change.
+
+"After the last bar, the next song"
+,
+"live mode on"
+,
+"what is waiting?"
+,
+"forget it"
+.
+
+set it up
+
+The FM-1 with MuckeFM, plugged in with a data cable.
+
+Claude Desktop
+(Windows, macOS)
+
+Download
+muckefm.mcpb
+and double-click it: Claude Desktop installs it. Nothing else needed.
+
+Restart Claude Desktop and ask
+"What is on my FM-1?"
+
+Claude Code
+(with Docker)
+
+docker build -t muckefm-mcp https://github.com/marcvannuffel/MuckeFM.git#main:mcp
+
+claude mcp add muckefm -- docker run -i --rm -p 127.0.0.1:7466:7466 -v "$HOME/MuckeFM:/root/MuckeFM" muckefm-mcp
+
+Docker cannot reach the cable: use the Companion (below).
+
+through the companion
+
+Open the
+Companion
+on the same computer, connect the FM-1, and in tab 6 switch on
+Let Claude
+use the FM-1 through this page
+. Claude then reaches the FM-1 through the page, and help and recording go on meanwhile.
+Without it Claude opens the cable itself: close the Archiv, Companion or installer tab first (one program on the cable at a time).
+
+Your templates and backups are kept in the folder
+MuckeFM
+in your home folder.
+
+all tools and options →
+
+when something goes wrong
+
+back to index
+
+common ones
+
+I hear only the pattern
+PLAY on SONG (
+GLO
+) plays the song.
+
+steps, but no sound
+while it plays, the sequencer says why:
+Off in scene 3: GLO + black 2
+,
+Muted
+, or another track plays solo.
+
+a bus does nothing
+no track sends to it: on the bus page SELECT, then K1–K4 (or HOME, B1 / B2).
+
+NO ROOM on FX
+effects' memory or time full: take another effect.
+
+NO CPU on FX
+the inserts of all tracks together take too much time: take one out.
+
+INIT
+a fresh instrument: turn PRESETS.
+
+ADD / UPDATE THE INSTRUMENTS
+ours are missing or old: scan the code, or open the installer (chapter 01).
+
+a value does nothing
+turn it: the screen says what it needs (
+PWM needs WAV2 Puls
+). No knob at all: this instrument does not have it.
+
+the page will not connect
+another tab uses the FM-1; a charging-only cable.
+
+restarts or hangs
+
+Hold
+HOME
+while it starts: it opens without the saved song, the instruments and the sound; a normal start brings the sound back. Then install again from the installer.
+
+Rescue routes from others are linked on the website (
+Notausgang
+); not tried by us.
+
+about
+
+MuckeFM is built on Fune by Hügelton Instruments. An independent project: not affiliated with, endorsed or sponsored by
+M-VAVE or the makers of the instruments its sounds are modelled on. Kiesel's drum models are ports of Mutable Instruments'
+open-source Plaits code (MIT).
+
+MuckeFM user guide ·
+website
+·
+cheatsheet

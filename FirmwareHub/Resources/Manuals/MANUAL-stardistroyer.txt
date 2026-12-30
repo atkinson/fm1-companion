@@ -1,0 +1,440 @@
+Source: https://joakimskurk.github.io/fm1stardistroyer/cheat.html
+Firmware: Star Distroyer (stardistroyer)
+Licence: GPL-3.0
+
+Star Distroyer cheat sheet
+
+CHEAT SHEET
+Star Distroyer on the M-VAVE FM-1: the panel, the pages, the tricks.
+
+Install it
+·
+Play it in the browser
+·
+The README
+· print it: two A4 pages
+
+The panel
+
+Every page reads the same
+, from the top: the patch and the key; the button's pages, the one shown
+red, EDIT's lamp on the right;
+the row
+, K1–K4 left to right as the knobs; the picture;
+ALGORITHM's
+row
+, the page's layers, the one the knobs do lit; the status line. A
+grey knob
+is not heard now: turn it
+and the bottom line says why. A knob's bar ends red where it turns the sound ugly (DRIVE, FDBK, RES).
+
+The buttons
+
+The pages
+(again: the next)
+
+HOME
+MACROS → SETUP
+
+FX
+REACTOR → DISTROY → TIME → SPACE
+(the chain, in its order)
+
+ENV
+NAV → FILTER → ENV → SUB
+(the voice)
+
+LFO
+LFO 1 → LFO 2 → RADAR → MOD
+
+ARP
+ARP → LOOPER → BLAST → NOISE
+(the kick, the hats)
+
+SEQ
+SEQ A → SEQ B → ORBIT
+(the song)
+
+A page button brings back the page it showed last. HOME always starts at MACROS.
+
+On every page
+
+K1–K4
+the four values in the row; a fast turn goes further
+
+ALGORITHM
+the knobs' layer: the page's main four, MORE, TOOLS…
+
+SELECT
+which one: SEQ's step, DISTROY's band, NAV's oscillator, MOD's slot, REACTOR's stage
+
+EDIT
+ON · OFF of what the page shows
+
+PRESETS
+the patch (SEQ: the pattern; ORBIT: the song). EDIT or OCT+ loads it
+
+OCT− OCT+
+the keys' octave, −3 to +3; to a question NO and YES
+
+The keys
+play, on every page
+
+Play, record, keep
+
+SEL
+MONO → DUO → POLY
+
+PLAY
+the sequencer: SEQ A, SEQ B, ORBIT, one tempo
+
+REC
+on SEQ: stopped, step by step; playing, as you play it. On ARP: KEEP what it played
+
+SAVE
+a place of your own: 32 patches, 32 patterns, 16 songs. OCT+ yes
+
+MASTER
+the volume
+
+NEW
+PRESETS one turn left of P01: INIT, one sine, everything off
+
+MIDI
+USB or TRS in: notes, wheel, aftertouch, clock. USB out: the keys, a clock
+
+With GLO
+
+GLO: held, or a tap latches it
+(lit; a tap again lets go)
+
+GLO + SEL
+HOLD
+: the notes go on after you lift the keys (with ARP on, its notes)
+
+GLO + SAVE
+COMPARE
+: hear the saved sound; again, OCT− or a knob: yours back; OCT+ keeps the saved
+
+GLO + PLAY
+PANIC
+: stop, every note out, echoes and reverb emptied
+
+on SEQ
+the keys transpose the track, in the key · OCT an octave · ALGORITHM the scale · SELECT the root
+
+on ORBIT
+the white keys pick its 16 steps
+
+on LOOPER
+OCT− OCT+: the loop an octave down or up
+
+on MACROS
+the keys switch things on and off (right)
+
+MACROS with GLO:
+the black keys F♯3–D♯4 switch the chain, the white keys F3–F4 the players and
+SUB, BLAST, LOOP and RADAR; a lit key is on. With DISTROY after SPACE, its key moves last. Every other key plays.
+
+The pages: ALGORITHM's layers and their K1–K4
+
+HOME
+
+MACROS
+· where it starts
+
+MACROS
+MUTATE MOVE BREAK CUTOFF
+MORE
+BODY AIR DROWN DARK
+(kept across patches)
+
+SETUP
+· kept in the flash
+
+SETUP
+TEMPO XPOSE MASTER COLOUR
+MORE
+RESYNC CORES CLICK
+(a metronome)
+MIDI
+CLK IN · CLK OUT · CH IN · CH OUT
+TOOLS
+DEMO 1 · DEMO 2 · CLEAR · LOG
+(OCT+ starts)
+
+FX
+the chain
+
+REACTOR
+· four resonators, six stages
+
+REACT
+POS RES SLEW DRIVE ·
+TONE
+FREQ MODEL DIV MIX ·
+STAGE
+
+(SELECT the stage)
+·
+F1-F4
+·
+MORE
+
+DISTROY
+· four bands; SELECT the band
+
+BAND
+TYPE DRIVE KNEE
+(or SPACING, DEPTH)
+LEVEL ·
+SHAPE
+BIAS PAN DYNAMIC BODY ·
+MIX
+SPLIT XOVER MIX AFTER ·
+LOOP
+FDBK TIME SPREAD TAME
+
+TIME
+· the delay
+
+DELAY
+TIME FDBK TONE D-LEVEL ·
+MODE
+FREE or SYNC, PING
+
+SPACE
+· the plate
+
+PLATE
+SIZE DECAY TONE R-LEVEL ·
+FREEZE
+FREEZE PITCH ·
+MORE
+SHIMMER
+
+ENV
+the voice
+
+NAV
+· four banks of four oscillators
+
+X/Y
+X Y WIDTH ROUND ·
+BANK
+ROUTING HARM LEVEL FINE
+(SELECT A1–D4)
+·
+TONE
+XM WARP FOLD DETUNE ·
+COURSE
+X Y TIME
+(SELECT the point; EDIT OFF, ON, LOOP)
+·
+TOOLS
+GEN
+
+FILTER
+
+FILTER
+CUTOFF RES ENV KEY ·
+ENV 3
+A D S R ·
+MORE
+LP12 or LP24, VEL, TRIG 3
+
+ENV
+
+ENV 1
+A D S R
+(the amp)
+·
+ENV 2
+
+(MOD sends it)
+·
+MORE
+TRIG 1 TRIG 2
+(NOTE RADAR 1/16 1/8 1/4 BAR BLAST)
+
+SUB
+· clean, after the effects
+
+SHAPE OCTAVE FOLLOWS LEVEL
+
+LFO
+what moves the sound
+
+LFO 1 · LFO 2
+
+SHAPE RATE CLOCK CYCLE
+
+RADAR
+· random bits looped on the beat
+
+SEARCH LENGTH OFFSET DIV
+(SEARCH: LOCK at both ends, the most change in the middle)
+
+MOD
+· 12 slots; SELECT the slot
+
+SOURCE DEST AMOUNT OFFSET
+(every knob is a DEST)
+
+ARP
+what plays beside the keys
+
+ARP
+
+ARP
+MODE RATE OCTAVES GATE ·
+TOOLS
+HOLD
+(REC: KEEP, a pattern, into an empty SEQ; both full: ALGO picks, OCT+ yes)
+
+LOOPER
+· EDIT arms it
+
+LOOPER
+LOOP LENGTH SPEED L-LEVEL ·
+SLICE
+START GRID CHOP ·
+SEND
+FILTER R-SEND D-SEND PAN ·
+TOOLS
+GLIDE REV CLEAR TEMPO
+
+BLAST
+· the kick, EDIT on
+
+BODY
+TUNE DECAY PUNCH BOOM ·
+TONE
+SWEEP CLICK DRIVE SUB ·
+HIT
+RING SCATTER DUCK LEVEL ·
+SEND
+DIST D-SEND R-SEND PAN
+(0: dry; DIST past 50 fades the dry, 100: all through DISTROY)
+·
+TRACK
+LENGTH DIV FIRE FOLLOW
+(FIRE: STEPS 1/4 1/8 RADAR SEQ A SEQ B; FOLLOW: OFF, ROOT A/B, NOTE A/B)
+·
+STEP
+VEL PITCH PROB ROLL
+(SELECT the step; GLO + a white key its step on or off; a zap or laser: B PUNCH and B SWEEP in MOD)
+
+NOISE
+· hat and snare, EDIT on
+
+NOISE
+DECAY COLOR LEVEL FIRE
+(LINK: with BLAST; STEPS 1/8 1/16 RADAR SEQ A SEQ B)
+·
+SEND
+DIST D-SEND R-SEND PAN ·
+TRACK
+LENGTH DIV ·
+STEP
+VEL DECAY COLOR ROLL
+(GLO + a white key its step; short and bright a hat, longer and darker a snare)
+
+SEQ
+the patterns, the song
+
+SEQ A · SEQ B
+· SELECT the step
+
+STEP
+NOTE VEL GATE TYPE ·
+MORE
+RATCHET PROB MOVE LENGTH ·
+TRACK
+LENGTH DIV SWING XPOSE ·
+PARTS
+PARTS REPEAT ORDER LENGTH ·
+TOOLS
+RANDOM UNDO CLEAR REC
+(MONO, POLY, DUB)
+
+ORBIT
+· 16 steps of patterns
+
+SONG
+SEQ A SEQ B LOOPS ·
+PITCH
+·
+LANE
+·
+MACRO
+·
+SETUP
+LENGTH END GLIDE
+(EDIT over a pattern not saved: OCT+ saves it first)
+
+The 30 patches
+
+FIRST
+DISTROY VOYAGE
+
+BASS
+GROWL GRAVITY CHROME ABYSS NEON CORE
+
+LEAD
+NOVA SOLAR LASER SIGNAL
+
+PAD
+AURORA NEBULA MASS OVERTONE HORIZON CHOIR STRINGS
+
+PLUCK
+STARDUST CIRCUIT PLUCKS PULSAR
+
+FILM
+BRAAM COLOSSUS RISER DRONE TICKER WARP SKURK
+
+Getting back
+
+Install any other firmware from the FM-1 Firmware Hub (or with M-Flasher). If the FM-1 does not
+start: hold
+OCT−
+while switching on, for the USB rescue, where an installer always works. An install cut
+off: plug in again and press Install.
+
+In the browser
+
+The computer's keys:
+A
+–
+'
+the white keys from C4,
+W
+
+E
+
+T
+
+Y
+
+U
+
+O
+
+P
+the black ones,
+Z
+
+X
+the
+octave,
+Space
+PLAY,
+Shift
+GLO. A click on GLO latches it.
+
+Star Distroyer, free firmware for the M-VAVE FM-1 by joakimskurk, GPL-3.0-only.
+
+github.com/joakimskurk/fm1stardistroyer
+·
+
+"M-VAVE" and "FM-1" belong to their owners; Star Distroyer is not made or endorsed by them.

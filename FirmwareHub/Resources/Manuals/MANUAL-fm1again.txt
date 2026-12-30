@@ -1,0 +1,247 @@
+Source: https://polarpatch.github.io/FM-1-Again/cheatsheet.html
+Firmware: FM-1 Again (fm1again)
+Licence: GPL-3.0
+
+FM-1 Again cheat sheet
+
+FM-1 AGAIN
+
+PLAY
+EDITOR
+MANUAL
+INSTALL
+
+PRINT
+
+CHEAT SHEET
+
+FM-1 AGAIN v1.0.7 · EVERY PAGE, BUTTON AND TRICK · PRINTS ON ONE A4
+
+PAGES
+
+PAGE (BUTTON)
+PRESET
+K1
+K2
+K3
+K4
+
+HOME (HOME)
+groove
+PUMP depth
+SPACE
+FILTER: ← low-pass, → high-pass
+TEMPO
+
+GROOVE (SEQ)
+groove
+SWING
+VARY
+KICK
+HATS
+
+RISE (SEQ ×2)
+AUTO
+LENGTH
+BRIGHT
+SUCK
+AUTO: OFF, DROP, 8 / 4 BARS
+
+BUILD (SEQ ×3)
+STYLE
+BUILD: 2, 4, 8 bars
+STYLE: SNARE, KICK, STUTTER, MIX
+RUSH: + BPM at the drop
+PLAY: LOOP, SONG
+
+KEYS (EDIT)
+ONE KEY chord
+TONE
+DECAY
+CHORDS
+PLAYS: HOLD, STABS, PULSE
+
+VOX (ENV)
+VOWELS
+VOWELS
+GATE
+SHIFT
+BREATH
+
+CHOP (ENV ×2)
+REVERSE (slice in hand)
+SLICE
+LENGTH
+PITCH
+MODE: SLICES, PITCHED
+
+PUMP (LFO)
+SOURCE
+DEPTH
+TIME
+SHAPE
+SOURCE: KICK, BEAT, OFF
+
+SPACE (FX)
+SIZE
+SIZE
+DAMP
+SPACE
+SHINE
+
+ECHO (FX ×2)
+MODE: TAPE, PING-PONG, REVERSE
+TIME
+AGAIN
+WEAR
+ECHO
+
+SETUP (GLO)
+SAVER: ON, OFF
+KEY
+BLACK: PADS, NOTES
+KEYS level
+VOICE level
+
+TAPE (GLO ×2)
+CLEAN … MEMORY
+WOW
+WARMTH
+DULL
+HISS
+
+MIX (GLO ×3)
+PLAY
+KICK
+HATS
+CLAP
+RISE
+
+BUTTONS · KNOBS
+
+PLAY
+groove on / off
+
+ARP
+BUILD at the next bar; again: DROP at the next bar
+
+same page button
+its next page
+
+SELECT
+pages in turn
+
+ALGORITHM
+keys play KEYS · VOX · CHOP · RISE · DRUMS
+
+SEL tapped
+says what the keys play
+
+OCT− OCT+
+octave −2 … +2
+
+SAVE
+keeps everything (lit: changed)
+
+REC
+find a Bluetooth MIDI device · held 1 s: Bluetooth on / off
+
+MASTER
+volume
+
+BLACK KEYS: PADS
+
+KEY
+HELD
+
+F♯3 · G♯3 · A♯3
+ROLL 1/8 · 1/16 · 1/32
+
+C♯4
+REVERSE: the last beat backwards
+
+D♯4
+TAPE STOP
+
+F♯4
+GATE: sixteenths
+
+G♯4
+FILTER: a low sweep
+
+A♯4
+ECHO THROW
+
+C♯5
+SPACE THROW
+
+D♯5 · F♯5
+KICK OUT · DRUMS OUT
+
+SEL + WHITE KEY
+
+F3 · G3 · A3
+STUTTER 1/16 · 1/8 · 1/4
+
+B3 · C4
+REVERSE · TAPE STOP
+
+D4 · E4
+LOW SWEEP · HIGH SWEEP
+
+F4 · G4
+ECHO THROW · SPACE THROW
+
+A4 · B4
+KICK OUT · DRUMS OUT
+
+C5 · D5
+STUTTER 1/32 · GATE
+
+Several at once. Let go and it's gone.
+
+GROOVES · CHORDS
+
+GROOVES
+HOUSE · 2-STEP · GARAGE 4X4 · SHUFFLE · HALFTIME · BROKEN · MINIMAL · KICK ONLY
+
+CHORDS
+OFF · LONGING · NIGHT BUS · HOPE · FLOAT · FOG (in KEY)
+
+SONG
+Intro 8 · Groove 8 · Build 4 · Drop 16 · Break 8 · Build 4 · Drop 16 · Outro 8
+
+TAPES
+CLEAN · WARM · CASSETTE · WORN · MEMORY
+
+CHOP
+
+SLICES
+each key its slice
+
+PITCHED
+SLICE across the keys, middle C as recorded
+
+REVERSE
+play a slice, turn PRESET: it runs backwards ("<" on the panel)
+
+Your own
+up to 8 s: the editor, or
+again_chop.py voice.wav --send
+
+THE SCREEN
+
+Header
+page · bar and beat · "Drop in 3" · "Drop!"
+
+Waveform
+the last 16 bars, left over right, beats ticked
+
+Strip
+the pads, lit while held
+
+Bottom
+K1–K4, the one turned lit
+
+A minute idle
+the screensaver; the first touch only wakes it

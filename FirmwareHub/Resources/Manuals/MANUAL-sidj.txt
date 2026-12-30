@@ -1,0 +1,506 @@
+Source: https://thomasj.github.io/fm1-sidj/#play
+Firmware: SiDJ (sidj)
+Licence: GPL-3.0
+
+SiDJ · SID player and live remixer for the M-VAVE FM-1
+
+S
+i
+D
+J
+
+Install
+Songs
+Play
+Emulator
+GitHub
+
+SiDJ
+
+Turn the M-VAVE FM-1 into a C64 deck. Forty years of SID music, from 1980s game themes to this year's
+demo compo winners, play on a cycle-exact Commodore 64 inside the FM-1, and every voice is yours to remix live: transpose
+from the keys, mute and solo, swap waveforms, sweep the filter, ride the tempo and a vinyl fader.
+
+Install on your FM-1
+
+Play it in the browser
+
+GitHub
+
+Free and open source, GPL-3.0
+Installs from Chrome or Edge
+Your files go only to your FM-1
+
+On the FM-1
+
+A tune you can play with
+
+Each voice gets its own scope, note, waveform, envelope and pulse width, and the filter is laid out beneath.
+Whatever you change shows up in gold, with REMIX at the top, and two buttons put it all back.
+
+Your songs
+The FM-1 holds over a hundred typical HVSC tunes at a time, compressed, grouped by composer, with their HVSC song lengths. Swap them from this page any time.
+
+Live remix
+Commando with voice 1 an octave up on KNOB 2. What you change shows in gold.
+
+SID + ASID
+Wizball on the emulation and a real SID chip at the same time, the chip reached over MIDI.
+
+Transpose
+The Last Ninja, played five semitones lower from the keys, still in time. The gold TRN by voice 1 marks it.
+
+2SID
+Double, six voices on two SIDs, each SID with its own remix. EDIT picks SID 1, SID 2 or both: here voice 1 is an octave up on both.
+
+What it does
+
+Made for playing live
+
+The whole of HVSC
+Tens of thousands of tunes: game classics, demo bangers, today's compo winners. Each plays on the 6581 or 8580 it was written for, two of them for a 2SID tune, and stops where HVSC says it ends.
+
+Remix every voice
+Hold a key on the FM-1 or a MIDI keyboard and the voice follows, in time. Mute, solo, swap waveforms, bend envelopes and pulse width, push the cutoff up to 16×, give each voice its own LFO, and ride the tempo and a vinyl fader, from the panel or a controller's CCs. Two buttons put it all back.
+
+Real SID, USB audio, Bluetooth
+Drive a SidStation, TherapSID, TeensyROM or USBSID-Pico over ASID, remix included, alone or alongside the emulation. Over the same cable the FM-1 is a driverless audio interface: the mix, or each voice on its own channel, straight into your DAW. With no cable at all, it plays to a Bluetooth speaker or headphones. And a MIDI clock in time with the tune, its beat found from the tune itself, to sync a drum machine; or the tune follows the clock that comes in.
+
+Try it first
+The
+browser emulator
+runs the very same firmware, panel and all. Drop a .sid on it and play.
+
+Under the hood
+
+A real C64 in there
+
+Not a player that approximates. A Commodore 64 emulated cycle by cycle, with the SID engine
+the C64 scene measures itself against.
+
+Cycle-exact C64
+A 6510 with IRQ and NMI, both CIAs, the VIC's raster and bad lines.
+Every I/O access lands on its own cycle, so stable-raster code, NMI sample players and multi-speed tunes up to 38× run as written.
+
+reSID inside
+A fixed-point port of reSID 0.16, bit-exact with the original, as a 6581 or
+an 8580. The 8580's floating waveform DAC is there too, so tunes that play samples with the test bit sound as they should.
+
+No aliasing
+Pulse, sawtooth and the combined waveforms are averaged over every cycle of
+each sample instead of picked once a sample: narrow pulses stay steady and edges stay clean.
+
+Measured, not guessed
+The SID writes match libsidplayfp's own C64 at a median of
+99.99 % (PSID) and 99.92 % (RSID) over random HVSC tunes. The FM-1's second core renders the SID chips while the first runs the C64, so the heaviest tunes found stay in time, remixed at 150 % and streaming to a speaker. SiDJ's full test measures the load on the FM-1 and holds it to a baseline.
+
+The details
+.
+
+Get started
+
+Three steps
+
+1
+
+Install SiDJ
+
+Open this page in
+Chrome
+or
+Edge
+on a computer. Those browsers can talk MIDI to the FM-1.
+
+Switch the FM-1 on and connect it
+straight to the computer
+with a USB data cable. Close any other app that uses MIDI.
+
+Press Install and allow MIDI when the browser asks. Keep the cable in while it writes, which takes a minute or two.
+
+Install
+
+Put tubesockor's two tunes on it too, so there's something to play right away
+
+Details
+
+The installer works from M-VAVE's own firmware (V16 or V15), from Felucca, from X0X and from other open firmwares built on Felucca's
+updater. If a write is interrupted, the FM-1 stays in update mode: reconnect it and press Install again. If the FM-1 no longer
+starts, it falls back by itself. Two failed starts give a safe mode where PLAY tries again, and four give the chip's own update
+mode, which OCT− and OCT+ held for 5 seconds also reach. From there, Julius Vitkauskas's
+
+M-Flasher
+(Windows, macOS, Linux) installs SiDJ or M-VAVE's firmware;
+the README's
+tools/fm1_rescue.sh
+and Leo Kuroshita's FM-1 Transporter are further ways back.
+
+SiDJ is free software with no warranty. Installing custom firmware is at your own risk.
+
+Go back to the official firmware
+
+Download the official FM-1 firmware (V16) from
+M-VAVE
+and
+choose the unmodified FM-1.fwsc. An FM-1.fwsc of V15 you already have works too. Save a setlist in step 2 first. The browser checks it here and sends it nowhere else. The songs on the FM-1 are not kept,
+because the official firmware can't read them.
+
+Choose FM-1.fwsc
+
+Install the official firmware
+
+2
+
+Put songs on it
+
+Connect to the FM-1
+
+Connect the FM-1 running SiDJ by USB.
+
+Refresh
+
+Tidy up
+
+Remove all
+
+Save setlist
+
+Load setlist
+
+Put them back
+
+#
+Song
+Lengths
+Size
+
+Another firmware does not keep SiDJ's songs. Save a setlist before you try one, and load it
+when you are back. This browser also keeps a copy of your songs and offers it back when it finds the FM-1 empty.
+
+Start with my tunes
+
+Two tunes of mine, from HVSC and
+CSDb
+, come with
+this page, with their song lengths. Add them in one go, or listen to them in the emulator first.
+
+Add both to the FM-1
+
+From HVSC
+
+The High Voltage SID Collection is the archive of C64 music. Search all of it by composer, title or group:
+the index and each tune you pick come from
+hvsc.c64.org
+,
+nothing to download first. Every tune you add gets its song lengths.
+
+Search HVSC
+
+Have HVSC unpacked on your computer? Open its C64Music folder instead, and the tunes
+come from your disk (the page remembers the folder).
+
+Reopen C64Music
+
+Open the C64Music folder
+
+Or single files
+
+Choose .sid files
+
+You can also drop them here.
+
+Songlengths.md5
+
+3
+
+Play and remix
+
+SEQ switches between the song list and the player.
+A
+
+&
+
+B
+means hold A, then press B;
+a voice button is HOME, SAVE or ARP. The full manual is in the
+
+README
+, and the
+emulator
+lets you try every control.
+With Charles Vestal's
+FM-1 Screen Reader
+, the FM-1 says what its screen shows.
+
+Song list
+
+SELECT
+move through the list
+
+OCT−
+eight songs up
+
+OCT+
+eight songs down
+
+PLAY
+play the song
+
+PRESETS
+the subsong
+
+KNOB 1
+the SID chip: AUTO (the tune's), 6581 or 8580
+
+KNOB 2
+output: emulated SID, ASID, both, or SID+CLK (the emulated SID with a MIDI clock)
+
+KNOB 3
+USB audio: the mix, or the mix and each voice
+
+SAVE
+keep these settings
+
+GLO
+the Bluetooth speaker: REC scans, SELECT picks, PLAY connects
+
+Playing
+
+PLAY
+play or pause
+
+REC
+&
+PLAY
+play from the start
+
+SELECT
+the next or previous song
+
+PRESETS
+the subsong
+
+ALGORITHM
+output: emulated SID, ASID, both, or SID+CLK (the emulated SID with a MIDI clock)
+
+MASTER
+the level at the audio jack, or the Bluetooth speaker's
+
+SEQ
+back to the song list
+
+GLO
+&
+PLAY
+SID+CLK: a click on the clock's beats, on or off
+
+Voices and keys
+
+HOME
+voice 1
+
+SAVE
+voice 2
+
+ARP
+voice 3
+
+EDIT
+a 2SID tune: remix SID 1, SID 2 or both, each SID with its own remix
+
+GLO
+&
+EDIT
+the top row as mutes, one a channel (
+REC
+held: that channel alone); again: back
+
+the keys
+play the selected voice
+
+OCT−
+the keys an octave down, three at most
+
+OCT+
+the keys an octave up, three at most
+
+FX
+&
+OCT−
+the keys transpose the tune
+
+FX
+&
+OCT+
+the keys set the pitch
+
+MIDI keyboard
+plays as the keys, over USB or MIDI IN: channels 1–3 a voice each, others the selected one
+
+MIDI CCs
+the whole remix from a controller: CC 70, 72, 73 and 75–88 a voice (by channel, as the keys), 71, 74 and 102–108 the filter and the deck, 109 the SID of a 2SID tune (the table is in
+SiDJ over MIDI
+)
+
+REC
+mute or unmute the voice
+
+voice
+&
+REC
+solo the voice
+
+Waveforms
+
+voice
+&
+FX
+pulse
+
+voice
+&
+SEL
+triangle
+
+voice
+&
+ENV
+sawtooth
+
+voice
+&
+LFO
+noise
+
+voice
+&
+EDIT
+sync on or off
+
+voice
+&
+GLO
+ring modulation on or off
+
+Filter
+
+SEL
+&
+HOME
+voice 1 through the filter, or not
+
+SEL
+&
+SAVE
+voice 2 through the filter, or not
+
+SEL
+&
+ARP
+voice 3 through the filter, or not
+
+SEL
+&
+LFO
+low-pass on or off
+
+SEL
+&
+EDIT
+band-pass on or off
+
+SEL
+&
+GLO
+high-pass on or off
+
+SEL
+&
+OCT+
+the cutoff knob scales the tune's cutoff
+
+SEL
+&
+OCT−
+the cutoff knob adds to it
+
+Knob pages
+
+FX
+pulse width, octave, fine tune
+
+ENV
+attack, decay, sustain, release
+
+SEL
+cutoff, resonance
+
+LFO
+rate, depth, target, shape: an LFO per voice
+
+GLO
+tempo 25–150 %, a ±8 % vinyl fader; with SID+CLK, the clock's offset and its tempo (put right, or set by hand)
+
+Back to the tune
+
+OCT−
+OCT+
+pressed together: everything back
+
+Made by
+
+Thomas Jansson · tubesockor
+
+I make chiptune and synth music as tubesockor. SiDJ grew out of playing C64 tunes on synths, and out of the ASID remixing
+I built for TherapSID.
+
+GitHub · thomasj
+
+YouTube
+
+TikTok
+
+Instagram
+
+Facebook
+
+X
+
+tubesockor.com
+
+Credits
+
+Built on
+Felucca
+by Leo Kuroshita (@kurogedelic), Hügelton Instruments, which provides the
+platform, the updater and this page's installer, by way of
+X0X
+by charlesvestal.
+The SID engine is a port of reSID 0.16 by Dag Lem. ASID follows the
+ASID protocol
+.
+
+The Bluetooth speaker output, initially contributed by chaosz5050, uses the Bluetooth stack of
+
+fm1-base
+by Charles Vestal and others.
+The firmware package also holds three JieLi AC79 SDK files under Apache-2.0. Licences:
+GPL-3.0
+,
+
+LICENSING.md
+,
+Apache-2.0
+,
+
+MPL-2.0
+,
+BSD-2-Clause (micro-ecc)
+,
+notices of
+fm1-base
+and
+felucca-bsp
+.
+
+M-VAVE and FM-1 are trademarks of their owners. SiDJ is independent and not affiliated with them. The SID tunes belong to their
+composers, and none are distributed here.

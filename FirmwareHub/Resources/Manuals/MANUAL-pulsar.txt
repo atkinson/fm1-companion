@@ -1,0 +1,148 @@
+Source: https://drophlex.github.io/PULSAR/firmware/cheatsheet.html
+Firmware: PULSAR (pulsar)
+Licence: GPL-3.0
+
+PULSAR · FM-1 cheat sheet
+
+PUL
+SAR
+· FM-1
+a drum machine for broken beats · cheat sheet
+
+ES
+
+Knobs
+
+PRESETS
+STYLE (19) and the 18 community SCENES
+
+ALGORITHM
+KIT: the style's own or 9 more
+
+SELECT
+TEMPO
+
+K1–K4
+the page you picked (below)
+
+Knob pages
+
+SCL
+GROOVE · SWING · DENSITY · ROLLS · CHAOS
+
+ENV
+KIT · TUNE · DECAY · SNAP · DRIVE
+
+LFO
+BREAK · PITCH (AUTO = to the tempo) · DECAY · TONE · BREAK (FUNKY RIOT BIG, USR1–3)
+
+GLO
+MIX · DRUMS · BREAKS · SPACE · PUMP
+
+Buttons
+
+PLAY
+play / stop
+
+OCT+
+GENERATE: the next pattern (then mutations)
+
+OCT−
+VARY: a drummer playing it again
+
+ARP
+SCENE A GROOVE · B VARIATION · C BREAKDOWN · D PEAK (on the bar)
+
+SEQ
+AUTO: a whole arrangement, intro to drop
+
+REC
+record the pads and the tricks · hold: clear the tricks
+
+SAVE
+UNDO · hold: MEMORY A–D (OCT+ save, OCT− load)
+
+FX
+TAP TEMPO
+
+EDIT
+English / Español
+
+HOME
+controls · keys · SETUP (clock USB, MIDI OUT, MIDI IN)
+
+Keys
+
+Black keys 1–8 · PADS (KIT A)
+
+KICK
+SNARE
+CLAP
+HAT
+OPEN
+TOM
+RIM
+BELL
+
+White keys 1–8 · MUTES (tap)
+
+KICK
+SNARE
+CLAP
+HATS
+PERC
+LAYER
+BRK A
+BRK B
+
+White 9–16 and black 9–11 · TRICKS (tap = latch, hold = while held)
+
+STUTTER
+ROLL
+DRILL
+REVERSE
+TAPE
+FILTER
+DUB
+FILL
+
+CRUSH
+WARP
+DROP
+
+The screen
+
+Grid
+KIT A's 8 lanes, the layer, the two breaks (slice = bar height); bright = accent, hollow = a chance, dots = a roll, white marks on top = recorded tricks
+
+A B C D
+the scene playing (filled) and the one coming (framed)
+
+Pulsar
+turns once a bar, flares with the kick
+
+With a computer
+
+USB AUDIO
+record PULSAR straight into your DAW (one cable)
+
+CLOCK USB
+follows your DAW's tempo and play (HOME ×3, K1)
+
+MIDI OUT
+the pattern as MIDI: KIT A ch 10, KIT B ch 11, breaks ch 12–13 (K2)
+
+EDITOR
+send your own breaks
+to USR1–3 · back up
+
+Install
+·
+Play it in the browser
+·
+GitHub
+
+Dark Funk Durcal design ·
+built at
+Polaris Sound Lab · Mérida, Yucatán ·
+♥ Donate

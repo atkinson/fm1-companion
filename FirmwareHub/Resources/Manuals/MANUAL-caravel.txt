@@ -1,0 +1,10 @@
+Source: https://bonszaimusic.github.io/caravel/tutorials/
+Firmware: Caravel (caravel)
+Licence: GPL-3.0
+
+Moved to the Caravel manual
+Caravel 2.5.0 guides
+This guide moved to the
+Caravel manual
+, the start page:
+Open the Caravel manual

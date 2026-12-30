@@ -1,0 +1,159 @@
+Source: https://ihavenocluewhatimdoing.com/drumlab/cheatsheet/
+Firmware: Drumlab (drumlab)
+Licence: GPL-3.0
+
+Cheat sheet · Drumlab
+
+Drumlab
+
+CHEAT SHEET
+
+Home
+Play
+Install
+Manual
+Tutorials
+Cheat sheet
+Projects
+Source
+
+PATTERN
+LAB
+SEND
+
+MASTER
+Volume
+Volume
+Volume
+SELECT
+Pattern
+·
+·
+PRESETS
+Sound
+Sound
+·
+ALGORITHM
+·
+Page
+·
+KNOB 1
+Tempo
+Setting 1
+·
+KNOB 2
+Swing
+Setting 2
+·
+KNOB 3
+Pitch. Step held: its pitch
+Setting 3
+·
+KNOB 4
+Morph. Step held: its morph
+Setting 4
+·
+OCT-
+·
+·
+·
+OCT+
+Copy the pattern to the next
+Kits
+·
+FX
+Tap: effects
+·
+·
+SEL
+Chain
+Patch A / B
+·
+ENV
+Accent
+·
+·
+LFO
+Undo
+·
+·
+EDIT
+Hold: clear. Chain: tap takes the last off
+Hold: fine knobs
+·
+GLO
+Help
+Help
+Help
+HOME
+Next view. Hold: projects
+Next view. Hold: projects
+Next view. Hold: projects
+SAVE
+Save
+Save
+Save
+ARP
+Mute, solo, off
+·
+·
+SEQ
+·
+·
+·
+PLAY
+Play / stop
+Loop the sound
+Send (asks first). Stop
+REC
+Tap: WRITE. Hold while playing: punch in
+·
+·
+KEYS
+16 sounds. WRITE: 16 steps
+Play the sound
+·
+
+Windows
+
+Projects (hold HOME)
+SELECT / PRESETS choose. HOME opens. Hold HOME: close. Hold EDIT: delete, OCT+ yes.
+Kits (LAB, OCT+)
+SELECT / PRESETS choose. PLAY rolls the dice. OCT+ keeps. OCT- puts the old kit back.
+Send (SEND, PLAY)
+OCT+ sends. Anything else puts it away.
+Menu (GLO + HOME)
+SELECT / PRESETS pick a row. OCT+ / OCT- change it. HOME leaves.
+Lessons (menu)
+KNOB 1 picks. OCT+ starts. HOME leaves. Done: OCT+ for the next.
+
+FX pads (tap FX)
+
+STOP
+REPEAT
+LPF
+HPF
+ECHO
+REVERB
+CRUSH
+GATE
+HALF
+DIST
+P-LFO
+BEND
+GRAIN
+REVRSE
+FM
+LATCH
+
+GPL-3.0-only, see
+LICENSING.md
+. Built on
+Chipbox
+, which is built on
+Dinghy
+, which is built on
+Felucca
+by Leo Kuroshita (Hügelton Instruments) with the changes of
+SLOOP
+(isod89). PO-32 and Pocket Operator belong to Teenage Engineering, who have nothing to do with this.

@@ -1,0 +1,689 @@
+Source: https://bk40-home.github.io/M-Vsynth2/cheatsheet.html
+Firmware: M-Vsynth2 (mvsynth2)
+Licence: GPL-3.0
+
+M-Vsynth2 cheat sheet
+
+M-Vsynth2
+Synth2 (the open-source Synth1) on the M-VAVE FM-1. Every patch parameter is on a page; the number is its
+.sy1
+index.
+
+Buttons
+
+LFO EDIT ENV SEL FX GLO
+a section: the first press opens its page, the next steps through them (GLO ends on HOME KNOBS, the patch's choice of HOME's four knobs; then GLOBAL 1/4: MIDI CH, VOICES, TEMPO; 2/4: THEME, COLOUR, BT MIDI; 3/4 KEYS: TOUCH (velocity and pressure from the keys), CURVE, SENS; 4/4: DIAG)
+
+ARP
+tap: the arp on / off; hold: the ARP page
+
+KNOB 1..4
+the page's four columns (HOME: the patch's HOME KNOBS; FREQ, RES, AMOUNT, GAIN unless set)
+
+SELECT
+the column last turned, one step at a time
+ALGORITHM
+every page in turn
+
+PRESETS
+the program (slots that hold a patch)
+HOME
+the home screen
+
+SEQ
+the bank browser (K1 the bank, past U8 FAVOURITES; turning plays the slot; K2 stars it)
+
+SAVE
+the save screen (K1 bank U1..U8, K2 slot: it shows what it replaces, K3 the cursor in the name, K4 or SELECT its character); SAVE again writes, any other button leaves
+
+OCT- OCT+
+the octave
+
+Pages
+Button
+Page
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+
+LFO
+LFO 1 1/2
+WAVE
+42
+SPEED
+43
+DEPTH
+44
+DEST
+41
+LFO
+LFO 1 2/2
+LFO 1
+57
+TEMPO
+67
+KEYSYNC
+68
+FADE
+99
+LFO
+LFO 2 1/2
+WAVE
+47
+SPEED
+48
+DEPTH
+49
+DEST
+46
+LFO
+LFO 2 2/2
+LFO 2
+58
+TEMPO
+69
+KEYSYNC
+70
+FADE
+100
+EDIT
+OSC 1
+SHAPE
+0
+DETUNE
+76
+FM
+45
+PHASE
+91
+EDIT
+SUB OSC
+GAIN
+95
+SHAPE
+96
+OCTAVE
+97
+EDIT
+OSC 2
+SHAPE
+1
+PITCH
+2
+FINE
+3
+TRACK
+4
+EDIT
+OSC MIX
+MIX
+5
+P/W
+8
+SYNC
+6
+RING
+7
+EDIT
+OSC COMMON
+KEYSHFT
+9
+TUNE
+72
+M.ENV
+10
+M.DEST
+71
+ENV
+MOD ENV
+ATTACK
+12
+DECAY
+13
+AMOUNT
+11
+ENV
+FILTER ENV
+ATTACK
+15
+DECAY
+16
+SUSTAIN
+17
+RELEASE
+18
+ENV
+AMP ENV
+ATTACK
+25
+DECAY
+26
+SUSTAIN
+27
+RELEASE
+28
+SEL
+FILTER 1/2
+TYPE
+14
+FREQ
+19
+RES
+20
+AMOUNT
+21
+SEL
+FILTER 2/2
+KBDTRK
+22
+SAT
+23
+VEL SW
+24
+SEL
+AMP
+GAIN
+29
+VEL
+30
+PAN
+90
+FX
+FX SWITCH
+EFFECT
+77
+DELAY
+65
+CHORUS
+66
+FX
+EFFECT
+TYPE
+78
+CTRL 1
+79
+CTRL 2
+80
+LEVEL
+81
+FX
+EQ
+TONE
+60
+FREQ
+61
+LEVEL
+62
+Q
+63
+FX
+DELAY 1/2
+TYPE
+82
+TIME
+35
+FEEDBK
+36
+DRY/WET
+37
+FX
+DELAY 2/2
+SPREAD
+83
+TONE
+98
+FX
+CHORUS 1/2
+TYPE
+64
+TIME
+52
+DEPTH
+53
+RATE
+54
+FX
+CHORUS 2/2
+FEEDBK
+55
+LEVEL
+56
+GLO
+VOICE
+MODE
+38
+POLY
+94
+PORTA
+39
+AUTO
+74
+GLO
+UNISON 1/2
+UNISON
+73
+VOICES
+93
+DETUNE
+75
+SPREAD
+84
+GLO
+UNISON 2/2
+PITCH
+85
+PHASE
+92
+GLO
+CONTROL 1/2
+SRC 1
+86
+ASSIGN1
+87
+SENS 1
+50
+BEND
+40
+GLO
+CONTROL 2/2
+SRC 2
+88
+ASSIGN2
+89
+SENS 2
+51
+ARP
+ARP
+TYPE
+31
+RANGE
+32
+BEAT
+33
+GATE
+34
+
+MIDI CC map
+Ours, not Synth1's (Synth1 has none of its own): every knob sends and receives on these. CC 0 bank select (0 FACTORY, 1..8 U1..U8),
+CC 1 the INIT patch's mod-wheel route, 64 sustain, 120 / 123 all off. A patch's two CTRL routes act as well.
+
+CC
+Section
+Knob
+2
+LFO1
+WAVE
+lfo1 type
+3
+LFO1
+SPEED
+lfo1 speed
+4
+LFO1
+DEPTH
+lfo1 depth
+5
+LFO1
+DEST
+lfo1 destination
+7
+LFO1
+LFO 1
+lfo1 on/off
+8
+LFO1
+TEMPO
+lfo1 tempo sync
+9
+LFO1
+KEYSYNC
+lfo1 key sync
+10
+LFO2
+WAVE
+lfo2 type
+11
+LFO2
+SPEED
+lfo2 speed
+12
+LFO2
+DEPTH
+lfo2 depth
+13
+LFO2
+DEST
+lfo2 destination
+14
+LFO2
+LFO 2
+lfo2 on/off
+15
+LFO2
+TEMPO
+lfo2 tempo sync
+16
+LFO2
+KEYSYNC
+lfo2 key sync
+17
+OSC1
+SHAPE
+osc1 shape
+18
+OSC1
+DETUNE
+osc1 detune
+19
+OSC1
+FM
+osc1 FM
+20
+OSC1
+PHASE
+osc phase shift
+21
+SUB
+GAIN
+osc1 sub gain
+22
+SUB
+SHAPE
+osc1 sub shape
+23
+SUB
+OCTAVE
+osc1 sub octave
+24
+OSC2
+SHAPE
+osc2 shape
+25
+OSC2
+PITCH
+osc2 pitch
+26
+OSC2
+FINE
+osc2 fine tune
+27
+OSC2
+TRACK
+osc2 kbd track
+28
+OSCC
+MIX
+osc mix
+29
+OSCC
+P/W
+osc pulse width
+30
+OSCC
+SYNC
+osc2 sync
+31
+OSCC
+RING
+osc2 ring modulation
+33
+OSCC
+KEYSHFT
+osc key shift
+34
+OSCC
+TUNE
+osc1,2 fine tune
+35
+MENV
+M.ENV
+osc mod env on/off
+36
+MENV
+M.DEST
+osc mod dest
+37
+MENV
+ATTACK
+osc mod env attack
+39
+MENV
+DECAY
+osc mod env decay
+40
+MENV
+AMOUNT
+osc mod env amount
+41
+FENV
+ATTACK
+filter attack
+42
+FENV
+DECAY
+filter decay
+43
+FENV
+SUSTAIN
+filter sustain
+44
+FENV
+RELEASE
+filter release
+45
+AENV
+ATTACK
+amp attack
+46
+AENV
+DECAY
+amp decay
+47
+AENV
+SUSTAIN
+amp sustain
+48
+AENV
+RELEASE
+amp release
+49
+FILT
+TYPE
+filter type
+50
+FILT
+FREQ
+filter freq
+51
+FILT
+RES
+filter resonance
+52
+FILT
+AMOUNT
+filter amount
+53
+FILT
+KBDTRK
+filter kbd track
+54
+FILT
+SAT
+filter saturation
+55
+FILT
+VEL SW
+filter velocity switch
+56
+AMP
+GAIN
+amp gain
+57
+AMP
+VEL
+amp velocity sens
+58
+AMP
+PAN
+pan
+59
+FX
+EFFECT
+effect on/off
+60
+DELAY
+DELAY
+delay on/off
+61
+CHORUS
+CHORUS
+chorus on/off
+62
+FX
+TYPE
+effect type
+63
+FX
+CTRL 1
+effect control1
+70
+FX
+CTRL 2
+effect control2
+71
+FX
+LEVEL
+effect level/mix
+72
+EQ
+TONE
+equalizer tone
+73
+EQ
+FREQ
+equalizer freq
+74
+EQ
+LEVEL
+equalizer level
+75
+EQ
+Q
+equalizer Q
+76
+DELAY
+TYPE
+delay type
+77
+DELAY
+TIME
+delay time
+78
+DELAY
+FEEDBK
+delay feedback
+79
+DELAY
+DRY/WET
+delay dry/wet
+80
+DELAY
+SPREAD
+delay time spread
+81
+DELAY
+TONE
+delay tone
+82
+CHORUS
+TYPE
+chorus type
+83
+CHORUS
+TIME
+chorus delay time
+84
+CHORUS
+DEPTH
+chorus depth
+85
+CHORUS
+RATE
+chorus rate
+86
+CHORUS
+FEEDBK
+chorus feedback
+87
+CHORUS
+LEVEL
+chorus level
+88
+VOICE
+MODE
+play mode type
+89
+VOICE
+PORTA
+portament time
+90
+VOICE
+AUTO
+portament auto mode
+91
+UNISON
+UNISON
+unison mode
+92
+UNISON
+VOICES
+unison voice num
+93
+UNISON
+DETUNE
+unison detune
+94
+UNISON
+SPREAD
+unison pan spread
+95
+UNISON
+PITCH
+unison pitch
+102
+UNISON
+PHASE
+unison phase shift
+103
+CTRL
+SENS 1
+midi ctrl sens1
+104
+CTRL
+BEND
+pitch bend range
+105
+CTRL
+SENS 2
+midi ctrl sens2
+106
+ARP
+TYPE
+arpeggiator type
+107
+ARP
+RANGE
+arpeggiator oct range
+108
+ARP
+BEAT
+arpeggiator beat
+109
+ARP
+GATE
+arpeggiator gate
+110
+ARP
+ARP
+arpeggiator on/off

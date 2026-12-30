@@ -1,0 +1,1118 @@
+Source: https://github.com/DoctorHobel/frost-1/blob/main/docs/FROST-1-Manual-EN.pdf
+Firmware: FROST-1 (frost1)
+Licence: MPL-2.0
+
+M A N U A L
+A black metal generator for the M-VAVE FM-1
+F R O S T - 1  1 . 0 A S  O F  2 5  D E C E M B E R  2 0 2 6 D O C T O R H O B E L
+CONTENTS
+PRINCIPLE What FROST-1 does and how a song is made 3
+CONTROLS Panel, installation, power-on, screen 4
+THE SONG Song page, header, style and progression changes, album, mood 7
+STYLES The seven styles in detail 13
+PLAYING Key modes, arranger, key and scale 15
+SOUND Guitars, bass, room, drums, mixer 18
+EFFECTS 19 effects and the vocal layer 22
+SETUP Setup, saving, resetting, lights 25
+REFERENCE Quick reference, messages, troubleshooting, licence 27
+HOW TO READ THIS MANUAL
+Buttons and knobs appear as printed on the FM-1: PLAY ,
+PRESETS . The four knobs under the screen are called K1
+to K4  here (KNOB1 to KNOB4 on the device).
+Names and values on the screen look like this: Frenzy, 16th.
+Messages in the header are quoted: “NEW SONG”.
+“Tap” means a short press. “Hold” means keep it pressed
+until something happens (usually 1.1 to 1.5 seconds).
+ABOUT THIS VERSION
+This manual describes FROST-1 1.0 of 25 December 2026:
+song forms per style, guitars with more body (held back on
+the speaker), a mixer for all eight channels, 19 effects on
+fixed keys, a whispering vocal layer and an album that
+brings back key, scale and progression with each song. The
+screenshots come straight from this firmware’s simulator.
+Unofficial. Not affiliated with M-VAVE or JieLi. The stock
+firmware can be restored at any time.
+F R O S T- 1    ·    M A N U A L C O N T E N T S
+2D O C TO R H O B E L
+Switch on, press PLAY, let it run. FROST-1 composes black metal in real time: riffs,
+drums, bass and atmosphere, song after song. You decide how much you step in
+yourself.
+HOW A SONG IS MADE
+STYLE
+Recipe: key, scale,
+tempo, sound, song
+form
+SONG
+Seed, title, logo, up
+to 14 parts
+PART
+Intro, riff A/B/C,
+bridge, climax,
+outro
+RIFF
+2, 4 or 8 bars,
+phrases like A A A B
+CHORD
+Tremolo picking,
+drum feel, bass
+Every style is a recipe: its own key and scale, tempo, chord
+progressions, riff types, time signatures and song forms,
+plus its own sound. You choose it with PRESETS .
+From the style the generator builds a song. A song has a
+seed (a random number). The same seed in the same style
+gives the same song, as long as Key, Scale, Force min, pro-
+gression, Chaos, Lead and Fills are the same. The album
+keeps these values with each song. The seed also gives the
+song title and the thorn logo.
+The song consists of parts. Each part has a riff, an inten-
+sity and a drum feel (blast, skank, halftime …). Riff A re-
+turns early, related riffs grow out of it, transitions mostly
+come directly, sometimes with a fill. Before the climax the
+band thins out, then comes back in full with a crash, the
+second guitar in thirds. Before a new riff it sometimes
+stops dead for an eighth, a quarter or half a bar.
+When a song ends, the next one follows in the same style,
+optionally in a related key. This is the journey.
+The band
+Guitars L/R Two rhythm guitars from string models,
+double-tracked, with amp and 4x12
+cabinet
+Lead One melody guitar above the chords
+Bass Short and percussive, follows the root
+Drums Kick, snare, ride, hi-hat, crash, toms
+Atmo Synth pad, monk choir, bell, wind
+Voices A whispering voice: song title and lines
+(vocal layer), plus whisper and monk choir
+as effects
+THREE WAYS TO PLAY
+Let it run
+Pick a style, PLAY . Use Frenzy, KVLT and
+Chaos to shape intensity, sound and vari-
+ety. The mood screen shows forest, snow
+and moon.
+Steer
+Fix the chord progression, loop a part,
+choose the next part (arranger), fire ef-
+fects from the keys.
+Play yourself
+Hold keys and the device picks in tempo.
+Play your own lead lines, call up song parts
+or change the scale.
+F R O S T- 1    ·    M A N U A L P R I N C I P L E
+3D O C TO R H O B E L
+The FM-1 panel with its FROST-1 assignment. The device’s print is on top, the func-
+tion below it.
+MASTER
+Volume
+SELECT
+Page
+PRESETS
+Style
+ALGORITHM
+Progression
+KNOB1
+K1
+KNOB2
+K2
+KNOB3
+K3
+KNOB4
+K4
+OCT-
+Oct −
+OCT+
+Oct +
+FX
+FX/Vox
+HOME
+Song
+SEL
+Mix/Room
+SAVE
+Save
+ENV
+Guitars
+ARP
+Perform
+LFO
+Bass/Key
+SEQ
+Drums
+EDIT
+Loop/New
+PLAY
+Play
+GLO
+Setup
+REC
+–
+27 KEYS F3 – G5: HOLD · LEAD · ARRANGER · SCALE · EFFECTS
+C O N T R O L F U N C T I O N
+PLAY Tap: plays. While playing: ends at the end of the bar. Again: off at once.
+EDIT Tap: loop (the part repeats). Hold: a new song at once. On the album page: load a song.
+SAVE Tap: save everything. Hold: style back to its recipe. On the album page: keep a song.
+HOME Song › album › mood screen, then song again. Hold + turn SELECT: tempo.
+FX Effects page: the keys fire effects. Again: vocals page. Hold FX + key: an effect from any page.
+ENV ARP LFO Guitars 1/2 · Perform · Bass / key
+SEQ SEL GLO Drums 1/2 · Mixer 1-4 / 5-8 / Room · Setup 1/2 / Guide
+OCT- OCT+ Octave of the lead in key mode Lead (−1, 0, +1). On the album page: song back / forward
+PRESETS Choose the style
+ALGORITHM Chord progression of the style: Auto or a fixed one
+SELECT Step through all pages
+K1 – K4 The four values of the page on screen
+F R O S T- 1    ·    M A N U A L C O N T R O L S
+4D O C TO R H O B E L
+INSTALLING
+BEFORE YOU START Saving in FROST-1 can overwrite
+projects that another firmware stored on the unit. Keep
+what you need before you install.
+1. Switch the FM-1 on normally. Connect it straight to the
+computer with a USB data cable (no hub).
+2. Open the install page in Chrome or Edge:
+doctorhobel.github.io/frost-1/install
+3. Allow access to MIDI devices when the browser asks.
+4. Click Install and wait until the page reports it is done. No
+manual update mode is needed.
+NOTE Tick Also install m-bootloader only if the page says it
+is missing. Back to the stock ﬁrmware on the same page re-
+stores M-VAVE’s original firmware.
+Updating
+Saves from earlier versions are taken over: styles, album and set-
+tings. Songs you stored sound the same as before. The vocal layer
+starts Off, unless Whisper was already on. Riffs recorded in ear-
+lier betas: seven of eight stay in memory but are no longer played;
+the eighth slot goes to the album with your first new stored song.
+Which FM-1?
+FROST-1 is tested on the newer units with the M-VAVE logo
+under the display (new flash chip). The platform supports
+the older units too, but FROST-1 has not been tried on them
+yet.
+Speaker and headphones
+Without headphones FROST-1 deliberately sounds leaner:
+its own voicing and limiter for the tiny speaker. With head-
+phones or on the line jack you get the full sound. Speaker in
+setup handles this (Auto). Over USB the FM-1 is also an au-
+dio source for recording on the computer.
+SWITCHING ON
+Splash. FROST logo in a snowstorm, a figure flashes
+up twice.
+After power-on the splash shows for almost five seconds. Any button or knob
+fades it out at once and does nothing else. Only PLAY  is remembered: the
+song starts as soon as the splash has faded. The first song after switching on
+is always the same one; after that, every session brings new songs.
+Then the song page appears. Nothing plays yet. Only PLAY  starts the first
+song in the last saved style.
+Stopping
+PLAY  while playing: the band finishes the bar (header “END AT BAR END”, the
+PLAY light blinks). A second press stops at once (“OFF NOW”). The reverb rings
+out naturally. PLAY  again continues the same song on the next downbeat, with
+kick and crash (not in the intro, the outro or parts without drums). After
+“OFF NOW”, PLAY  works again right away. While stopped, the keys play nothing
+(“PRESS PLAY”).
+F R O S T- 1    ·    M A N U A L C O N T R O L S
+5D O C TO R H O B E L
+THE SCREEN
+The GUITARS page, K2 was just turned.
+The screen (240 × 240 pixels, black and white) has the same layout on
+every page:
+1 Header. Style, song title, play state and tempo. Messages and
+the countdown of a change also appear here (page 8).
+2 Page name with its number: 1/2 is the first of two pages behind
+this button.
+3 Page content. Here: the chords of the riff, the sounding one
+bright, below it the drum feel.
+4 Help. One sentence about the knob you turned last.
+5 Knob row. Name, value and bar for K1  to K4 , left to right.
+6 The knob you just turned lights white for about a second. Above
+some values a short hint replaces the name while you turn: the
+Frenzy level, the KVLT sound, or when a change takes effect
+(“next song”, “next part”).
+FINDING PAGES
+Each page button takes you to its page. Pressed again, it
+shows its second page. The button of the page you are on is
+lit. HOME  changes the page when you let go: hold HOME
+and turn SELECT  to set the tempo on any page without
+leaving it.
+Turning SELECT  steps through all pages in order: Song,
+Album, Guitars, Guitars 2, Perform, Bass, Key, Drums,
+Drums 2, Mixer, Mixer 5–8, Room, Setup, Setup 2, Effects,
+Vocals.
+TIP Holding a page button for 1.5 seconds while its page
+is showing resets only that page to the style’s recipe, e.g.
+“GUITARS 1 RESET”. Held from another page, it just turns
+to its page. More on page 26. When a knob has no effect
+at the moment, it is dimmed and the help line says why,
+e.g. “Drums are at 0”.
+B U T TO N PA G E S C O N T E N T
+HOME SONG › ALBUM › MOOD Song, kept
+songs, picture
+ENV GUITARS › GUITARS 2 Distortion,
+character, lead
+ARP PERFORM Key modes:
+hold, lead,
+arranger, scale
+LFO BASS › KEY Bass envelope,
+key, scale
+SEQ DRUMS › DRUMS 2 Kick, snare,
+cymbals, fills
+SEL MIXER › MIXER › ROOM Levels of all
+eight channels,
+reverb, room
+GLO SETUP › SETUP 2 › GUIDE Device, sleep,
+quick help
+FX EFFECTS › VOCALS 19 effects on the
+keys, vocal layer
+F R O S T- 1    ·    M A N U A L C O N T R O L S
+1
+2
+3
+4
+5
+6
+6D O C TO R H O B E L
+The song page is the hub. It shows what is happening right now, and four knobs shape
+the character of the whole song.
+Song page in the Raw style, part riff B with a skank beat.
+1 Style (short name)
+2 Song title, generated from the seed
+3 Play state: triangle = playing, two bars = paused
+4 Tempo in BPM
+5 The song’s thorn logo. With a custom scale its notes appear
+below it.
+6 The parts of the song, as wide as they are long. The current
+part is bright, the white line shows progress. A requested
+part (arranger) is mid-grey.
+7 Drum feel now
+8 Chords of the riff, the sounding one white. A number in
+front: fixed progression.
+9 Key and scale
+10 The four song knobs
+Parts
+IN Intro
+A · B · C Riff A, B, C (C is related to A)
+BR Bridge
+CL Climax
+OUT Outro
+What changes when?
+Depending on the style a song lasts about 3½ to 6 minutes. Riffs
+change at part boundaries, chords every 1, 2 or 4 bars. Changes
+you trigger land on the downbeat.
+Using the song knobs
+Build an arc by hand
+Slowly turn Frenzy from 30 to 90 during a part: midtempo turns
+into blast, the tremolo speeds up. Back to 15 for an outro.
+Ambient without drums
+Frenzy below 12: the drums fall silent, the guitars let open
+chords ring. With lots of reverb a wall of sound.
+Basement demo or polished
+KVLT at 100 for the 1993 tape, at 0 for a modern production. The
+difference is clearest on headphones.
+Hypnotic
+Chaos at 0 and loop a part with EDIT : the same riff over and
+over, without deviation.
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+1 2 3 4
+5
+6
+7
+8
+9
+10
+7D O C TO R H O B E L
+THE SONG KNOBS
+K N O B R A N G E E F F E C T
+K1 Tempo 50–260 BPM Beats per minute. Also works from any page: hold HOME  and turn SELECT  (turn fast:
+steps of five).
+K2 Frenzy 0–100 One macro knob for intensity, in five stages (see below). While you turn, the stage name
+stands above the value.
+K3 KVLT 0–100 From clean production to 1993 basement demo: tape saturation, fewer highs, hiss, narrower
+stereo, drums further back. While turning: Clean, Tape, Demo.
+K4 Chaos 0–100 How wildly riffs and songs change: more variants, more inversions, more departure from riff
+A. Takes effect from the next song.
+Frenzy: five stages
+VA L U E S TA G E W H AT  H A P P E N S
+0–11 No drums No drums, no cymbals, open ringing chords instead of tremolo
+12–31 Calm Drums in halftime, tremolo one step slower
+32–67 As song As the generator composed it
+68–87 Harder Skank and D-beat become blast, halftime becomes double bass, midtempo becomes D-beat
+88–100 Frenzy! Everything blasts, tremolo in 32nds
+THE HEADER
+The header shows the state on every page. It can look like this:
+Normal: style, title, triangle = playing, tempo.
+Stopped: two bars instead of the triangle.
+Message: for 1.5 s after an action, here “TEMPO 193 BPM”.
+Ending: the bar is played to its end.
+LOOP: the current part loops endlessly.
+PICK: a style or progression change is staged, the bar fills for 1.5 s.
+Armed: beats until the change (IN 4).
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+8D O C TO R H O B E L
+CHANGING THE STYLE
+Turning PRESETS  selects the style: Raw, Atmospheric, Depressive,
+Symphonic, Blackgaze, Dissonant, Nightwatch.
+When stopped the style changes at once; 1.5 seconds after the last turn a
+new song is ready. PLAY  starts it at once.
+While playing the change is staged so the music never breaks off:
+1. The header shows the target style and “PICK”. A bar fills for 1.5 seconds.
+Until then you can keep turning.
+2. Then the change is armed: “IN 4” counts the beats to the switch point.
+3. On the downbeat the new song starts in the new style.
+Where the switch point lies is set in setup under Switch: Bar end, after 4 bars
+or at Part end.
+GOOD TO KNOW Every style remembers what you change in it: tempo, sound,
+key, progression. When you come back, everything is as you left it. Turned
+PRESETS  or ALGORITHM  back to where it was before the change came?
+Then the song that is playing stays (“RAW STAYS”).
+Staged: ATMO, the bar is filling.
+Armed: change in 4 beats.
+CHOOSING THE CHORD PROGRESSION
+Every style has 6 to 8 progressions of its own. Turn ALGORITHM  to choose:
+Auto: each song rolls a progression of its own; riff A and riff B share it,
+except in Dissonant and Nightwatch (default).
+PROG 1 … PROG n: this progression for all chord riffs. It is shown as chord
+names in the sounding key, e.g. “PROG 1 Em Fm Em Dm”.
+When stopped the choice applies at once. While playing it is staged like a
+style change and taken over on the downbeat. The song stays the same, only
+the riffs are rebuilt on the new progression; ALGORITHM can also change the
+length of single parts.
+On the song page the number of a fixed progression appears in front of the
+chords. PROG 1 fixed: the “1” in front of the chords.
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+9D O C TO R H O B E L
+STEERING THE SONG
+Loop
+Tap EDIT : the part playing now repeats endlessly. The header shows
+“LOOP”, the EDIT light is on. Tap again to release the loop and the song con-
+tinues. Every new song starts with the loop off.
+New song
+Hold EDIT  for 1.1 seconds: a new song in the same style at once, with a new
+seed, title and riffs (“NEW SONG”).
+Journey
+What happens after a song ends is set on the album page with K1  Journey.
+The style never changes.
+Off The song starts again.
+Stay A new song in the same key.
+Sometimes New song, in about one case out of three in a related key (home
+key, fourth, fifth, minor third up, whole tone down). Default.
+Often New song, mostly in a related key.
+When the key changes, the header reports “NEW KEY”. Display, chords and key lights
+follow the sounding key. A new song started by hand begins in the style’s home key
+again.
+LOOP in the header: the part repeats.
+Frenzy at 0: the drum feel reads NO DRUMS.
+A FIRST SESSION
+1. Switch on, let the splash pass, PLAY . Raw starts.
+2. PRESETS  one step on: Atmospheric. After 1.5 s the
+header counts down, the new song arrives on the
+downbeat.
+3. On the song page slowly turn up Frenzy: halftime
+becomes double bass, then blast.
+4. Like a riff? Tap EDIT  and the part stays. Hold FX  and
+hold key A#4: a monk choir sings over it.
+5. Tap EDIT  again and the song moves on.
+6. A good song? HOME  until the ALBUM page, then SAVE :
+it is in the album.
+7. Hold EDIT : the next song. Then let it run and enjoy the
+mood screen. Too long to wait? SETUP, K3  Mood after
+to 1 min.
+8. Finally tap SAVE : style, values and album are saved.
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+10D O C TO R H O B E L
+ALBUM
+The first free slot is selected: SAVE stores the song
+there.
+Slot 1 in use: on the right the style of its song, below
+the help for SAVE, EDIT and OCT-.
+HOME  until the ALBUM page: 8 slots for songs you like. K2  Slot picks the
+slot; the first free one is already selected.
+B U T TO N O N  T H E  A L B U M  PA G E
+SAVE Stores the song that is playing in the slot (“STORED” and its title). A
+slot in use asks first: “REPLACE? PRESS SAVE AGAIN”. A second
+SAVE  within 4 seconds replaces it.
+EDIT Loads the song from the slot, with its style (“LOADED” and its title).
+OCT- Song back: brings back the song played before (“BACK” and its
+title), up to eight songs back.
+OCT+ Forward again (“FORWARD”). At either end: “NO SONG BEFORE THIS”
+or “AFTER THIS”.
+What a stored song brings back
+A stored song keeps its seed and, with it, the values that shape it: Key, Scale
+(also a custom scale), Tuning, Force min, progression, Chaos, Lead and Fills,
+plus the key the journey had reached. When you load it, these knobs jump to
+the stored values and SAVE  lights up. Tempo, Frenzy, KVLT and the sound
+still come from the style.
+Songs stored in earlier versions sound the same as before and load as they always
+did.
+Song back
+The list counts only songs that played longer than one bar. It is empty after switch-
+ing off. Missed a good song after holding EDIT ? Album page, OCT- , then SAVE .
+Slot in use: the second SAVE replaces it. OCT-: the song before is back.
+If writing fails, the header says
+“SAVE FAILED”: press SAVE
+again. “WAIT” means a new
+song is still being built; try
+again a moment later.
+K1  Journey on the same page
+sets what follows the end of a
+song (page 10).
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+11D O C TO R H O B E L
+MOOD SCREEN
+Frozen forest, moon, snow. At the very bottom a thin level line. A flash: one of the figures appears and slowly fades.
+If you leave the device alone for a while, the screen
+switches to the mood screen. How long that takes is set in
+setup under Mood after: Never, 10 s (default), 30 s, 1 min,
+3 min. HOME  three times brings it up at once.
+The picture reacts to the music: the wilder the drum feel,
+the denser and faster the snow; during a blast a storm
+rages. A crash lights up the sky.
+Every three to five seconds a corpse-painted figure flashes
+up, a different one each time, picked at random. A crash
+can bring the flash forward.
+Any button brings back the last page, HOME  the song page.
+PLAY  acts immediately. Turning a knob only wakes the
+screen and changes nothing. If you came from the effects,
+the keys stay effects. While a change is staged, and on the
+guide page, the mood screen does not appear.
+TITLE AND LOGO
+Every song gets a title from a word list and a logo of its own in the style of band logos: thorns up and down, mirrored around
+the centre, spears to both sides. Title and logo depend on the seed, so a song from the album comes back with its title and
+logo. Long titles wrap onto two lines.
+F R O S T- 1    ·    M A N U A L T H E  S O N G
+12D O C TO R H O B E L
+Seven styles, seven recipes. Each has its own harmony, song form and production,
+and each remembers your changes.
+Raw
+RAW · 190 BPM · E Phrygian, force minor · 4/4
+Second wave straight from the basement: thin, screeching guitars,
+tremolo chords, blast and skank. Nearly every progression holds the
+semitone above the root (bII), always at the end. KVLT is set high.
+Songs of about 3½ minutes. After the intro it starts with a blast; riff B
+now and then drops into a half-time rhythm.
+Atmospheric
+ATMO · 165 BPM · D Aeolian, major chords VI, III, VII · 6/8, 4/4, 3/4
+Long riffs, a folk melody over a drone, lots of lead, a big room, synth
+pad and wind. Guitars tuned to D.
+Songs of about 5 minutes. Before the last rise the band falls quiet for 8
+bars.
+Depressive
+DSBM · 84 BPM · A Aeolian · 3/4, 4/4, 6/8
+Slow and heavy. Arpeggios instead of tremolo, single notes, ringing
+lead, chords last 2 to 4 bars. No blast: midtempo, halftime, double
+bass. Big reverb.
+Songs of about 5 minutes.
+F R O S T- 1    ·    M A N U A L S T Y L E S
+13D O C TO R H O B E L
+Symphonic
+SYMPH · 175 BPM · D harmonic minor · 4/4, 3/4, 6/8
+Orchestra up front: pad and choir fully up, polished production (KVLT
+10). Major dominant, diminished chords (ii°, vii°), Neapolitan.
+Neoclassical arpeggios over double bass, tremolo over blast.
+One chord per bar, short riffs, riff A as the final goal. The choir carries
+the outro.
+Blackgaze
+GAZE · 160 BPM · F# major (also Lydian) · 4/4, 6/8
+The warm wall: major chords with maj7 and add9, little gain, full char-
+acter, reverb almost all the way up, drums further back. Opens with
+double bass; in about half the songs the climax comes as a long double
+part.
+Little harshness, lots of space: the brightest style.
+Dissonant
+DISSO · 150 BPM · B, scale “Dissonant”, tuned to B · 7/8, 4/4, 3/4
+Orthodox and modern: cells of minor second, tritone and major sev-
+enth as a recurring motif. Riff B in a different time signature, every
+part with its own tempo (70 to 115 %). Dry, snare and bass up front.
+Friction is intended here. Chaos is set high.
+Nightwatch
+NIGHT · 66 BPM · A Dorian · 4/4, 3/4, 6/8
+Dungeon synth without drums: arpeggios, a folk melody over a drone,
+open chords. The bell plays the melody. For falling asleep and as a
+backdrop, best with the sleep timer (setup 2).
+Direct transitions only, nothing jolts you awake. Before the outro the
+first bell melody briefly returns.
+WAR The eighth style (War / Bestial) is switched off for
+now. PRESETS jumps straight from Dissonant to
+Nightwatch. An old save with War loads as Raw.
+RECIPE The values on these cards are the style’s recipe.
+Holding SAVE  restores it (page 26).
+F R O S T- 1    ·    M A N U A L S T Y L E S
+14D O C TO R H O B E L
+The 27 keys (F3 to G5) have four modes. Choose one on the PERFORM page with K1.
+The page’s other knobs apply to playing the keys.
+K N O B VA L U E S E F F E C T
+K1 Keys Hold · Lead · Arranger · Scale What the keys do (shown top right on the page)
+K2 Voicing Power · Minor · Open · Exact One finger gives a power chord, minor chord or open sus2 chord.
+Exact: exactly the keys held, up to 3 notes.
+K3 Grid 8th · 16th · Sextup. · 32nd Picking rate while holding
+K4 – No function
+Hold: one key held, the guitars belong to the keys
+(KEYS PLAYING).
+Hold: tremolo picking by hand
+Hold one or more keys: both rhythm guitars pick in tempo and in the chosen
+Grid. The first pick lands on the grid. The bass follows your lowest note, the
+drums keep going in the style.
+Letting go mutes the strings. It stays quiet until the next downbeat, then the
+generator takes over again. Top right shows “KEYS PLAYING” or
+“GENERATOR PLAYING”.
+Lead: your own melody
+The generator keeps playing the rhythm guitars, your highest held key plays
+the lead guitar on top, in the octave set with OCT-  / OCT+ .
+Ideas for playing
+Stay in key
+The key lights show the root bright and the scale notes dimmed.
+Play only lit keys and you never miss.
+Your own friction
+Voicing Exact and hold two keys a semitone apart: the guitars
+tremolo exactly that second.
+Frenzy by hand
+Grid 32nd and hold one key, add the Blast now effect: an out-
+burst exactly when you want it.
+Lead over the generator
+Key mode Lead, OCT+ once: a high melody over the chords that
+the GUITARS page shows in large type.
+F R O S T- 1    ·    M A N U A L P L AY I N G
+15D O C TO R H O B E L
+Arranger: riff B is requested as the next part (UP
+NEXT).
+Arranger: choosing parts live
+The white keys choose what comes next. The change comes at the end of the
+bar. On the song page the requested part is marked mid-grey, its key lights up
+bright.
+Next jumps to the song’s next part. Loop works like tapping EDIT. New song asks first
+(“NEW SONG? PRESS A4 AGAIN”): press A4 again within 1.5 seconds. The black keys do
+nothing in this mode.
+F3
+Intro
+G3
+Riff A
+A3
+Riff B
+B3
+Riff C
+C4
+Bridge
+D4
+Climax
+E4
+Outro
+F4
+Next
+G4
+Loop
+A4
+New
+B4 C5 D5 E5 F5 G5
+F#3 Ab3 Bb3 C#4 Eb4 F#4 Ab4 Bb4 C#5 Eb5 F#5
+TRY IT: BRIDGE AND RETURN WITH TWO FINGER S ARP , K1  Arranger. The fifth white
+key (C4) calls the bridge, the sixth (D4) the climax, each at the end of the bar. So you
+decide yourself how long it stays quiet.
+Scale: F# has been added, the scale is now called
+Custom.
+Scale: building your own scale
+In this mode the keys play no notes. Each key switches its note (relative to the
+key) in or out of the scale. A fixed scale then becomes “Custom”. The page
+shows the 12 notes from the root with ROOT, ON or OFF.
+The root always stays (“ROOT STAYS”), at least 3 notes remain
+(“AT LEAST 3 NOTES”).
+While playing, the new scale takes effect from the next part
+(“ON, FROM NEXT PART”). Hold EDIT  to start a new song with it right
+away.
+Without a third the generator plays power chords. The mask is
+remembered per style.
+Back to a fixed scale: turn K4  Scale on the KEY page. Holding SAVE
+resets the whole style, the scale included.
+F R O S T- 1    ·    M A N U A L P L AY I N G
+16D O C TO R H O B E L
+KEY
+LFO  twice: KEY. The notes from the root, below
+them the chords of the riff. Tuning is dimmed: in E it
+makes no difference.
+K N O B E F F E C T
+K1 Key Root of the riffs, per style
+K2 Tuning Guitars tuned down: E, D, C, B
+K3 Force min On: every chord is minor. Off: major and minor as the
+scale provides.
+K4 Scale Phrygian, Aeolian, harmonic minor, Phrygian dominant,
+Locrian, Dorian, Dissonant, major, Lydian, Custom
+At the top of the page are the 12 notes from the root: root highlighted, scale notes
+bright, the others dark. The bottom line says whether Force min is on. Key and scale
+belong to the style; the defaults are listed with the styles.
+Tuning is dimmed when all four tunings would give the same lowest note in the sound-
+ing key (for example in E, F, G or A). The value stays and works again in another key.
+KEY LIGHTS
+Root bright, scale notes dimmed, the rest off. In the Hold and Lead modes pressed keys light up bright. In the arranger the
+ten assigned white keys are dimmed, the requested one bright.
+Ideas for key and scale
+Darker
+Scale Phrygian or Locrian with Force min On: every chord mi-
+nor, the half step above the root on top.
+Brighter
+Scale major or Lydian with Force min Off: the major chords
+come through, close to Blackgaze.
+Heavier
+Tuning C or B: the guitars go down, the riffs stay the same.
+Your own scale
+Keys Scale on the PERFORM page: switch single notes on or off,
+the scale is then called Custom.
+F R O S T- 1    ·    M A N U A L P L AY I N G
+17D O C TO R H O B E L
+Pages for the band’s sound, and the mixer that sets all levels in one place. Almost ev-
+ery value belongs to the style and is remembered with it.
+GUITARS
+ENV : GUITARS
+ENV  twice: GUITARS 2
+Both pages show the chords of the current riff as large names, the sounding
+one highlighted, with the drum feel below. That lets you play along on a real
+guitar.
+Guitars 1
+K1 Gain Distortion of the rhythm guitars
+K2 Character Left thin and screeching (90s raw), right full and wide
+K3 Tremolo Generator’s picking: 8ths, 16ths, sextuplets, 32nds
+K4 Doubling How differently the left and right guitars play (timing,
+tuning). More = wider wall.
+Guitars 2
+K1 Guitar 1 Level of the left rhythm guitar (same as in the mixer)
+K2 Guitar 2 Level of the right rhythm guitar (same as in the mixer)
+K3 Lead How often the lead guitar plays a melody
+K4 Lead level Level of the lead (same as in the mixer)
+The octave of the lead is set with OCT-  / OCT+ : −1, 0, +1. It also applies to the keys in
+key mode Lead.
+BACKING BAND Turn Guitar 1 and Guitar 2 to 0: drums, bass and atmo keep play-
+ing, the chords are shown large on the page. Play your own guitar along.
+Sound recipes
+90s raw
+Character 0 to 20, Gain 80, KVLT 90, Doubling 50: thin, screech-
+ing, narrow.
+Modern wall
+Character 70, Gain 90, Doubling 100, KVLT 0: wide and full.
+Shoegaze haze
+Gain 25, Character 100, Tremolo Sextup., plus Reverb 95 and
+Room 100 (ROOM page).
+One guitar alone
+Guitar 2 at 0 and Doubling low: a single, dry rhythm guitar on the
+left, like an old demo.
+F R O S T- 1    ·    M A N U A L S O U N D
+18D O C TO R H O B E L
+BASS
+LFO : BASS. Area: volume curve of one note, dots:
+filter opening on the attack.
+The bass is short and percussive and follows the root, sometimes an octave
+up. In bridges and at the end of a song it rings longer. The graph shows what
+the knobs do: 400 ms from left to right.
+K1 Bass Level (same as in the mixer)
+K2 Decay 20–400 ms: how fast each note dies away
+K3 Filter Base brightness
+K4 Bite How far the filter opens on the attack: the snap
+ROOM AND ATMO
+SEL  three times: ROOM (page 3 of 3).
+K1 Reverb Reverb on guitars and drums
+K2 Room Size: small = rehearsal room, large = cathedral
+K3 Atmo Synth pad in intros, bridges and quiet parts; orchestra and
+choir in Symphonic (same as in the mixer)
+K4 Wind Wind in the background
+The page also shows the four values as long bars. The atmo loops have unequal
+lengths and drift against each other, so the pad never repeats exactly. When you turn
+Atmo above the style’s own value, the guitars make room for the pad and the choir:
+their low body thins out step by step.
+F R O S T- 1    ·    M A N U A L S O U N D
+19D O C TO R H O B E L
+DRUMS
+SEQ : DRUMS. Grid for cymbals, snare, kick; the
+current step white. Top right: feel and time signature.
+K1 Accents Off, Light, On: accents of kick, snare, cymbals and rhythm
+guitars (see below)
+K2 Kick tune 35–80 Hz. Lower = more punch, more boom
+K3 Kick len 20–300 ms. Short = dry and fast
+K4 Kick click The click of the triggered metal kick
+Drums 2 ( SEQ  twice)
+K1 Snare Left noisy, right tonal
+K2 Cymbals How much ride and crash
+K3 Fills How often a fill comes at the end of a part
+K4 Human How humanly the velocity varies
+The drum level is in the mixer ( SEL ). Accents give the bar and the phrase a shape:
+the one strongest, then the beats, then eighths and sixteenths, in an arc over four
+bars. Some styles shift a group now and then (3+3+2). Defaults: On in Raw,
+Atmospheric, Symphonic, Blackgaze and Dissonant, Light in Depressive, Off in
+Nightwatch.
+The feels
+D I S P L AY M E A N I N G
+BLAST Blast beat: kick and snare alternating in 8ths or 16ths, with cymbals
+SKANK Skank beat: kick and snare alternating, punk pulse
+D-BEAT D-beat: the crust groove
+DOUBLE Double bass: kick in 16ths
+HALFTIME Half time, snare on three
+MID Midtempo
+NO DRUMS No drums (intro, outro, Frenzy 0)
+Nightwatch with drums at 0: the kick knobs are
+dimmed.
+The grid has as many steps as the bar has 16ths: 16 in 4/4, 12 in 3/4 and 6/8, 14 in 7/8. At the end of a part a fill may come depending on
+the transition, on the downbeat of a new riff pass a crash.
+F R O S T- 1    ·    M A N U A L S O U N D
+20D O C TO R H O B E L
+MIXER
+SEL : MIXER 1/3. The knobs move the bright half:
+drums, bass, guitar 1, guitar 2.
+SEL  twice: MIXER 2/3. Now the right half: lead, vocals,
+atmo, FX.
+All levels of the band in one place. Eight channels, each with a fader (its
+level, 0–100) and a thin meter beside it that shows what the channel plays
+right now.
+PA G E K 1 K 2 K 3 K 4
+MIXER 1/3 Drums Bass Guitar 1 Guitar 2
+MIXER 2/3 Lead level Vocals Atmo FX level
+The bright half is the one the four knobs control; a line above it marks it.
+Top right, “SEL: 5-8” or “SEL: ROOM” says where SEL  goes next. The third
+press shows the ROOM page.
+The same levels also sit on the instrument pages: guitars on GUITARS 2,
+bass on BASS, atmo on ROOM, effects on EFFECTS. Both places change
+the same value.
+Drums, bass, guitars, lead and atmo belong to the style. Vocals and FX are the
+same for all styles. Holding SEL  for 1.5 seconds resets the half you are looking at
+to the style’s recipe (“MIXER 1-4 RESET”).
+Mixing ideas
+Drums only
+Bass, Guitar 1, Guitar 2, Lead and Atmo to 0: a drum track to re-
+hearse with.
+Wall of sound
+Drums 50, both guitars 90, Atmo 70: the guitars swallow the
+band, as on many second-wave records.
+Ambient
+Drums 0, Bass 30, Atmo 100, then add Storm from the effects.
+Headphones too loud?
+Out level on SETUP 2 lowers the output by 6 or 12 dB after the
+limiter: same sound, more range on the volume knob.
+F R O S T- 1    ·    M A N U A L S O U N D
+21D O C TO R H O B E L
+19 effects for performance. Each sits on its own key: white keys for what the band
+plays, black keys for sound, room and voices.
+EFFECTS: the keys in use, F3 to C5, each with the
+code of its effect. The dark black key (G#4) is free.
+Frenzy latched (line under RAGE), monk choir held.
+Below: the last effect and its group, top right: its key.
+Firing
+Press FX : the EFFECTS page. Now each key fires its effect. FX  again:
+the VOCALS page; a third time: back.
+Hold FX  + key works from any page without leaving it.
+Tap (shorter than 0.3 s): the effect stays on, a line appears on its key. Tap
+again: off.
+Hold: the effect sounds only as long as you hold the key.
+Fill, Bell and Pick slide play once when tapped and end by themselves.
+Held, they keep going.
+Sounding effects are drawn bright and their keys light up; assigned keys glow dimly,
+free keys stay dark (“FREE KEY”). The last effect fired is shown with its full name and
+group (band or sound) below the keyboard, top right its key and “stays on”, “tap: once”
+or “hold or tap” (before the first effect: “hold: play, tap: stays on”), and briefly in the
+header. A drum effect while the drums are at 0 (Nightwatch) shows “DRUMS AT 0”. The
+keys above C5 are not shown: they are free.
+K1 FX level Level of the effects (same as in the mixer)
+K2 Auto-FX How often effects come by themselves (1 to 2 bars each,
+default 20). In a new song they start on a downbeat. The 11
+marked AUTO  take part.
+K3 Auto pool What Auto-FX picks from: All, Band (white keys, never a
+voice) or Sound (black keys). Dimmed when Auto-FX is 0.
+K4 FX reverb Reverb on effects and voices
+The keys
+F3
+BLST
+G3
+HALF
+A3
+RAGE
+B3
+FILL
+C4
+CYMB
+D4
+TOMS
+E4
+MUTE
+F4
+SLID
+G4
+DIVE
+A4
+HARM
+B4
+DISS
+C5
+FDBK
+D5 E5 F5 G5
+REV
+F#3
+FREZ
+G#3
+BSMT
+A#3
+STRM
+C#4
+BELL
+D#4
+WHSP
+F#4 G#4
+CHOR
+A#4 C#5 D#5 F#5
+White = band: F3 to E4 drums and rhythm, F4 to C5 guitar. Black = sound, room and voices. G#4 and everything from C#5 up are free.
+New effects will go to free keys, so the layout stays as it is.
+F R O S T- 1    ·    M A N U A L E F F E C T S
+22D O C TO R H O B E L
+ALL 19 EFFECTS
+Band: drums and rhythm (white)
+BLST F3 Blast now Forces a blast beat
+HALF G3 Halftime Drums at half time
+RAGE A3 Frenzy Blast and tremolo in
+32nds
+FILL B3 Fill Snare and tom roll;
+tap: once AUTO
+CYMB C4 Cymbal wall Crash on every eighth
+AUTO
+TOMS D4 Tom ritual Low toms in a
+Euclidean pattern
+AUTO
+MUTE E4 Palm Mute Muted, percussive
+picking
+Band: guitar (white)
+SLID F4 Pick slide Pick slides down the
+string; tap: once
+AUTO
+DIVE G4 Dive Pitch plunges, like a
+whammy bar AUTO
+HARM A4 Harmony Second voice in
+parallel thirds
+DISS B4 Dissonance The lead grinds on
+top with a minor ninth
+FDBK C5 Feedback Whistling overtone
+above the guitar,
+swells AUTO
+Sound, room, voices (black)
+REV F#3 Reverse Reverb swells
+backwards into the
+downbeat AUTO
+FREZ G#3 Endless reverb Reverb frozen, the
+band plays on
+BSMT A#3 Basement Band-pass like an old
+rehearsal demo
+STRM C#4 Storm Wind swells and
+buries the band AUTO
+BELL D#4 Bell Deep church bell;
+tap: once AUTO
+WHSP F#4 Whisper Whispered words:
+the song title or lines
+from its words AUTO
+CHOR A#4 Monk choir Deep sustained choir
+on “o” AUTO
+Auto pool Band uses Feedback, Pick slide, Fill, Cymbal wall, Tom ritual and Dive; Sound uses Bell, Reverse, Whisper, Monk choir and Storm;
+All uses all eleven. Under very high processor load FROST-1 drops effects so the sound never breaks up.
+Combinations
+Climax
+Hold Blast now and Cymbal wall, add Monk choir on top.
+Ritual
+Latch Halftime, add Tom ritual and Bell, hold Monk choir.
+A song decays
+Latch Basement, then Endless reverb; finish with Storm.
+Funeral march
+Halftime and Bell latched, Frenzy below 30 on the song page,
+Storm at the end.
+F R O S T- 1    ·    M A N U A L E F F E C T S
+23D O C TO R H O B E L
+VOCALS
+FX  twice: VOCALS. The line being whispered right
+now, built from the words of the song.
+Voice Off: Rate, Density and Text are dimmed.
+The vocal layer is a whispering voice that speaks lines in the riff parts: riff A,
+B, C and the climax. Intro, bridge and outro stay instrumental. It is off by de-
+fault in every style; switch it on per style with K1 .
+K N O B VA L U E S
+K1 Voice Off, Whisper
+K2 Rate How fast the sounds come: Sync (one sound per 16th of the
+song), 50%, 100%, 150%
+K3 Density Sparse (one line per 8 bars), Normal (the first 2 bars of a part
+free, a breath every fourth line), Dense (only the first 2 bars
+free), Always
+K4 Text Title (the song title as a chorus), Title+lines (title and new
+lines from its words), Lines
+The words come from the song’s seed, like its title, so the same song whis-
+pers the same lines. The level is the Vocals fader in the mixer; it is the same
+for all styles.
+Whisper, Auto-FX and silence
+Voice Whisper The layer speaks; Auto-FX adds no extra whisper.
+Voice Off Auto-FX may still whisper now and then, unless Auto pool is
+Band. The help line says so: “To stop it: Auto pool Band”.
+No voice at all Voice Off and Auto pool Band (or Auto-FX 0). The Whisper
+key still works by hand.
+The voice is synthesized from a table of speech sounds: it sounds deliberately elec-
+tronic, like a whisper through a radio.
+Ideas for the voice
+Chant
+Text Title, Density Always, Rate Sync: the song title as a hyp-
+notic chant in time with the band.
+A voice in the distance
+Vocals fader 40 in the mixer, FX reverb 90: the whisper sits far
+back in the room.
+Rare words
+Density Sparse, Text Lines: now and then a single line, then si-
+lence again.
+Only by hand
+Voice Off, Auto pool Band: no voice at all, until you hold FX and
+F#4.
+F R O S T- 1    ·    M A N U A L E F F E C T S
+24D O C TO R H O B E L
+Device settings, plus saving, resetting and what the lights mean.
+GLO : SETUP
+GLO  twice: SETUP 2
+Setup
+K1 Speaker Auto: speaker voicing without headphones, full sound with
+them. Off: always full sound. On: always speaker voicing.
+K2 Switch When a staged change lands: Bar end, 4 bars, Part end
+K3 Mood after Never, 10 s, 30 s, 1 min, 3 min without touch
+K4 Lights Key and button lights on or off
+Setup 2
+K1 Sleep Off, 30 min, 60 min, 90 min: after this much playing time
+FROST-1 slowly fades out and stops, in every style. Then the
+screen and the lights go dark until you touch something.
+K2 Out level 0 dB, −6 dB, −12 dB: lowers the output after the limiter. For
+sensitive headphones or a mixer input that clips: same
+sound, more range on MASTER.
+Battery Charge in three bars, low when almost empty, USB power on
+the cable. When the battery is almost empty, the header
+shows “BATTERY LOW” about every five minutes.
+Top right on both pages is the processor load: “CPU % · MAX % · DROPOUTS”. It turns
+red when the peak goes above 90 % or a dropout occurred. It is meant for measuring; in
+normal use FROST-1 runs at about 40 to 50 %.
+GLO  three times: GUIDE, the quick help on the
+device.
+Guide
+The third setup page sums up the buttons at a glance. It has no knobs. While it
+is on screen, no mood screen appears, so it stays put for reference while you
+play.
+F R O S T- 1    ·    M A N U A L S E T U P
+25D O C TO R H O B E L
+SAVING AND RESETTING
+A C T I O N E F F E C T
+SAVE  tap Saves everything: the values of all styles, the current style
+and the album (“SAVED”). The music keeps playing.
+SAVE  hold 1.5 s: the current style returns to its recipe
+(“STYLE RESET SAVE TO KEEP”). Only a SAVE makes it
+permanent.
+Hold page button 1.5 s on ENV , ARP , LFO , SEQ  or SEL  while its page
+is showing: only the page you see goes back, e.g.
+“GUITARS 1 RESET” or “MIXER 1-4 RESET”; on SEL  this
+works for the ROOM page too. From another page, holding
+just turns to it.
+The SAVE button lights while something is unsaved.
+SAVE held: the style is back to its recipe.
+What belongs to the style and what is global
+Remembered per style
+Tempo, Frenzy, KVLT, Chaos · Key, Tuning, Force min, Scale, cus-
+tom scale, progression · all values of guitars, bass, drums (with
+Accents), room and atmo · mixer levels Drums, Bass, Guitar 1/2,
+Lead level, Atmo · Voice, Rate, Density, Text
+The same for all styles
+Keys, Voicing, Grid · FX level, Auto-FX, Auto pool, FX reverb,
+Vocals level · Journey · lead octave · setup (Speaker, Switch, Mood
+after, Lights, Sleep, Out level)
+THE LIGHTS
+L I G H T M E A N I N G
+Page button The page you are on (HOME for song, album and mood)
+PLAY  green Playing. Blinks while the last bar finishes.
+SAVE Unsaved changes
+EDIT Loop is active
+Keys Root bright, scale notes dimmed. In effect mode: sounding effects bright, assigned keys dimmed, free keys
+off. In the arranger: assigned white keys dimmed, the requested one bright.
+F R O S T- 1    ·    M A N U A L S E T U P
+26D O C TO R H O B E L
+Everything important on one page.
+B U T TO N TA P H O L D
+PLAY Play · end of bar ·
+twice: off at once
+–
+EDIT Loop on/off · album:
+load
+New song (1.1 s)
+SAVE Save · album: keep Style reset (1.5 s)
+HOME Song › Album › Mood
+(on release)
++ SELECT: tempo
+FX Effects / Vocals + key: effect
+ENV Guitars 1 / 2 Reset page
+ARP Perform Reset page
+LFO Bass / Key Reset page
+SEQ Drums 1 / 2 Reset page
+SEL Mixer / 5–8 / Room Reset page
+GLO Setup / Setup 2 /
+Guide
+–
+OCT- OCT+ Octave of the lead ·
+album: song back /
+forward
+–
+K N O B F U N C T I O N
+PRESETS Style (staged while playing)
+ALGORITHM Progression: Auto, 1 … n
+SELECT Step through pages
+K1 – K4 Values of the page
+Grey knobs (the value stays)
+Auto pool when Auto-FX is 0
+Rate, Density, Text when Voice is Off
+Decay (bass), Fills always in Nightwatch
+Kick, Snare, Cymbals, Human in Nightwatch with Drums at 0
+Tuning when every tuning gives the
+same lowest note in the key
+Messages
+“END AT BAR END” Stops at end of bar
+“LOOP ON: THE PART LOOPS” The part loops
+“NEW SONG” New seed in the same style
+“NEW KEY” The journey moved the key
+“UP NEXT …” Arranger: part requested
+“ROOT STAYS” The root is always in the
+scale
+“STORED” Song kept in the album slot
+“REPLACE? PRESS SAVE AGAIN” Slot in use: a second SAVE
+within 4 s replaces it
+“BACK” / “FORWARD” Album: song back or
+forward
+“NO SONG” No song before or after this
+one
+“SAVED” Everything saved
+“SAVE FAILED” Saving failed, press SAVE
+again
+“FREE KEY” No effect on this key (yet)
+“DRUMS AT 0” Drum effect, but the drums
+are at 0
+“RAW STAYS” Style turned back: the song
+stays
+“PRESS PLAY” Stopped: the keys play
+nothing
+“BATTERY LOW” Charge the FM-1 soon
+F R O S T- 1    ·    M A N U A L R E F E R E N C E
+27D O C TO R H O B E L
+TROUBLESHOOTING
+No sound after start Nothing plays by itself: press PLAY . Turn up MASTER.
+Quiet and thin Speaker voicing is limited on purpose. Use headphones or line out.
+Style does not change at once While playing it is staged: wait 1.5 s, the change comes on the downbeat.
+Song messed up Hold SAVE : style back to its recipe.
+Too loud on headphones Set Out level on SETUP 2 to −6 or −12 dB.
+A knob is grey It has no effect right now; the help line says why.
+Missed a good song Album page, OCT- : the songs before come back (up to eight).
+MIDI FROST-1 sends and receives no MIDI. The browser asks for MIDI access only to install.
+LICENCE AND CREDITS
+FROST-1 is licensed under the Mozilla Public License 2.0.
+Copyright © 2026 DoctorHobel. Source code:
+github.com/DoctorHobel/frost-1
+The corpse-paint figures were made by the author with
+Adobe Firefly.
+Unofficial. Not affiliated with or supported by M-VAVE or JieLi.
+Use at your own risk; the stock firmware can be restored at any
+time from the install page.
+Built on
+fm1-base Charles Vestal (MPL-2.0): platform,
+installer, simulator
+felucca-bsp Leo Kuroshita, Hügelton Instruments
+(MPL-2.0)
+ZENITH-1 Model for structure and controls
+Freeverb Jezar at Dreampoint (public domain):
+reverb delays
+fm1-build zvenson: the shared builder
+klattsch Tony Gies (MIT): phoneme table of the
+whisper voice
+F R O S T- 1    ·    M A N U A L R E F E R E N C E
+D O C T O R H O B E L . G I T H U B . I O / F R O S T - 1
+28D O C TO R H O B E L

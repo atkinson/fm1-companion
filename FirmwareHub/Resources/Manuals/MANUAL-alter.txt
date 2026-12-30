@@ -1,0 +1,124 @@
+Source: https://forban5929.github.io/Alter-FM1/editor/guide.html
+Firmware: ALTER (alter)
+Licence: GPL-3.0
+
+ALTER controls guide
+
+ALTER
+Controls guide
+for the M-VAVE FM-1
+
+The panel
+The keys
+Dice
+Song
+
+Save & names
+Menus
+Combos
+
+Companion page
+
+DAY
+
+The panel
+0
+
+The FM-1 as ALTER uses it. A page button
+tapped
+opens its quick page (the four knobs change with it);
+
+held 0.5 s
+opens its menu. HOME tapped always brings you back to the three circles.
+
+The keys
+I
+
+Two rows: the 11 upper keys (the "black" ones) and the 16 lower ones (the "white" ones). On the circles' view
+(no menu open) they play ALTER, not notes.
+
+The dice
+X
+
+The three DICE keys (lower row, keys 5 6 7) each draw for their own circle. What a die draws depends on
+what you hold with it.
+
+Song
+XX
+
+Three slots A B C keep the
+rhythms
+of the three circles (steps, lanes, ranges, the dice's draw, REC's
+moves, the mutes). The sounds stay as they are. A slot always starts at the next bar, every circle from its step 1.
+What you change while a slot plays stays in it (until power-off; SAVE held + its key keeps it for good).
+
+On the screen
+
+Save & names
+XXI
+
+SAVE opens the SAVE page: 3 tabs (ALGORITHM) — SCENES A, SCENES B, SCENES C — of 16 slots each (48 scenes).
+A
+scene
+is everything (sounds, rhythms, effects, REC, ranges, what the dice, CHAOS and CHAOS TOTAL drew, the chord PROG; a TURING comes back frozen as it was). For variations of the rhythms, use SONG's slots A B C.
+
+Backup
+(companion page, v1.25):
+Backup…
+saves into one file every USER scene, SONG's slots A B C and its chain,
+the MIDI LEARN links and the SYSTEM settings.
+Restore…
+opens that file and asks what to put back (bank A, B, C, SONG,
+MIDI LEARN, SYSTEM); what you tick replaces what the FM-1 holds there. The FM-1 stops playing while it reads or writes
+(about 20 s); some SYSTEM settings take effect after a restart.
+
+USER sounds
+(v1.26): the SAVE page's 4th tab,
+SOUNDS
+(ALGORITHM), has 16 places U01..U16. SAVE
+
+held
+on one opens its NAME (4 letters, KNOB 1-4), SAVE stores the
+chosen circle's
+sound there (engine, its eight knobs,
+envelope, LEVEL, RUMBLE); a tap loads it on the chosen circle. PRESETS turns through them after the factory sounds (the
+empty ones skipped). In the companion page: the USER group of each sound list, and
+Store…
+beside it.
+On the BETA page,
+Propose…
+sends a circle's sound (a name, a new sound or which factory sound it replaces, a note)
+to ALTER's author: it may become a factory sound in the next version.
+
+Updating ALTER keeps everything
+: the update writes only the firmware itself, never your USER scenes and
+sounds, SONG, MIDI LEARN links or SYSTEM settings (checked at every new version, from the last published one). A Backup
+before a big update costs nothing anyway.
+
+MIDI learn
+XIX
+
+Any MIDI controller (USB or TRS) can drive ALTER.
+HOME held
+opens SYSTEM; ALGORITHM to the
+
+LEARN
+tab (also on the companion page: its Learn tab). Its first row, GROUP (KNOB 1), picks what the list shows. SELECT a row, turn
+KNOB 1 right
+:
+it says WAITING — move a knob or press a pad on your controller: linked. KNOB 1 left clears the row's link.
+
+Pages & menus
+XVII
+
+Combos & safety
+XI
+
+ALTER is free firmware (GPL-3.0) built on Felucca ·
+
+github.com/Forban5929/Alter-FM1
+·
+
+Install ALTER
+·
+Web emulator

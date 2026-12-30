@@ -1,0 +1,864 @@
+Source: https://luigirossi-music.github.io/fm1-tonic/emu/#cheat
+Firmware: FM1 TONIC (fm1tonic)
+Licence: GPL-3.0
+
+FM1 TONIC · firmware emulator
+
+WHAT'S NEW
+✕
+What's new in version 1.9.13
+Bug fixes
+Parameter locks now work properly.
+Bug fixes
+Song Edit now follows the song during play.
+Bug fixes
+Parameter locks and automation recording fixed.
+What's new in version 1.9.12
+Paste from Patternarium
+paste a preset from Patternarium into the FM1 Tonic editor and send it directly to your FM1 Tonic. It now works.
+Minor bug fixes
+What's new in version 1.9.11
+New: the FM1 Tonic web editor
+a page in your browser, next to this one (Editor, in the header menu). Drop, choose or paste presets (also copied from Patternarium), see which of the 30 places are used on the FM-1, and send them over USB with the blue SEND TO FM1 button.
+Preset packs in the editor
+press PACKS, browse a pack on the FM-1 screen, hear every preset with the green PLAY button (or the space bar), and send one preset or the whole pack to your FM-1.
+Added Pack: Ibiza Old School
+Added Pack: Berlin Spots
+Added Pack: Technostalgia
+A tidier emulator page
+a new header menu (Install & Backup, Tools, What's new, Future updates, User manual, Cheat sheet), shorter instructions, and Read more triangles.
+What's new in version 1.9.10
+Connect two FM-1 over USB-C
+GLO > USB HOST: a second FM-1 follows your tempo and play / stop, no computer needed. (Know more: manual, chapter 6, Connect two FM-1 over USB-C, English manual for now)
+Sound closer to Microtonic
+the engine is calibrated: voices are about 3 dB quieter, velocity hits louder. (Know more: manual, chapter 8, The engine)
+CLOCK OUT on by default
+on a new unit and after a factory reset. (Know more: manual, chapter 3, GLO, The ones that are not obvious)
+A follower stops when the clock stops
+it says CLOCK LOST: STOPPED. (Know more: manual, chapter 6, Lights, MIDI and USB)
+Sidechain: smoother swell, true GR bar
+(Know more: manual, chapter 3, FX, SIDECHAIN)
+Song edit page: new look
+(Know more: manual, chapter 4, Song mode)
+Various fixes in the web page
+What's new in version 1.9.9
+Press the FM-1 buttons and turn its knobs from a MIDI controller
+the remote panel (GLO > REMOTE MIDI CH) now also holds the 14 buttons and the 7 knobs of the FM-1. Pads: notes 80 to 93 (or CC 80 to 93) are FX, SEL, ENV, LFO, EDIT, GLO, HOME, SAVE, ARP, SEQ, PLAY, REC, OCT- and OCT+; a pad press is the press of the button, so every page change and every button combination works. ACCENT, FILL and FUNC are notes 96, 95 and 94 (and CC 96, 95, 94); the keys of notes 73, 75 and 78 still work. Knobs: CC 70 to 76 (absolute) or CC 60 to 66 (relative) are SELECT, ALGORITHM, PRESET, K1, K2, K3 and K4, and they work on every page and in every question like the real knobs. The FM-1 sends the state of its button lights back as notes, so pads that light from MIDI follow the lit buttons.
+New manual section: Connect an Arturia BeatStep Pro
+the Pro is set in Control mode with Arturia's MIDI Control Center. The section sits next to Connect a Digitakt or Digitone and gives a suggested layout: the knobs K1 to K4, ALGORITHM and SELECT on 6 of the 16 knobs, your most important sound parameters on the other 10, and the 14 buttons on pads. Both new sections are in the table of contents.
+MIDI tables split in two
+CC per parameter (the sound) and, in the new section Remote panel: buttons and knobs, Notes and CC per button and CC per knob.
+A turned knob shows its value in a box, and can grow 35 %
+a knob that used to zoom over the whole screen now shows its name and value in a box, like the sliders (K1 and K2 in the bottom half, K3 and K4 in the top half). GLO > ZOOM KNOB is back: YES makes the turned K3 or K4 knob grow 35 % where it sits, with the same look as the other knobs, only bigger; NO keeps its size. The turned pan knob of the GLOBAL MIXER obeys the same setting (it used to grow even with NO) and grows 90 % with YES. The SONG screen shows no box.
+PERFORM and PATTERNS titles, and a new pattern page
+with PERFORM LOOK = SQUARES (the default) the PERFORM page now says PERFORM at the top and the pattern page (SEQ, second press) says PATTERNS. The pattern page has a new look: two fixed pads like those of PERFORM, the pattern playing now on the left (NOW) and the next one on the right (NEXT); nothing slides any more. When you cue a pattern its purple pad fades in and then breathes slowly; with no pattern cued the right slot is empty.
+A and B lights at the two ends of the SOUND MORPH slider
+on the PERFORM page the round A and B lights now sit level with the slider, one at each end, and the slider is a little shorter to give them room. They light as before: A when the slider is not all the way at B, B when it is not all the way at A.
+ALTER B? asks again at every move, then waits 15 seconds
+while sound A and sound B are the same, every move of the A / B slider asks ALTER B?. Once it has asked, it does not ask again for 15 seconds, whatever you answered. This replaces the 1.9.8 rule that a NO was kept until the next start-up. If even one setting of one track in B differs from A, the question does not come, and a MIDI CC never asks.
+User manual: all six languages are up to date
+English, Spanish, Italian, French, Portuguese and German have the same text again: the value box and zoom knob, the remote panel with its buttons and knobs, the BeatStep Pro section and ALTER B?.
+What's new in version 1.9.8
+Song mode in the FM1 Tonic look
+the song screen now has the same look as the rest of the firmware: every bar is a rounded card and the bar under the cursor is a raised blue pad. The headings BAR, PATTERN and REPEAT sit over their columns, and the three knobs at the bottom are the skin knobs with BAR, PTN and RPT inside. A repeat is written X2 to X16, then LOOP.
+Old skins removed from the firmware
+GREEN, AMBER, CYAN, RED, MONO and TONIC are deleted from the firmware, which makes room for new functions. They were already gone from the THEME row; a unit that still had one of them starts on GRIGIOTONIC, and saved projects load as before.
+Keyboard note off removed for now
+on the ARP page a key starts the sound and the sound plays its own decay again, as before. The note off is taken out for the moment and will be redone in a future update. Recording notes with REC + PLAY is unchanged.
+A / B IDENTICAL, ALTER B?
+when you move the A / B slider and sound B is still the same as sound A on every track, the FM-1 asks ALTER B? (OCT+ yes, OCT- no) in big letters on the whole screen, so that B is not a copy of A by mistake. Yes gives sound B of all eight tracks a small variation (like ALTER; sound A and the slider do not change), so you can morph at once. No is kept in mind: the question does not come again until the next start-up, or until A and B have been different and are the same again. A MIDI CC never asks. The English manual describes it; the other languages are still to be translated.
+Two new manual sections
+Copy and paste everything (the whole pattern, one track's steps, one track's sound, one page of a sound, undo) and Random and alter (random and alter of one track or all 8), each with a cheat sheet at the end and both in the table of contents.
+Hold SEQ to stop the sounds
+the way to cut every sound that is still ringing moves from PLAY to SEQ: hold SEQ for about 0.6 s and the sounds fade out, the sequencer stops and the message SOUNDS STOPPED shows. The page does not change, and a short press of SEQ still changes the page. PLAY is only start / stop now (the two quick presses are gone). SEQ has no help card any more.
+A / B slider on ALGORITHM
+on the PERFORM page the ALGORITHM knob now moves the A / B slider (big steps, the sound glides), the job SELECT had there. On every other page hold ACCENT and turn ALGORITHM (it was ACCENT + SELECT). The pattern page (SEQ, second press) is unchanged: SELECT moves the slider there. SELECT on PERFORM goes on to the REVERB and DELAY pages again.
+The MUTE / SOLO page is gone
+turning ALGORITHM on PERFORM no longer opens the second page with the eight boxes: the room is used by the A / B slider. Mute and solo work as before with the black keys 1 to 8 on PERFORM (FUNC = MUTE mode, FILL = SOLO mode).
+What's new in version 1.9.7
+A / B bar in the header
+the tiny A / B slider in the top line is now a fat bar that always starts from the middle: the blue fill runs from the middle to the left (more A) or to the right (more B), a marker shows where it ends, and a big A and B sit on the two sides (the side that sounds is the bright letter). While the sequencer plays, the bar pulses with the tempo. It works exactly as before: SELECT on the PERFORM pattern page, ACCENT + SELECT on the other pages.
+A / B bar: fine and fast
+the A / B bar now follows how fast you turn: turned slowly it moves 1 value a click (fine control), turned quickly it speeds up, so the whole bar is crossed in a few clicks.
+RANDOM ALL is a diamond
+the RANDOM ALL button on the GLO first page (VEL) is now a diamond (a square turned 45 degrees) instead of a round button, so it cannot be mistaken for the single RANDOM button, which stays round.
+RNDM becomes ALTR
+while you hold a track key (black keys 1 to 8) on the SEL page, or track key 8 on the GLO first page, the RNDM button says ALTR, because turning knob 4 then ALTERS the sound instead of randomizing it.
+ALTER of one track is heard
+when you ALTER a single track (SEL page, hold a track key + turn knob 4) and the sequencer is stopped, the altered sound plays, just like the single RANDOM. While the pattern plays you hear it in the pattern. ALTER ALL stays silent, like RANDOM ALL.
+Copy one track's pattern
+hold FUNC + ACCENT, hold a track key (black keys 1 to 8) and press a white key (a pattern): that track of that pattern is copied (message T3 P5 COPIED). The COPY-PASTE MODE starts as for a whole pattern: the white keys blink and the screen says PRESS PATTERN TO PASTE. A white key then pastes only that track (steps, accents, fills, late offsets, notes, motion and chance) into that pattern; the other tracks of the pattern stay.
+White keys are white
+in the web emulator and in the manual's panel picture the 16 white keys are now really white, and the blue line inside each key is its light: it is the only part that lights or blinks (as on the FM-1). A white rectangle around the keys carries the label WHITE KEYS = TRIGS / PATTERNS (trigs normally, patterns with FUNC), on the black tray.
+A / B slider: MIDI CC 115 and big steps on PERFORM
+MIDI CC 115 now moves the A / B slider (0 = A, 127 = B): one slider for the whole kit, so it works on any track or channel the CC mode accepts. On the PERFORM page and the pattern page, SELECT now moves the slider in big steps: one click = 4 values (the ends are exactly 0 and 127) and a quick turn 2 or 3 clicks at once, so the whole slider is crossed in about 32 slow or 11 quick clicks instead of 127. The sound glides between the places (and after a CC), so it stays smooth. ACCENT + SELECT stays fine, 1 value a click.
+Smoother pattern pad movement
+on the PERFORM page and the pattern page, when the next pattern is cued, the blue pad now glides to the left in one smooth, soft-landing movement instead of stepping in a straight line. It moves the same at any frame rate. The purple pad is as before.
+User manual: English is up to date
+the English manual now describes everything new in 1.9.6 and 1.9.7: the new header and the A / B bar, the pattern pads and PERFORM LOOK, ALTER (one track or all eight) and the ALTR button, the diamond RANDOM ALL, the GLOBAL knob order (tempo first), the two quick PLAY presses, the 1 second CLEAR ALL, AUTOSAVE OFF keeping your sound, copying one track of a pattern, and note on / note off on the ARP page. It also fixes the two random rows that were swapped. The other languages are done too (see below).
+User manual: Spanish is up to date
+the Spanish manual (Español) now has everything the English one has: the new header and the A / B bar, the A / B sound morph and lock chapter, the Record and sequencer mode and Song mode chapters, PERFORM LOOK, ALTER and RANDOM ALL, the GLOBAL knob order, the two quick PLAY presses, CLEAR ALL PATTERNS, copying one track of a pattern, note on / note off on the ARP page and AUTOSAVE OFF keeping your sound.
+User manual: Italian is up to date
+the Italian manual (Italiano) now has everything the English one has: the new header and the A / B bar, the A / B sound morph and lock chapter, the Record and sequencer mode and Song mode chapters, PERFORM LOOK, ALTER and RANDOM ALL, the GLOBAL knob order, the two quick PLAY presses, CLEAR ALL PATTERNS, copying one track of a pattern, note on / note off on the ARP page and AUTOSAVE OFF keeping your sound.
+User manual: French is up to date
+The French manual (Français) now has everything the English one has: the new header and the A / B bar, the A / B sound morph and lock chapter, the Record and sequencer mode and Song mode chapters, PERFORM LOOK, ALTER and RANDOM ALL, the GLOBAL knob order, the two quick PLAY presses, CLEAR ALL PATTERNS, copying one track of a pattern, note on / note off on the ARP page and AUTOSAVE OFF keeping your sound.
+User manual: Portuguese and German are up to date
+The Portuguese manual (Português) and the German manual (Deutsch) now have everything the English one has: the new header and the A / B bar, the A / B sound morph and lock chapter, the Record and sequencer mode and Song mode chapters, PERFORM LOOK, ALTER and RANDOM ALL, the GLOBAL knob order, the two quick PLAY presses, CLEAR ALL PATTERNS, copying one track of a pattern, note on / note off on the ARP page and AUTOSAVE OFF keeping your sound. All six languages now have the same text.
+What's new in version 1.9.6
+A / B sound morph
+every track now keeps two sounds, A and B, and ONE slider morphs all eight tracks between them: you hear A at the left end, B at the right end and a smooth blend in between. On the PERFORM page and on the PATTERN page (SEQ, second press) the slider moves with the SELECT knob; on every other page hold ACCENT and turn SELECT. To make your B sound, put the slider at the right end and edit: at the place of one of the two sounds you change that sound; anywhere else the older of the two sounds moves to where the slider is, and the other knobs of the track keep what you were hearing, so nothing jumps. LEVEL, PAN and the SENDS are not morphed, and the settings you choose (a wave shape, for example) switch at the half. Both sounds are saved with the project, the autosave, the backups and every SAVE AS preset; older projects and presets load as they were.
+A / B lock for every track
+on the NOISE FILTER page (LFO button) knob 4 is the lock of the selected track: turn right for OPEN, then A, then B (turn left to go back; ENV held + turn = OPEN). A locked track ignores the slider and plays its own A or its own B, and what you edit goes to that sound only; the other tracks keep following the slider. The lock is saved with each pattern, so a pattern change brings the locks of the new pattern at once. The locks are not part of a SAVE AS preset.
+The SOUND MORPH slider on the PERFORM page, and a new header
+the PERFORM page has the SOUND MORPH slider under the pattern number, above the knobs. On the other pages the header (the top line) now shows only the A / B slider and the battery; hold FUNC to see the pattern, the bank and the track (with the tempo, the play triangle and the REC dot). The PERFORM and ARP pages keep their header.
+Pattern pads
+on the PERFORM page and on the PATTERN page the pattern number is now a raised blue pad (P1), and when you cue another pattern the pad slides to the left and a purple pad with the next pattern blinks on the right. In the GLO settings list, PERFORM LOOK = NUMBER brings the big number back; SQUARES (the pads) is the default, also for older projects.
+ALTER: one track or all
+ALTER makes a small change to a sound (about 6 % of each range; level, pan, sends and choices are not touched). On the SEL page (PITCH MOD) hold a track key (black keys 1 to 8) and turn knob 4: ALTER of that track only. On the GLO first page (VELOCITY) hold track key 8 and turn knob 4: ALTER of all eight tracks. Knob 4 alone shows a reminder.
+GLOBAL page: tempo first
+knob 1 is the TEMPO and knob 2 is QUANTIZATION (they were swapped), knob 3 is FILL RATE as before. The tempo is a big number on a raised pad in the middle of the page.
+Two quick PLAY presses stop the sounds
+press PLAY twice quickly (within half a second) and every sound that is still ringing fades out at once, the sequencer stops, and the message SOUNDS STOPPED shows. A single press starts and stops as before. It saves you from long, loud sounds.
+CLEAR ALL PATTERNS: hold 1 second
+fUNC + PLAY held for 1 second (it was 3) turns CLEAR PATTERN? into CLEAR ALL PATTERNS?, and after YES the sequencer goes to pattern 1.
+AUTOSAVE OFF keeps your sound
+with AUTOSAVE OFF the patterns still wait for SAVE, but the sound, the two A / B sounds and the slider are now kept by themselves a moment after you change them, so a power cut no longer loses them.
+CLEAR PATTERN from the start
+the red CLEAR PATTERN button under REC / PLAY of the emulator is now there as soon as the page opens (it used to appear only after the first PLAY).
+User manual: English describes the A / B morph and lock
+the English manual now has a chapter on the A / B sound morph and the A / B lock. The other languages are not in the manual yet.
+What's new in version 1.9.5
+A simpler GLOBAL page
+the three sliders are gone. The TEMPO is a big number in the middle of the page, turned with knob 2. Knob 1 is QUANTIZATION (it shows its big value when you turn it) and knob 3 is FILL RATE, as before; knob 4 is free. SWING is no longer on this page: it stays on the SEQ page (knob 4) and in the SWING setting.
+GLOBAL and MEMORY swap places
+on the GLO button, GLOBAL is now the 4th press (VEL, MIXER, COMP, GLOBAL) and the MEMORY page is behind it: turn ALGORITHM right to see MEMORY, left to come back to GLOBAL. The next GLO press still opens the SETTINGS list.
+NEROTONIC: clearer RNDM buttons
+on the dark skin the RNDM letters are white on the blue button (GLO first page) and black on the purple button (SEL page), so both read well.
+RANDOM ALL stays silent
+RANDOM ALL no longer plays one track to hear it (one voice says nothing about eight new sounds); the single RANDOM still plays the new sound when the pattern is stopped.
+The two RANDOM buttons swap places
+RANDOM ALL is now on the GLO first page: hold FILL and turn knob 4 (FILL is an extra safety layer, knob 4 alone or with FUNC only shows a reminder). The random sound for the selected track is now on the SEL page: hold FUNC and turn knob 4. The button colours stay where they were (blue on the GLO page, purple on the SEL page).
+LOW CUT ring: the mirror of HIGH CUT
+on the HOME page (MIX 2) and in its zoom, the LOW CUT ring is lit all round at 20 Hz (nothing cut) and goes grey, with no colour, at 663 Hz; the HIGH CUT ring is lit at its open end (22 kHz) and empties as you turn it left, so the two now move the same way.
+User manual
+the GLOBAL and MEMORY rows and the GLO order, in all languages.
+What's new in version 1.9.4
+Skin and screen colour are two settings
+in the SETTINGS list, THEME is the skin (GRIGIOTONIC or NEROTONIC) and the new SCREEN COLOUR row under it is the light colour: ROSSO, ARANCIO, GIALLO, VERDE, BLU or VIOLA. Mix them as you like: GRIGIOTONIC can now be red, orange, yellow, green or violet too (BLU is the colour it always had). A unit that had a NEROTONIC colour keeps it.
+Old skins are gone from the THEME row
+THEME now offers only GRIGIOTONIC and NEROTONIC. A unit that still had one of the old skins (GREEN, AMBER, CYAN, RED, MONO, TONIC) starts on GRIGIOTONIC.
+Install page: other firmware
+if your FM-1 runs firmware we do not recognize, the Install page shows a red warning (back up your FM-1 first, everything on it could be lost) and asks you to tick a box once; then Install works with no more warnings. The original M-VAVE firmware and FM1 Tonic are recognized as before.
+User manual
+the THEME and SCREEN COLOUR rows, in all languages.
+What's new in version 1.9.3
+Zoom: bigger names and values
+when you turn a knob, the grey name and the value are bigger, so the value is easy to read.
+PITCH MOD RATE shows its unit
+ms when the shape is DECAY, Hz (kHz) when it is SINE or RANDOM.
+First pitch shape named DECAY
+on the PITCH MOD page (the NOISE ENVELOPE page keeps EXPONENTIAL).
+NEROTONIC VIOLA
+the last NEROTONIC colour is now a bluish purple called VIOLA (it was ROSA, a pink).
+NEROTONIC: cleaner waveform buttons
+the unlit round mode buttons no longer sit in a grey smudge: only a faint thin shadow is left.
+User manual
+new Clave recipe and every RATE written as the screen shows it, in all languages.
+What's new in version 1.9.2
+NEROTONIC
+a dark skin with a black ground, white words, and the light colour you choose. In the SETTINGS list, turn THEME to NEROTONIC (since 1.9.4 the colour is the SCREEN COLOUR row under it: ROSSO, ARANCIO, GIALLO, VERDE, BLU or VIOLA).
+LOUD is louder
+OUTPUT = LOUD now gives about 6 dB more level, caught by the master limiter (with LIMIT on). NORMAL is unchanged.
+Starts on the OSCILLATOR page
+when you switch on the FM-1, and in the emulator on the web page, it opens on the OSCILLATOR page.
+Mode names: EXPONENTIAL is bigger
+on the PITCH MOD and NOISE ENVELOPE pages the name EXPONENTIAL now has the same size as SINE, RANDOM and the other names.
+User manual
+updated to the new functions, in all languages.
+What's new in version 1.9.1
+CHORUS
+a new effect on the SENDS page: knob 3 is the chorus send of the selected track, shown with blue diamonds that come out from behind the middle one as you turn it up. Every track has its own send, saved with the project, the autosave, the backups and the presets. A wide, full chorus.
+MIDI: CC 114 = chorus send
+a controller can set the chorus send of a track (0-127), the same as knob 3 on the SENDS page.
+SIDECHAIN has its own page
+in the GRIGIOTONIC theme: knob 1 is the THRESHOLD, knob 2 the INPUT track. The blue animation is the live level of the input track with a tick that holds its peak, and the purple bar on the right shows only the gain reduction.
+SENDS knob 4 = SIDECHAIN THRESHOLD
+turning it takes you to the SIDECHAIN page, where you choose the input. ALGORITHM opens the same page. No knob of the SENDS page zooms.
+Blinking triangles
+every triangle hint blinks at the same speed as the one on the PERFORM page. The SIDECHAIN page has a way-back triangle pointing left.
+GLOBAL page moved
+GLOBAL (RATE, SWING, FILL RATE, TEMPO) is now the second page of GLO > MEMORY: press GLO until MEMORY, then turn ALGORITHM right (left goes back). HOME has two pages, MIX 2 and PERFORM.
+MEMORY page: new look
+GLO > MEMORY (in the GRIGIOTONIC theme) shows a pill that fills with blue as the project memory fills. The percentage sits on the fill, a purple line marks 90 %, and from 90 % the pill turns purple and says NEARLY FULL (FULL at 100 %).
+Mode names
+on the OSCILLATOR, NOISE FILTER, NOISE ENVELOPE and PITCH MOD pages, turning knob 1 shows the name of the waveform, the filter, the envelope or the pitch shape (EXPONENTIAL, SINE, RANDOM) in the box at the bottom, as the Hz box does for knob 2.
+Song REPEAT up to x16
+in song mode a line can repeat from x1 to x16 times (it was x1 to x8), then LOOP.
+Update check on the web page
+when your FM-1 is plugged in and the page may use MIDI, it tells you if a newer FM1 Tonic is out and offers the backup and the update (Chrome or Edge).
+Changed items are greyed
+an older What's new item that no longer applies is greyed, with a note and a link to read more in the version that changed it.
+User manual
+updated to the new functions, in all languages.
+What's new in version 1.8h
+TRIG % only while the step is held
+the big TRIG % screen goes away as soon as you let go of the step.
+Simple SAVE: one screen
+SAVE shows SAVE HERE? with the place number and the project's name. SELECT picks another place (1-30), ALGORITHM makes another name, OCT+ saves, OCT- cancels. The old CHOOSE SLOT step is gone.
+SELECT and ALGORITHM swapped on SEQ and ARP
+SELECT is now the track, ALGORITHM is the step page.
+ARP knobs
+K2 is AUTOSCROLL (like on SEQ), K4 is OCTAVE.
+Swing is global
+a new GLO setting SWING: GLOBAL or PER PATTERN. GLOBAL is the default.
+Same top bar on every page
+three chips: the pattern, PATTERN BANK 1 or 2 (red in bank 2) and the track, with no page name. The battery is bigger.
+Manual
+a Patterns section, and quick cheat sheets for Patterns, Song mode and Saving.
+What's new in version 1.8e
+ARP page: new look
+a piano keyboard on the left, your notes as round balls with soft tails in the sequencer colours; OCT- / OCT+ move the octave you see, and notes of another octave are pale with +1 or -1.
+Pattern bank (beta)
+hold FUNC and turn SELECT to choose patterns 1-16 or 17-32 on SEQ, ARP, SONG and HOME. Bank 2 is a beta: a saved project still keeps only patterns 1-16, so patterns 17-32 are lost when you save and load.
+New top bar on SEQ and ARP
+three chips: the pattern, PATTERN BANK 1 or 2 (red in bank 2) and the track.
+REC dot in the top bar
+on every page the red dot now blinks like the REC button.
+What's new in version 1.8d
+Projects keep patterns 1-16
+a project you save (SAVE, quick save or rename) now keeps all 16 patterns. Before, only patterns 1-8 were kept and 9-16 came back empty. Older projects and the factory presets load as before.
+Clear all patterns
+hold FUNC and PLAY for 3 seconds: the usual CLEAR PATTERN? appears first, then after 3 seconds it changes to CLEAR ALL PATTERNS? with [OCT-] NO and [OCT+] YES. OCT+ empties every pattern (trigs, accents, fills, notes, microtiming) and keeps your sounds, presets, song and settings. A short tap works as before.
+Mixer: solo and audition
+on the GLO mixer a black key is now SOLO (several at once, FILL clears them all), and FUNC held + a black key 1-8 plays that track so you can hear it, without changing anything. The mixer has no mute any more: mute stays on PERFORM and the pattern page.
+Song patterns: see which are empty
+on the song patterns screen (FUNC + SEQ on an empty song) the white keys 1-16 light up when the pattern has notes and stay dark when it is empty.
+30 places
+the PRESETS knob now turns through 30 places (before: 40). Places 1 and 2 are demo presets; places 3-30 are yours, and you can save over the demos too.
+A project keeps its song, knob moves and ARP notes
+SAVE, quick save and rename now store the song, the recorded knob moves and the per-step ARP notes together with the project, and loading it brings them back. If a project does not fit, the FM-1 shows MEMORY FULL: NOT SAVED and writes nothing.
+Back up and restore one file per place
+on this page, Back up my projects gives one zip with one file per place (01 to 30), the song and notes inside the same file. Restore my projects puts each file back into its place, and Clear all places empties 1-30. Export as .mtpreset works for places 1-30. Old backups numbered 31-40 are skipped with a message.
+What's new in version 1.8c
+Battery indicator
+three stages in the top right corner of the screen (3 green = full, 2 amber, 1 = one red segment blinking, blue = on USB power). At the last stage a full-screen LOW BATTERY warning appears: plug your device, and press HOME to close it.
+Sidechain is now a real compressor
+SENDS page (press HOME twice): knob 3 is the THRESHOLD, from 0.0 dB (all the way right, off) down to -59 dB, then -INF at the very end; knob 4 is the INPUT track (the kick). Turn ALGORITHM right on that page to choose which tracks the sidechain turns down. Fixed 4:1, attack 1 ms, release 30 ms, and the dot shows the real gain reduction.
+Changed drastically in version 1.9.1 ·
+read more in What's new 1.9.1
+Global accent +1 to +10
+GLO, press it five times to reach the SETTINGS list, then GLOBAL ACCENT: how strong the accent of the AC track is, from +1 to +10, default +3 (+10 = the old full accent). A track's own accent stays full.
+Random all voices
+SEL page (first press): the 4th place is a purple RNDM button. Hold FUNC and turn knob 4: a new safe random sound for all 8 tracks at once. Knob 4 alone only shows a reminder.
+Mixer mute and solo
+GLO twice (the mixer): tap FUNC for MUTE mode, tap FILL for SOLO mode, then black keys 1-8 mute or solo the tracks (a track the solo silences turns grey). White keys 1-16 pick the next pattern. Tap FUNC or FILL again to clear all mutes or all solos.
+Changed drastically in version 1.8d ·
+read more in What's new 1.8d
+Mute and solo stay on
+the mode you chose (FUNC = mute, FILL = solo) stays when you leave the page and come back.
+Changed in version 1.8d: on the GLO mixer there is no mute any more (a black key solos, FUNC plays the track); PERFORM and the pattern page keep it ·
+read more in What's new 1.8d
+Key blinks at the speed you asked for
+hold FUNC: the key of the playing pattern blinks slowly; a muted track's key blinks faster and a soloed track's key the fastest. On PERFORM, the pattern page and the GLO mixer the black keys no longer flash at every hit, so mute and solo are easy to read.
+Song screen: LOOP and lines
+enter song mode with FUNC + SEQ, then OCT+. On the SONG screen knob 3 REPEAT goes from x1 to x8 and then LOOP, which plays that bar until you stop. OCT+ adds a line after the cursor and OCT- deletes the line.
+Song screen: ALGORITHM and key lights
+turn ALGORITHM to move the bar row, like knob 1 (it stops at both ends). The white keys show the patterns: lit = has notes, dark = empty, and the pattern of the bar under the cursor blinks.
+PERFORM in song mode
+press FX twice while the song plays: a purple PATTERN box blinks with the pattern the song plays next, and the big number shows the one playing now. The white keys do nothing in song mode, because the song decides. Outside song mode they cue the next pattern and the same purple box announces it. Same picture in the Grigiotonic skin.
+What's new in version 1.8b
+SENDS page: cube and circle
+in the Grigiotonic skin the two faders are gone: a blue cube fills like a liquid for the reverb send, and a blue circle gets more rings, from the middle out, for the delay send. REVERB and DELAY are written under them, and these two knobs no longer zoom.
+Sidechain knobs reordered
+on the SENDS page the third knob is now the sidechain threshold and the fourth the sidechain input, closed together in a blue outline in the Grigiotonic skin.
+Changed drastically in version 1.9.1 ·
+read more in What's new 1.9.1
+Footer hints in black
+in the Grigiotonic skin the hint line at the bottom of every page is now all black, with no blue words.
+What's new in version 1.8a
+Level and distortion tied in Random
+the louder a track's level is, the lower the random distortion goes, so a loud level and a heavy distortion never come together.
+Step pages on the third knob
+turn SELECT on the sequencer and the arp page to see 1-16, 17-32 and so on big on the third knob; a short loop never shows an empty page.
+Sidechain threshold like the compressor
+the sidechain threshold knob now runs like the compressor's: all the way right is off, turning left turns the tracks down more.
+Back to the panel
+
+FUTURE UPDATES
+✕
+Coming in future updates
+Wi-Fi / Bluetooth (in research)
+the team is exploring wireless connections. Nothing is confirmed yet.
+PO-32 data send via audio
+send patterns and sounds to a Pocket Operator PO-32 by audio, the same way Microtonic does it.
+Second processor core (being studied)
+the FM-1 has two processor cores and the sound engine of the FM1 Tonic uses only one of them. We are studying how to share the work between the two to give the machine more headroom: fewer risks of crackles on the heaviest patterns and room for more features. Nothing is confirmed yet.
+Keyboard notes: true length (to fix)
+on the ARP keyboard the note on and note off of every key will keep its true length: the sound lasts as long as you hold the key, and the length is stored with the recorded note so the sequencer plays it back the same way.
+The screen follows the MIDI knob
+when a MIDI controller moves a parameter with a control change (CC), the FM-1 jumps to the page where that parameter lives, wherever you are, so you always see what you are turning. A knob assigned to the A / B slider, for example, takes you to the page with the slider. A setting will let you switch it off and keep the screen where it is.
+Better look for the warning messages
+the warning messages on the FM-1 screen will get a better, cleaner look.
+Back to the panel
+
+FM1
+
+TONIC
+
+Inspired by Microtonic VST by Sonic Charge, FM1 TONIC is an 8-voice drum synthesizer.
+
+Install & Backup
+Editor
+Tools ▾
+What's new in 1.9.13
+Future updates
+User manual
+1.9.10.1
+Cheat sheet
+☕ Buy me a coffee
+
+Upload / export .mtpresets
+Receive projects
+Restore projects
+
+Press Full screen under the panel: the phone turns sideways and the panel fills the screen.
+
+×
+
+SEND TO FM1 TONIC
+
+✕
+
+Clear pattern
+
+Switch on
+
+Preset 9 = blank canvas.
+Turn PRESETS to 09 and press YES / UP: you get the sounds with no trigs at all, to try and build your own beat.
+
+Off. Sound starts when you switch it on.
+
+Full screen
+
+Mute
+
+Download the 8 voices
+
+Factory reset
+
+Hold down more than one button
+
+Some things need two buttons at once. Hold the first, then press the second.
+
+Mouse
+Shift
+-click or right-click a button to hold it. Click again to let go.
+
+Keyboard
+Shift
++ a shortcut key holds it. Press it again to let go.
+
+Example
+
+Shift
++
+-
+holds FUNC
+
+9
+copies the pattern
+
+/
+song mode
+
+Tracks and keys
+
+Select track 1 to 8
+1
+2
+3
+4
+5
+6
+7
+8
+
+ACCENT · FILL · FUNC
+9
+0
+-
+
+More keys
+
+White keys 1–8
+Q
+W
+E
+R
+T
+Y
+U
+I
+
+White keys 9–16
+A
+S
+D
+F
+G
+H
+J
+K
+
+Space
+PLAY
+Enter
+REC
+Esc
+HOME
+
+Z
+OCT−
+X
+OCT+
+C
+SEL
+
+V
+FX
+B
+ENV
+N
+LFO
+
+M
+EDIT
+,
+GLO
+.
+SAVE
+
+/
+SEQ
+↑
+↓
+SELECT
+
+Keyboard shortcuts
+
+Saving
+
+SAVE keeps your patterns in this browser, the way the FM-1 keeps them in its memory. A factory reset forgets them.
+
+This is the real firmware running, not a recording, at the FM-1's 44.1 kHz.
+
+Button combinations cheat sheet (PDF)
+
+User manual
+1.9.10.1
+(all languages)
+
+Download the manual
+1.9.10.1
+
+Credits
+
+FM1 Tonic is made by Luigi Rossi
+, the developer and creative mind behind this firmware: the FM1 Tonic drum machine, its sequencer, screens, presets and the web tools (emulator, installer, backup). It is free software under the GNU General Public License, version 3; if you share the firmware you must share its source code.
+User manual
+1.9.10.1
+(all languages)
+
+Download the manual
+1.9.10.1
+
+Luigi Rossi online:
+
+linktr.ee/luigirossi
+
+Read more
+
+With thanks.
+FM1 Tonic was inspired by
+Microtonic
+by
+Sonic Charge
+, a drum synthesizer we admire: thank you for the inspiration.
+
+Presets from
+Patternarium
+and Microtonic (.mtpreset) work on the FM-1, and FM1 Tonic presets can be exported back to .mtpreset. Thanks to the Patternarium community for the many presets.
+
+Read more: the button combinations (cheat sheet)
+
+Button combinations only, as FM1 Tonic works today. The user manual has the rest.
+Download the cheat sheet (PDF)
+
+1. Works on every page
+
+Red
+= with FUNC (black key 11) held,
+orange
+= with FILL (black key 10) held.
+
+Keys
+What it does
+Black key 1 to 8
+Selects the track and plays it (also while playing).
+White key 1 to 16
+The steps: tap = trig on, tap again = off. A pattern has up to 64 steps, shown 16 at a time.
+White key held + ACCENT / FILL
+That step gets an accent / a fill (again = off).
+FUNC + black key 1 to 8
+/
+FILL + black key 1 to 8
+Mutes the track / solos it (again = back).
+FUNC + white key
+Changes the pattern (while playing: at the end of the bar).
+FUNC + ACCENT
+/
+FUNC + FILL
+/
+FUNC + PLAY
+Copies the pattern / pastes it (it asks PASTE PATTERN?) / clears it (it asks CLEAR PATTERN?). OCT+ = yes, OCT- = no.
+FUNC + black key 1 to 8 held, then ACCENT / FILL / PLAY
+Copies that track's sound / pastes it / clears that track's pattern (it asks).
+FUNC + PLAY
+, held 1 second
+Clears ALL patterns (it asks CLEAR ALL PATTERNS?).
+FUNC + ACCENT
+held, a black key 1 to 8 held, then a white key
+Copies that track of that pattern; the white keys then paste it (PRESS PATTERN TO PASTE).
+FUNC + SEQ
+Song mode on / off (it asks).
+FUNC + ARP
+Deletes the song (it asks).
+FUNC + SELECT
+Pattern bank 1 / 2 (patterns 1-16 / 17-32). Beta.
+FUNC + SAVE
+/
+FUNC + HOME
+Quick save into the loaded place / renames the project.
+FUNC + REC
+QUANTIZED REC / UNQUANTIZED REC.
+ENV + a knob
+That knob back to its default.
+GLO + ACCENT / GLO + FILL
+Undo / redo (on every page).
+ACCENT + ALGORITHM
+The A / B sound morph slider (on PERFORM ALGORITHM alone moves it; on the pattern page SELECT alone).
+REC + PLAY, then keys and knobs
+Live recording: black keys 1 to 8 write trigs, the knobs write automation (3 knobs per track).
+PLAY
+Starts and stops the pattern.
+SEQ, held (0.6 s)
+Every sound still ringing fades out and the sequencer stops. The page does not change.
+OCT- / OCT+
+The track's pitch one octave down / up. In a question: NO / YES.
+
+Exceptions: on PERFORM and the pattern page the black keys are mute buttons; on ARP every key is a keyboard key. They are all in part 2.
+
+2. Only on some pages
+
+Pages where the keys do something else
+
+Page
+Keys
+What they do
+ARP
+Every key, white and black
+Keyboard keys for the selected voice (the dim C keys play its own pitch).
+SELECT
+The voice.
+ALGORITHM
+The step page (AUTOSCROLL off).
+OCT- / OCT+
+The keyboard octave (-3 to +3).
+SEQ
+Back.
+PERFORM
+and the
+PATTERN
+page (SEQ, 2nd press)
+Black keys 1 to 8
+Mute buttons (solo buttons in SOLO mode), not track select.
+White keys 1 to 16
+The next pattern.
+FUNC
+, tapped
+MUTE mode (or unmute all).
+FILL
+, tapped
+SOLO mode (or clear all solos).
+REC + PLAY
+Does not record here.
+SIDECHAIN
+(SENDS, ALGORITHM right)
+Black keys 1 to 8
+Choose which tracks the sidechain turns down (blue = turned down, purple = the sidechain input).
+ALGORITHM left or HOME
+Back.
+CHOKE
+(EDIT, ALGORITHM right)
+Black keys 1 to 8
+Choose which tracks are in the choke group (blue = in).
+ALGORITHM left or HOME
+Back.
+SONG
+and
+PATTERNS
+screens (song mode)
+White keys 1 to 16
+Write a pattern into the bar on the cursor and move on.
+FILL
+, tapped
+Deletes the bar at once.
+OCT- / OCT+ (PATTERNS)
+Takes the last pattern off / OK.
+Copy-paste mode
+(after
+FUNC + ACCENT
+)
+Pattern keys 1 to 16
+The places to paste into (they blink; an empty pattern blinks dimmer). The screen says PRESS PATTERN TO PASTE.
+FUNC
+, tapped alone
+Stay in the mode to paste in many places.
+SEQ (it blinks) or any button
+Leaves the mode (PRESS SEQ TO EXIT). SEQ opens the sequencer page.
+FUNC held
+White keys 1 to 16
+Patterns 1 to 16 (17 to 32 in bank 2). The keys light where a pattern or a track has notes.
+
+Things that exist only on some pages
+
+Page
+Keys
+What it does
+Sound pages
+: MIX 1, SEL, ENV, LFO, EDIT, VEL
+White key held + knob 1 to 4
+P-lock
+: that step gets its own value of the knob. A track holds 3 locked knobs per pattern (the screen says 3 OF 3 USED: MAX 3 AUTOMATIONS OR PARAMETER LOCKS PER TRACK when it is full).
+White key held + SAVE + the same knob
+Removes the p-lock.
+Every page
+but PERFORM, HOME, SONG, COMP and the lists
+White key held + SELECT
+That step's
+chance
+: 5 to 100 %, then 1:2, 2:2, 1:3 ... 8:8.
+ENV
+OCT- / OCT+
+The oscillator frequency one octave down / up.
+EDIT
+FUNC + knob 2
+Right = the track joins the choke group, left = it leaves.
+FUNC, tap EDIT
+DELETE AUTOMATION? (OCT+ yes): the track's p-locks and recorded motion in the playing pattern.
+EDIT or LFO held +
+FUNC + ACCENT / FILL / PLAY
+Copies / pastes / resets
+this page
+of the track (track pages only).
+SEQ
+FILL + SEQ
+The SONG screen (in song mode).
+SELECT
+The track (1 to 8, then AC).
+ALGORITHM
+The step page (AUTOSCROLL off).
+SEL
+FUNC + knob 4
+The selected track gets a new random sound (the 21 sound settings).
+A track key (black 1 to 8) held + knob 4
+ALTER: a small change to that track's sound.
+GLO > VEL
+FILL + knob 4
+All 8 tracks get a new random sound.
+Black key 8 held + knob 4
+ALTER ALL: a small change to all 8 sounds.
+GLOBAL
+(GLO > GLOBAL)
+Knob 1 (or HOME held + SELECT)
+The tempo.
+
+3. Song mode
+
+What
+Buttons
+SONG MODE ENTER
+FUNC + SEQ
+(then OCT+ = yes)
+SONG MODE EXIT
+FUNC + SEQ
+again (then OCT+ = yes)
+SONG MODE EDIT
+FILL + SEQ
+IN SONG MODE EDIT: ADD A ROW
+OCT+
+IN SONG MODE EDIT: DELETE A ROW
+OCT-
+SONG MODE DELETE
+FUNC + ARP
+(then OCT+ = yes)
+
+4. Saving
+
+What
+Buttons
+SAVE (it asks SAVE HERE?)
+SAVE
+IN SAVE HERE?: OTHER SPOT
+SELECT
+IN SAVE HERE?: OTHER NAME
+ALGORITHM
+IN SAVE HERE?: SAVE
+OCT+
+IN SAVE HERE?: CANCEL
+OCT-
+(or
+HOME
+)
+QUICK SAVE (loaded place)
+FUNC + SAVE
+RENAME THE PROJECT
+FUNC + HOME
+LOAD A PLACE
+PRESETS
+knob, then
+OCT+
+
+LICENSING.md lists every file's origin and licence. It stands on the work of:
+
+libpo32
+by Eric Lewis (MIT): the starting point of the FM1 Tonic drum synthesis code. Nothing is sampled.
+
+X0X
+by Charles Vestal, the firmware FM1 Tonic grew from, and the web pages (emulator, installer, backup); X0X is a fork of
+Felucca
+by Leo Kuroshita (@kurogedelic), Hügelton Instruments: the platform (hardware layer, USB, update loader, installer, storage) and the recovery board FM-1-transporter.
+
+The reverb and delay are ported from
+9W9
+by athousanddetails, based on
+ER-99
+by Matthew Cieplak (GPL-3.0). The master compressor follows Giannoulis, Massberg and Reiss; the master filter is Vadim Zavalishin's TPT state-variable filter.
+
+Melodee
+by keremimo and
+Jangada
+by zednaked: what they found about the FM-1's second core.
+
+Fonts: Barlow Semi Condensed (The Barlow Project Authors), Terminus (Dimitar Toshkov Zhekov), DotGothic16 (The DotGothic16 Project Authors), all SIL Open Font License.
+
+M-VAVE and FM-1 are trademarks of their owners. FM1 Tonic is not connected with, or endorsed by, M-VAVE, Sonic Charge or Luigi Rossi.
+
+Install FM1 Tonic Latest Version
+
+Connect the FM-1 to the computer with a USB data cable, directly (no hub), and use Chrome or Edge. Do not unplug the cable
+while it writes: it takes a few minutes and the FM-1 restarts by itself.
+
+The firmware update deletes your presets.
+Already using FM1 Tonic on your FM-1 and just updating?
+Press
+Back Up my Projects
+first. It saves them to a zip, and the Restore section below puts them back.
+
+Install
+installs
+
+Back Up my Projects
+
+Checking the update file.
+
+Read more: what Back Up my Projects saves
+
+Back Up my Projects downloads one zip with every preset you saved in places 1-30 (01_name.tnp ... 30_name.tnp, and so on). A place keeps its song, recorded knob moves and ARP notes inside the same file.
+Presets 1-8 are part of the firmware and are not included. Nothing on the FM-1 changes, and it can keep playing.
+
+Read more: about this custom firmware
+
+This is custom firmware, version 1.0. The author accepts no responsibility if your FM-1 is damaged or misbehaves because of this
+firmware. If an install fails and the FM-1 no longer starts, recovering it needs a Transporter.
+To go back to the official firmware you need M-VAVE's updater, M-UPGRADE, and the official FM-1 V15 firmware
+from
+m-vave.com/download
+.
+
+Are you sure?
+
+The firmware update
+deletes your presets
+.
+If you came here just to update and you already use FM1 Tonic on your FM-1,
+press
+Back Up my Projects
+first, then Install.
+
+Back Up my Projects
+
+Install anyway
+
+Cancel
+
+Receive the project from your FM-1
+
+Connect the FM-1 with FM1 Tonic running (USB data cable, Chrome or Edge) and press Receive. The page reads the whole
+project from the FM-1: the 8 voices' sounds, the patterns, the song and the knob motion. Then switch on here to play it,
+and use Download the 8 voices to get its WAV files. This replaces the project kept in this browser. The FM-1 can keep playing;
+changes on the FM-1 that are not saved yet are left out (stop it first to include them).
+
+Receive from the FM-1
+
+Export my presets as .mtpreset
+
+Reads presets from the FM-1 (USB data cable, Chrome or Edge) and saves them as
+.mtpreset
+files, the format of the Patternarium presets.
+
+Export all
+downloads one zip with a file per saved place (
+01_name.mtpreset
+,
+02_name.mtpreset
+, and so on, places 1-30);
+
+Export one
+downloads the file of the place you choose. Nothing on the FM-1 changes, and it can keep playing. The song and notes of a place are not part of a .mtpreset.
+
+A .mtpreset has no place for what the FM1 Tonic added, so these are left out: ARP notes, late hits, per-track cuts and sends, compressor, reverb and delay,
+and the muted state. Drum names become “Drum n”. Only the 8 patterns the FM-1 holds are written. The sounds, tempo, swing and those patterns come across.
+
+Place
+
+Export all as .mtpreset (zip)
+
+Export one as .mtpreset
+
+Restore my projects
+
+Choose what to restore: the zip made by Back up my projects, or
+.mtpreset
+files (Patternarium downloads), one or many, or a whole
+folder of them. The page converts the .mtpreset files itself (the same way as the tool that made the factory presets) and shows what it will write
+into which place. Each preset in the list has a place menu (1-30): choose where it goes. A number 1-30 at the start of the file name
+(
+09_name.tnp
+) is chosen for you; "first empty" puts it into the first empty place of the FM-1. A backup file holds one place: the preset and, when it has one, its song and notes. You confirm, then it sends them to the FM-1 (USB data cable, Chrome or Edge). Each place it writes replaces what is in that place now (a file without song and notes also clears the old song and notes there); other
+places stay. Press STOP on the FM-1 first: it refuses while playing. A Patternarium preset keeps its 8 sounds, tempo, swing and the first 8 patterns.
+
+Files (zip, .tnp, .mtpreset)
+
+or a folder
+
+Restore to the FM-1
+
+Clear all places
+
+Empties all 30 places (1-30) on the FM-1, songs and notes included, to start with a white canvas. It works only after Back up my projects
+has downloaded a zip on this page, so your presets are safe in a file first.
+
+Clear all places
+
+Back up first: this button is off until a backup was downloaded.

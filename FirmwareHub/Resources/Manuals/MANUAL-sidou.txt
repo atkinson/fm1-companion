@@ -1,0 +1,741 @@
+Source: https://dsablic.github.io/sidou/cheatsheet.html
+Firmware: SIDOU (sidou)
+Licence: GPL-3.0
+
+SIDOU cheat sheet
+
+Cheat sheet · SIDOU 2.5.0
+
+Play it in the browser
+·
+Videos
+·
+Library
+·
+Songs for your FM-1
+·
+Songs to MIDI
+·
+Source
+·
+Print
+
+SIDOU
+turns the M-VAVE FM-1 into a C64 SID instrument: two emulated SID chips (6581 or 8580) played
+from the keys and over MIDI, three effect slots, and GoatTracker 2 songs made on STEP and TRACKER.
+
+Hold HOME on any screen
+for its help card: what each control does there, right now.
+
+E+
+means EDIT held;
++
+means held together.
+
+The panel on LIVE (the screen at power-on)
+
+Note keys
+play the chip, F3–G5 at the current octave (always velocity 127)
+
+OCT− / OCT+
+octave −3…+3; their LEDs show the direction
+
+ENV · LFO · FX
+open LAB at ENVELOPE · MOD · FX (FX lit for the 8580; FX with a song playing: PUNCH)
+
+K1 · K2
+cutoff · resonance
+
+K3
+the sound's own control: PULSE (pulse width), RATIO (SYNC LEAD's sync ratio) or DECAY
+
+K4
+release, 0–15
+
+PRESETS (big knob)
+the sound: SAW LEAD, PWM BASS, SYNC LEAD, NOISE PERC, DICE
+
+MASTER
+volume of everything (keys, songs, UI sounds)
+
+SELECT
+pages the knob row: TONE, DIST, MOD, FX
+
+ALGORITHM
+on TONE the chip profile; on a slot's page that slot's algorithm
+
+E+ K1–K4
+the selected effect slot's Amount, A, B, Mix (any view); a popup names the effect, the control and its value
+
+SCL
+next effect slot (any view; a popup names the slot and its effect)
+
+ARP
+chord arpeggio on/off; held + K1–K3 its rate, order, span
+
+GLO + key 1–3 / 4–6
+mute / solo song voice 1–3 (any view; LIVE, STEP, TRACKER and ORDER show boxes M1–M3 S1–S3 while GLO is held or latched)
+
+SEQ · PLAY · REC
+song views · play/stop the song · record mode
+
+HOME · SAVE
+tap: the menu · hold: help card · SAVE: saves the settings now
+
+Getting around
+
+tap HOME
+the menu from LIVE; back one view anywhere else
+
+hold HOME (0.6 s)
+help card of this view in its current state; SELECT turns a 2-page card; any other control closes it
+
+Menu: SELECT
+move: CHIP, TRACKER, SCENE, SONG, LAB, SIDS, PRE, OCTAVE, SETTINGS, STATUS, MIDI, CHARSET, ABOUT
+
+Menu: SAVE
+OK: opens the highlighted item (ALGORITHM clockwise does too)
+
+Menu: ALGORITHM
+on PRE / OCTAVE changes the value
+
+SCENE: SELECT
+the pieces: DEMO, FIRE, PLASMA, SCOPE, RED MOON RITE (plays to the keys, MIDI and songs; its art from the Library page)
+
+STATUS: SELECT
+turns its 4 pages: knobs (6502 with a tune), chip + preset + notes, effects, CORES
+
+STATUS CORES: ALGORITHM
+moves chip B between core 1 and core 0, to compare the audio time; SAVE, SAVE AGAIN restarts on two cores after a fallback
+
+SEQ
+opens the song view used last; again: STEP → TRACKER → ORDER → INSTR → TABLE → STEP
+
+Any control
+skips the boot (a note skips and plays)
+
+Lights
+
+Lit = active now, dim = set. ARP dim while on, flashes on its steps · PLAY pulses on the beat · REC dim armed, blinking count-in, lit recording · SAVE blinks while a question waits · GLO lit while latched.
+
+GLO held/latched: keys 1–3 lit while the voice sounds (dark muted), 4–6 blink for a solo. On STEP the 16 step keys show the page (lit a note, dim empty).
+
+Playing
+
+PRESETS clockwise
+next preset; past NOISE PERC,
+DICE
+rolls a new random sound each turn (
+DICE 07
+); back and forth returns the last roll. Held notes play again on the new sound
+
+E+ PRESETS
+this preset back to factory (DICE: back to its base)
+
+SAW LEAD*
+* = edited; each preset keeps its edits while you play another (not over a power cycle, except the current one)
+
+tap ARP
+chord arpeggio: hold a chord, one voice steps through it (badge
+ARP 3F UP 1OCT
+)
+
+ARP + K1
+rate: 1F 2F 3F 4F 6F 8F (frames a note), /32 /16 /8 of MIDI clock
+
+ARP + K2 · K3
+order UP DN UD AS (as played) · span 1 or 2 octaves
+
+Chip model
+ALGORITHM on TONE: R5 is the 8580, the others 6581s (CC 25 toggles it)
+
+Two chips
+no song: keys on chip A; a song playing: keys on chip B on top (
+KEYS:B
+). SETTINGS KEYS A keeps them on A
+
+CHIP SPREAD
+SETTINGS → SPREAD OFF…100 %: chip A left, chip B right, while both sound
+
+GLO tapped twice
+latches the mute/solo layer (
+GLO LATCHED
+); tap GLO to end
+
+ARP settings are per preset and off at power-on.
+
+Sound
+
+TONE page
+K1 cutoff · K2 reso · K3 own control · K4 release
+
+DIST / MOD / FX page
+K1–K4 that slot's Amount · A · B · Mix (named for the algorithm, e.g. DRIVE TONE BIAS MIX)
+
+ALGORITHM on TONE
+profile: R2 (bright), R3 (dark), R4AR (classic, power-on), R5 (8580, clean), WORN (gritty)
+
+SCL / E+ K / ALGORITHM
+pick a slot / turn it / step its algorithm on its page (down to OFF); a new algorithm starts from a setting you hear at once
+
+LAB (menu → LAB, or ENV · LFO · FX on LIVE)
+
+SELECT · ENV LFO FX
+pages OSC, ENVELOPE, FILTER, FILTER ENV, MOD, LFO, FX, MACRO, LAYERS, TABLE · straight to ENVELOPE, MOD (again: LFO), FX
+
+K1–K4 · ALGORITHM
+the page's four cards · its choice (waveform, envelope mode, filter, ARP, the slot's algorithm)
+
+FILTER K4 · MOD K4
+filter LFO (K1 detents each way, at PWM HZ's rate) · ARP's rate (
+3FR
+,
+1/16
+)
+
+MACRO K1 · K2
+RES LNK: resonance follows the cutoff · PWM LNK: PWM follows the width (−8…+8)
+
+FILTER ENV ALG · K1–K4
+depth of the cutoff sweep (−63…+63) · its attack, decay, sustain, release
+
+LAYERS ALG · K1–K4
+one, two or three oscillators a note · the layer OSC and ENVELOPE edit, its transpose, detune, level
+
+LFO ALG · K1–K4
+the shape (off, triangle, saw up, saw down, square, S&H) · LFO 1 or 2, its destination (pitch, width, cutoff, volume), rate, depth
+
+TABLE ALG · K1–K4
+off, play once, loop from a step · the step (NEW adds one), its wave (END cuts there), its note, frames a step
+
+SAVE · E+ SAVE
+keep the sound as USER 1–16 (
+U01
+, PRESETS after DICE) · name it on the keys
+
+tap EDIT · E+ LFO
+A/B against the sound as loaded · undo (16 steps)
+
+hold EDIT + keys
+peek: play the sound as loaded (A) while EDIT is held
+
+E+ ARP · E+ SCL
+vary this page · roll the whole sound (never silent, undoable; either finger first)
+
+E+ PRESETS
+back to the sound as kept or loaded
+
+REC · E+ REC
+send the sound to the song's next free instrument (
+SENT AS I06
+) · over INSTR's instrument (asks first); the hint line says what was approximated
+
+SAVE + K1–K4
+learn that card for MIDI
+
+ALGORITHM on a slot → OFF
+bypass the effect (the chip model is ALGORITHM on LIVE's TONE page)
+
+E+ SAVE (name page)
+keys type A–Z and space · SELECT cursor · ALGORITHM character · K1 slot · SAVE writes · HOME leaves
+
+HOME
+back to LIVE, the sound as edited
+
+Effect slots (in this order, stereo)
+
+Distortion
+TAPE, OVERDRIVE, FUZZ, CRUSH, LO-FI
+
+Modulation
+CHORUS, FLANGER, PHASER, TREMOLO, AUTO-PAN, WOW
+
+FX
+DELAY, PING-PONG, REVERB, LUSH
+
+CHIP view (menu → CHIP)
+
+SELECT
+focus: A/B tabs, CHIP, DIST, MOD, FX, EXPERT
+
+ALGORITHM
+tab · profile (built-ins, then USER 1–8) · slot algorithm · EXPERT page 1–4
+
+K1–K4 on CHIP
+character: AGE, DAC, THUMP (note thump), BLEED
+
+E+ ALGORITHM, SAVE
+pick USER 1–8 (
+SAVE TO USER 3
+), SAVE stores the profile (asks before overwriting)
+
+ENV, LFO, FX = LAB's pages (on LIVE they open LAB; on INSTR ENV and LFO pull its instrument into LAB; FX on a song view, or on LIVE while a song plays, opens PUNCH; elsewhere they do nothing), LFO = clear (in STEP and TRACKER), GLO = mutes and solos.
+
+STEP (song as a drum machine)
+
+Step key 1–16
+toggle a note on that step of the lane (no REC needed); held, it sounds the step with its cutoff, resonance, filter, route and pulse locks
+
+SELECT · ALGORITHM
+lane V1 V2 V3 · page of 16 steps, then GROOVE
+
+PRESETS
+the lane's instrument, by name (
+03 KICK
+)
+
+ARP
+the lane's gate: STACCATO / LEGATO
+
+step held + K1 · K2 · K3
+LOCK cutoff · resonance · pulse width on that step
+
+step held + K4
+waveform SET: OFF TRI SAW PULSE NOISE; the step plays again with each
+
+step held + E+ K1–K4
+character LOCKs: age, DAC, thump, bleed
+
+step held + ALGORITHM
+CHANCE
+100 %…0 in steps of 5
+
+step held + FX · ENV
+SLIDE
+into the next note (gate held, a 4-frame glide) ·
+ACCENT
+(cutoff, resonance and sustain up), on/off
+
+step held + PRESETS
+that step's note (and the lane's next notes); the step plays again on each
+
+step held + LFO
+clear the step's locks, chance and SET
+
+ENV · LFO (no step held)
+COPY
+the page's 16 steps ·
+PASTE
+them on the shown lane and page; rows and locks go together
+
+E+ SCL
+DICE
+: a new pattern for the lane (
+NEW PATTERN
+), rolled when SCL is let go
+
+E+ SCL held + K1 · K2 · K3 · K4
+DICE's
+density
+(sparse to every step) ·
+range
+(1, 2 or 3 octaves, BASS) · the lane's
+scale
+(minor/major pentatonic, minor, major, dorian, chromatic) ·
+rhythm
+(STRAIGHT, OFFBEAT, 3-3-2, FOUR, BROKEN); saved with the song, shown on the screen while held
+
+ALGORITHM past the last page
+the
+GROOVE
+page (
+PAGE 1 2 3 4 G
+): K1 the song's
+SWING
+(STRAIGHT, LIGHT, SHUFFLE, HARD: its eighths or sixteenths, whichever it plays, as GoatTracker's funktempo; the BPM stays) · K2 K3 the lane's
+HITS
+and
+ROTATE
+(Bjorklund's even spread, written as real steps) · K4 the picked step's
+RATCHET
+(OFF, x2, x3, x4; ticks under the step; x4 needs rows of 8 frames) · a step key picks a step (toggles nothing) · PRESETS moves the pick · ALGORITHM back
+
+E+ SCL held + PRESETS
+the lane's
+role
+: AUTO, DRUMS, BASS, BASS+DRUMS, ACID, ARP, LEAD, NONE (the song's
+SCNE
+). DICE on an
+ARP
+lane writes chords (
+NEW CHORDS
+: a note and
+8XX
+at a shared chord program, major, minor, sus4 or 7, in the lane's scale); on a
+BASS+DRUMS
+lane a kick or a snare on the strong beats that goes on as the lane's bass (two instruments,
+KICK+
+and
+SNR+
+its name, written once;
+PLAIN KIT
+with no room for them), and the bass between; on an
+ACID
+lane a bassline with SLIDE and ACCENT locks rolled on its notes
+
+E+ SCL held + a key
+the lane's
+root
+(the roll still comes when SCL is let go)
+
+E+ ARP
+MUTATE
+: two small changes (
+MUTATED
+)
+
+E+ ENV
+SWEEP
+: a filter sweep, GoatTracker
+C
+commands every 2 rows, never over a command
+
+E+ LFO
+one undo (again: redo); right after a paste, undoes the paste
+
+Keys 17+
+audition
+
+A NEW song's instruments
+
+01
+lead ·
+02
+bass ·
+03–0A
+SID drum kit: KICK, SNARE, CL HAT, OP HAT, CLAP, TOM LO, TOM HI, RIM
+
+0B–0E
+digi drums (4-bit samples): DG KICK, DG SNARE, DG CLAP, DG HAT. GoatTracker plays chip-kit copies instead.
+
+3 voices, 64-row patterns, tempo 6. DICE and MUTATE use the lane's DICE scale (the minor pentatonic unless you chose another) on the lane's root; a drum lane keeps its note; an ARP lane rolls chords; a BASS+DRUMS lane a kick and snare over a bass.
+
+TRACKER, ORDER, INSTR, TABLE
+
+TRACKER SELECT
+row (E+: 8 rows)
+
+TRACKER ALGORITHM
+voice shown, V1 V2 V3 (E+: edit step 0–16)
+
+REC on, song stopped
+keys write notes · ARP key off · LFO clears (twice: whole row) · K1 instr · K2 command · K3/K4 data · PRESETS current instr · E+ PRESETS insert/delete row · E+ LFO one undo
+
+TRACKER E+ ARP · E+ SCL · E+ ENV
+STEP's MUTATE · DICE (its frame and knobs while held) · SWEEP on the shown voice's pattern; a
+%
+marks a row with a chance below 100
+
+ORDER
+SELECT entry (E+: 12, a page) · ALG subtune/voice · K1 value · K2 kind (pattern, repeat, transpose) · E+ PRESETS insert/delete · ARP restart · PLAY from here; playing, PLAY on another entry queues it for the bar's end (NEXT), on the playing or queued one stops
+
+INSTR
+PRESETS instrument (a held key plays again on it) · SELECT parameter / name letter (E+: 8, the name's other line) · K1 coarse · K2 fine · WAVE/PULSE/FILT PTR say their program beside the hex, the cursor's at the foot (
+PUL +0 +4 +7
+), ATK/DEC and SUS/REL their times (
+A 2MS D 1.5S
+) · E+ SEQ opens its table · ENV LFO pull it into LAB
+
+TABLE
+ALG WAVE/PULSE/FILTER/SPEED · SELECT row (E+: 12, a page) · K1/K2 left/right byte · ARP opens the ARP helper (WAVE)
+
+ARP helper
+SELECT step · ALG steps 1–8 · K1/K2 octave/semitone · K3 speed · K4 loop or HOLD · PRESETS waveform · the keys play the draft, each turn heard at once · SAVE writes · HOME cancels
+
+Play, record, mute
+
+PLAY
+play from the cursor's order entry / stop (any view)
+
+E+ PLAY
+continue from where it stopped
+
+REC + PLAY
+in TRACKER or STEP: the keys record in time, K1/K2 record cutoff/reso locks
+
+SETTINGS → REC
+quantise: NEAREST, OFF, COUNT-IN (one bar first)
+
+GLO + key 1–3 · 4–6
+mute · solo voice 1–3 (again: back)
+
+Keys in a song view
+audition the current instrument on the cursor's voice
+
+PUNCH (FX on a song view)
+
+keys 1–6, held
+MUTE
+·
+FILTER SLAM
+(cutoff down, reso up) ·
+PITCH DIVE
+(tape stop, an octave in 0.5 s) ·
+STUTTER
+(the beat repeats, then the song is where it would have been) ·
+ECHO THROW
+(into a delay, the tail rings on) ·
+CHIP SWAP
+(6581 ↔ 8580); several at once, each undone at release, nothing written
+
+other keys · stopped
+nothing (
+KEYS ARE PADS
+) · the pads wait for PLAY (
+PLAY TO PUNCH
+)
+
+HOME · SEQ
+back to the song view · the song view used last, over PUNCH
+
+SIDS: .sid tunes
+
+Menu → SIDS
+the store's PSID tunes, eight a page (NO TUNES: SEE MANUAL when empty)
+
+SELECT
+move through the tunes
+
+ALG clockwise · SAVE
+play the tune from its start song and open NOW PLAYING
+
+NOW PLAYING ALG
+the song before / after, from its init
+
+NOW PLAYING K1 · K2
+bend the tune's cutoff (32 a detent, ±1024) · resonance (±15); 0 is the tune's own
+
+NOW PLAYING K3 · K4
+pick a voice · its waveform: TUNE'S, TRI, SAW, PUL, NOI (the gate kept); TWEAKED says what is bent; HOME, a song change or a stop gives it all back
+
+PLAY · E+ PLAY
+stop or play from init · pause and resume
+
+GLO + key 1–3 · 4–6
+mute · solo the tune's voices
+
+NOW PLAYING REC
+LIFT WHICH VOICE? · key 1–3: its last note opens in LAB as LIFTED V2 (WAITING FOR V2 if it has played nothing yet) · REC / HOME cancel
+
+LAB with a lifted sound
+SAVE keeps it as a USER sound · HOME back to the tune
+
+HOME
+back, the tune playing on; from SIDS with it stopped, the song comes back
+
+PLAY in another view
+stops the tune; again: the song's
+
+Over an unsaved song
+DISCARD UNSAVED SONG?: SAVE again discards it and plays the tune · HOME back
+
+While it plays
+1SID: chip A, the keys play chip B · 2SID: both chips, keys off · MIDI start / stop / continue
+
+STATUS shows the 6502 on its first page: CPU share, overruns, late writes. RSID and MUS tunes are refused; the
+Library
+turns an RSID tune into a song.
+
+Saving & loading
+
+SAVE in a song view
+saves the song (unnamed: SAVE AS).
+Songs are not autosaved.
+
+SAVE elsewhere
+settings now (
+SAVED
+); they also save themselves 5 s after a change
+
+Menu → SONG
+LOAD (built-in SIDOU LOOP first) · NEW · SAVE AS (16 letters: SELECT cursor, ALG letter) · DELETE (asks)
+
+Unsaved song
+LOAD and NEW ask before discarding it: SAVE AGAIN does it, HOME keeps it
+
+Power-on
+the last song loads, stopped
+
+SETTINGS (menu → SETTINGS, ALGORITHM changes)
+
+KEYS
+AUTO (chip B during a song) / A
+
+SOUNDS
+UI sounds OFF / ON
+
+ROWS
+TRACKER rows: BAR / SCROLL
+
+STORE
+free space (
+193K
+); FOREIGN / NEWER: SAVE asks (
+FORMAT?
+), SAVE again
+formats: wipes all data
+
+THEME
+HIGH (contrast) / C64
+
+REC
+record quantise (not saved)
+
+SPREAD
+OFF, 10 %…100 %
+
+RESET
+SAVE asks (
+RESET?
+), SAVE again resets every preset and setting. Keeps songs, USER profiles, MIDI learn
+
+BLUETOOTH
+OFF / ON / KEYBOARD: Bluetooth MIDI (below); OFF by default. KEYBOARD: SAVE opens DEVICES
+
+USB
+COMPUTER / KEYBOARD: the port is a computer's device, or hosts a USB-MIDI keyboard (below); not saved, every power-on is COMPUTER
+
+Only STORE and RESET ask first: SAVE asks, SAVE again does it, HOME or moving away cancels; no knob confirms. The rest save themselves.
+
+MIDI
+
+Notes
+every channel (OMNI) on TRS, USB and Bluetooth; menu → MIDI sets MODE (LIVE, MULTI, WHOLE A/B, OMNI), CHANNEL, CH
+n
+(MULTI's and WHOLE A's sounds), WHEEL (what CC 1 moves: VIBRATO, PULSE, CUTOFF; saved), CLOCK, CLOCK OUT… (the rest not saved)
+
+Program change
+0–3 the presets, 16–31 USER 1–16 (bank 0); bank 1 (CC 0=0, 32=1) loads song
+n
+in name order; bank 2 picks the profile 0–12
+
+MULTI (four parts)
+channels N, N+1, N+2: a mono part each on chip A, its sound by program change (0–3 presets, 4 the keys' sound, 16–31 USER), its own bend, wheel, aftertouch; the filter is N's; N+3 the instrument on chip B. The MIDI page's CH rows show and pick each sound
+
+WHOLE A (one sound)
+channel N plays one LAB sound on chip A's three voices, OPTION: POLY (three notes, the oldest gives way), CHORD (the note with CHORD 2 and 3 above it from one key), ARP (the held notes on voice 1 at ARP RATE or a 16th of the clock); its sound by program change as a MULTI part or the MIDI page's CH row
+
+Main CCs
+74 cutoff · 71 reso · 1 mod wheel (vibrato) · aftertouch (vibrato) · 7 volume · 73/75/79/72 A D S R · 25 chip model · 85 profile · 86 87 89 90 age DAC thump bleed · 117 spread
+
+More CCs
+20 wave · 21 ring · 22 sync · 23 filter mode · 24 routing · 26 envelope mode · 27–30 arp on/rate/order/span · 76–78 vibrato · 120/123 all notes off
+
+Effect slots
+Dist 102–106 · Mod 107–111 · FX 112–116 (algorithm, Amount, A, B, Mix)
+
+SAVE + turn a knob
+MIDI learn: send a CC to bind it (
+LEARNED CC 21 → CUTOFF
+); SAVE again in the frame forgets it; HOME cancels
+
+MIDI out
+USB and Bluetooth, channel 1: the panel's knobs, MASTER, the chip profile and slots as CCs, PRESETS as a program change; MIDI input is never echoed
+
+Clock
+the song follows MIDI clock and start/stop (CLOCK AUTO); CLOCK OUT ON sends it over USB
+
+ASID
+ASID OUT ON sends the playing song's SID registers over USB, for a box with a real SID
+
+Bluetooth
+SETTINGS → BLUETOOTH ON:
+SIDOU XXXX
+shows up as a Bluetooth MIDI device for a Mac, an iPad or a phone (no pairing); notes, CCs and clock in, the panel out as over USB. A dropped link releases the held notes
+
+Bluetooth keyboard
+BLUETOOTH KEYBOARD, SAVE:
+DEVICES
+lists the Bluetooth MIDI keyboards nearby; SAVE connects one (pairs if it asks: type the passkey shown), keeps it and reconnects after a power cycle or when it is back in range; toasts on connect and LOST. One link at a time: a computer connects with ON
+
+USB keyboard
+SETTINGS → USB KEYBOARD: a class-compliant USB-MIDI keyboard on the FM-1's port, through a USB-C OTG adapter (with a charging socket; USB-C docks do not work), experimental; toasts its name, NO MIDI DEVICE, USB LOST. No computer over USB meanwhile: COMPUTER (or a power cycle) brings it back
+
+Every parameter also has an NRPN: the full map is
+midi.md
+.
+
+USB
+
+USB-MIDI
+shows up as
+SIDOU FM-1
+: notes and CCs in, the panel out
+
+USB audio
+a class-compliant audio input (no driver; macOS, Windows, Linux, iPad): records the line out, 16-bit stereo, 44.1 kHz
+
+Send songs
+the
+Songs page
+sends the showcase songs over USB (Chrome or Edge)
+
+Your files
+the
+Library
+lists, sends, renames, deletes, backs up and restores the store; exports a song and its instruments; converts a
+.sid
+tune into a song and its instruments into LAB sounds
+
+Your RED MOON RITE
+the
+art pack builder
+: a PNG a slot (its frames in a row), previewed, downloaded as
+.sidart
+or sent to the FM-1; SIDOU's own art: the Library's
+RED MOON RITE art
+button; then SCENE, SELECT to RED MOON RITE
+
+Song → MIDI file
+the
+Songs to MIDI
+page turns any
+.sng
+into a
+.mid
+
+Install / update
+Felucca's installer:
+fm1_install.py sidou-2.5.0.fwsc
+, a bar on the FM-1 while it writes; cut off, even mid-write: UPDATE MODE at power-on, run it again; back to stock: M-VAVE's V15 or V16
+FM-1.fwsc
+
+Power-on
+
+any button
+skips the boot animation (a note skips and plays)
+
+hold HOME
+plays the full boot sequence
+
+hold OCT− alone (~1 s)
+recovery
+: the chip's ROM boot mode, screen black, USB
+WL82 UBOOT1.00
+; restore a package with
+tools/fm1-unbrick-mac
+or MvaveFM1Unbricker. Switch off and on to leave it, nothing written
+
+crash at every boot
+after two failed boots the next one goes to ROM boot mode by itself
+
+Before switching off: let the settings save finish (5 s after a change), or press SAVE and wait for
+SAVED
+.
+
+More:
+every control (controls.md)
+·
+
+the MIDI map
+·
+
+play it in the browser
+·
+the how-to videos
+·
+
+latest release
+
+Checked against SIDOU 2.5.0. SIDOU · github.com/dsablic/sidou · the firmware is
+GPL-3.0-only, this page GPL-3.0-or-later · an independent project, not affiliated with M-VAVE or Commodore trademark holders.

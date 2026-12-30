@@ -1,0 +1,370 @@
+Source: https://joakimskurk.github.io/fm1roboseq/cheat.html
+Firmware: RoboSeq (roboseq)
+Licence: GPL-3.0
+
+RoboSeq cheat sheet
+
+CHEAT SHEET
+RoboSeq on the M-VAVE FM-1: the panel, the keys, every page.
+
+Install it
+·
+Play it in the browser
+·
+The README
+· print it: two A4 pages
+
+The panel
+
+HOME is the board.
+Two robots walk it, a step at a time, and their moves are the music. Their
+programs run down the sides, a step a row, the step playing framed; the tiles they set off light up. Under the
+knobs: what each does on HOME.
+Hold a page's button
+and the screen shows that page's keys; every key you
+press says its name at the top.
+
+The buttons
+
+The pages
+(again: the next)
+
+HOME
+the board, the robots playing
+
+SEQ
+the two programs as step cards: type them in
+
+SCL
+VOICE MOD, the chords → SEQ 2, the song
+
+LFO
+the drums
+
+FX
+the mix: seven faders
+
+ENV
+the boards → the board builder
+
+GLO
+tempo, moves, loop, speed, engine; key 16: BATTLE
+
+On every page
+
+PLAY
+start · stop; it flashes the beat
+
+PRESETS
+the board: six presets, then yours. Playing, it comes as the loop comes round
+
+ALGORITHM
+the chords: 73 progressions, for the next round
+
+black keys
+nudge the robots, once (not on SEQ, the builder or BATTLE)
+
+EDIT
+whose program is on the keys:
+Scout-7
+or
+Echo-3
+(lit)
+
+held
+a page's own button: its key map
+
+Play over it, keep it
+
+REC
+the keys play a lead over the robots; REC again gives them back
+
+ARP
+with REC: hold a chord, it arpeggiates
+
+SAVE
+lit: changes not kept yet. Stopped, it keeps them by itself; a press keeps them at once
+
+MASTER
+the volume
+
+The keys
+
+HOME:
+the white keys are the picked robot's steps 1–16 (OCT+ 17–32); a press turns the step's
+move, modifier or chance, as SELECT says. The black keys nudge:
+Scout-7
+,
+
+Echo-3
+, and F♯5 swaps their programs. The same black keys nudge on every page but SEQ,
+the builder and BATTLE.
+
+SEQ:
+type the program as if you drove it, F3 F♯3 G3 A3 are
+A W S D
+; each move lands at
+the cursor and the cursor goes on. C4–G4 colour the step, A4–C5 its chance, C♯5–G5 the tools. SELECT moves the
+cursor, OCT− OCT+ by 8.
+
+Every page: its keys and K1–K4
+
+HOME
+the board
+
+white 1–16
+the steps; OCT− OCT+ the 16 before, after
+
+SELECT
+MOVE
+move › back › turn L › turn R › dash › ping › wait ·
+MOD
+steady › bright › low › wobble › glitch ·
+CHANCE
+100 › 75 › 50 %
+
+K1
+the program's length
+
+K2
+a new program for the picked robot; back: the one before
+
+K3
+the same for both
+(the last 8 kept)
+
+SEQ
+the programs
+
+F3–B3
+type a move, and on
+
+C4–G4
+the modifier
+
+A4–C5
+the chance
+
+C♯5 D5 E5
+undo · roll this program · roll both
+
+F5 G5
+swap the programs · clear them
+
+K1
+the length ·
+SELECT
+the cursor
+
+GLO
+the global settings
+
+K1
+the tempo, 60–168 BPM
+
+K2
+the robots move every 1, 2 or 4 ticks
+
+K3
+the loop, 8 to 64 steps
+
+K4
+the speed: 1/1, 1/2, 1/4
+
+SELECT
+the engine: BAND or ORIGINAL
+
+white 16
+BATTLE
+
+SCL · VOICE MOD
+the chords
+
+white 1–4
+pick a step
+
+K1 K2 K3
+its scale · root · shift (−12 to +12)
+
+K4
+when it moves on: MANUAL, or every 1/4 … 4 loops
+
+12 13 14
+FOLLOW · NEXT · ROOT
+
+15 16
+reset · a new progression
+
+SCL again · SEQ 2
+the song
+
+white 1–4
+pick a step
+
+K1 K2
+its board · its drum pattern
+
+K3
+who plays high swapped
+
+K4
+its progression
+
+12
+SEQ 2 on · off
+
+13 14 · 15 16
+roll
+Scout-7
+'s ·
+Echo-3
+'s as it wraps · reset · random
+
+LFO
+the drums
+
+SELECT
+the row: kick, snare, hihat
+
+white keys
+its steps on · off
+
+K1
+a pattern: four, break, half, offbeat, triplet, minimal, CLEAR
+
+K4
+the drums on · off
+
+FX
+the mix
+
+white 1–7
+master, melody, bot B, percussion, FX, drums, the lead
+
+K1
+its level
+
+K2
+how much the board's tiles colour the sound
+
+ENV
+the boards
+
+white 1–6
+the presets: default, corridor, garden, gauntlet, spinner, maze
+
+7 8
+roll a random board · yours
+
+9 10 11
+save it as yours · clear yours · the robots to their pads
+
+K1 K2
+the presets · a roll's fullness
+
+Playing, a new board comes as the loop comes round: framed yellow till then.
+
+ENV again · BUILDER
+
+F3 F♯3 G3 A3
+the cursor, A W S D
+
+G♯3
+clear the tile
+
+C4 … A4
+a belt · rotator L · rotator R · zap · pulse pad · crate
+
+C5 … G5
+roll · yours · save · clear · to the pads
+
+BATTLE
+GLO, key 16
+
+Scout-7
+F3 F♯3 G3 A3 left, up, down, right · C4 strike
+
+Echo-3
+C5 C♯5 D5 E5 · G5 strike
+
+F♯4
+RESET the match
+
+PLAY
+a match: 4 3 2 1 FIGHT
+
+K1–K4
+tempo · rounds to win · arena · each round
+
+Strike in reach and it hits on the next beat; out of reach it plays a note. Any page button leaves.
+
+REC · ARP
+the lead
+
+all 27 keys
+play the lead over the robots
+
+K1 K2 K3
+cut · echo · bite
+
+K4
+the octave (ARP: the pattern)
+
+OCT− OCT+
+the octave
+
+ARP
+hold a chord · SELECT: notes a step
+
+Getting back
+
+Install any other firmware from the FM-1 Firmware Hub. If the FM-1 does not start: hold
+
+OCT−
+while switching on, for the USB rescue, where an installer always works. An install cut off: plug in
+again and press Install.
+
+In the browser
+
+Click the FM-1, then:
+Z
+–
+/
+and
+Q
+–
+Y
+the white keys,
+the row above each the black ones,
+Space
+PLAY,
+Esc
+HOME. Two players: Scout-7 on
+
+Z
+
+S
+
+X
+
+C
+,
+B
+; Echo-3 on
+W
+
+3
+
+E
+
+R
+,
+Y
+.
+
+RoboSeq, free firmware for the M-VAVE FM-1 by joakimskurk, GPL-3.0-only.
+
+github.com/joakimskurk/fm1roboseq
+·
+
+"M-VAVE" and "FM-1" belong to their owners; RoboSeq is not made or endorsed by them.

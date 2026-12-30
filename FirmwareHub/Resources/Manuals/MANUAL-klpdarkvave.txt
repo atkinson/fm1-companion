@@ -1,0 +1,85 @@
+Source: https://github.com/Kaikani/klp-darkvave/blob/main/app/docs/cheatsheet.pdf
+Firmware: KLP Darkvave (klpdarkvave)
+Licence: MPL-2.0
+
+KLP DARKVAVE
+An EBM and darkwave box for the M-VAVE FM-1 — seven beats under a six-voice lead
+CHEAT SHEET
+ﬁrmware 0.15 · FM-1_557001500
+Kai Laigo Productions · MPL-2.0
+S TA RT  H E R E
+T H E  S E V E N  B E AT S
+BEAT KICK, OVER ONE BAR OF 16THS
+DRIVING
+GRINDER
+RIVET
+HAMMER
+PRESS
+CORRODE
+NIGHTDR
+Each beat carries up to four drum lanes and its own 16th-note bassline.
+The whole kit runs through a drive stage, which is where the weight
+comes from.
+B U T T O N S
+Keys 1–7 Fire a beat (F3–B3)
+Keys 8–27 Play the lead, six notes at a time
+PLAY Start and stop
+SEQ Step sequencer for the beat playing,
+bassline included
+EDIT Patch editor, six pages
+FX Delay and reverb
+OCT− / OCT+ Move the lead an octave
+SAVE Keep the settings in ﬂash
+K N O B S ,  M A I N  S C R E E N
+K1 Tempo, 60–200
+K2 / K3 / K4 Drum · bass · lead levels
+PRESET The lead sound
+ALGO The bass sound
+SELECT Bass root, when no lead key is held
+MASTER Volume
+S E Q U E N C E R  —  S E Q
+ALGO Pick the lane: a drum, or the bassline
+SELECT Move the cursor along the sixteen steps
+K1 Which drum this lane ﬁres
+K2 That lane's level
+K3 The bass note under the cursor
+K4 How many lanes this beat uses, 1 to 4
+SEL / ENV Copy a lane · paste it
+REC / HOME Clear the lane · put the beat back as it
+shipped
+PAT C H  E D I T O R  —  E D I T
+SELECT swaps lead / bass · ALGO loads a sound to start from ·
+PRESET turns the page
+PAGE K1 K2 K3 K4
+OSC Wave A Wave B Semi B Fine B
+MIX Level A Level B Drive Noise
+FILTER Type Cutoﬀ Reso Env amt
+FILT ENV Attack Decay Sustain Release
+AMP ENV Attack Decay Sustain Release
+MOD LFO dest LFO rate LFO depth Glide
+Filter types are lowpass, bandpass and highpass. The LFO goes to
+pitch, ﬁlter or amp.
+D E L AY  A N D  R E V E R B  —  F X
+K1 / K2 Lead into the delay · into the reverb
+K3 Drums into the reverb
+K4 Delay time, synced to the tempo
+PRESET Delay feedback
+SELECT / ALGO Reverb size · damping
+W O RT H  K N O W I N G
+Glide makes it mono. A patch with any glide plays as a mono lead
+with last-note priority; with glide at zero it plays all six voices.
+The bassline follows you. Its root tracks the lowest lead key you
+hold, or sits where SELECT put it when your hands are oﬀ the keys.
+Nothing is sampled: the wavetables are built at boot from harmonic
+recipes and every drum is synthesised voice by voice, so the ﬁrmware
+carries no audio at all.
+github.com/Kaikani/klp-darkvave · theﬁrmwarehub.com Kai Laigo Productions · free and open source
+Press one of the bottom seven keys (F3–B3). That beat
+starts.
+1
+Press another to switch. PLAY stops and starts.2
+Play the twenty keys above for the lead, six notes at
+once.
+3
+PRESET changes the lead sound, ALGO the bass sound.4
+SEQ edits the beat you are on, EDIT edits the sound.5

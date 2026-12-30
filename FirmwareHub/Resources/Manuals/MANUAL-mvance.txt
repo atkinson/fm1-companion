@@ -1,0 +1,1230 @@
+Source: https://bk40-home.github.io/M-vance/cheatsheet.html
+Firmware: JT-80x0 (mvance)
+Licence: GPL-3.0
+
+JT-80x0 cheat sheet
+
+JT-80X0
+CHEAT SHEET
+JP-8000/8080-style virtual analog for the M-VAVE FM-1 · the JT-8000 engine in fixed point
+firmware 4.3
+
+PANEL
+getting around
+
+HOME knobs
+CUTOFF
+0 .. 127
+the program's cutoff
+RESO
+0 .. 127
+the program's resonance
+DELAY
+0 .. 127
+the program's delay send
+REVERB
+G
+0 .. 127
+the reverb level (global)
+
+Section button
+Tap: its first page (GLOBAL 2/2 LAST PG ON: the page last shown there); again: the next (it loops). LFO · EDIT · ENV · SEL · FX · GLO. Pages and columns not in use are left out: OSC 1 2/2 and OSC 2 2/3 and TABLE only show while that oscillator is on WT
+KNOB 1-4
+Edit the four columns, left to right. Turned fast: numbers move x4
+SELECT
+TEMPO (BPM, x4 turned fast). While a MIDI clock sets the tempo: single steps on the knob touched last
+ALGORITHM
+Walks every page, button by button (LFO to SEQ, not SAVE); HOME between the ends
+PRESETS
+Program 1-64 (sends a program change)
+HOME
+The home screen: program, home knobs, scope (a flat line when quiet)
+ARP
+Tap: the arp on / off (lit when on). Hold 0.5 s: its pages
+SAVE
+Tap: the SAVE page. SAVE again: do it. Any other button: leave
+OCT - / +
+Octave -2 .. +2. Hold one, press the other: PART SELECT (- LOWER, + UPPER, both BOTH)
+PLAY / REC
+PLAY: sequencer on / off (blinks on the beat). REC: arm PART SELECT's track (BOTH, in DUAL / SPLIT: both tracks); hold 1 s: clear it (BOTH: both). The metronome: SEQ 6/6
+Program change
+Loads the program's linked clips (SEQ LINK 5/6); no link clears the track; running: each at its track's loop end. A track with unsaved recording or edits is KEPT: on the message, REC discards it and loads, SAVE stores it. Program SAVE saves the sound, its tracks (into clips) and the links
+SEQ EDIT
+SEQ 3/6: the keys enter notes at the cursor (a chord: hold them), then step on. REC deletes, SEL + REC undo, PLAY + K1 SLIDE; SEL and PLAY act on release there. Hold SEL: the keys are commands (their list shows): from the first C, MOVE < C# VIEW DN, MOVE > D# VIEW UP, SHORTER, LONGER F# ALL, PITCH - G# SLIDE, PITCH + A# UNDO, DELETE; high C/D OCT -/+; low F/G NOTE </>, low A/B VEL -/+. The rows follow the cursor. A program change leaves it for SEQ 2/6
+
+LFO
+tap, tap again
+LFO
+1/3
+WAVE
+TRI · SAW · SQR · RANDOM
+RATE 1
+0 .. 127
+FADE
+0 .. 127
+LFO 1 fades in over this time
+DEST
+LFO1 & ENV pitch to
+OSC1+2 · OSC2 · X-MOD
+LFO
+2/3
+RATE 2
+0 .. 127
+LFO 2 speed (mod wheel brings it in)
+DEPTH>
+LFO 2 depth select (stored only)
+PITCH · FILTER · AMP
+P.LFO1
+-64 .. +63
+LFO 1 to pitch (vibrato)
+P.LFO2
+-64 .. +63
+LFO 2 to pitch, by mod wheel
+LFO
+3/3
+SYNC 1
+LFO 1 to the tempo (OFF: RATE 1)
+OFF, 1/16 .. 8 MEAS
+EDIT
+tap, tap again
+OSC 1
+1/2
+WAVE
+11 choices, p.2
+CTRL1
+0 .. 127
+control 1: its job follows the wave
+job by wave: p.2
+CTRL2
+0 .. 127
+control 2: its job follows the wave
+job by wave: p.2
+TABLE
+WAVE WT: the wavetable bank (CTRL1 scans it)
+8 choices, p.2
+OSC 1
+2/2
+WARP
+WAVE WT: sync, bend, PWM, asym, mirror, flip, quantize
+14 choices, p.2
+AMOUNT
+0 .. 127
+WAVE WT: how far WARP bends it
+PHASE
+WT: where every note starts (FREE: runs on); both oscs
+FREE, 0 .. 357 deg
+RAND
+0 .. 127
+WT: a random spread on PHASE (127: anywhere); both oscs
+OSC 2
+1/3
+WAVE
+6 choices, p.2
+CTRL1
+0 .. 127
+control 1: its job follows the wave
+job by wave: p.2
+CTRL2
+0 .. 127
+control 2: its job follows the wave
+job by wave: p.2
+TABLE
+WAVE WT: the wavetable bank (CTRL1 scans it)
+8 choices, p.2
+OSC 2
+2/3
+WARP
+WAVE WT: sync, bend, PWM, asym, mirror, flip, quantize
+14 choices, p.2
+AMOUNT
+0 .. 127
+WAVE WT: how far WARP bends it
+PHASE
+the same PHASE as OSC 1's page
+FREE, 0 .. 357 deg
+RAND
+0 .. 127
+the same RAND as OSC 1's page
+OSC 2
+3/3
+RANGE
+-25 .. +25
+OSC 2 pitch in semitones; ends: WIDE
+FINE
+-50 .. +50
+fine tune (WIDE: big steps)
+SYNC
+OFF · ON
+OSC 2 hard-synced to OSC 1
+–
+OSC COMMON
+RING
+OFF · ON
+ring modulator
+X-MOD
+0 .. 127
+cross modulation OSC 2 to OSC 1
+BALANCE
+-64 .. +63
+OSC 1 / OSC 2 mix
+SHIFT
+-2 .. +2
+both oscillators, in octaves
+ENV
+tap, tap again
+PITCH ENV
+DEPTH
+-64 .. +63
+pitch envelope amount (+-63: 4 oct)
+ATTACK
+0 .. 127
+DECAY
+0 .. 127
+–
+FILTER ENV
+ATTACK
+0 .. 127
+DECAY
+0 .. 127
+SUSTAIN
+0 .. 127
+RELEASE
+0 .. 127
+AMP ENV
+ATTACK
+0 .. 127
+DECAY
+0 .. 127
+SUSTAIN
+0 .. 127
+RELEASE
+0 .. 127
+ARP
+hold 0.5 s
+ARP
+1/2
+MODE
+G
+14 choices, p.2
+RATE
+G
+10 choices, p.2
+OCTAVE
+G
+1 .. 4
+GATE
+G
+1 .. 127
+note length within the step
+ARP
+2/2
+HOLD
+G
+OFF · ON
+latch: notes go on after the keys
+SWING
+G
+0 .. 100
+every second step later
+CHANCE
+G
+0 .. 127
+probability a step plays
+ORDER
+G
+by pitch or as played
+NOTE · PLAYED
+SEL
+tap, tap again
+FILTER
+1/3
+TYPE
+HPF BPF LPF, and JT-80x0's SH-101, MOOG, DIODE and MS-20 (MS-20's -24 SLOPE plays -18)
+7 choices, p.2
+SLOPE
+-12 · -24
+dB per octave
+CUTOFF
+0 .. 127
+RESO
+0 .. 127
+FILTER
+2/3
+KEY FLW
+-64 .. +63
+cutoff follows the keys
+LFO1
+-64 .. +63
+LFO 1 to cutoff
+LFO2
+-64 .. +63
+LFO 2 to cutoff, by mod wheel
+ENV DEP
+-64 .. +63
+filter envelope amount (+63: all the way)
+FILTER
+3/3
+OCT CTL
+0 .. 127
+share of ENV and LFOs on the cutoff (127: the JP's)
+AMP
+LEVEL
+0 .. 127
+LFO1
+-64 .. +63
+by PAN: tremolo, auto-pan, position
+LFO2
+-64 .. +63
+LFO 2 tremolo, by mod wheel
+PAN
+what AMP LFO1 does
+OFF · AUTO · MANUAL
+FX
+tap, tap again
+TONE
+BASS
+-64 .. +63
+TREBLE
+-64 .. +63
+GAIN
+0dB · +6dB · +12dB
+–
+MULTI-FX
+TYPE
+chorus, flanger, phaser .. DIST
+13 choices, p.2
+LEVEL
+0 .. 127
+effect amount (DIST: drive)
+SYNC
+rate to the tempo (UPPER's)
+OFF, 1/16 .. 8 MEAS, LFO1
+–
+DELAY
+1/2
+TYPE
+5 choices, p.2
+TIME
+0 .. 127
+FEEDBK
+0 .. 127
+LEVEL
+0 .. 127
+DELAY
+2/2
+SYNC
+TIME to the tempo (UPPER's)
+OFF, 1/16 .. 1/2
+REVERB
+1/2
+LEVEL
+G
+0 .. 127
+reverb amount (0: off)
+SIZE
+G
+0 .. 127
+HI DAMP
+G
+0 .. 127
+darker tail
+LO DAMP
+G
+0 .. 127
+thinner tail
+REVERB
+2/2
+LOWPASS
+G
+0 .. 127
+top cut of the reverb
+HIPASS
+G
+0 .. 127
+bottom cut of the reverb
+FREEZE
+G
+OFF · ON
+hold the tail forever
+–
+GLO
+tap, tap again
+PLAY MODE
+1/3
+MONO
+OFF · ON
+one voice, last note
+LEGATO
+OFF · ON
+MONO: no retrigger
+PORTA
+OFF · ON
+TIME
+0 .. 127
+PLAY MODE
+2/3
+UNISON
+OFF · ON
+all voices, one note
+DETUNE
+0 .. 50
+BEND +
+0 .. 24
+bend up range, semitones
+BEND -
+0 .. 24
+bend down range, semitones
+PLAY MODE
+3/3
+GLIDE
+POLY + PORTA: CHORD slides each note from the last chord's nearest; overlap = no new attack
+LAST · CHORD
+PERFORM
+1/2
+MODE
+SINGLE, DUAL (both parts), SPLIT
+SINGLE · DUAL · SPLIT
+SPLIT
+0 .. 127
+LOWER below it; touch, then press a key
+BALANCE
+0 .. 127
+LOWER .. UPPER, 64 both full
+PANEL
+G
+the part the pages edit (header U/L)
+UPPER · LOWER · BOTH
+PERFORM
+2/2
+VOICES
+the voices: LOWER + UPPER
+7 choices, p.2
+ARP
+the part(s) the arp plays
+4 choices, p.2
+CH LO
+0 .. 16
+LOWER's MIDI channel (0: GLOBAL); LOCKED while MIDI 1/2's CH MODE is GLOBAL
+CH UP
+0 .. 16
+UPPER's MIDI channel (0: GLOBAL); LOCKED while MIDI 1/2's CH MODE is GLOBAL
+GLOBAL
+1/2
+MIDI CH
+G
+OMNI: in on all, out on 1
+OMNI, 1 .. 16
+VOICES
+G
+1 .. 12
+polyphony limit (CPU)
+TEMPO
+G
+40 .. 240
+arp BPM; a MIDI clock overrides it
+OUTGAIN
+G
+level out, before the limiters (0dB: the old level; the FX sound the same)
+0dB · +3dB · +6dB
+GLOBAL
+2/2
+THEME
+G
+the screen's look: AMBER SEA EMBER ICE ORCHID CRT PAPER
+128 choices, p.2
+COLOUR
+G
+THEME, or BY TYPE: the name's category colour
+128 choices, p.2
+LAST PG
+G
+OFF · ON
+ON: a section button opens on the page last shown there (OFF: its first)
+–
+MIDI
+1/2
+CH MODE
+G
+PERF: each program's CH LO / CH UP; GLOBAL: LO CH / UP CH below, kept whatever program plays
+PERF · GLOBAL
+LO CH
+G
+1 .. 17
+LOWER's channel while CH MODE is GLOBAL (1..16, OFF: no MIDI notes)
+UP CH
+G
+1 .. 17
+UPPER's channel while CH MODE is GLOBAL (1..16, OFF: no MIDI notes)
+LOCAL
+G
+OFF · ON
+turn right ON; OFF: the keys play only over MIDI (a DAW plays back)
+MIDI
+2/2
+NOTE IN
+G
+where notes, CCs, bend and program change come from: ALL, or USB / TRS / BLE only
+ALL · USB · TRS · BLE
+CLK IN
+G
+AUTO: the first port's clock (another waits until it is quiet 2 s); OFF: own tempo; USB / TRS / BLE: that port's only
+5 choices, p.2
+CLK OUT
+G
+OFF · ON
+send MIDI clock and START / STOP on USB
+BT MIDI
+G
+OFF · ON
+Bluetooth MIDI with a Mac, iPhone or iPad; LINKED: one is connected
+KEYS
+TOUCH
+G
+OFF · ON
+ON: velocity (all keys) and pressure (F3 .. C5) from the FM-1's own keys
+CURVE
+G
+-5 .. +5
+velocity curve: + makes 127 harder to reach
+SENS
+G
+-5 .. +5
+pressure sensitivity: + full pressure for a lighter lean
+VELO SW
+G
+OFF · PATCH
+PATCH: each patch's VELO SW and VELOCITY offsets apply (OFF: as before)
+DEBUG
+CPU (avg, 3 s peak) · voices · octave · MIDI ch · notes in · clock · version
+
+G
+global setting: belongs to the FM-1, not to the program. Amber: the values the screen shows. Generated from the firmware's own page table.
+
+JT-80X0
+LISTS · MIDI
+firmware 4.3 · 64 programs · 12 voices
+
+Choices (the number is the stored value; 0 first)
+
+OSC 1 WAVE
+SSAW
+TRIMOD
+NOISE
+FBK
+SQR
+SAW
+TRI
+SINE
+WT
+AJSAW
+HYPSAW
+OSC 1 TABLE
+303SAW
+JP800SQ
+SH101SA
+SH101SQ
+ULTRASA
+SAWCOLL
+KICKIT
+SYLENTH
+OSC 1 WARP
+OFF
+SYNC
+SYNCWIN
+SYNC1/2
+BEND+
+BEND-
+BEND+-
+PWM
+ASYM+
+ASYM-
+ASYM+-
+MIRROR
+FLIP
+QUANT
+OSC 2 WAVE
+SQR
+SAW
+TRI
+NOISE
+SINE
+WT
+OSC 2 TABLE
+303SAW
+JP800SQ
+SH101SA
+SH101SQ
+ULTRASA
+SAWCOLL
+KICKIT
+SYLENTH
+OSC 2 WARP
+OFF
+SYNC
+SYNCWIN
+SYNC1/2
+BEND+
+BEND-
+BEND+-
+PWM
+ASYM+
+ASYM-
+ASYM+-
+MIRROR
+FLIP
+QUANT
+ARP MODE
+UP
+DN
+UPDN
+RND
+ORD
+REPEAT
+DNUP
+UP+8
+CONV
+DIVG
+PINKY
+THUMB
+WALK
+CHORD
+ARP RATE
+1/4
+1/8
+1/16
+1/32
+8T
+16T
+1/2
+1/1
+2BAR
+4BAR
+FILTER TYPE
+HPF
+BPF
+LPF
+SH-101
+MOOG
+DIODE
+MS-20
+MULTI-FX TYPE
+SC SLW
+SC MID
+SC FST
+SC CLR
+FL SLOW
+FL DEEP
+FL FAST
+DEEP PH
+JET PH
+TWIST
+FREEZE1
+FREEZE2
+DIST
+DELAY TYPE
+PAN L>R
+PAN R>L
+PAN SHT
+MONO S
+MONO L
+PERFORM VOICES
+1+11
+3+9
+4+8
+6+6
+8+4
+9+3
+11+1
+PERFORM ARP
+AUTO
+UPPER
+LOWER
+BOTH
+GLOBAL THEME
+AMBER
+SEA
+EMBER
+ICE
+ORCHID
+CRT
+PAPER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+AMBER
+GLOBAL COLOUR
+THEME
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+BY TYPE
+MIDI CLK IN
+AUTO
+OFF
+USB
+TRS
+BLE
+SAVE MODE
+WRITE
+SWAP
+FACTORY
+INIT
+SEQ QUANT
+OFF
+1/16
+1/8
+1/16T
+1/8T
+OSC 1 CTRL by wave
+WAVE
+CTRL1
+CTRL2
+SSAW
+DETUNE
+MIX
+TRIMOD
+OFFSET
+LFO1
+NOISE
+CUTOFF
+RESO
+FBK
+HARMON
+FEEDBK
+SQR
+PW
+PWM
+SAW
+SHAPE
+LFO1
+TRI
+SHAPE
+LFO1
+SINE
+-
+-
+WT
+SCAN
+LFO1
+AJSAW
+PW/PWM
+RATE
+HYPSAW
+SPREAD
+DENSITY
+OSC 2 CTRL by wave
+WAVE
+CTRL1
+CTRL2
+SQR
+PW
+PWM
+SAW
+SHAPE
+LFO1
+TRI
+SHAPE
+LFO1
+NOISE
+CUTOFF
+RESO
+SINE
+-
+-
+WT
+SCAN
+LFO1
+SEQ
+tap, tap again
+SEQ
+1/6
+LENGTH
+G
+1 .. 32
+the track's loop, bars
+QUANT
+G
+to the grid
+5 choices, p.2
+MUTE L
+G
+OFF · ON
+LOWER silent
+MUTE U
+G
+OFF · ON
+UPPER silent
+SEQ
+2/6
+BAR
+1 .. 32
+shown (stopped)
+PITCH
+0 .. 105
+scroll the roll
+TRANSP
+G
+keys transpose
+OFF · LOWER · UPPER · BOTH
+ROOT
+0 .. 127
+its key from C4: as written
+SEQ EDIT
+3/6
+CURSOR
+turn
+each note, then the next step; SEL: select more
+PITCH
+turn
+the selected notes; SEL: velocity
+MOVE
+turn
+a grid step a detent
+LENGTH
+turn
+a grid step a detent; PLAY + K1: SLIDE
+SEQ CLIPS
+4/6
+CLIP
+1-16 yours, P1.. patterns, F1.. factory
+1-16, P1-32, F..
+CURSOR
+1 .. 6
+in the name
+CHAR
+that character
+A-Z a-z 0-9 ...
+MODE
+LOAD · SAVE
+what SAVE does
+SEQ LINK
+5/6
+UPPER
+the clip this program loads into UPPER
+-, 1-16, P1-32, F..
+LOWER
+the clip this program loads into LOWER
+-, 1-16, P1-32, F..
+TARGET
+OWN, or one track into BOTH parts
+OWN · UP>BOTH · LO>BOTH
+ACTION
+SAVE: STORE the tracks' clips here, or LOAD them now
+STORE · LOAD
+CLICK
+6/6
+CLICK
+G
+metronome: REC while recording, ON while running
+OFF · REC · ON
+LEVEL
+G
+0 .. 127
+its loudness
+COUNT
+G
+OFF · 1 BAR
+1 BAR: four clicks before REC starts
+GDEPTH
+G
+0 .. 127
+SEQ GATE's depth: 0 none, 127 as written
+
+CC map (JP-8080 MODE2), in and out
+4
+OSC 1 CTRL1
+5
+PLAY MODE TIME
+7
+AMP LEVEL
+8
+OSC COMMON BALANCE
+12
+DELAY TIME
+13
+DELAY FEEDBK
+16
+LFO RATE 1
+17
+LFO RATE 2
+18
+LFO P.LFO1
+19
+FILTER LFO1
+20
+LFO FADE
+21
+OSC 2 RANGE
+22
+LFO P.LFO2
+23
+FILTER LFO2
+24
+AMP LFO2
+25
+PITCH ENV DEPTH
+26
+PITCH ENV ATTACK
+27
+PITCH ENV DECAY
+28
+FILTER ENV SUSTAIN
+29
+FILTER ENV RELEASE
+
+30
+FILTER KEY FLW
+31
+AMP ENV SUSTAIN
+70
+OSC COMMON X-MOD
+71
+FILTER RESO
+72
+AMP ENV RELEASE
+73
+AMP ENV ATTACK
+74
+FILTER CUTOFF
+75
+AMP ENV DECAY
+76
+OSC 1 CTRL2
+77
+OSC 2 FINE
+78
+OSC 2 CTRL1
+79
+OSC 2 CTRL2
+80
+AMP LFO1
+81
+FILTER ENV DEP
+82
+FILTER ENV ATTACK
+83
+FILTER ENV DECAY
+92
+TONE BASS
+93
+MULTI-FX LEVEL
+94
+DELAY LEVEL
+95
+TONE TREBLE
+
+MIDI
+
+Notes
+in: USB, TRS. Keys and CCs out on PART SELECT's CH (else GLOBAL).
+
+Program change
+in selects 1-64; PRESETS sends one.
+
+Pitch bend
+by the program's BEND + / BEND -.
+CC 1
+mod wheel brings LFO 2 in.
+
+Every knob with a CC
+sends it when turned, so a DAW records the panel; incoming CCs edit the sound.
+
+Clock
+(24 a beat) sets the arp's and the sequencer's tempo while it runs;
+START
+restarts the arp on step 1 and starts the sequencer from bar 1, locked to the clock (CONTINUE: the same);
+STOP
+stops it.
+
+SAVE page
+
+SAVE
+tap
+SAVE
+TO
+G
+1 .. 64
+the slot to save into
+CURSOR
+G
+1 .. 16
+the name's character to edit
+CHAR
+G
+that character
+A-Z a-z 0-9 ...
+MODE
+G
+what SAVE does: p.2
+4 choices, p.2
+
+WRITE
+: the sound as edited into slot TO (a copy, if TO is another slot). The name: CURSOR and CHAR.
+
+SWAP
+: the program playing and slot TO trade places (reorder the bank).
+
+FACTORY
+: slot TO back to the factory sound.
+
+INIT
+: the sound being edited (PANEL's part) becomes the INIT patch: filter open, full sustain. No slot is written: WRITE it when it is ready.
+
+A
+*
+on the home screen: the sound is edited and not saved. Saving to flash happens once nothing sounds.
+
+Kept where
+
+In the program
+(64 slots): everything on LFO, EDIT, ENV, SEL, TONE, MULTI-FX, DELAY, PLAY MODE, and PERFORM (except PANEL): a program is a performance, two patches (UPPER, LOWER) and how they play.
+
+Layered
+(DUAL / SPLIT): the voice pages edit the PANEL part (header U / L / L+U); TONE, MULTI-FX and DELAY are one chain, UPPER's.
+
+On the FM-1
+(
+G
+): REVERB, ARP, SEQ and its 16 clips (the notes playing: RAM only), MIDI CH, TEMPO, OUT GAIN, the octave, the program last played. VOICES starts at 8 at power-on.
+
+JT-80x0 (formerly M-vance) is open source (GPL-3.0). JP-8000 and JP-8080 are trademarks of Roland Corporation; M-VAVE and FM-1 of their owners. JT-80x0 is not made by or affiliated with them.

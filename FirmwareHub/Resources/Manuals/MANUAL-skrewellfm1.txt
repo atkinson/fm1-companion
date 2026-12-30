@@ -1,0 +1,754 @@
+Source: https://gomsamurai.github.io/skrewell-fm1/docs/cheatsheet.html
+Firmware: Skrewell-FM1 (skrewellfm1)
+Licence: GPL-3.0
+
+SKREWELL-FM1 v1.8.5 — Cheat Sheet
+
+SKREWELL-FM1
+v1.8.5
+
+GoM × T-Brothers Edition · 4-Track 64-Step Chaotic Groovebox for M-VAVE FM-1
+
+ID: FM-1_757185
+
+44.1 kHz Fixed-Point DSP
+
+0 Samples · 100% Algorithmic
+
+Top Encoders & Navigation
+
+Control
+Action
+
+ALGORITHM
+Switch Skrewell topology:
+LOOP
+/
+PRE
+/
+BARE
+/
+FOLD
+/
+SHP
+
+PRESETS
+Browse
+32
+factory chaotic presets (
+STAGNUM
+..
+OMEGA
+, incl. the 8 shape presets)
+
+SELECT
+Cycle sub-pages within
+every
+section (incl.
+HOME 1/5..5/5
+), step cursor in
+SEQ
+, bar focus in
+EDIT 1/3
+, or Help pages.
+HOME 5/5 MOTION
+:
+K1
+motion on/off ·
+K2
+lanes (
+ALL/PITCH/CUT/DLY/FLOW
+) ·
+K3
+morph speed ·
+K4
+morph mode (
+OFF/SMOOTH/STEP/RND
+);
+REC
+records the gesture (hold wipes), the lane mask filters playback but never the capture
+
+K1 – K4
+Edit the 4 active dock cards at the bottom of the screen
+
+PLAY
+/
+REC
+Start/stop 64-step groovebox ·
+REC
+= Live Overdub / Pattern Gen / Morph / Tap Tempo (
+GLO 1/7
+)
+
+OCT-
+/
+OCT+
+In
+SEQ
+: switch 16-step banks
+A / B / C / D
+(64 steps). Elsewhere: keyboard octave
+-2..+2
+
+Global Shortcuts (Anywhere)
+
+Combo
+Action
+
+Hold
+HOME
+Show 3-page interactive Help overlay (turn
+SELECT
+to flip pages)
+
+HOME + W1..W4
+Quick-Mute tracks 1–4 (
+SKRW / DRUM / BASS / LEAD
+) from any screen
+
+HOME + W5
+Unmute all 4 tracks
+
+HOME + W6
+Toggle Skrewell Comb Freeze
+
+HOME + W7
+/
+HOME + SEL
+Toggle
+Fullscreen 240×240 Visualizer
+from any screen
+
+HOME + B10
+/
+HOME + B11
+Instant
+Clear SKRW
+(
+B10
+) or
+Clear ALL 4 Tracks
+(
+B11
+) from anywhere
+
+HOME + OCT+
+Undo
+the last destructive tool (clear / style load / randomizer)
+
+PLAY + REC
+Panic
+: all notes off and sequencer stopped, without a MIDI cable
+
+ARP 1/5
++
+SEL
+CHORD/HOLD LATCH
+: while on, bass/lead notes keep sounding after you release the key so you can tweak knobs and FX; toggle off (or
+PLAY + REC
+panic) to release everything
+
+SEL
+(
+HOME 1/4
+& Fullscreen)
+Cycle the 5 reactive visualizers (
+XY / VEC / SCOPE / SPEC / RADAR
+)
+
+Tap
+SAVE
+Open the
+Project Manager
+(8 Flash Slots, two alternating copies per slot:
+NEW
+,
+SAVE
+,
+LOAD
+,
+RENAME
+,
+DELETE
+). Pick a slot, edit the
+8-char name
+(
+W1
+space ·
+W2
+templates ·
+OCT+/-
+cursor ·
+KNOB1
+/
+SELECT
+character) and confirm with
+PLAY
+(also
+W16
+, or release
+SAVE
+/
+SEL
+); the banner says
+SAVED <name>
+or
+SAVE FAILED <name>
+.
+LOAD
+and
+NEW
+need a
+second press
+within 2 s; projects saved by v1.2.0 are migrated on load
+
+SAVE + K1..8
+Capture instant RAM Scene 1–8 (
+SEL + K1..8
+recalls without dropouts)
+
+SAVE
+→
+W6:EXIT
+Your eight projects:
+W1
+load,
+W2
+save,
+W3
+new,
+W4
+rename,
+W5
+delete,
+W6
+exit. Each slot keeps two copies with CRC and read-back
+
+EDIT + K1..4
+Toggle Skrewell individual voice mutes
+V1..V4
+
+FX + K1..12
+Momentary Live Stutter (1/4..1/32, Freeze, Rev, Tape), Flow Surge, LP/HP Drop, Crush, Echo
+
+FX + B6..B11
+Combinable colours
+on top of any core:
+B6
+8-bit ·
+B7
+chop ·
+B8
+ring ·
+B9
+low-pass ·
+B10
+high-pass ·
+B11
+pump (duck). Hold one core key and one colour together (e.g.
+STUT32 + B6
+) and both run
+
+All 8 Section Buttons (40 Sub-Pages)
+
+Section
+Sub-Pages (Press section button again or turn
+SELECT
+)
+
+HOME
+(4)
+1/4
+XY/Vector/Scope/Spec/Radar Visualizer (
+SEL
+cycles viz) + 4 Macros (
+PTCH CUT DEL FLOW
+),
+REC
+= record the macro gesture into the pattern (hold 1 s = clear) ·
+2/4
+4-Track Mixer (
+W1-4
+Mute,
+B1-4
+Solo,
+W5
+All,
+W6
+Fill 1/32,
+W7
+Freeze,
+W8
+Fullscreen) ·
+3/4
+Master Bus (
+SC.D GLUE WID PKEY
+) ·
+4/4
+Morph & Drift (
+SEL
+=Randomize bar)
+
+EDIT
+(3)
+1/3
+8-Parameter Bar Editor (
+FREQ AMP CUT DEL FBK RES FM AM
+for
+V1..V4
+) ·
+2/3
+Individual Voice Mutes
+V1..V4
+·
+3/3
+Topology, Transpose, Master Level, Chaos Drift
+
+SEQ
+(6)
+1/6
+Skrewell 64-step Roll (blank boot, len
+1..64
+) ·
+2/6
+Polymetric 6×16 Drum Piano Roll ·
+3/6
+Bass Roll (Slide/Acc) ·
+4/6
+Lead Roll (Chord) ·
+(Hold active step ≥220ms in 1..4 for the
+Step P-Lock Editor
+: two pages, eight identical cards)
+·
+5/6
+9-Slot Euclidean Generator ·
+6/6
+8 Styles (
+W1-8
+), Clear Track/All (
+W10/W11
+) & Randomizers. The
+PROB
+card also selects a
+trig condition
+above 100% (
+1:2
+,
+1:4
+,
+1:8
+,
+PRE
+,
+NEI
+,
+FILL
+); holding a
+drum
+step,
+ALGORITHM
+sets its
+microtiming delay
+(1/24, late only)
+
+ARP
+(5)
+1/5
+Chaos Arp & Scale Quantizer (
+MINOR
+default) ·
+2/5
+Drum Pads +
+12 Distinct Electronic Kits
+(
+MINIML..LOFIDB
+) ·
+3/5
+Per-Voice Sound Editor (
+VOZ TUNE DECY TONE
++
+W15/W16
+Coherent Sound Randomizers) ·
+4/5
+Per-Voice Level, Lane Len (
+1..64
+), Master Tune & Drive ·
+5/5
+Quick Drum Mix & Sidechain
+
+ENV
+(6)
+1/6
+Skrewell ADSR ·
+2/6
+Sus, Env->Flow, Trig & Surge ·
+3/6
+Bass Studio (
+16 Bass Presets
++
+6
+waves +
+SEL
+Sound Rnd) ·
+4/6
+Bass ADSR & Sub ·
+5/6
+3-Voice Poly Lead Studio (
+16 Lead Presets
++
+8
+waves:
+SUPRSW..METSTB
++
+SEL
+Sound Rnd) ·
+6/6
+Lead ADSR, F.Env & Level
+
+LFO
+(3)
+1/3
+LFO1 (5 waves, Mod Destination, Rate, Depth) ·
+2/3
+LFO2 ·
+3/3
+Groove Mod (
+PROB SWNG PLEN BFOL
+)
+
+FX
+(6)
+1/6
+Drive, Fold, Crush, DJ Tilt ·
+2/6
+Tilt Res & Ping-Pong Delay ·
+3/6
+Delay Damp & Reverb ·
+4/6
+Chorus & Shimmer ·
+5/6
+Rhythmic Gate, AutoPan, Pre/Post Bus Routing ·
+6/6
+Synced Delay Div, Flange Feedback, Sidechain & Master Glue
+
+GLO
+(7)
+1/7
+Tempo (
+REC
+=Tap), MIDI Ch, Clock Sync (
+INT/AUTO/EXT
+), Pat Len ·
+2/7
+Viz Mode, Theme (
+CRIMSON/CYBER/AMBER/ICE/MONO
+), 1-Hand
+PKEY
+, Bank Follow (
+REC
+=Replay Intro) ·
+3/7
+Flash Slot 0–7 (
+SAVE
+/
+SEL
+), Scene, Morph Speed, Drift ·
+4/7 SONG
+pattern chain: 16 links (bank + repeats) switched at the bar line (
+K4
+=play),
+B1
+/
+B2
+=length,
+W1..W16
+=pick link ·
+5/7 MIDI
+
+MODE
+PAGE/CHAN,
+BASE
+channel,
+M.CH
+filter ·
+6/7 FX ROUTE
+per track
+FX
+(through the rack) or
+DIR
+(after it);
+K1..K3
+toggle SKRW/DRUM/SYNT,
+K4
+= all; DRUM and SYNT also need their
+PRE/POST
+toggle (
+FX 5/6
+) on ·
+7/7 SENDS
+per-group delay and reverb send levels (
+K1..K3
+= SKRW/DRUM/SYNT,
+K4
+flips
+DLY
+/
+REV
+): reverb on the Skrewell and delay only on the bass is now possible
+
+Step P-Lock Editor (Hold a Step in
+SEQ 1..4
+, ≥220 ms)
+
+Page
+K1
+K2
+K3
+K4
+
+T1
+NOTE
+LENGTH
+VEL
+PROB
+
+T2
+GATE
+ACC
+ACT
+MODE
+
+Card / Rule
+Behaviour
+
+LENGTH
+Note length in steps
+(
+1..64
+;
+0
+/
+AUTO
+= the usual gate fraction). The piano roll draws the note longer. Page 1 keeps
+K2
+= LENGTH where the track has it, and
+K4
+= PROB in every track
+
+MODE
+The machine-specific parameter in the same card:
+stutter
+(SKRW) ·
+ratchet
+(DRUM) ·
+slide
+(BASS) ·
+chord
+(LEAD)
+
+--
+/
+N/A
+Fixed card where the track has no such parameter:
+VEL
+and
+GATE
+on melodic tracks ·
+LENGTH
+and
+GATE
+on drums ·
+ACC
+on the lead
+
+Page / status
+The menu is
+identical in SKRW, DRUM, BASS and LEAD
+: two pages, eight cards. Turn
+SELECT
+to switch page; the status line shows
+T1 ...
+/
+T2 ...
+
+Contextual White & Black Keyboard Map
+
+Mode / Page
+White Keys (
+W1..W16
+)
+Black Keys (
+B1..B11
+)
+
+SEQ 2/6
+Drum Roll
+Tap
+W1..W16
+to toggle steps in bank
+A–D
+·
+Hold key ≥220ms
+for the
+Step P-Lock Editor
+(8 cards, 2 pages; see above;
+LENGTH
+is
+--
+on drums, page 1
+VEL
+is live, page 2
+MODE
+= ratchet)
+B1-6
+Select & audition lane
+BD..PC
+·
+B7-11
+Live Drum FX
+
+SEQ 1,3,4
+Synth Roll
+Tap
+W1..W16
+to toggle steps in bank
+A–D
+·
+Hold key ≥220ms
+for the
+Step P-Lock Editor
+(8 cards, 2 pages; see above;
+VEL
+and
+GATE
+are
+--
+on melodic tracks, page 2
+MODE
+= stutter/slide/chord)
+B1-4
+Pitch
+-1/+1/-12/+12
+·
+B5
+Acc/Slide/Chord ·
+B6
+Stut/Acc/Wave ·
+B7-11
+Live Synth FX
+
+SEQ 5/6
+Euclid Gen
+Toggle/apply Euclidean steps directly or clear lane ·
+K1-4
+
+SLOT ON K N ROT
+B1-9
+Select slot
+BD SD CH OH CP PC SKRW BASS LEAD
+·
+B10
+Randomize slot
+
+SEQ 6/6
+Styles & Rnd
+W1-8
+Load 8 Electronic Styles ·
+W9
+Rnd Voice ·
+W10
+Clr Trk ·
+W11
+Clear ALL ·
+W12
+Rnd Kit
+B1-6
+Target track/kit ·
+B7-11
+Live FX
+
+ARP 2-5
+Drum Pads
+W1-6
+Play
+BD..PC
+·
+W7-12
+Accent Hit ·
+W13
+Mute ·
+W14
+Solo ·
+W15
+Rnd Voice Snd ·
+W16
+Rnd Kit Snd
+B1-6
+Select & audition lane ·
+B7-11
+Live Drum FX:
+FILL32 / RATCHET / GRIT / NOKICK / SLAM!
+
+ENV 3-4
+Bass Synth
+16 quantized scale notes with Gate Hold + Slide (+ overdub) ·
+SEL
+= Coherent Bass Rnd
+B1-6
+Bass waves (
+ACID..GRITBS
+) ·
+B7-11
+Live Synth FX
+
+ENV 5-6
+Poly Lead
+3-voice polyphonic scale notes (+ live overdub) ·
+SEL
+= Coherent Lead Rnd
+B1-8
+Waves (
+SUPRSW..METSTB
+) ·
+B9-11
+Live Synth FX
+
+Safety, Storage & Rescue
+
+Rule
+Details
+
+Flash Compatibility
+Supports both Puya
+P25Q80
+(
+0x856014
+) and UC25HQ80 (
+0xB36014
+) chips. Uses its own project format
+v8
+with 8 named slots: a 16-byte header with magic
+SKR8
+(
+0x38524B53
+) + a 4,060-byte record, two alternating copies per slot (the store layer's
+SKRW
+
+STORE_MAGIC
+
+0x57524B53
+is separate). Does not read stock V15 or other firmwares' projects.
+
+Install Safely
+Always keep a Full Flash Backup in M-Flasher. Only use
+FLASH FIRMWARE
+(never Flash Bootloader).
+
+USB Rescue Mode
+Hold
+OCT-
+while powering on to boot
+FM-1_000
+recovery mode and flash stock V15 or any
+.fwsc
+.

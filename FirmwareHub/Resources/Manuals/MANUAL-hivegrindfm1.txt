@@ -1,0 +1,935 @@
+Source: https://bestchickcorea.github.io/hivegrind-fm1/manual/
+Firmware: Hivegrind FM1 (hivegrindfm1)
+Licence: MPL-2.0
+
+Hivegrind FM1 Guide
+
+Quick start
+How it is built
+The keys
+Latch and hold
+The pages
+Chords
+The spread tables
+Scenes and saving
+Undo
+MIDI
+In your music program
+From your computer
+Install
+If something goes wrong
+Specifications
+
+Hivegrind FM1 home
+
+Hivegrind FM1 Guide
+
+A 48-oscillator drone synthesizer for the M-VAVE FM-1. Version 0.27.1, built 26 Dec 2026 from 35b68e4.
+
+Open the emulator
+·
+Open the installer
+·
+Get the plugin
+
+Hivegrind FM1 is an early release. If you install it, back up your FM-1 first; it’s at your own risk.
+
+Quick start
+
+Try it first in the
+emulator
+: it runs the same firmware code in your browser. Tap the screen to turn it on. Under it are the same
+Controls
+as for a real FM-1, with every control explained: change the sound there or on the synth, and each follows the other.
+
+Tap the first white key.
+Drone 1 fades in and stays. Tap the next few: each adds a layer. Tap one again and it fades out.
+
+Hold
+a white key instead of tapping: it swells, and swells more as you press harder.
+
+Tap a scene key
+(the 9th to 16th white keys). Everything that sounds glides to that scene over three seconds, and a drone that was silent comes in on its own note.
+
+Hold a black key
+for a punch-in effect. It stops when you let go, unless you hold
+ARP
+too.
+
+Press
+SEQ
+, then any key: all eight drones play that chord.
+KNOB 1
+changes the chord. HOME goes back.
+
+Too much? The last black key is
+Panic
+: every drone fades out.
+
+Hivegrind FM1 starts silent. Nothing sounds until you tap a white key.
+
+How it is built
+
+There are
+eight drones
+. Each is one thick voice made of
+six oscillators
+: 48 in all. You set a drone’s root note and pick a
+spread table
+, and its six oscillators fan out from the root by that table.
+
+8 drones x 6 oscillators -> cross-FM and ring mod (1>2, 3>4, 5>6, 7>8) -> mix
+-> ring crush -> buzz fold -> resonant low-pass -> vowel filter
+-> chorus -> ping-pong echo / grain freeze
+-> reverb and shimmer -> limiter -> MASTER
+
+Four rules that hold on every page
+
+SELECT chooses, knobs change.
+SELECT goes from drone 1 to 8, then
+ALL
+.
+SEL
+jumps to ALL and back. Every knob edits what’s selected. In Osc Zoom it goes through the oscillators instead, on into the next drone, and SEL takes all six.
+
+The keys play
+, except on Osc Zoom, Chord and Prog, where you set pitches, and Solo, where you play a melody. There they are notes, and on Scale they turn notes on and off. A yellow tag at the top right says so.
+
+A page’s button goes there. Press it again for the second page
+, and again for the first. Two dots by the title show which one you’re on, and the small names under the knobs are what the other one has. Motion, Perform, Fades and Chord have three.
+
+HOME takes you back to the drones.
+Or hold a page’s button while you turn a knob: you return by yourself when you let go.
+
+With ALL selected, a number moves every drone from where it is, so their differences stay. A
+~
+before a value means the drones differ, and it’s the last one you chose. A choice such as a wave makes them all the same; until then it says MIXED. Turn a knob slowly for its finest steps; turn it fast to cross the range.
+
+The keys
+
+White keys 1 to 8: the drones
+Tap to latch on or off. Hold to swell; how hard you press sets how far. A hold leaves the latch as it was. The swell falls away over the RELEASE time (Fades page).
+White keys 9 to 16: the scenes
+Tap one to morph there. Hold one and press another to sit
+halfway between the two
+; tap any scene to leave. CC 8 on a MIDI controller slides between them.
+Black keys: punch-ins
+They act while you hold them. To keep one on, see
+Latch and hold
+.
+Key
+Name
+What it does
+1 · F♯3
+X-FM Surge
+Cross-FM into drones 2, 4, 6 and 8. Press harder for more
+2 · G♯3
+Ring Crush
+Ring modulation over everything
+3 · A♯3
+Sub −1 Oct
+Everything drops an octave
+4 · C♯4
+Sub −2 Oct
+Two octaves
+5 · D♯4
+Swarm Flare
+The oscillators scatter out of tune, then settle
+6 · F♯4
+Filter Swell
+The filter closes and rings. Press harder to open it
+7 · G♯4
+Grain Freeze
+The last moment hangs in the air in small grains. Press harder to scrub back through it. The size is GRAIN on the Effects page
+8 · A♯4
+Stereo Spin
+Each oscillator circles left and right
+9 · C♯5
+Tape Sag
+Pitch and brightness droop slowly, as a dying motor
+10 · D♯5
+Mutate
+One random oscillator moves to a consonant interval. This one stays
+11 · F♯5
+Panic
+All the drones let go
+
+The FM-1 feels pressure on its lowest 20 keys (F3 to C5). That covers every drone key and all three pressure punch-ins. The top seven keys are on or off.
+
+Latch and hold
+
+ARP is the latch.
+It works on the effect keys and on solo, never on the drone keys, which latch by themselves.
+
+To
+Do this
+Keep one effect on
+Hold
+ARP
+, press its black key. Press the key again to let it go
+Make every effect key on/off
+Tap
+ARP
+: it stays lit
+Let go of everything latched
+Tap
+ARP
+, on any page
+Keep a solo on (Osc Zoom)
+Hold
+ARP
+, press any key. The solo follows SELECT. ARP and a key again ends it
+
+What’s latched is named at the top right of every page, with the octave, and ARP blinks. A latched pressure effect stays at the hardest you pressed. Mutate and Panic never latch, and Panic lets every effect go.
+
+The pages
+
+A star after the scene name means there are changes you haven’t saved. The line above the scope shows what
+PRESETS
+(left) and
+ALGORITHM
+(right) do on this page. Where it’s empty, they do nothing.
+
+Page
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+PRESETS
+ALGORITHM
+Drone
+(HOME)
+Root
+Spread
+Morph A–B
+Cross-FM in *
+Spread table
+Wave A
+second page
+Fine
+Width
+Volume
+Ring in *
+Spread table
+Wave B
+Osc Zoom
+(EDIT)
+Offset ±24 st
+Fine ±50 ct
+Volume
+Pan
+Spread table
+Wave
+second page
+Offset
+Fine
+Volume
+Reset
+Spread table
+Wave
+Perform
+(PLAY)
+Tension
+Buzz fold
+Vowel
+Echo
+Cutoff
+Resonance
+second page: Solo
+Volume
+Glide
+Release
+Others
+Spread table
+Wave A
+third page
+Drift
+All motion
+Scene time
+Release
+Cutoff
+Resonance
+Effects
+(FX)
+Cutoff
+Resonance
+Buzz fold
+Echo
+Chorus
+Echo time
+second page
+Reverb
+Decay
+Shimmer
+Tone
+Shimmer’s notes
+Grain
+Motion
+(LFO)
+Rate
+To morph
+To pan
+To level
+Copy from
+Shape
+second page
+Rate
+To pitch
+Drift
+All motion
+Copy from
+Shape
+third page: Sweep
+Rate
+To cutoff
+To resonance
+To buzz
+To vowel
+Shape
+Fades
+(ENV)
+Fade in
+Fade out
+Scene time
+Release
+second page: Gaps
+Gaps
+Speed
+Swell
+Length
+Pattern
+third page: Runner
+Step
+Smooth
+Steps
+Each lasts
+Lane
+Speed
+fourth page: Strike
+Strike
+Decay
+Steps
+Each lasts
+Volume
+Speed
+Chord
+(SEQ)
+Chord
+Voicing
+Each gets
+Spread
+Spread table
+Wave A
+second page
+Chord
+Tuning
+Glide
+After key
+Spread table
+Wave A
+third page: Prog
+Chord
+Root
+Chords
+Each lasts
+Glide
+Voicing
+Setup
+(GLO)
+MIDI notes
+MIDI channel
+Touch goes to
+Tune
+Color
+Print
+second page: Scale
+Scale
+Key
+Chords
+Snap all
+
+* Drones 2, 4, 6 and 8 take cross-FM and ring modulation from the one before them. Perform repeats your most-played controls from other pages.
+
+Drone (HOME)
+The eight boxes
+are the drones. A box fills with colour as its drone gets louder; the white line is under the one the knobs change.
+The note names
+are what that drone plays, low to high.
+The keyboard
+is eight octaves: C0 to B3 below, C4 to B7 above. The number on each C is its octave. The selected drone’s keys are bright, the other sounding drones’ are darker, and a silent drone’s names are gray.
+A key means the nearest note. Slight detuning stays on one key; a table turned partway up can land on notes between the ones you’d expect.
+
+Drone, second page (HOME again)
+The lower dot is lit, and the knobs have an orange line on top. ALGORITHM is now wave B.
+
+All drones (SEL, or SELECT past 8)
+Every sounding key is in its drone’s colour, and in bands where drones share one. The names are the different notes in it, whatever their octave. The knobs move all eight.
+
+Osc Zoom (EDIT)
+The drone’s six oscillators side by side. Each shows its note, its wave, its level (the bar) and its pan (the tick).
+SELECT
+picks an oscillator. After the sixth comes the first of the next drone.
+A key sets its note
+, exactly. Hold the key and you hear that oscillator alone while you turn the knobs. Pick the next one, press another key, and you have built your own chord.
+SEL
+takes all six: a key then moves the whole drone and keeps its shape, and SELECT goes from drone to drone.
+An oscillator reaches two octaves either side of its drone’s root. A key past that gives the same note in the nearest octave it can reach. For notes below the keys, turn
+Offset
+.
+The scene keys and effect keys don’t work here. Effects you latched before stay on.
+Reset
+(KNOB 4 on the second page) puts it back as its drone has it.
+
+Perform (PLAY)
+A map of the keys, live. Latched effects are underlined.
+Tension
+scales every spread at once: 50% is as written, 0% pulls each drone to unison, 100% about doubles it.
+
+Solo (PLAY, second page)
+Play a melody on one drone while the others hold.
+SELECT
+picks the drone. It goes quiet until you press a key, then plays that note; the last key you pressed wins.
+Volume
+(KNOB 1) is that drone’s.
+Others
+(KNOB 4) turns the background down under it.
+Glide
+(KNOB 2) slides from note to note.
+Release
+(KNOB 3) is how long a note rings.
+Press harder
+to push towards the drone’s wave B, on the lowest 20 keys.
+OCT− and OCT+
+move only the solo here.
+Tap ARP
+to hold the last note after you let go; tap it again to stop.
+A drone with a chord inside plays the whole chord on every key.
+When you leave the page, the drone goes back to its own note, on or off as it was. Nothing in the scene changes, except Volume, table and wave if you turned them.
+
+Effects (FX)
+What you hear, live, from 20 Hz on the left to 20 kHz on the right.
+The bars
+are how loud each part of the range is, after the effects.
+The white line
+is the filter. Where it drops, Cutoff is taking sound away; Resonance makes the bump.
+The coloured ticks
+are the oscillators’ notes, in their drones’ colours. Bars to the right of them are overtones.
+LOW and HIGH
+name the lowest and highest notes sounding.
+Buzz fold
+folds the wave back on itself.
+Space
+raises the echo’s level and its repeats together.
+Echo time
+runs from 20 to 720 ms, and the echoes bend in pitch while you turn it, as tape does.
+Grain
+is the size of the pieces Grain Freeze repeats: 200 ms loops, 5 ms buzzes.
+
+Reverb and shimmer (FX again)
+Reverb
+(KNOB 1) is how much. Turn it up first: the other three work inside it.
+Decay
+(KNOB 2) is how long it rings: 0.4 to 30 seconds.
+Shimmer
+(KNOB 3) moves the reverb’s tail to a new pitch and feeds it back, so it keeps climbing, or sinking.
+Tone
+(KNOB 4) goes from dark to bright.
+PRESETS
+picks the shimmer’s notes, below.
+ALGORITHM
+is the grain size for Freeze.
+
+Shimmer
+What it adds
+OCTAVE
+An octave up, then another: the classic bloom
+FIFTH
+A fifth up each time. It stacks new notes, so it’s rich and a little strange
+OCT+5TH
+An octave, and a fifth above that: like an organ
+2 OCTAVES
+Two octaves up with one below it: thin and glassy
+DOWN
+An octave down each time: dark and heavy
+UP+DOWN
+Both ways at once, more gently
+
+Motion (LFO)
+Each drone moves by itself. A column shows its shape, with a dot where it is now, its rate in Hz, and four bars: how far it reaches into the
+morph
+, the
+pan
+, the
+level
+and the
+pitch
+.
+Copy from
+takes another drone’s movement.
+All motion
+scales all eight at once: 100% is as set, 0% stops everything.
+Drift
+is each oscillator’s own slow wander, up to 15 cents.
+
+Sweep (LFO, third page)
+One slow movement for the whole sound. Turn up
+To cutoff
+and
+To resonance
+and watch the filter’s line move. Each of the four goes at its own speed, so they drift apart and don’t repeat together. They move either side of where Cutoff, Resonance, Buzz fold and Vowel are set.
+All motion
+, on the second page, turns this down with the rest.
+
+Fades (ENV)
+How slowly drones come and go, from 0.05 seconds to a minute. Each column shows a drone’s fade in, its fade out and how loud it is now. To set them all, press SEL. Fades are saved in the scene; the scene time and the touch release aren’t.
+
+Gaps (ENV, second page)
+An arpeggio inside out: the drones hold, and at each step one drops out. Rows are the drones that are on; dark is where they drop. A key you hold plays through its gap.
+Gaps
+(KNOB 1) is how far they drop: a little is a duck, all the way is a mute. At 0 it’s off.
+Speed
+(KNOB 2) is steps a minute. With a MIDI clock coming in it follows that, and reads from 2 bars to 1/16.
+Swell
+(KNOB 3): back at once, or slowly, like a sidechain.
+Length
+(KNOB 4) is how much of the step they’re down.
+
+Pattern (PRESETS)
+What drops out
+UP, DOWN, UP-DOWN
+One drone at a time, in order
+RANDOM
+One drone at a time, in no order
+ODD-EVEN
+Half of them, then the other half
+PUMP
+All of them, on every step. With Swell up it’s a sidechain
+SOLO
+All but one: a real arpeggio
+
+Runner (ENV, third page)
+Eight steps that repeat, on the same clock as the gaps. There are four lanes, and all of them run together: cutoff, resonance, buzz and pitch.
+PRESETS
+picks the lane.
+SELECT
+picks a step and
+KNOB 1
+sets it, up or down from where the sound is set. A step at 0 changes nothing.
+SEL
+takes all the steps, so KNOB 1 moves the lot.
+Smooth
+(KNOB 2) slides from step to step.
+Steps
+(KNOB 3) is how many there are.
+Each lasts
+(KNOB 4) makes a step last up to 32 of the gaps’ steps, so the gaps can run fast over a slow runner.
+The pitch lane
+counts in notes of the scale, or semitones with none. Every drone moves, except the one you’re playing in Solo. With a scale on, chords stay in it, so slow steps make a chord progression.
+
+Strike (ENV, fourth page)
+Drones that hit: bells, plucks and pulses. A strike is up at once, then falls away by itself. Rows are the drones, boxes are the steps each is hit on, and the bar on the left is what still rings.
+Strike
+(KNOB 1) is how much of the drone is the strike. All the way, it’s silent between hits. Halfway, the drone holds and each hit is an accent. At 0 it’s a plain drone.
+Decay
+(KNOB 2) is how long it rings, from 0.05 to 12 seconds.
+The upper white keys
+switch the eight steps of the selected drone. They aren’t scenes here.
+SELECT
+picks the drone.
+Steps
+(KNOB 3) is how many steps before that drone starts again, and
+Each lasts
+(KNOB 4) slows it down. Give the drones different numbers and the pattern takes a long time to repeat.
+For a music box
+, press SEL for all eight and turn KNOB 1 up: they strike one after the other.
+Tap a drone’s key to hit it by hand. Its fades don’t matter to a strike: switched off, it rings out. In
+Solo
+, every note you play on a struck drone is a strike.
+The steps follow
+Speed
+(ALGORITHM), the same clock as the gaps and the runner, or a MIDI clock.
+
+Setup (GLO)
+Touch to
+sends the swell to volume, the fold, or cross-FM. The processor’s load shows at the top right.
+
+Color (GLO, PRESETS knob)
+Seven color schemes, saved with your settings: AMBER, HIGH CONTRAST, GRUVBOX, NORD, SOLARIZED and PHOSPHOR, as Subtract 101 has them, and HIVE, this firmware’s own. HIGH CONTRAST is the easiest to read. The eight drones keep their own colors in all of them.
+
+Large print (GLO, ALGORITHM knob)
+Set
+Print
+to LARGE and the control you’re turning fills the picture for a second and a half. The knobs’ values, scene names and messages are bigger too. The wave and the second page’s knob names make room for them. Keys and knobs work as always while it’s up.
+
+Scale (GLO, second page)
+Which notes there are.
+KNOB 1
+picks a scale and
+KNOB 2
+its key, in white.
+Tap any key to turn that note on or off
+: lit is on. That makes it your own, CUSTOM.
+
+With a scale on
+What happens
+Solo keys, Chord keys, Osc Zoom keys
+Go to the nearest note in the scale
+Chords
+Become the scale’s own: Major on D in C major is D minor, and Maj7 on G is G7. Set
+Chords
+(KNOB 3) to FREE to have them as they are
+Offset, for one oscillator
+Goes from note to note
+The runner’s pitch lane, Mutate, MIDI in Poly Latch
+Keep to the scale
+Root and Fine knobs, spread tables, drift, pitch motion
+Free, as always
+What’s already playing
+Stays, until you turn
+Snap all
+(KNOB 4): then every root and every note you’ve placed moves to its nearest.
+
+The scale belongs to the FM-1, not to a scene. A saved scene plays as it was saved, whatever the scale is now.
+
+Chords (SEQ)
+
+The whole chord in all eight drones
+Press
+SEQ
+and the FM-1’s keys become a piano. Press the root: every drone’s six oscillators glide to the whole chord, so all 48 play it. If nothing was sounding, the first five drones wake. Turn
+KNOB 1
+for another chord and
+KNOB 2
+for another voicing, and all eight change under your hand. For a wider sound, move one drone’s ROOT up or down an octave on the Drone page: the chord knobs leave it there. A new key brings all eight together again.
+
+One note for each drone
+Turn
+EACH GETS
+(KNOB 3) to 1 NOTE and the chord is shared out instead: a bass note in drone 1, the next in drone 2 and so on. Each drone’s spread table comes back. Tap drones on and off to build the chord note by note.
+
+A chord inside one drone
+SELECT
+a drone and its six oscillators take the whole chord. KNOB 1 and KNOB 2 work at once, on the drone’s own root; a key moves the root. Set
+AFTER KEY
+(second page) to NEXT and each further key goes to the next drone: eight presses, eight chords.
+
+Control
+What it does
+Chord
+Major, minor, fifth, octaves, sus2, sus4, maj7, min7, dom7, maj9, min9, add9, dim, quartal
+Voicing
+Close; open, with the middle spread out; or drone, over a deep root and fifth
+Each gets
+Over all eight: the whole chord in every drone, or one note each. One drone alone always gets the whole chord
+Tuning
+Pure: whole-number intervals, still and beatless. Equal: as a piano, to play along with other instruments
+Spread
+The spread tables under the chord. Turn it down if a chord sounds crowded
+Glide
+How long the drones take to get there
+After key
+Stay on this drone, or go to the next
+
+The Chord page keeps its own selection, so it opens on all eight however you left the others. Drones always keep their waves and level. With the whole chord inside, a drone’s SPREAD goes to 0 and its six offsets become the chord. With one note each, only the roots move.
+
+A chord progression (SEQ, third page)
+
+Up to eight chords that take turns.
+Press
+SEQ
+three times.
+Press a key: that’s the first chord’s root. The next key is the second chord, and so on, up to eight.
+KNOB 1
+changes the kind of chord you’re on. The next one you add starts as the same kind.
+Stop for a moment and it starts going round.
+SELECT
+goes back to a chord to change it;
+KNOB 2
+moves its root.
+SEL
+takes all of them, so KNOB 2 moves the whole progression.
+Chords
+(KNOB 3) is how many, down to OFF. They’re kept, so turning it up brings them back.
+Each lasts
+(KNOB 4) counts in the gaps’ steps, up to 64. Their Speed, or a MIDI clock, sets the pace.
+PRESETS
+is the glide from chord to chord,
+ALGORITHM
+the voicing. Whole chords in every drone, or a note each, is as Each gets was on the Chord page.
+
+Each drone stays in its own register, so a bass drone stays a bass. The progression plays over what your drones are set to and changes none of it: turn it OFF and they’re back on their own notes. While it plays,
+PROG
+shows at the top right, and Root only moves a drone’s register.
+
+With a scale on
+(GLO, second page), every chord is the scale’s own on that note: in C minor, G# gives a major 7th and A# a dominant 7th, whichever seventh you asked for. Change the scale and the whole progression changes with it.
+The runner’s pitch lane
+(ENV, third page) goes on top at its own pace and moves the chord along the scale.
+
+The spread tables
+
+Table
+The six notes
+Good for
+Supersaw
+Unison, ±20, ±48, +110 cents
+Thick single notes, buzz
+Sub Stack
+−1 and −2 octaves, root twice, fifth, octave
+Bass drones, organ
+Overtones
+Harmonics 1 to 6
+Bright and fused
+Just Maj9
+1/1, 1/2, 5/4, 3/2, 15/8, 9/4
+Still, beatless chords
+7-limit Min7
+1/1, 3/4, 6/5, 3/2, 7/4, 2/1
+Blue, dark chords
+Pythagorean
+1/1, 2/3, 3/2, 9/8, 27/16, 81/64
+Open fifths
+Undertones
+1/1, 1/2, 1/3, 1/4, 2/5, 4/7
+Heavy and hollow
+Gamelan
+1, √2, √3, √5, e, π
+Bells and metal
+
+SPREAD fades from unison (0%) to the whole table (100%).
+
+Scenes and saving
+
+Save (SAVE, then hold a scene key)
+SAVE
+opens this page.
+Hold
+one of the eight scene keys until its bar fills, and what you hear is written over what was there. A tap writes nothing. SAVE again, or any page’s button, cancels.
+KNOB 1
+picks a place in the name,
+KNOB 2
+its letter.
+KNOB 3
+offers ready-made names: keep turning.
+KNOB 4
+clears it.
+
+A scene holds all eight drones, the 48 oscillators’ settings, the master effects, each drone’s movement, its fades and which drones are latched. Setup, the scene time and the touch release belong to the FM-1, not to a scene, and save by themselves.
+Scene
+Character
+1 Sunrise
+Warm and slow, sine and organ
+2 Buzz Hive
+Saws, fold and cross-FM
+3 Cathedral
+Organ overtones, long echo
+4 Gamelan Fog
+Drifting metal
+5 Sub Temple
+Deep and dark
+6 Vowel Choir
+Voices, vowel filter
+7 Rust Belt
+Industrial, resonant
+8 Undertow
+Undertones, always moving
+
+Undo
+
+Tap
+REC
+to take back the last change. Tap it again to put it back. So you can Mutate, compare the two, and stay on the one you like. It holds one change: a turn of a knob, a chord, a Mutate or a scene. The next change takes its place. Going back from a scene also brings back which drones were on. Changes on the Setup and Scale pages aren’t held.
+
+MIDI
+
+USB-C and the 3.5 mm TRS input (Type A) work at the same time.
+MIDI notes
+What a note does
+Transpose
+Moves every drone; C4 is as written. It stays after you let go
+Poly Latch
+Each note latches onto the next drone, up to eight. CC 123 clears them
+Gated Pad
+A held note brings in drones 5–8, over whatever is on, and they fade when you let go. The note also transposes. A drone you’ve turned on yourself stays on
+
+Message
+What it moves
+Channel pressure
+Swells the latched drones
+CC 1
+Swarm
+CC 8
+From the scene you’re in towards the other one
+CC 70
+Morph A–B, all drones
+CC 71 / 74
+Resonance / cutoff
+CC 91 / 93 / 94
+Reverb / chorus / echo
+Clock, Start
+The gaps follow it, on any channel
+CC 120, 123
+All drones off
+
+In your music program
+
+Hivegrind FM1 is also a plugin: a VST3 for Mac, Windows and Linux, and an Audio Unit for Mac. It runs the same firmware, so this whole guide is about it too.
+Download it, and see how to install it
+.
+
+These are different from the FM-1:
+
+Notes play it.
+It starts on Gated Pad, so a held note brings in drones 5–8.
+MIDI notes
+at the top of its window changes that. On the FM-1 it starts on Transpose.
+
+It follows the project’s tempo
+while the project plays.
+Clock Speed
+then picks the length of a step, from 2 bars to 1/16. Untick
+Follow the project’s tempo
+to use its own speed.
+
+Every control can be automated
+, and so can the scene, MASTER and the punch-ins. Turn a knob in the window while your program records automation, and it’s recorded.
+
+Your project keeps it all:
+the sound as it is, the settings, and the eight scenes saved in that copy. Scenes saved in one copy aren’t in another.
+
+Right-click
+a key or a button to hold it down, and again to let go. That’s how you hold
+ARP
+and press a black key. Drag up on a key you’re holding to press harder.
+
+From your computer
+
+Plug the FM-1 into a computer and open the
+Controls
+tab of the installer page in Chrome or Edge. Press
+Connect the FM-1
+and allow MIDI. You hear each control as you move it, and a line under it says what it does. Turn a knob on the FM-1 and the page follows.
+
+The five controls along the top change the whole sound. Below them, pick a drone or a part of the sound and its controls open beside it.
+
+Press
+On
+or
+Off
+under a drone to start or stop it. Tick
+Move all eight together
+to change them all at once.
+
+Double-click a control, or press the arrow beside it, to put it back as it was when you loaded or saved the sound.
+
+Compare
+plays the sound as you loaded or saved it. Press it again for your changes.
+
+The gear has the synth’s settings.
+All controls
+shows every control at once.
+
+The arrow keys move the control you last touched by one.
+
+Undo
+is REC: the last change taken back, and pressed again, put back.
+
+A sound is only kept when you press
+Save
+and choose a scene for it.
+
+Let Claude play it
+
+With the Claude desktop app, Claude can do all of that when you ask in words: “put a slow A minor under this”, “darker, and let it breathe”.
+Download Hivegrind-FM1.mcpb
+, double-click it and choose Install. Claude can’t hear the FM-1, so tell it how things sound. It only saves over a scene when you ask it to. On Windows, close the Controls page first: only one program can use the FM-1 there.
+
+Install
+
+Hivegrind FM1 runs on a real FM-1, on both cores: with all eight drones on, version 0.27 uses 43 to 47 % of the time it has in the eight scenes it comes with, and up to 50 % for a moment. It’s still an early release, so back up first.
+
+Already have scenes on it?
+Use
+Back up first
+on the installer page before every update, and before you put another firmware on: the FM-1’s firmwares share one place for what they save, so another one can write over your scenes.
+
+Back up the whole flash
+with
+M-Flasher
+. The installer page can’t read the stock firmware out.
+
+If the FM-1 is on something older than V15, update it with M-VAVE’s updater first.
+
+On a computer, open
+the installer
+in
+Chrome or Edge
+. Phones, Safari and Firefox won’t do.
+
+Plug the FM-1 straight in with a USB cable that carries data. Close your DAW: only one program can use it.
+
+Press
+Connect
+, allow MIDI, then
+Install
+. Don’t unplug it until the page says it’s done.
+
+Checking a new version
+
+Turn MASTER down before you start.
+
+Look at the top right of the screen.
+2 CORES
+means both are working.
+1 CORE
+means the second was given up: Hivegrind FM1 still plays.
+
+Latch all eight drones and read the percentage.
+LIGHT
+means it gave up some oscillators to keep up.
+
+Hold every punch-in, morph through all the scenes, and leave it running for an hour.
+
+Going back
+
+The installer page can put M-VAVE’s stock firmware back, and so can any other FM-1 installer. If the install is cut off, connect and install again.
+
+If something goes wrong
+
+What you see
+What to do
+No sound
+Tap a white key, then turn MASTER up. Hivegrind FM1 starts silent, and with a long fade in it can take a while
+Sound but it’s very dark
+Effects page (FX): raise CUTOFF
+The pitch is far off
+OCT− and OCT+ show the octave. A MIDI note also transposes: play C4 to reset it
+LIGHT on the screen
+The chip is over its limit. Let go of some drones; the oscillators come back after a few seconds
+The installer doesn’t find it
+Another cable, no hub, close other music programs, reload the page
+The sound drops out for a moment when I press SAVE
+Normal. The FM-1 stops while it writes to its memory, so the sound ducks for it. Save between songs, not in one
+A setting wasn’t kept after switching off
+Settings, and the scene you were on, are written about a second after everything has gone quiet, or with SAVE. Press the last black key (Panic) and wait for silence before you switch off
+
+Specifications
+
+Oscillators
+48, in 8 drones of 6; 7 band-limited waves, morphing in pairs
+Sound
+44.1 kHz, stereo, 24-bit out
+Range
+Drone roots C0 to C7 (16 Hz to 2.1 kHz). Oscillators go two octaves further by Offset, and OCT moves everything two more; at the limits, 2 Hz to 8.4 kHz. Overtones to about 20 kHz. Low-pass filter 39 Hz to 19.5 kHz
+Control
+Every value recomputed 500 times a second
+Cores
+36 oscillators on the second core, 12 and the effects on the first; all on one if it must
+Memory
+8 scenes on the FM-1, backed up over USB
+Licence
+MPL-2.0, on fm1-base and felucca-bsp
+
+Not in this version: the 24–48 single-note MIDI mode.
+
+Hivegrind FM1 is unofficial firmware, not made or endorsed by M-VAVE. Install it at your own risk.

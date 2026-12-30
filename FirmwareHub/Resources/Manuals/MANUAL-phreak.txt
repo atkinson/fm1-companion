@@ -1,0 +1,155 @@
+Source: https://github.com/Phreak-o-Mat/Phreak/blob/main/docs/cheatsheet_en.pdf
+Firmware: Phreak (phreak)
+Licence: GPL-3.0
+
+Phreak. MVAVE FM1 firmware · cheat sheet · full manual: docs/manual_en.md · MIDI MIDI_CC.md
+BASICS
+ALGORITHM Track D1D8 (drums), S1
+S3 (synths)
+PRESETS Sound HOME · cursor /
+list elsewhere
+OCT+PRESETS Drum kit OCT held)
+K14 The page's four columns
+OCT+K14 Turbo: the whole range in
+16 clicks
+SELECT Tempo (with BPM LOCK
+GLO  SELECT
+Page button Tap: its page · again: next
+page
+Double tap Layer stays open · tap
+closes
+OCT+OCT Octave reset
+Action pages Knob right: pick · OCT
+do · OCT back
+SAVE held Undo (again: redo)
+HOME held Menu: ALGORITHM tab ·
+PRESETS row · OCT value
+HOME on HOME MIXER  CLOCK
+REC Live record · on STEP (roll):
+step record
+MIDI CC
+Channels Drums 1 · S1S3 24
+74 / 71 Cutoff / resonance
+13 · 7 · 10 Mute · level · pan
+1631 EDIT 116
+73 75 70 72ATK DEC SUS REL
+12 93 94 91 Sends DIST CHO DLY REV
+106118 CHORD GEN 115 ROLL
+D track 1619 SOUND · 2023 MORE ·
+2427 FILTER · 2831 MIX · 40
+47 KICK MORE 2, 3 · 4850 ENV
+GLO  D4 MIDI LEARN
+DRUM TRACKS D1–D8
+EDIT SOUND · MORE KICK 2, 3 ·
+FILTER · MIX
+ENV ATK HOLD DEC of this sound
+SEQ STEP · LENGTH · DETAIL ·
+AUTOMATION
+FX DIST CHO DLY REV of this track
+Black 18 Play + select D1D8 · 911 jump to
+S1S3
+MachinesKICK KICK2 KICK3 808 TOM FOLD
+· SNARE SNAR2 CLAP · HAT C HAT
+O CYM CRUSH · RIM METAL BELL
+CONGA CLAVE STRNG
+Kits (dry) RACK · DUB · HARD · STEEL ·
+CRUSH · your own: SAVE  USER
+on a D track
+PAGES S1–S3 + EFFECTS
+FX FX sends · SLICER · INSERT · INSERT 2
+SCL SCL · CHORD · CHORD 2 DTUNE
+ENV ENV · ENV DEST
+LFO LFO 1 B C FIX · LFO 2, LFO 3 B C ·
+MOD
+EDIT EDIT 14 · VOICE 13
+GLO DLY · DLY 2 · REVERB · REVERB 2 ·
+CHORUS
+SAVEUSER · PRESETS · PHRASES · PROJECT
+· TOOLS
+ARP ARP · ARP 2
+SEQ STEP · DETAIL · AUTOMATION · CHORD
+GEN 13
+SAVE
+Project SAVE  PROJECT · K1 slot AH ·
+K4 SAVE right · OCT
+Sound / kit SAVE, OCT, OCT 48 USER
+slots)
+Rename EDIT on USER / PROJECT
+HOLD LAYERS
+GLO Black 111 mute D1D8, S1S3 · F3 solo
+all drums · G3 A3 B3 solo S1 S2 S3 · C4
+unmute all · D4 MIDI LEARN · E4 FILL ·
+F4 TAP · PLAY restart · K levels drums
+S1 S2 S3
+FX Perform effects · black 14 mute drums
+S1 S2 S3 while held · K FILTER CRUSH
+THROW DEPTH
+SCL Key = root · K ROOT SCL CHRD VOIC
+EDIT S1S3 G3 STAB · A3 CMPLX · B3
+METAL · C4 ACID · D4 ANALOG · E4
+LOFI · F4 KICK · B4 NOISE · C5 INIT ·
+D5 CLEAN · K1 ENG K2 No. K3 FAV
+SEQ Tools · K LEN DIV SWING GATE
+REC F3 CLEAR · G3 CLICK · A3 COUNTIN ·
+B3 CLICK LEVEL
+LFO Knob changes are temporary · OCT
+keeps
+In SET layers OCT undoes the layer's changes.
+FX HELD: WHITE KEYS
+F3REPEAT 1/8 G4OCT UP
+G3REPEAT 1/16 A4OCT DN
+A3REPEAT 1/32 B4FLANGER
+B3REVERSE C5PHASER
+C4LPF D5REV THROW
+D4HPF E5ECHO THROW
+E4TAPE STOP F4FREEZE
+Hold a key  PRESETS assign · EDIT default ·
+MENU FX LATCH toggle
+FILTER, DUCK, DUB
+Filter STAB CMPLX METAL EDIT 3 TYPE
+CUTOFF RESO DRIVE · EDIT 4 ENV
+ATK DEC REL
+DUCK Sidechain · KICK on S EDIT 4 · on
+D MORE 3
+DLY 2 MODE LOCUT SAT WOW · FDBK
+>100 runs away
+REVERB 2PRE · MOD · FREEZE
+SEQ HELD: TOOLS
+F3CLEAR G4Lane CLEAR
+G3REVERSE A4Lane REVERSE
+A3SHIFT  B4Lane FILL
+B3SHIFT  C5Lane RANDOM
+C4RANDOM D5DOUBLE
+D4COOK E5HALF
+E4BEAT / LINE F4EUCLID
+EUCLID K13 HITS STEPS ROTATE, OCT apply ·
+black 18 drum track · S1S3 G4 / A4 CHORDS  
+SEQUENCER
+Grid D White = steps · black 18 track
+· 9 ACC · 10/11 page
+Roll S K1 step · K2 note · K3
+length/time · K4 ACC/SLD ·
+EDIT clears
+LENGTH D LEN DIV SHIFT CHANCE of
+this drum track alone
+Step rec Roll, stopped, REC · keys write
+· release = next
+Live rec REC on any other page · knobs
+record too
+Lock Show the page to lock, then
+STEP hold step + turn knob ·
+EDIT clears
+Nudge Hold step  PRESETS
+(QUANTIZE OFF
+DETAIL CHANCE …1244, FILL ·
+RATCH · NUDGE · VEL
+AUTOMATIONK1 row K2 step K3 param K4
+value · OCT LOCKAUTO
+CHORD GEN (SEQ, S1–S3)
+1 GEN · RATE · DENS · DJVU
+2 SPRD · BIAS · LEN · ROOT
+3 OCT · SEQ FREE/LOCK · VLEAD · JIT
+OCT ROLL new loop, locked
+OCT LOCK / FREE
+Chord type: SCL  CHORD
+Phreak © 2026 Phreak-o-Mat · based on Felucca by Leo Kuroshita, Hügelton Instruments · GPL3.0 github.com/Phreak-o-Mat/Phreak

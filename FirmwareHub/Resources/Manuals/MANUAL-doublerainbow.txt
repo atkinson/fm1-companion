@@ -1,0 +1,362 @@
+Source: https://joshbartlettband-web.github.io/Double-Rainbow/guide/
+Firmware: Double Rainbow (doublerainbow)
+Licence: GPL-3.0
+
+How to play Double Rainbow
+
+← Double Rainbow
+
+How to play Double Rainbow
+A FIELD GUIDE TO 30 ESCAPED SOUNDS, FOR THE M-VAVE FM-1
+
+Somewhere in the hills lives the Keeper, who catches sounds in glass jars and keeps them on shelves in a room with no light. Thirty-seven of them have gotten out, and they all ended up in your FM-1. This guide shows you how to play them, and how to find out what each one is made of.
+
+Someone has been writing down how my sounds work and leaving the pages out where anyone can read them. I would like that to stop. Until it does, I will be keeping notes in the margins.
+
+You don't need to know anything about synthesizers to start. Every character is a real kind of synth, though, and by the end of this guide you'll know the words a synth player uses for what you're hearing.
+
+Watch it first (eight minutes, narrated, one step at a time)
+
+Each control glows just before it's used, and the rainbow arrows show which way to turn a knob. Pause it any time and try each step.
+Download the video
+to share it.
+
+Print this guide
+(it fits on a few pages, and the pictures come out fine in black and white).
+
+In this guide
+
+What you need
+
+Put it on your FM-1
+
+Every button, on one picture
+
+Meet a character
+
+The four knobs, and EDIT
+
+The codex: three pages each
+
+Beats and tempo
+
+The spellbook: five ways to play
+
+The arp
+
+Put your name on it
+
+The whole synth underneath
+
+The cheat sheet
+
+If something goes wrong
+
+1
+What you need
+
+An M-VAVE FM-1, a USB cable, and a computer or an Android phone with Chrome or Edge. Some USB cables only charge things and can't carry data. If the installer can't find your FM-1, try another cable first. Safari and iPhones can't install it.
+
+No FM-1 yet? The
+browser version
+is the same firmware running on your computer, with the FM-1 drawn on the screen. Everything in this guide works there too. You can click the buttons, or use your computer keyboard.
+
+2
+Put it on your FM-1
+
+Open
+the installer
+, plug the FM-1 into the computer, and press
+Install
+. The browser asks if the page can use MIDI devices. Say yes, since that's how it talks to the FM-1. Installing takes about a minute.
+
+While it writes, don't unplug the cable or switch the FM-1 off. The page says Done when it's finished, and the FM-1 starts up in Double Rainbow. It does that every time you switch it on from now on.
+
+There's a box on the installer for a name, too. Type one before you press Install and the startup screen says hello to that name. Chapter 10 shows how to change it on the FM-1 itself.
+
+3
+Every button, on one picture
+
+This is the FM-1 as the browser version draws it, in the same layout as the real one. The numbers match the list underneath. FX, ENV and LFO are dimmed because Double Rainbow doesn't use them.
+
+On a phone, tap the picture to see it bigger.
+
+1
+PRESETS
+
+turns to the next or the previous character. Hold GLO (10) while you turn it to jump five at a time.
+
+2
+The keys
+
+play the character. The bottom row is the white keys, the top row the black ones.
+
+3
+KNOB 1 to 4
+
+are the character's four knobs. Every character has its own four.
+
+4
+ALGORITHM
+
+picks how the keys play: SOLO, WEAVE, CAST, SCRY or TRACE (chapter 8).
+
+5
+SELECT
+
+changes the key the chords are in. In TRACE it picks the song.
+
+6
+MASTER
+
+is the volume.
+
+7
+OCT- and OCT+
+
+move the keys down or up an octave, two at most each way.
+
+8
+SCL
+
+opens the codex, three pages about the character. Press it again to close it.
+
+9
+EDIT
+,
+held down, shows what the knobs really move.
+
+10
+GLO
+,
+held while you turn PRESETS, skips five characters at a time.
+
+11
+HOME
+,
+held while you turn ALGORITHM, opens YOUR NAME.
+
+12
+SAVE
+
+keeps your name. Held with HOME for 3 seconds, it opens the full synth underneath.
+
+13
+ARP
+
+turns on the character's arp. Press it again for more settings. Hold it to turn the arp off.
+
+14
+SEQ
+
+switches to the next beat.
+
+15
+PLAY
+
+starts and stops the character's beat.
+
+16
+REC
+
+is tap tempo. Tap it along to the beat you want.
+
+4
+Meet a character
+
+Switch the FM-1 on. After the moonbow, you meet Vesper, a moth in a velvet cape. Play a few keys.
+
+At the top is the character's name, then the kind of synth it really is (PROPHET means a Prophet-5, built by Sequential in 1978), then which of the 30 you're on. Under that is the character's line. Vesper's is "Every note is her final scene."
+
+The box on the left names what you just played. Hold three keys and it names the chord, like C or Am.
+
+Watch the edge of the hill while you play. That's the sound itself, drawn as a wave. A soft sound makes smooth hills and a buzzy one makes sharp teeth. Some characters light up as they play.
+
+Turn PRESETS for the next character. There are 30, and the dial goes round and round.
+
+Vesper, after a C chord. The hill's edge is the sound.
+
+The moth came the night jar twelve broke. A moth will follow any light that moves, and the Line glows when it moves. She makes it move. I keep watch.
+
+The Line is what the Keeper calls that wave across the hills. Every sound that gets out makes it move, and the Keeper would very much like it to hold still.
+
+5
+The four knobs, and EDIT
+
+The four cards at the bottom match the four knobs above the buttons. Each character's knobs have names that fit them. Vesper's are GLOW, BITE, BLOOM and DRIFT. Bog the swamp toad has SQUISH and GOO.
+
+Hold EDIT and the cards change to what each knob really moves on the synth: CUTOFF, RESO, ATTACK, VIBRATO. Those are the words you'd see on a real synthesizer, so every character teaches you a few.
+
+GLOW turned up.
+
+Hold EDIT: the real names.
+
+Hold one long note and turn one knob all the way down, then all the way up. Then hold EDIT to find out what you just changed. Do that with all four, and you'll know that character better than most grown-ups do.
+
+6
+The codex: three pages each
+
+Press SCL to open the codex. Turn PRESETS to turn its pages, and press SCL again to close it.
+
+Page 1: the Keeper's ledger, in the Keeper's own words.
+
+Page 2: the real synth, who made it and how it works.
+
+Page 3: something to try.
+
+The first pages are clues. Read enough of them and you start to work out who the Keeper is, and why anyone would want to keep sounds in jars.
+
+I have not written down everything. Some things are better kept in a jar.
+
+7
+Beats and tempo
+
+Every character has a beat that suits them, with drums and a bass. Press PLAY to start it and PLAY again to stop it. Play along on the keys while it runs. The bass follows the chords you pick (chapter 8).
+
+Press SEQ for the next beat.
+
+To change the speed, tap REC four times at the speed you want, like tapping your foot. While the beat plays, the top right corner shows the tempo in beats per minute (BPM), with a dot that blinks on each beat.
+
+Four taps on REC: 120 BPM.
+
+8
+The spellbook: five ways to play
+
+ALGORITHM changes what the keys do. The five ways are named like spells. The line under the name tells you which one you're in.
+
+SOLO
+
+One key, one note. This is where you start.
+
+WEAVE: strum
+
+Press a black key to pick a chord, then run a finger across the white keys to strum it, like a harp. The box names the chord, with a Roman numeral next to it. In the key of C, Am is the sixth chord, so it's vi. Musicians use the numbers because a song played as I, V, vi, IV works in any key.
+
+The lower row of black keys plays the plain chords: F, G, Am, C and Dm. The upper row plays the same chords with a seventh added, which sounds jazzier. The very top black key plays Fm. It's borrowed from a sadder key, and it sounds bittersweet.
+
+WEAVE: Am, the vi chord, strummed.
+
+CAST: chords under a tune
+
+Hold a black key and its chord keeps playing, softer, while you play a tune on the white keys. That's how a band works: one player holds the chords, and another plays the melody on top.
+
+Turn SELECT to move everything to a new key. The white keys follow, so the tune stays in key with the chords.
+
+CAST: G7 under a G.
+
+SCRY: train your ear
+
+The FM-1 plays something and you find it on the keys. OCT- and OCT+ pick what it asks: a note, a jump between two notes (an interval), or a chord. Get three right in a row and it adds a harder one. Miss twice and the right key blinks. PLAY asks the question again.
+
+SCRY: which note was that?
+
+TRACE: learn a song
+
+The next key lights up. Play it, and the one after that lights up, at whatever speed you like. Wrong keys don't count against you. There are 14 songs, from the Tetris theme (it's called Korobeiniki, and it's much older than Tetris) to Für Elise. SELECT or OCT picks the song, and PLAY plays it for you first.
+
+TRACE: note 1 of 37.
+
+9
+The arp
+
+An arp, short for arpeggiator, plays the notes you hold one at a time, in a pattern, in time with the beat. Every character has its own.
+
+Press ARP and hold a chord. The knob cards turn into the arp's settings, four at a time. Press ARP again for the next four, and so on through four groups, then back to the character's own knobs. The arp keeps playing the whole time.
+
+The dots on the line are the rhythm. A bright dot plays, a dim one rests, and the gold one is playing right now. Hold ARP for about a second to turn the arp off.
+
+A few characters, like Murk and Gloam, play by themselves once the arp is on. You don't have to hold anything.
+
+The arp's first four: SHAPE, RATE, RANGE, GATE.
+
+Turn on the arp, hold three notes, then press ARP until the cards say HUMAN. Turn it up and the notes start to wobble a little, the way a person's hands would.
+
+10
+Put your name on it
+
+YOUR NAME, with the help at the bottom.
+
+Hold HOME and turn ALGORITHM. PRESETS picks a letter, and ALGORITHM moves to the next space. Press SAVE to keep it, or HOME to leave it as it was. From then on, the startup screen says hello to you.
+
+11
+The whole synth underneath
+
+Double Rainbow sits on top of a full synthesizer called Melodee, with every engine and a sequencer. Hold HOME and SAVE together for 3 seconds to open it. It's a lot of synth, more like a grown-up's instrument. When you switch the FM-1 off and on again, you're back in Double Rainbow.
+
+The jars were never the whole of it. There is a room under the room. I do not go down there often.
+
+12
+The cheat sheet
+
+To do this
+Do this
+
+Next character
+Turn PRESETS (hold GLO to jump five)
+
+Change the sound
+KNOB 1 to 4 (hold EDIT to see what they move)
+
+Read about the character
+SCL, then PRESETS turns the pages
+
+Start or stop the beat
+PLAY
+
+Next beat
+SEQ
+
+Set the tempo
+Tap REC along with it
+
+Strum, chords, ear training, songs
+Turn ALGORITHM: SOLO, WEAVE, CAST, SCRY, TRACE
+
+Change the key
+Turn SELECT
+
+Higher or lower
+OCT+ or OCT-
+
+Arp on, more settings
+ARP (hold it to turn the arp off)
+
+Your name on the startup screen
+Hold HOME, turn ALGORITHM
+
+The full synth
+Hold HOME and SAVE for 3 seconds
+
+Louder or quieter
+MASTER
+
+13
+If something goes wrong
+
+No sound
+
+Turn MASTER up. If a knob makes a character very quiet (some have a knob for how long a note lasts), turn it back up, or turn PRESETS away and back.
+
+The installer can't find the FM-1
+
+Try a different USB cable. Some only charge and can't carry data. Close any other app or browser tab that uses MIDI, and use Chrome or Edge. If your computer shows the FM-1 under a strange name, the installer has a list called "Is the FM-1 under another name?"
+
+An FM-1 bought in autumn 2026 won't update
+
+FM-1s sold from autumn 2026 have a new memory chip. Older versions of Double Rainbow didn't know it, so they couldn't save and wouldn't update. The version on this site works with it. If your FM-1 is already stuck on an older one, open the installer and follow "Rescue an FM-1 that refuses updates". A grown-up will need a computer for one step.
+
+You want the original FM-1 back
+
+The installer has "Return to official V15" at the bottom. It backs up what you've made first.
+
+Thirty-seven of them, loose. If you catch one, keep it somewhere quiet. I will know where it is.
+
+Double Rainbow is free and open source, by Josh, built on
+Melodee
+, which is built on
+Felucca
+by Leo Kuroshita. WEAVE was u/veecheech's idea, and SCRY and TRACE were u/nutty_cartoon's, all from r/MVaveFM1. Thank you!
+
+The pictures in this guide come straight from the firmware.
+Back to Double Rainbow
+.

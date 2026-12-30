@@ -75,3 +75,16 @@ is available from the libusb project and from the M-Flasher source tree's
 CoreMIDI, CryptoKit, SwiftUI, AppKit and Foundation are used under the Apple
 SDK licence. No third-party Swift packages are linked. The only third-party
 executable is the separate M-Flasher helper described above.
+
+## Bundled maker guides
+
+The app bundles plain-text conversions of maker guides linked by The Firmware
+Hub catalogue:
+
+- The source URL and licence are included at the top of every guide file.
+- Source URLs, licences, formats and SHA-256 digests are recorded in
+  `FirmwareHub/Resources/Manuals/manifest.json`.
+- Images and guides that could not be fetched remain available through the
+  online maker link and the app's on-demand cache.
+- The catalogue's maker licences are recorded in `catalog.json`; the app does
+  not relicense the guides.

@@ -1,0 +1,79 @@
+Source: https://github.com/sog-maker/halation/raw/main/docs/cheatsheet/HALATION-Cheat-Sheet.pdf
+Firmware: HALATION (halation)
+Licence: MPL-2.0
+
+HALATION · Cheat sheet · M-VAVE FM-1 (controls) and VIBE FM (keys and pads)
+CONTROLS
+Control What it does
+PLAY start or stop the self-running mode
+ALGORITHM choose the track
+PRESET right: new sound for the track, left: the one before
+SELECT tempo, 60 to 200 BPM
+K1 to K4 the track's sound; on an open page, that page
+FX, ENV, LFO, ARP open a page, again to close it
+EDIT pattern, chords, random, variation
+SEL key, scale, keys that only play the scale's notes
+GLO mixer: K1-K4 synth tracks, SELECT drums, PRESET tempo
+SEQ drums on or off
+SAVE slots: K1 chooses, K2 loads, SAVE again stores
+OCT- / OCT+ octave of the keys
+HOME ASCII or dots
+PAGES
+Page Synth tracks, K1 to K4 Drums, K1 to K4
+FX Drive, Crush, Delay,
+Reverb
+Drive, Crush, Pump, Roll
+ENV Attack, Decay,
+Sustain, Release
+Kick, Clap, Hat, Open hat (how full:
+0 silent, 50 as written, 100 dense)
+LFO Rate, Depth, Shape,
+Target
+Rate, Depth, Shape, Target
+ARP On, Rate, Octaves,
+Order
+Hat density, Rolls, Stutter, Swing
+EDIT Pattern, Chords,
+Random, Variation
+the same, for the whole generator
+HALATION · Cheat sheet · M-VAVE FM-1 (controls) and VIBE FM (keys and pads)
+KEYS 1 TO 27: EACH HAS ITS OWN EFFECT AND VARIATION
+Effect one note chord arpeggio up arpeggio up and down
+the note, while the key is held 1 · F3 9 · C#4 17 · A4 25 · F5
+latch: press starts, press again stops 2 · F#3 10 · D4 18 · A#4 26 · F#5
+one octave up 3 · G3 11 · D#4 19 · B4 27 · G5
+one octave down 4 · G#3 12 · E4 20 · C5 –
+stutter, while held 5 · A3 13 · F4 21 · C#5 –
+echo, while held 6 · A#3 14 · F#4 22 · D5 –
+a fifth up 7 · B3 15 · G4 23 · D#5 –
+short: ends after a sixteenth 8 · C4 16 · G#4 24 · E5 –
+Each cell: key number and the note on it, F3 (key 1) to G5 (key 27). Chord: the note with the third and fifth of the scale. Keys play with the sequencer stopped too. On the drum track the four columns add 0,
+1, 2 or 3 extra hits, an eighth apart. VIBE FM: the notes F3 to G5 do the same.
+HALATION · Cheat sheet · M-VAVE FM-1 (controls) and VIBE FM (keys and pads)
+PADS 9 TO 16 (HOLD REC, PRESS A WHITE KEY)
+Key Pad What it does
+F 9 stutter, while held
+G 10 scattered notes, while held
+A 11 a new bass figure
+B 12 a new motif
+C 13 new hats
+D 14 octave jumps, while held
+E 15 random effect on the shown track, while held
+F 16 everything back
+VIBE FM
+Control What it does
+Keys play the shown track
+Pads 1 to 8 bass, pad, lead, stabs, four drums
+Pads 9 to 16 the pad tricks listed above
+Encoders 1 to
+4
+the four knobs of the page
+A, B, DATA track, new sound, tempo
+F1 to F4 scale, mixer, slots (F3 stores, K2 loads), drums
+on or off
+K1 to K6 sound, envelope, LFO, arp, FX, pattern and
+chords
+PLAY, STOP start and stop; the DAW's transport and tempo
+are followed
+HOME, RETURN controls overview, ASCII or dots
+Full guide: README.md and INSTALL.md.

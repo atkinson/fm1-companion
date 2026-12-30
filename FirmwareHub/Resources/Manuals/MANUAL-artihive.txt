@@ -1,0 +1,520 @@
+Source: https://github.com/KHAVld/ARTIHIVE/blob/ARTIHIVE/docs/artihive-2.0.7-manual-en.pdf
+Firmware: ARTIHIVE (artihive)
+Licence: GPL-3.0
+
+ARTIHIVE
+Compact manual · firmware 2.0.7
+8 voices · 4 FM pairs · HYPER LFO · MOD DEL · STEP
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+2
+1. Quick start
+ARTIHIVE is an eight-voice synthesizer. Start with a simple preset, press PLAY and change
+one control at a time. This makes every section easier to understand.
+Step
+Action
+1
+Install artihive-2.0.7.fwsc with the supplied WebMIDI installer. Do not disconnect USB during writing.
+2
+After READY, press PLAY. Output is intentionally silent before PLAY.
+3
+Lower monitoring level before high DRIVE, MOD or delay FB.
+4
+A short tap opens a page. Holding it makes it a modifier and does not change pages.
+Core idea
+In DRONE, eight voices have independent pitch. They form four fixed pairs: 12, 34, 56, 78. A
+pair shares SHARP, MOD and modulation source. In POLY, all 27 keys play chromatically.
+Page buttons
+Button
+Page / action
+HOME
+VOICE; second short tap: DRONE ↔ POLY
+EDIT
+FM ROUTE
+BACK
+ENVELOPE
+LFO
+HYPER LFO; again: LFO SPACE
+FX
+MOD DEL; again: delay modulation
+SCL
+FREEZE
+ARP
+ARPEGGIO
+SEQ
+STEP
+GLO
+global functions / OUT COMP
+2. Performance and voice selection
+The instrument has two main ways to play. DRONE triggers and holds voices whose pitches
+are already set in the patch. POLY works like a regular chromatic keyboard.
+Control
+DRONE
+POLY
+First 8 white keys
+Select/trigger voices 1–8
+Chromatic notes
+Next 8 white keys
+Toggle each voice latch
+Chromatic notes
+PLAY
+Transport or all-drone action outside
+ARP/STEP
+ARP/STEP transport
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+3
+Control
+DRONE
+POLY
+OCT− / OCT+
+Group transpose
+Octave 1–7
+Key indication
+In DRONE, the selected voice glows dimly and an active voice is bright. In POLY, the DRONE selection
+glow is hidden and only played keys are shown. STEP banks light only on the SEQ page.
+VOICE
+Parameter
+Scope
+Function
+TUNE / FINE
+voice
+Pitch / fine tune
+SHARP
+pair
+Triangle → square
+SKEW
+pair
+Pair waveform symmetry; 64 is the original triangle/square
+HOME + KNOB3
+all pairs
+SHARP ALL; the screen shows percent
+HOME + KNOB4
+all pairs
+SKEW ALL; the screen shows percent
+GLO + KNOB2
+all pairs
+MOD ALL
+GLO + KNOB3
+POLY
+SPREAD / LINEAR
+SWARM — guided mutation
+SWARM changes the current sound automatically. While REC is held, controls move gradually and some
+modes occasionally switch. Release REC when you hear a result you like.
+Hold REC for more than 0.7 s: the interface becomes a full-screen cellular field reacting to output level
+and HYPER LFO motion. The patch keeps evolving while REC is held. Release REC to return to the
+normal interface; the discovered state remains active.
+Gesture
+Result
+REC > 0.7 s
+Start SWARM; release stops mutation
+SAVE + REC
+Undo the latest SWARM session and restore its snapshot
+SAVE > 0.7 s
+Save the discovered state to a user slot
+SWARM keeps SHAPE in CLEAN mode so mutation starts from the normal FM signal. A useful
+approach is to begin with a simple stable patch, hold REC for a few seconds, then release
+when an interesting rhythm or spectrum appears.
+3. FM: source and depth
+FM lets some voices change the tone of others. SOURCE chooses where the change comes
+from, STRUCT sets the connection path, and MOD controls its strength. Start with a low MOD
+value: the sound quickly becomes brighter and harder.
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+4
+All six structures are reduced to clear directions: an arrow runs from the source pair to the destination pair.
+Pair SOURCE
+Result
+OFF
+The pair receives no modulation. It may still modulate another pair.
+FM
+The selected STRUCT route chooses the source.
+LFO
+Source is HYPER LFO; SHAPE does not affect it.
+SHAPE
+SHAPE changes the signal travelling through the FM route: CLEAN is the original signal, HALF keeps its
+positive half, FOLD folds it, and PULSE makes it a hard two-level signal. SHAPE works on pairs set to
+SOURCE=FM and does not affect OFF or LFO.
+MORPH
+MORPH lets you choose two presets and gradually transform one sound into the other.
+Preset A is the starting point and preset B is the destination. Instead of switching abruptly,
+you can stop anywhere between them and create a new blended timbre.
+Control
+What it does
+KNOB1 · MORPH
+Moves the sound from A to B
+KNOB2 · LFO
+Lets HYPER LFO move MORPH automatically
+KNOB3 · A
+Selects the first preset
+KNOB4 · B
+Selects the second preset
+How to use it: press EDIT twice to open MORPH. Choose two presets with A and B, then turn MORPH. At
+0 you hear A, at 127 you hear B, and between them you hear the transition. A and B start at OFF; until
+both are selected, MORPH does not change the current sound.
+Mode
+Simple explanation
+SMOOTH
+All parameters flow smoothly from A to B
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+5
+Mode
+Simple explanation
+SPLIT
+The four voice pairs move from A to B one by one while keeping their tuning
+OCT− selects SMOOTH and OCT+ selects SPLIT. Raise LFO to make the transition move automatically with HYPER LFO.
+ARP/STEP, BPM and the preset name are not blended.
+4. FM ROUTE: six structures
+STRUCT
+Connections
+Use
+2 LOOP
+12 ↔ 34; 56 ↔ 78
+Two independent loops
+RING
+78 → 12 → 34 → 56 → 78
+One full ring
+CHAIN
+12 → 34 → 56 → 78
+Forward chain, no return
+REV
+78 → 56 → 34 → 12
+Reverse chain, no return
+CROSS
+12 ↔ 56; 34 ↔ 78
+Two opposite-pair loops
+SELF
+each pair → itself
+Most local and aggressive FM
+Predictable setup
+1. Choose STRUCT. 2. Set desired destinations to SOURCE=FM. 3. Raise MOD. If a destination is OFF or
+LFO, its incoming route arrow is not heard.
+Important
+STRUCT shows possible links only. SOURCE decides whether each pair actually receives
+routed FM. These are separate controls.
+5. ENVELOPE and HYPER LFO
+ENVELOPE controls how quickly a sound appears and fades. HYPER LFO creates automatic
+movement. It has two waves, A and B, which can be combined in six ways.
+Parameter
+Function
+FAST
+Selects the fast or slow RELEASE range per voice.
+REL
+Release time; higher value = shorter.
+HOLD
+Pair sustain floor; disabled in POLY.
+ATK
+Voice attack, approximately 2–743 ms.
+HYPER LFO
+Parameter
+Meaning
+FREQ A / B
+≈ 0.08–21.6 Hz
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+6
+Parameter
+Meaning
+MODE
+OR · AND · XOR · RING · MIN · MAX
+LINK
+A increasingly influences B
+MODE advances one item per encoder step and does not wrap. OR/MAX are smoother; AND/XOR are
+more stepped; RING is bipolar multiplication; MIN/MAX select the lower/upper contour.
+Each diagram shows inputs A, B and the resulting OUT. Exact timing depends on FREQ A, FREQ B and LINK.
+LFO SPACE
+WIDTH sets stereo movement; SOURCE selects A, B or OUT; DIR sets direction; MODE is ALL, PAIR or
+ALT.
+6. MOD DEL and FREEZE
+MOD DEL provides two echoes. Their timing can be moved by HYPER LFO or by the delayed
+signal itself. FREEZE captures a short piece of sound and repeats it as a loop.
+BIT ROT is before MOD DEL and FREEZE: damaged audio enters delay and capture.
+Parameter
+Function
+TIME 1 / 2
+Two lines: 1 sample — 2039 ms
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+7
+Parameter
+Function
+FB
+Cross-feedback
+MIX
+Dry / wet
+MOD 1 / 2
+Movement depth per line
+SOURCE
+HYPER LFO or SELF
+PHASE
+LFO: line offset; SELF: self ↔ cross
+FREEZE
+With transport stopped, FREEZE is free-running. During ARP/STEP it follows the full sequence cycle and
+internal or MIDI Clock. If a cycle exceeds 2.177 s, it is halved until it fits.
+Loop seams, engage/release and resumed writing are crossfaded.
+7. OUTPUT
+OUTPUT controls the final character and level. DRIVE adds distortion, BIT ROT makes the
+sound rough and digital, and the compressor controls strong peaks. Add these effects
+gradually.
+Parameter
+Function
+Caution
+DRIVE
+Saturation; late range reaches ≈32×
+Lower monitoring first
+D MIX
+Dry / DRIVE
+DRIFT
+Slow pitch instability
+BIT ROT
+Bit reduction, hold, dropout, inversion
+Extreme after 105
+GLO + KNOB1
+VIBRATO
+GLO + KNOB4
+PRESS
+BIT ROT
+0 is exact bypass. The middle range becomes granular. 106–127 corrupts words, adds dropouts and
+holds samples for up to 512 frames. Block transitions are rate-limited: the result remains aggressive
+without isolated loud clicks.
+SYSTEM
+The first OUTPUT page shows firmware version, processor load, battery estimate and INT/MIDI Clock
+BPM. Battery percentage is smoothed and follows a Li-ion discharge curve.
+OUT COMP
+On OUTPUT, press GLO again. THRESH −48…0 dB; RATIO 1:1…20:1; ATTACK 1…100 ms; RELEASE
+20…2000 ms. At 1:1 the path is exactly bypassed.
+8. POLY, ARP and STEP
+POLY lets you play notes by hand. ARP repeats held notes in a chosen order. STEP records
+notes and chords into steps and plays them as a sequence.
+POLY
+HOME → VOICE, then another short HOME toggles DRONE/POLY. The knobs are ROOT, DETUNE, SHARP
+and GLIDE. SHARP edits only the selected pair, shown by its highlighted waveform and P1–P4. Hold
+HOME to light all pairs: HOME + KNOB3 adjusts SHARP ALL and HOME + KNOB4 adjusts SKEW ALL. The
+screen shows percent. SPREAD places the first four notes in separate FM pairs; LINEAR runs 1→8. A
+ninth note steals the oldest voice with a short fade.
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+8
+ARP
+Parameter
+Value
+BPM
+30–300
+STEPS
+1–8
+GATE
+1–100%
+ORDER
+UP · DOWN · PEND · RND · ALT UP · ALT DN · OUT-IN · IN-OUT · CHROM RND
+STEP
+SEQ opens STEP. Hold SEQ and press one of the first ten black keys for bank 1–10. While stopped, play
+a note/chord to write. SEQ + OCT−/OCT+ moves the position. Hold SAVE to store the complete bank.
+Bank LEDs are visible only on the SEQ page.
+MIDI Clock: 24 PPQN, one step = 6 clocks = 1/16. Start, Continue and Stop are supported.
+9. Presets and storage
+A preset stores almost all sound settings. Factory presets F01–F13 can be played but not
+overwritten. Save your own sounds in U01–U24.
+Action
+Result
+Turn PRESETS
+Choose 13 factory or 24 user
+Short SAVE
+HOLD TO SAVE reminder
+SAVE >1.0 s
+Save patch; on STEP save the whole bank
+On a U-preset: hold SAVE +
+press OCT− twice within 3 s
+Clear the current U-slot after the CLEAR Uxx? confirmation
+Program Change 0–36
+Load F01–F13 / U01–U24
+Automatic persistence
+System settings are written only after every voice reaches exact silence, including long RELEASE tails.
+This prevents flash activity during audible sound.
+What 2.0.7 stores
+U01–U24 are available. Existing U01–U08 survive migration; U09–U24 start as free INIT slots. Hold SAVE
+for 1 s. Press SAVE + OCT− twice to clear the current U-slot.
+Before SAVE
+Check SOURCE, STRUCT, SHAPE, delay FB/MIX, DRIVE, BIT ROT, POLY ROOT/DETUNE/GLIDE and HOLD.
+These parameters most strongly affect the recalled result.
+Recovery
+If installation is interrupted, first check normal USB/update enumeration. Do not repeat writes blindly.
+Roll back only with a known-good factory package for your hardware revision.
+10. Interface themes
+Themes change only the screen colours. Sound, presets and controls stay the same. Choose
+the one that is easiest to read or simply looks best to you.
+All twelve themes in firmware order: Ultraviolet first, then the simple colour fields, followed by the five
+veined themes. Hold ARP for more than 0.7 s to advance.
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+9
+Ultraviolet
+Deep Blue
+Porcelain
+Rose
+Toxic Green
+Ember
+Carbon
+Blush Vein
+Lavender
+Lime Veil
+Vanilla
+Pearl Grey
+11. MIDI CC — complete map
+MIDI lets an external keyboard, sequencer or DAW control ARTIHIVE. USB MIDI and TRS Type-A work in
+the same way. The table below lists every command number.
+CC
+Parameter
+1
+MOD ALL
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+10
+CC
+Parameter
+20–23
+MOD 12 / 34 / 56 / 78
+24–27
+SHARP 12 / 34 / 56 / 78
+28–29
+Legacy HOLD 1–4 / 5–8
+30–31
+HYPER LFO FREQ A / B
+32–35
+DELAY FB / MIX / TIME 1 / TIME 2
+36–39
+DRIVE / D MIX / DRIFT / VIB
+40–43
+SOURCE 12 / 34 / 56 / 78: OFF / FM / LFO
+44
+FM ROUTE: 2 LOOP / RING / CHAIN / REV / CROSS / SELF
+45
+SHAPE: CLEAN / HALF / FOLD / PULSE
+46–53
+FAST voices 1–8
+54–61
+REL voices 1–8
+62,63,65,66
+HOLD pairs 12 / 34 / 56 / 78
+64
+All drone latches OFF / ON
+67–74
+ATK voices 1–8
+75
+HYPER LFO LINK
+76
+HYPER LFO MODE
+77–78
+DELAY MOD 1 / MOD 2
+79
+DELAY SOURCE: LFO / SELF
+80
+DELAY PHASE
+81–84
+SPACE WIDTH / SOURCE / DIR / MODE
+85
+PRESS
+86–89
+COMP THRESH / RATIO / ATTACK / RELEASE
+90–93
+ARP BPM / STEPS / GATE / ORDER
+94–101
+TUNE voices 1–8
+102–103
+PITCH groups 1–4 / 5–8
+104–106
+POLY ROOT / DETUNE / GLIDE
+107–114
+FINE voices 1–8
+115–119
+MORPH / LFO / A / B / SMOOTH–SPLIT
+120 / 123
+Release all held voices
+Program Change
+0–12: F01–F13. 13–36: U01–U24. Out-of-range values load F01.
+External keyboard
+In POLY, incoming notes play absolute pitch. If a note falls outside the current 27-key window, the
+internal octave shifts. In DRONE, note number modulo 8 selects a voice.
+
+ARTIHIVE
+2.0.7
+ARTIHIVE · FM-1_9620
+11
+12. Quick troubleshooting
+Symptom
+Check
+No sound
+Press PLAY; check MIX, level, HOLD/latches
+Only while holding a key
+Raise HOLD or enable a drone latch
+Sharp whistle
+Lower delay FB, MIX, short TIME, SHAPE=PULSE and MOD
+Loud digital edges
+Lower BIT ROT/DRIVE; check FREEZE
+Stuck MIDI note
+CC 120 or 123
+STEP bank lit outside SEQ
+Install the current 2.0.7 build
+Key limits
+Item
+Limit
+Audio
+44.1 kHz
+Voices
+8 / 4 pairs
+Delay
+2 × 96,000 frames; 2.177 s
+DRIVE
+≈32×
+BIT ROT
+512-sample hold
+BPM
+30–300
+ARTIHIVE 2.0.7 is the stable release. Firmware: GPL-3.0-only.
+Acknowledgements
+ARTIHIVE was created by KHAV with the assistance of Arena.ai Agent Mode as an
+experiment in the sonic, visual and computational possibilities of the small FM-1. It is not
+intended as a commercial product or a digital copy of another instrument.
+KHAV is grateful to SOMA Laboratory for its aesthetics, fearless approach to sound, and culture of
+instruments that invite exploration. The architecture and philosophy of LYRA-8 were an important
+source of inspiration.
+Special thanks to Mike Moreno for making his code open and accessible: being able to read such work
+makes independent learning and experimentation possible. Mike Moreno’s code was not copied into
+ARTIHIVE.
+Project / person
+Contribution / acknowledgement
+Dinghy / zvenson
+Base firmware template
+Felucca / Leo Kuroshita / Hügelton
+Instruments
+Platform layer and WebMIDI update transport
+felucca-bsp
+Hardware support layer, MPL-2.0
+SLOOP / isod89
+Carrier of the platform layer
+SOMA Laboratory
+Aesthetic, sound approach and LYRA-8 architectural inspiration
+Mike Moreno
+Openness and accessible code as learning material
+Arena.ai Agent Mode
+Assistance to KHAV with design, implementation, testing and documentation
+ARTIHIVE is not a SOMA Laboratory product and is not endorsed by SOMA. No SOMA code, samples or firmware are included.
+LYRA-8, M-Vave and FM-1 belong to their respective owners and are mentioned only to identify inspiration and compatibility.

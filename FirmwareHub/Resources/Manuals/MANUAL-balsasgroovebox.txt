@@ -1,0 +1,231 @@
+Source: https://jordanaftermidnight.com/balsas/fm-1/cheatsheet.html
+Firmware: Balsas Groovebox (balsasgroovebox)
+Licence: Not stated
+
+FM-1 groovebox: cheat sheet
+
+← jordanaftermidnight
+Balsas
+Balsas Groovebox
+
+FM-1 groovebox: cheat sheet
+
+Own firmware for the M-VAVE FM-1. Controls as found on the unit: K1–K4 are the four knobs, SELECT, ALGORITHM and PRESETS the other three.
+
+Parts and pages
+
+EDIT + OP1
+drums
+EDIT + OP2–OP6
+parts 2–6
+
+K1–K4
+cutoff, reso, timbre, colour
+
+SELECT
+filter envelope amount
+
+ALGORITHM
+shape (parts 2–4)
+
+PRESETS
+sounds
+
+ENV / LFO
+envelope (SELECT: 2 pages) / LFO
+
+SEL
+filter type, level
+
+EDIT + PIT
+octave, semi, glide, bend
+
+EDIT + MONO/POLY
+part 4 voices
+
+HOME
+home page
+
+Drums
+
+white keys 1–8
+hit the lanes
+
+K1–K4
+level, tune, decay, filter
+
+SEL held
+drive, sweep, crunch, send
+
+PRESETS
+kit
+
+Effects (FX)
+
+FX
+sends: delay, reverb, chorus
+
+SELECT
+pages: delay, reverb, chorus
+
+GLO K4
+BPM (or MIDI clock)
+
+Keep
+
+SAVE
+menu
+
+SELECT
+sound / set / pattern
+
+ALGORITHM
+save, load, clear, init
+
+PRESETS
+place
+
+SAVE again
+do it
+HOME
+cancel
+
+HOLD HOME + key
+load a set
+
+GLO, SEL / ENV
+undo / redo (4 steps)
+
+EDIT + SEQ
+pattern undo / redo
+
+Autosave about 3 s after the last change, once nothing sounds.
+
+Sequencer (SEQ view)
+
+white keys
+the 16 steps of a page
+
+tap a step
+on / off
+
+hold step + key
+its note (part 4: chord)
+
+hold + ALGORITHM
+velocity
+
+hold + SELECT
+length
+
+hold + PRESETS
+probability
+
+hold + SEL + ALGO
+ratchet
+
+hold + SEL + SELECT
+nudge
+
+hold + K1–K4
+lock a setting on the step
+
+hold + SEQ
+reset the step
+
+drums: black keys
+choose the lane
+
+Drum kits
+
+PRESETS
+kit: BALSAS, CLUB, 8BIT, PIXEL, CUSTOM
+
+hold a lane key + PRESETS
+custom kit: that lane's sound
+
+Song chain
+
+SEL + SEQ
+the song page (HOME leaves)
+
+SELECT / key
+move the cursor
+
+K1 / K2
+pattern (1–16, D1–D4) / bars (1–8)
+
+K3
+insert / delete; empty chain: right = demo song, left = dubstep beat
+
+K4
+song on / off, then PLAY
+
+Sequencer: more
+
+PLAY/STOP
+run / stop
+
+K1 / K2
+length / swing
+
+K3
+quantize 1/4, 1/8, 1/16, FREE
+
+K4
+sync OWN / CLOCK / CLOCK+START
+
+SELECT
+page of steps
+
+ALGORITHM
+randomise 0–100
+
+PRESETS
+count-in OFF / 1 / 2 bars (with REC armed)
+
+OCT- / OCT+
+octave of notes you enter
+
+EDIT + REC
+quantize this part
+
+EDIT + PLAY
+clear this part's steps
+
+Record
+
+REC (playing)
+keys go to the nearest step; the hold is the note length; knobs become locks
+
+REC (stopped)
+step record: each key writes and moves on; ARP is a rest
+
+Arpeggiator (ARP)
+
+page 1
+mode, rate, octaves, gate
+
+page 2
+swing, probability, random, latch
+
+page 3
+chord (part 4 alone, else via the arp)
+
+modes
+off, up, down, updn, rand, order
+
+chords
+maj, min, 7, min7, maj7, sus2, sus4, dim, 5
+
+If something goes wrong
+
+OCT- + OCT+ 5 s
+update mode
+
+EDIT+HOME+SAVE at power on, 3 s
+erase everything saved (let go to cancel)
+
+Two crashes at start also give update mode. Kits and firmware are never erased by the reset.
+
+Balsas Groovebox 0.10.0. Not made, approved or supported by M-VAVE. Print: browser, A4 landscape.

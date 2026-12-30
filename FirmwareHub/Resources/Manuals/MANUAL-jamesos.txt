@@ -1,0 +1,2064 @@
+Source: https://gjelly.com/JamesOS/manual#quick-start
+Firmware: JamesOS (jamesos)
+Licence: GPL-3.0
+
+JamesOS manual for the M-VAVE FM-1 · Gjelly
+
+Skip to documentation
+
+HOME
+Install
+Editor
+Manual
+Quick Start
+PTR
+
+Gjelly
+/
+JamesOS
+/ FM-1
+
+JamesOS manual
+
+JamesOS · FM-1
+JamesOS-K · SMK-37 Pro
+
+Find a control or technique
+
+Full manual ↓
+
+Chapters
+
+Quick start
+
+Make your first loop.
+
+Start with a sound you like, put six hits on the grid and play over them. Try it on the
+virtual FM‑1
+.
+
+Quick Start · 1 / 5
+
+01
+
+02
+
+03
+
+04
+
+05
+
+1. Shape a note
+
+Connect headphones or speakers, switch on your FM-1 and turn the volume up gradually.
+
+Turn
+ALGORITHM
+to select
+T1
+. On
+HOME
+, play a note and let it ring.
+
+Turn
+KNOB 1
+and
+KNOB 2
+(
+TIMBRE
+,
+HARMONICS
+) one at a time. Keep playing the same note. Listen for the point where the sound changes most.
+
+Play three notes slowly. Now play them an octave lower.
+OCT−
+and
+OCT+
+move the octave.
+
+Need JamesOS? Connect your FM-1 by USB and open the
+JamesOS installer
+in Chrome or Edge. Choose
+Find instruments
+, then follow the steps for your FM-1.
+
+2. Find a voice
+
+Play those three notes again as you browse the sounds. Pick one for your loop.
+
+Turn the
+PRESETS
+encoder to change the synth engine.
+Press
+SEL
+, turn
+KNOB 1
+(or
+SELECT
+) to browse 128 starting sounds (audition them with the keyboard), then press
+SEL
+again to select and keep one.
+Turn the
+ALGORITHM
+encoder to switch tracks.
+T1
+,
+T2
+and
+T3
+are synth tracks;
+DK
+is the drum kit.
+
+3. Program one bar
+
+Try this rhythm.
+On a blank pattern, put the kick on 1, 5, 9 and 13. Switch to the snare and add 5 and 13. Count four beats aloud. The snare lands on two and four.
+
+Step
+Kick
+Snare
+
+1
+
+5
+
+9
+
+13
+
+Select the drum kit
+DK
+. Press
+SEQ
+: the keyboard becomes a step grid. Turn
+SELECT
+to choose drum lane D1, then tap
+WHITE KEYS
+on the keyboard to add or remove hits. Choose D2–D4 to add other drum sounds.
+Press
+PLAY
+. To set the tempo, press
+OCT− + GLO
+to open
+TEMPO
+and turn
+KNOB 1
+(BPM).
+Select a synth track, press
+SEQ
+, tap steps, and hold a step for a moment to set its note, length, velocity and condition.
+For a chord, keep holding the step and press the keys of the chord, up to four notes.
+
+4. Balance the parts
+
+Play the loop. Bring up the drums until the kick is clear, then give the synth a little delay. Leave room for the repeats between notes.
+
+Press
+FX
+. The first screen is the send levels for
+DRIVE, DELAY, MODULATION, REVERB
+. Turn the four knobs to adjust the sends.
+Press
+FX
+again for the effect settings.
+Delay and reverb are shared by all tracks (the
+GLOBAL
+tag); drive and modulation belong to the track (the
+TRACK
+tag).
+
+GLO
+opens the mixer: knobs 1–4 set the track levels and select the track;
+OCT−
+mutes,
+OCT+
+solos.
+Select
+DK
+and press
+EDIT
+for KIT LEVEL and individual drum-lane levels, mute and solo.
+On
+DK
+,
+ARP
+opens RETRIGGER: hold a lit step to set extra hits and spacing with knobs 1 and 2.
+Press
+SAVE
+to open the SAVE menu.
+SAVE
+again quick-saves the current project. If there is no current slot, choose a slot and name first. Saving stops playback. Always save before switching off.
+
+5. Shortcuts for playing live
+
+Do this
+To get
+Hold
+HOME
+for 0.8 s
+Notes keep sounding after you let go (HOLD)
+Hold
+ARP
+for 0.8 s on a synth track
+Arpeggiator on or off
+Hold
+GLO
+, turn
+SELECT
+Jump to the master filter page
+Turn
+SELECT
+outside a browser, drum grid or menu
+Sweep the master filter
+On FX SENDS, hold
+OCT−
+and turn a knob
+Snap the send to 0%, 50% or 100%
+Hold the
+RIGHTMOST BLACK KEY
+on the keyboard
+Punch-in effects with the other keys
+Hold
+SEQ
+, turn
+KNOB 1
+Pattern length
+Hold
+GLO
+, press
+PLAY
+Click track on or off
+
+The screen shows a hint while you hold a gesture button. Turn
+MONITOR
+on in TEMPO to see audio CPU load on the bottom two pixel rows.
+
+← Previous
+
+Next →
+
+JamesOS / FM-1
+Continue to the full manual
+↓
+
+Playing on the Public Test Realm?
+
+This manual covers the stable release. If you use the
+Public Test Realm
+, check the build number on TEMPO and read the matching
+release notes
+for differences in the controls.
+
+Turn the beat into an eight-bar phrase
+
+Count in.
+Hold GLO and press PLAY to turn the click on. Listen for the high tick on beat one.
+
+Add harmony.
+Switch to a POLY synth track and open SEQ. Hold the first step and play C, E and G together. Leave a gap before the next chord so you can hear the drums.
+
+Make an entrance.
+Use the same pattern for two four-bar blocks in ARRANGE. Press SEQ on the first block and mute the chord track there. Keep it open in the second block. The chord comes in on bar five.
+
+Keep this version.
+Stop playback, press SAVE and use SAVE AS to put the song in an empty slot.
+
+Reference · 1.0.1
+
+This guide covers JamesOS on the M-VAVE FM-1. Start with the
+quick start
+for your first beat, use the contents to jump to a screen or search for the name beside a button.
+
+In this manual
+The instrument at a glance
+Controls
+Pages
+Gestures and shortcuts
+Saving, projects and Editor
+The CPU monitor
+MIDI and USB audio
+Specifications and limits
+Troubleshooting
+MIDI implementation
+
+How do I…
+
+Change the tempo?
+Press OCT− + GLO to open TEMPO and turn KNOB 1 (BPM). See
+GLO
+.
+
+Change the sound?
+Press SEL, turn KNOB 1 to browse, and press SEL again to keep one. Turn the PRESETS encoder to change the engine. See
+SEL
+.
+Hear all 24 Plaits engines
+.
+
+Switch tracks?
+Turn the ALGORITHM encoder.
+
+Play chords?
+On the first HOME page, press OCT− + PLAY to switch the track to POLY. See
+polyphony
+.
+
+Clear a track?
+On the step grid, hold SEQ and press REC. There is no undo. See
+SEQ
+.
+
+Save?
+Press SAVE, then SAVE again. Saving stops playback. See
+save and load
+.
+
+Switch the click on or off?
+Hold GLO and press PLAY.
+
+Get sound back?
+See "No sound from a track" under
+troubleshooting
+.
+
+Go back to the original firmware?
+See
+going back
+.
+
+1. The instrument at a glance
+
+A project holds the sounds, patterns and arrangement for a song. Start on a synth track for pitched notes or choose DK for four lanes of drums.
+
+T1
+,
+T2
+and
+T3
+are synth tracks. Each can use any of the 24 Plaits engines, with its own sound, envelopes and two LFOs. Each track has two patches for routing modulation.
+DK
+is the on-screen name for track 4 (
+T4
+). This drum track has four lanes, D1–D4, played by the PLAITS kit. Browse nine starting kits, including 80S and 90S. Each lane has three voice choices.
+Track effects
+are drive and modulation. All four tracks also feed one
+shared delay
+and one
+shared reverb
+. The master section adds a filter, pan controls, heat and a compressor. Punch-in effects act on the finished mix.
+Sequencing
+gives each track up to 64 steps in four banks. Notes, hit length, velocity, microtiming and conditions can be edited per step. A synth step can hold a chord of up to four notes. Synth tracks have an arpeggiator; drum hits can have retriggers. An arranger lays a song out in up to 64 blocks, each playing one of the project's eleven patterns.
+Starting sounds
+include 128 synth sounds and 9 drum-kit starting points. There are
+12 project slots
+for your own work.
+
+2. Controls
+
+Three controls do most of the navigation. ALGORITHM picks a track, PRESETS picks its engine and SELECT moves through the choices on the current screen.
+
+FM-1 controls and the JamesOS logo.
+
+Buttons
+
+A single press opens a group of screens. Keep pressing the same page button to step through that group.
+
+Button
+What it does
+HOME
+Sound controls and the track filter. OCT− + HOME opens or leaves MOD DEPTHS and VOICE. Hold HOME for 0.8 seconds to toggle HOLD.
+ENV
+AMP envelope, FILTER envelope, then envelope SETUP.
+FX
+SENDS, DRIVE, MODULATION, DELAY, then REVERB.
+GLO
+Mixer and master controls. Press OCT− + GLO for TEMPO and MIDI settings. Hold and turn
+SELECT
+for the master filter shortcut. Hold and press PLAY to switch the click track.
+SEQ
+Step grid, then sequencer settings. Hold and turn
+KNOB 1
+to change pattern length. On the step grid, hold and press REC to clear the selected track. OCT− + SEQ opens PATTERNS and the arranger.
+ARP
+Synth arpeggiator; on
+DK
+, opens RETRIGGER. On synth tracks, hold for 0.8 seconds to toggle the arpeggiator.
+SEL
+Browse SOUNDS or DRUM KITS. Press again to keep the highlighted sound.
+LFO
+Cycle through LFO 1, LFO 2 and GLOBAL LFO.
+EDIT
+Cycle through KIT LEVEL, PATCH 1 and PATCH 2. While a synth step is held, switch its knobs between the step and its chord.
+PLAY
+Start or stop the sequencer. The indicator is green while stopped and red while playing. With the click track on, PLAY counts in one bar first.
+REC
+Arm or disarm recording.
+SAVE
+Open the SAVE menu. Follow the actions shown in its bottom bar.
+OCT−
+Lower the synth octave. OCT− often acts as a
+Function
+key when held with another control; see the page-specific actions below.
+OCT+
+Raise the synth octave, or perform the page-specific actions below.
+
+Knobs and encoders
+
+KNOBS 1–4
+match the four control columns. The active knob badge is highlighted; a dotted icon with an X means there is no parameter for that knob on this page. Turn faster to move more quickly through continuous values. Discrete choices such as engine or note selections keep their individual steps.
+
+ALGORITHM
+selects
+T1
+,
+T2
+,
+T3
+or
+DK
+. On KIT LEVEL it is inactive; leave that page before changing track.
+
+PRESETS
+selects a synth engine without changing its other sound settings. On drum HOME it shows KITS: SEL, because the starting kits are in the SEL browser. On the drum sequencer, KIT LEVEL and RETRIGGER it chooses the selected lane's voice. In SOUNDS or DRUM KITS it scrolls the browser.
+
+SELECT
+normally sweeps the master filter. In SOUNDS or DRUM KITS it scrolls; on the drum step grid and RETRIGGER it selects a lane. SAVE screens use it for their own selection. On those pages SELECT does that job; everywhere else it sweeps the master filter.
+
+Keyboard and octave buttons
+
+The 27 keys play the selected synth on HOME and parameter pages. The octave buttons shift synth notes by up to two octaves; their lights show the current octave. Drum sounds have no octave shift. On SEQ, the
+WHITE KEYS
+on the keyboard become the step grid. RETRIGGER and KIT LEVEL have their own input rules.
+
+Where
+OCT−
+/
+OCT+
+Global MIXER
+Toggle mute / solo for the selected track.
+KIT LEVEL
+Toggle mute / solo for the selected drum lane.
+SEQ grid or RETRIGGER
+Previous / next bank of 16 steps.
+While editing a SEQ step
+Nudge its timing earlier / later, in 1/128-note increments.
+SEQ settings
+No action.
+Chord Entry on the SEQ grid
+Move the keyboard down / up an octave.
+PUNCH FX
+No action.
+SOUNDS browser on a synth track
+Change the audition octave.
+SAVE screens
+Use the SAVE and PLAY button actions shown on screen.
+
+Reading the screen
+
+Check the colour before you turn a knob. The selected track has its own colour. Gold marks controls that affect the whole mix, including delay, reverb and Punch FX. A
+TRACK
+badge means the effect settings belong to the selected track. A
+GLOBAL
+badge means the effect is shared, though its send can still be per track.
+
+Look along the top for the track or globe badge, page name, tempo and battery. The metronome swings on each beat. When the sequencer stops, it returns to the centre. Small dots above the bottom cue bar show your position in a page group. Rounded button cues explain shortcuts; brief status messages temporarily replace them.
+
+SCREEN GUIDE
+Reading the screen graphics
+Shapes, levels and colours respond to the current sound and settings; the labels and values on the screen identify the control.
+TIMBRE
+HARMONICS
+MORPH
+OSC MIX
+LFO WAVE
+LFO RATE
+OCTAVES
+ARP GATE
+
+3. Pages
+
+Follow a note through the instrument. Start at
+HOME
+, shape its attack in
+ENV
+, then decide where it lands in
+SEQ
+.
+
+The screenshots and control graphics show examples of the screens. Values, track colours and graphics respond as you play and turn the controls.
+
+HOME and kits
+·
+ENV
+·
+FX
+·
+GLO
+·
+SEQ
+·
+ARP
+·
+RETRIGGER
+·
+SEL
+·
+LFO
+·
+EDIT / KIT LEVEL
+·
+Modulation
+·
+PUNCH FX
+
+HOME
+
+HOME with the Analog VCF engine and its four controls
+
+On a synth track, HOME shows
+TIMBRE
+,
+HARMONICS
+,
+MORPH
+and
+OSC MIX
+. The first three shape the selected engine.
+OSC MIX
+blends its MAIN and AUX outputs; their sounds depend on the engine. Turn
+PRESETS
+to choose a different engine.
+
+Press OCT− + HOME to open two more HOME pages, MOD DEPTHS and VOICE. Press HOME to move between them; press OCT− + HOME again to return to the sound pages.
+HOME / MOD DEPTHS
+MOD DEPTHS adjusts the combined modulation reaching TIMBRE, HARMONICS, MORPH and PITCH. Zero leaves the routed modulation unchanged. Positive values increase its depth; negative values reduce it.
+HOME / VOICE
+On a synth track,
+PORTA TIME
+sets portamento from 0% to 100%, up to two seconds per octave.
+GLIDE MODE
+selects OFF, LEGATO (glide when notes overlap), or ALWAYS (glide from the previous pitch).
+AMP MODE
+selects the normal ENVELOPE or LPG, which couples a low-pass gate to the amplitude envelope. In LPG mode,
+GATE LENGTH
+limits how long a held note plays, from 10 ms to 2 seconds; OFF follows the key hold, and releasing a key early closes the gate. In LPG mode the gate closes quickly and the amp RELEASE control is hidden. These controls are inactive on the drum kit.
+
+HOME on the drum track
+
+On
+DK
+, HOME shows the kit's
+TIMBRE
+,
+HARMONICS
+,
+MORPH
+and
+GATE
+. The drum track uses one engine, the PLAITS kit. Press
+SEL
+to browse its nine starting kits, including 80S and 90S.
+GATE
+limits each hit's duration; OPEN lets its natural tail play. A shorter held-step LENGTH takes precedence.
+GATE
+is temporary and returns to OPEN when a project loads.
+
+Press
+HOME
+again for the track filter:
+FILTER
+,
+RESONANCE
+,
+ENV DEPTH
+,
+KEY TRACK
+. FILTER spans low-pass through open to high-pass. ENV DEPTH is bipolar: it sets how much the filter envelope moves the filter. KEY TRACK switches note-based cutoff tracking on or off. The track filter and master filter are separate stages. On the track filter page, press and hold OCT−, then turn KNOB 1: the filter jumps to the low-pass end, the open middle or the high-pass end. Keep holding OCT− and turn again to move between those points.
+
+Track filter
+
+ENV
+
+ENV / AMP with its envelope curve and ADSR settings
+
+Three screens:
+
+Screen
+Controls
+ENV / AMP
+ATTACK, DECAY, SUSTAIN, RELEASE of the sound's volume.
+ENV / FILTER
+ATTACK, DECAY, SUSTAIN, RELEASE of the modulation envelope.
+ENV / SETUP
+INTENSITY, TARGET, LOOP, RETRIGGER for that modulation envelope.
+
+HOME filter ENV DEPTH adds a separate amount of the modulation envelope to the filter. The envelope SETUP target and intensity can also route that envelope to a destination. See
+modulation
+for the interaction with PATCH.
+
+FX
+
+FX SENDS: the shared DELAY and REVERB sends are gold
+
+Every track has these five screens. DRIVE and MODULATION belong to the selected track. DELAY and REVERB are shared by all tracks: their settings are the same whichever track is selected, and each track sets its own send.
+
+Screen
+Controls
+SENDS
+DRIVE, DELAY, MODULATION, REVERB levels for the selected track.
+DRIVE
+MODE (OVERDRIVE, DISTORT or FUZZ), GAIN, TONE, BIAS.
+MODULATION
+ENGINE (CHORUS, FLANGE, PHASER or VIBRATO), RATE, DEPTH, FEEDBACK.
+DELAY (shared)
+ENGINE (DIGITAL, TAPE ECHO, MULTITAP or GLITCH), TIME, FEEDBACK, TONE.
+REVERB (shared)
+ENGINE (ROOM, HALL or SPACE), SIZE, DECAY, PRE DELAY.
+
+Use
+SENDS
+to set how much of each effect the selected track receives.
+
+FX DRIVE
+
+On DRIVE,
+GAIN
+sets the strength of the distortion,
+TONE
+adjusts its brightness, and
+BIAS
+changes its character by offsetting the distortion. At zero bias each drive mode uses its natural character; higher settings add asymmetry.
+
+FX MODULATION
+
+On MODULATION,
+RATE
+and
+DEPTH
+set the speed and amount of movement.
+FEEDBACK
+adds resonance and colour, especially with FLANGE and PHASER; zero leaves the effect uncoloured by feedback.
+
+FX DELAY, shared by all tracks
+
+DELAY is one delay for the whole instrument, with the GLOBAL badge.
+TIME
+selects a tempo-synchronised note division,
+FEEDBACK
+controls the repeats, and
+TONE
+darkens or brightens them.
+T
+means triplet (two-thirds of the named note);
+D
+means dotted (one and a half times the named note). At 120 BPM, 1/4 is 500 ms, 1/4T is about 333 ms and 1/4D is 750 ms.
+
+REVERB is shared by all tracks: its ENGINE, SIZE, DECAY and
+PRE DELAY
+affect the shared reverb, while each track's reverb SEND is set on the SENDS page. PRE DELAY sets when the reverb begins: AUTO derives it from the reverb settings, while 1/64T, 1/64, 1/32T, 1/64D, 1/32, 1/16T, 1/32D, 1/16, 1/8T, 1/16D and 1/8 follow the current tempo. The dry sound remains immediate. To hear the difference, use a short sound with ROOM and a high reverb SEND, set the tempo to 60 BPM, then compare 1/64T with 1/8. Allow a few seconds after changing the setting for the timing to settle.
+
+FX REVERB
+
+On SENDS, hold
+OCT−
+and turn any knob to jump directionally between 0%, 50% and 100%. The cue appears below the four send bars. A snap gesture does not change octave; a plain
+OCT−
+tap still lowers the synth octave. Without the modifier, sends adjust continuously.
+
+GLO (global)
+
+Global mixer with different track levels and active signal meters
+
+Press
+GLO
+repeatedly to visit the mixer and master screens. Press OCT− + GLO to open TEMPO; press GLO there to reach the MIDI pages. From TEMPO or either MIDI page, OCT− + GLO returns to the main GLOBAL mixer:
+
+Screen
+Controls and use
+MIXER
+Track levels on knobs 1–4. Turning a level knob also selects that track, even when its level is already at a limit.
+OCT−
+mutes;
+OCT+
+solos.
+GLOBAL / PAN
+Pan for
+T1
+,
+T2
+,
+T3
+and
+DK
+. The centre marker indicates true centre.
+GLOBAL / FILTER
+FILTER, RESONANCE and ENV DEPTH. The fourth slot is inactive.
+SELECT
+and
+KNOB 1
+edit the same master filter.
+GLOBAL / HEAT
+HEAT TYPE (BITCRUSH, SATURATE or TAPE WOW), AMOUNT. This is separate from each track's DRIVE.
+COMPRESSOR
+SOURCE, THRESHOLD, RATIO, MAKEUP. SOURCE offers OFF, ALL, TRACK 1–3 or KICK DRUM.
+COMP TIME
+ATTACK, HOLD, RELEASE, MIX.
+TEMPO (OCT− + GLO)
+BPM, SWING, CLOCK SOURCE and MONITOR. The clock readout appears in the header. The cue area shows the version and build number, for example V1.0.1 BUILD 3597.
+MIDI / 1 and MIDI / 2 (GLO from TEMPO)
+Input channels for the synth tracks and the drum lanes, and the MPE track. See
+routing and clock
+.
+
+The global mixer's centre meter shows each track's level, with its own effects. Its top turns red at full scale. The drum lanes have meters of their own on KIT LEVEL.
+
+To jump to the master filter, hold
+GLO
+and turn
+SELECT
+. On GLOBAL / FILTER, press and hold OCT−, then turn KNOB 1: the filter jumps to the low-pass end, the open middle or the high-pass end. Keep holding OCT− and turn again to move between those points.
+
+Global filter
+
+BPM and
+SWING
+apply to all four tracks. MONITOR is described in
+section 6
+.
+
+Click track
+
+Hold
+GLO
+and press
+PLAY
+to switch the click track on or off. The screen shows CLICK ON or CLICK OFF, and the transport does not change. While the sequence plays, a click sounds on every quarter note; the first of the bar is higher and louder.
+
+With the click on,
+PLAY
+from stopped sounds a bar of four clicks first, then the sequence starts. The screen shows COUNT-IN. Press
+PLAY
+during the count to cancel it. There is no count-in under an external MIDI clock.
+
+The click follows the volume knob. It is not part of the USB audio, so it does not appear in a recording made over USB. The click setting is not saved: it is off at power-on.
+
+Compressor
+
+COMPRESSOR with its gain-reduction meter and four controls
+
+COMP TIME: the selected timing section is highlighted
+
+Use the global compressor to bring the loudest peaks of your mix under control. Press
+GLO
+until you reach
+COMPRESSOR
+; press it again for
+COMP TIME
+. Both pages show a goldenrod gain-reduction meter above the controls: it shows how much the compressor is turning the signal down. On COMP TIME, the graph combines ATTACK, HOLD and RELEASE; turning a control highlights its section. MIX blends the compressed and uncompressed signals.
+
+Page
+Control
+What it does
+
+COMPRESSOR
+SOURCE
+Chooses the signal that triggers compression: OFF, ALL, TRACK 1–3 or KICK DRUM. Choose a track or kick to make that signal drive compression of the mix.
+
+COMPRESSOR
+THRESHOLD
+Sets the level above which the compressor begins reducing gain.
+
+COMPRESSOR
+RATIO
+Sets how strongly signals above the threshold are compressed. 1:1 applies no compression.
+
+COMPRESSOR
+MAKEUP
+Adds gain to the compressed signal.
+
+COMP TIME
+ATTACK
+Sets how quickly compression responds to a rising signal.
+
+COMP TIME
+HOLD
+Sets how long compression holds before releasing.
+
+COMP TIME
+RELEASE
+Sets how quickly compression eases after the signal falls.
+
+COMP TIME
+MIX
+Blends the compressed and uncompressed signals.
+
+For a pumping effect, try
+KICK DRUM
+as the source and adjust THRESHOLD, RATIO and RELEASE while the beat plays. Use the meter and your ears to set the amount of gain reduction.
+
+SEQ: patterns and step editing
+
+Synth sequencer with notes on the 16-step grid
+
+Press
+SEQ
+for the current track's grid.
+WHITE KEYS
+on the keyboard toggle 16 steps in the current bank;
+OCT−
+and
+OCT+
+move between four banks, for up to 64 steps.
+
+On patterns longer than 16 steps, the bottom cue shows
+OCT−/+ + REC SHIFT NOTES
+and
+OCT−/+ STEP BANK
+in turn.
+
+A 32-step pattern with the STEP BANK cue
+
+On
+DK
+, turn
+SELECT
+to choose D1–D4;
+WHITE KEYS
+toggle hits in that lane. On a synth track, hold a step until its edit controls appear, then press another key to set and audition that step’s pitch. Before a step is held, the
+BLACK KEYS
+on the grid do not choose a lane or a note; the top right F# key is the
+Chord Entry
+key. On DK,
+PRESETS
+changes the selected lane’s voice. Knob settings without a held step are defaults for new steps, rather than edits to every existing hit. A step you tap takes those defaults: on a synth track its note is the default note set here, not the last key you played.
+
+Hold a step to edit
+NOTE
+,
+LENGTH
+,
+VELOCITY
+and
+CONDITION
+.
+OCT−
+and
+OCT+
+nudge its timing earlier or later in 1/128-note increments. The display simplifies the offset to a musical fraction, such as +1/32 or −3/64. The available range depends on the track speed and swing, keeping the note within its neighboring step boundaries. Hold
+SEQ
+while you hold a step to hear the fill. While both are held, steps with the FILL condition play and steps with NO FILL are silent, as in the fill bars of an arranger block. Nothing is stored on the step. Conditions include ALWAYS, probabilities, FIRST PASS, REPEATS, AFTER HIT, AFTER MISS, NEIGHBOR, ALONE, FILL, NO FILL and A-of-B patterns.
+
+To record, arm REC and play. Notes played together are recorded as one chord step: a note played while another recorded note of the track is still held joins its step, and so does a note played at almost the same moment.
+
+To shift every note in the current track by one step, hold
+REC
+and press
+OCT−
+or
+OCT+
+. Keep holding REC to shift again. Notes that pass the first or last step wrap around the track’s sequence. On DK, all four drum lanes move together; timing and other step settings move with each note.
+
+To copy a step, hold an active step and press
+REC
+. Hold a destination step and press
+PLAY
+to paste. Synth steps paste to synth tracks and drum steps to drum lanes; the step’s edits come with it. With no copied step, PLAY retains its transport function.
+
+Press
+SEQ
+again for
+STEPS
+,
+SPEED
+,
+QUANTIZE
+. STEPS is the pattern length; SPEED selects 1/8, 1/16 or 1/32; QUANTIZE controls recording-time quantisation. Hold
+SEQ
+and turn
+KNOB 1
+as a shortcut to pattern length. REC arms recording; PLAY starts or stops playback.
+
+Clearing a track
+
+On the step grid, hold
+SEQ
+and press
+REC
+to clear the selected track in the current pattern. Every step of the track in that pattern goes, with its length, velocity, condition, timing and retriggers, including steps beyond the current pattern length. On DK all four lanes are cleared. The pattern length and the sound stay, and the track's steps in other patterns are untouched. The screen shows TRACK CLEARED. There is no undo.
+
+Chords on a step
+
+A held chord step: its lowest note and +2
+
+Put up to four notes on one synth step. Keep the top note within 31 semitones of the bottom one. A C with +2 means three notes in all, with C at the bottom. The block on the grid lists every note. Copy, paste, shift and clear carry the whole chord, and chords are saved with the project. There are three ways to enter one:
+
+Way
+How
+Keys on a held step
+Hold a step until its edit controls appear. The first key you press sets the step to that one note. Each further key adds its note to the chord, or takes it away if it is already there. Once the step is being edited, the
+BLACK KEYS
+add and remove their sharps in the same way.
+Chord knobs
+Hold a step and press
+EDIT
+. The knobs become
+CHORD
+(OFF, DIM, MIN, MAJ, SUS, 5, AUG or M ADD4),
+EXTEND
+(NONE, 6, 7, MAJ7 or 9),
+VOICING
+(−3 to +3) and
+SPREAD
+(CLOSE or OPEN). The chord is built on the step’s lowest note. Press
+EDIT
+again for the step’s own knobs.
+Chord Entry
+Hold the top right F# key together with a step that has a note. The screen shows CHORD ENTRY. Every key is now a note: the keys you hold together become the step’s chord, and you hear them as you play.
+OCT−
+and
+OCT+
+move the keyboard by an octave. Press the F# key again to store the chord and leave; the screen shows the notes and STORED. Leaving the grid or changing track also leaves Chord Entry.
+
+4 NOTES MAX means the chord is full. CHORD TOO WIDE means the new note is more than 31 semitones from the other end of the chord. NO NOTE ON STEP means Chord Entry was tried on an empty step: switch the step on first.
+
+While the sequence plays, the track’s own voice plays the lowest note of a chord step. The other notes sound on chord voices that the three synth tracks share. There are seven at most, and how many are free depends on the sounds and the delay in use. They use the track’s sound, level, filter and effects. When no chord voice is free, or the processor has no room for another, a step plays fewer of its notes: it keeps the lowest and drops the highest.
+
+ARP: synth arpeggiator
+
+On
+T1
+–
+T3
+, press
+ARP
+for
+MODE
+,
+RATE
+,
+OCTAVES
+,
+GATE
+. Hold
+ARP
+for 0.8 seconds to toggle the arpeggiator. While it is on, the ARP page shows an ARP: ON badge. HOLD sustains notes after you release the keys.
+
+MODE offers UP, DOWN, UP AND DOWN, RANDOM and
+MANUAL
+. MANUAL follows the order you played the notes. RATE offers 1/8, 1/8T, 1/16, 1/16T and 1/32. The 3 beside the note icon means a triplet; straight rates follow global swing.
+GATE
+sets each arpeggiated note's length as a fraction of the interval.
+
+RETRIGGER: repeated drum hits
+
+Drum retrigger grid with programmed hits and a selected step
+
+On
+DK
+, ARP opens
+RETRIGGER
+, with all four drum lanes visible. It does not open the synth arpeggiator.
+
+Pick the drum lane. The first four
+BLACK KEYS
+choose D1, D2, D3 and D4, from left to right. You can also turn
+SELECT
+.
+If the pattern is longer than 16 steps, press
+OCT−
+or
+OCT+
+to show the bank of steps you want.
+Hold a lit white step key. An empty step does not audition or accept a retrigger edit.
+Turn
+KNOB 1
+,
+RETRIGS
+, for 0–7 extra hits. OFF means no repeats beyond the original hit.
+Turn
+KNOB 2
+,
+SPACING
+, for the interval between hits: 1/128, 1/64, 1/32, 1/16, 1/8, 1/4, 1/2 or 1/1 note.
+Release the step to finish editing. Turning those knobs without holding a lit step does not edit it.
+
+White marks in a hit cell show assigned retriggers. Active step keys are medium brightness, with the held step and playhead brighter. A later hit in the same lane replaces any remaining repeats. The original hit's condition is checked once; repeats do not roll its probability again. Retriggers save with the project.
+
+SEL: SOUNDS and DRUM KITS
+
+SOUNDS browser
+
+On a synth track, SEL opens
+SOUNDS
+: 128 sounds, starting with 32 favorites and followed by categories for bass, leads, keys, pads and more. On
+DK
+it opens
+DRUM KITS
+: nine starting points for the PLAITS kit, including 80S and 90S sounds.
+
+Turn
+KNOB 1
+,
+SELECT
+or
+PRESETS
+to browse the five visible rows. The highlighted entry is auditioned by the keys and by a running sequence. The knob chip lights in the track colour while you scroll. Press
+SEL
+again when the cue reads
+LOAD PRESET
+to keep that entry. Leaving before keeping it restores the previous sound. The drum browser preserves the sequence, lane voice choices and levels.
+
+LFO
+
+LFO controls
+
+Two LFOs per track, each with
+WAVE
+,
+RATE
+,
+TARGET
+,
+DEPTH
+. WAVE offers SINE, TRIANGLE, SAW, SQUARE and SAMPLE HOLD. The target menu follows the selected engine; on a Plaits synth track,
+MODEL
+moves the track through the neighbouring engines in the engine list, on either side of its own. DEPTH sets how far it moves, and the saved sound does not change. The display uses
+MORPH
+for the relevant Plaits control. Route badges show which LFO or patch is affecting a parameter, with colour and pulsing to distinguish them.
+
+Press
+LFO
+to cycle through
+LFO 1
+,
+LFO 2
+and
+GLOBAL LFO
+. The global LFO is shared across the instrument; its targets include the global filter and resonance, heat, compressor controls, and reverb size and decay. Press
+EDIT
+to cycle through KIT LEVEL,
+PATCH 1
+and
+PATCH 2
+. Each track has its own patches, including the drum kit. Each patch has SOURCE, TARGET, AMOUNT and ENABLE; negative amounts invert the route. On a synth track, its targets match the track LFO targets, including MODEL and the arpeggiator controls. On HOME’s MOD DEPTHS page you can scale the modulation that reaches
+TIMBRE
+, HARMONICS,
+MORPH
+and PITCH.
+
+Tempo sync
+
+LFO 1 synced to one bar
+
+Try 1 BAR to repeat a sweep once per bar, even when you change tempo. Turn RATE beyond the fastest free setting to reach all 16 synced lengths. They run from slow to fast. 16 BARS, 12 BARS, 8 BARS, 6 BARS, 4 BARS, 3 BARS, 2 BARS, 1.5 BARS, 1 BAR, 3/4, 1/2, 3/8, 1/4, 3/16, 1/8 and 1/16. Turn it back down for the free rates. While the sequence plays, a synced LFO is locked to the bar, so it is in the same place at the same point of every pass. When stopped it keeps running at the tempo. This works for LFO 1, LFO 2 and the GLOBAL LFO. The sync is saved with the project.
+
+PATCH 1 for the selected track
+
+EDIT: KIT LEVEL
+
+PTR 1.1 only.
+From KIT LEVEL tap EDIT again. SELECT picks a drum. The four knobs set SOUND, PITCH, DECAY and TONE. From the sequencer, hold SEQ and press HOME to lock a knob to a step.
+Try the examples in build 9133
+.
+
+Drum mixer with individual lane levels
+
+Select
+DK
+, then press
+EDIT
+to open the drum
+KIT LEVEL
+mixer. Each knob controls D1–D4 and selects that lane.
+PRESETS
+changes its voice.
+OCT−
+toggles mute;
+OCT+
+toggles solo. The four strips show matching D1–D4 badges, short voice names and M/S indicators. Keyboard keys and
+ALGORITHM
+are inactive here. Use the track’s PATCH pages under EDIT, and the kit’s ENV and LFO pages for modulation.
+
+Several drum lanes can be soloed together. Solo excludes only the other drum lanes, so synth tracks keep playing. Mute takes precedence over solo. The underlying lane levels are preserved; existing effect tails may continue to decay. Lane mutes save with the project; solos clear on load.
+
+KIT LEVEL meters show each drum lane on its own; the global mixer's
+DK
+meter shows the whole kit with its effects. Lane names include KICK1, SNARE, OHAT, CHAT, CYMB and TOM.
+
+Modulation: how routes interact
+
+Read a modulation route from source to destination. These are the signals you can use to move a control.
+
+Source
+Meaning
+OSC AVG / MIX AVG
+The average level of the oscillator or the mix, above or below zero.
+AMP ENV / FILTER ENV
+The amplitude or filter envelope.
+LFO 1 / LFO 2
+The selected waveform of that LFO. Dedicated TRI and SQU sources provide its triangle or square signal.
+GLOBAL LFO
+The shared LFO waveform. PATCH AMOUNT sets its depth independently of the global LFO’s own DEPTH setting.
+VELOCITY / NOTE
+The most recently played note's velocity or pitch.
+RANDOM
+A random value that keeps changing.
+RANDOM PER NOTE
+A new value on each note-on, held until the next. Polyphonic voices and drum lanes on the same track share the most recent value.
+GATE
+High during the filter envelope's attack, decay and sustain stages.
+SONG A / SONG B
+Two values, 0 to 127, that each block of an arrangement carries. They move to the block's value while it plays. Set them on the arranger's
+BLOCK
+screen.
+
+Targets include pitch, the engine's sound controls, FILTER FREQUENCY, FILTER RESONANCE, TRACK LEVEL and TRACK PAN, the amp envelope, DRIVE SEND, DELAY SEND, MOD FX SEND, REVERB SEND and the LFO and arpeggiator controls. Choices depend on the engine. Kit modulation signals are shared by the kit, rather than independent per drum lane.
+
+LFO and PATCH routes can contribute to the same destination. MOD DEPTHS scales the combined modulation applied to TIMBRE, HARMONICS, MORPH and PITCH. At 0% it passes unchanged; +50% makes it one and a half times as strong, −50% halves it, and −100% removes it. The sign of the underlying route is preserved.
+
+An enabled PATCH with
+FILTER ENV
+as its source takes over the envelope's SETUP route, even at zero amount. Switch that patch off to get the SETUP route back. HOME filter ENV DEPTH remains an independent filter contribution. Track filter modulation can sweep through the open center between low-pass and high-pass.
+
+PUNCH FX
+
+Hold the
+RIGHTMOST BLACK KEY
+on the keyboard and press another black effect key. One group runs at a time while its effect keys are held; releasing them ends that effect. Releasing the
+RIGHTMOST BLACK KEY
+on the keyboard returns to the page you were using. Punch effects act on the finished mix, and their screens are gold. ECHO can be unavailable while a POLY track plays; the screen then shows ECHO UNAVAILABLE IN POLY.
+
+Each key of a group picks one mode of its effect. The newest key held sets the mode, so you can slide from one key to the next and change the mode without restarting the effect. A badge on the screen names the effect and mode in use, for example LOOP 1/4.
+
+Group
+Effect keys, counting from key 0 at the left
+Modes, left to right
+Setting
+LOOP
+1, 3, 5
+Repeat 1/2, 1/4 or 1/8 of a bar.
+None.
+ECHO
+8, 10
+Echo at 1/16 or 1/8.
+KNOB 2
+: FEEDBACK.
+FILTER
+13, 15, 17
+Low-pass, high-pass or a low-pass sweep.
+KNOB 3
+: AMOUNT.
+TREMOLO
+20, 22
+Chop at 1/8 or 1/16.
+KNOB 4
+: DEPTH.
+
+PUNCH FX while a LOOP key is held
+
+The hold key is key 25. PUNCH FX is one screen: FEEDBACK, AMOUNT and DEPTH stay on knobs 2 to 4, and the name of the running effect is highlighted. While polyphonic voices use the echo's delay memory, the FEEDBACK knob reads NO ECHO IN POLY.
+
+While playing, the hold key is one brightness step above idle
+BLACK KEYS
+on the keyboard. Holding it dims the
+WHITE KEYS
+on the keyboard and lights the effect keys; the active group's lights chase from left to right. Punch is available on performance pages; the step grid and SAVE screens retain their own key roles.
+
+4. Gestures and shortcuts
+
+Read a combination from left to right. Keep the first button down while you press the next one or turn the control.
+
+Twelve to learn first
+OCT−
+is the other-function button: hold it and press a page button. The bottom of the screen shows a hint while you hold a button.
+Do this
+To get
+Getting around
+OCT−
++
+GLO
+Tempo, then MIDI settings. Again to go back.
+OCT−
++
+SEQ
+Patterns and the song arranger. Again to go back.
+OCT−
++
+HOME
+Modulation depths and voice settings. Again to go back.
+Press a page button again
+The next screen of that page.
+Playing
+Turn
+SELECT
+Sweep the master filter.
+Hold the
+RIGHTMOST BLACK KEY
+on the keyboard
+The other black keys become punch effects.
+Hold
+HOME
+for almost a second
+HOLD: notes keep sounding.
+Hold
+ARP
+for almost a second
+Arpeggiator on or off.
+OCT−
++
+PLAY
+on the first HOME page
+Switch the track between MONO and POLY.
+Making a pattern
+Hold a step, turn the knobs
+That step's note, length, velocity and condition.
+Hold a step, press keys
+Its note; more keys add or remove chord notes.
+Hold
+SEQ
+, turn
+KNOB 1
+Pattern length.
+Every gesture
+
+Gesture
+Result
+Hold
+HOME
+for 0.8 seconds
+Toggle HOLD.
+Hold
+ARP
+for 0.8 seconds on a synth
+Toggle the arpeggiator.
+Hold
+GLO
+, turn
+SELECT
+Jump to the master filter and sweep it.
+On GLOBAL / FILTER, press and hold OCT−, then turn
+KNOB 1
+Snap the filter to an end or the open midpoint.
+Hold
+OCT−
+, turn a knob on FX SENDS
+Snap that send to 0%, 50% or 100%.
+Hold
+SEQ
+, turn
+KNOB 1
+Change pattern length.
+OCT− + GLO
+Open TEMPO, or return from TEMPO or MIDI to the GLOBAL mixer.
+OCT− + SEQ
+Open PATTERNS, or return from PATTERNS or ARRANGE to SEQUENCER.
+Hold an active SEQ step and press REC. Then hold a compatible destination step and press PLAY
+Copy the first step and paste it onto the second.
+Hold a SEQ step, turn knobs
+Edit that step's note, length, velocity and condition.
+Hold a SEQ step, press
+OCT−
+/
+OCT+
+Nudge its timing.
+Hold
+SEQ
+with a step
+Make it a fill step.
+Hold a SEQ step, press keys
+Set its note, then add or remove chord notes.
+Hold a SEQ step, press
+EDIT
+Chord knobs: CHORD, EXTEND, VOICING and SPREAD.
+Hold the top right F# key with a SEQ step
+Chord Entry: play the step’s chord on the keys. F# again stores it.
+On the SEQ grid, hold
+SEQ
+and press
+REC
+Clear the selected track. No undo.
+Hold
+GLO
+, press
+PLAY
+Click track on or off.
+On the first HOME page, OCT− + PLAY
+Switch the selected synth between MONO and POLY.
+On ARRANGE, press
+SEQ
+Open or leave the BLOCK settings.
+On ARRANGE, hold
+OCT−
+and turn
+KNOB 1
+Select several blocks.
+Hold a lit drum step on RETRIGGER
+Edit RETRIGS and SPACING with knobs 1 and 2.
+Turn a mixer level knob
+Adjust its level and select its track or drum lane.
+Hold the
+RIGHTMOST BLACK KEY
+on the keyboard
+Use Punch FX.
+
+5. Saving, projects and Editor
+
+Try a different ending without changing your first take. Choose
+SAVE AS
+and give the new version its own slot.
+
+Save and load
+
+SAVE opens the
+SAVE
+menu. Choose QUICKSAVE to update the current slot, SAVE AS for a new copy, LOAD to open a project or INIT for a fresh start. Check the cues along the bottom. SAVE confirms or quick-saves where offered; PLAY cancels. If the project has no slot yet, choose a slot and give it a name first. There are 12 slots and project names can contain up to 12 characters. Knobs 1 and 2 edit the name.
+
+Loading with unsaved changes opens
+SAVE FIRST?
+. INIT starts a blank project after confirmation. SAVE, LOAD and INIT stop playback, lingering notes and effect tails first. Under an external MIDI clock they wait instead: the screen shows STOP MIDI CLOCK, so stop the clock at its source first. If REC is armed, it pauses during the operation and is armed again afterward. Save before switching off.
+
+Project storage
+
+Projects contain every setting, the pattern bank and the arrangement with its block settings. Chords, retriggers and lane mutes save with the project; lane solos clear on load. The click track and the MPE track are not saved. Drum
+GATE
+is temporary and returns to OPEN when a project loads. Use the
+Editor
+to move saved projects between your FM-1 and your computer.
+Project compatibility.
+Projects saved with 1.0b load in 1.0. Projects saved with 1.0 cannot be opened by 1.0b. A slot the firmware cannot read is listed as USED DATA or OLD FORMAT and is left alone until you save into it. If a project cannot be loaded, do not save into its slot while you still need its contents.
+
+Backups and recovery
+
+A project backup lets you restore songs in the Editor. A full backup also lets you return to the firmware and settings you’re using now.
+
+The whole instrument.
+Use
+M-Flasher
+on macOS, Windows or Linux. If the FM-1 is already in MIDI MODE, you can also choose
+Download full FM-1 backup
+on the review screen. Keep the
+.bin
+file private. Restore it with M-Flasher on the same FM-1.
+
+Your projects.
+When updating JamesOS 1.0 or later, choose
+Back up saved projects
+on the review screen or
+Download all saved projects
+in the
+Editor
+. Open the ZIP to find a
+.jproject
+file for each saved slot. Restore individual projects with the Editor.
+
+Download mode.
+JamesOS 1.0 starts from m-bootloader, an open bootloader with a download mode, so the FM-1 can be backed up and recovered even when its firmware does not start. M-Flasher can switch an FM-1 that still starts into download mode. Holding
+REC
+while switching the FM-1 on also works. The screen stays dark: that is download mode.
+
+Going back to the original firmware.
+Use M-Flasher in download mode to install the original firmware and its bootloader, or restore a full backup from the same FM-1. The JamesOS installer only installs JamesOS. To restore the four banks of factory voices, follow the steps in
+M-VAVE Workbench
+.
+
+MIDI MODE.
+If the screen already shows MIDI MODE, open the
+installer
+and choose
+Find instruments
+. On official FM-1 releases of m-bootloader 2.2, 2.3, 2.4, 3.0 and 3.1 you can back up the entire instrument here. The installer replaces only the application. Saved project slots stay in place.
+
+If an installation stops.
+Leave the FM-1 switched on, reconnect the cable if it came loose, and use
+Recover an interrupted update
+in the
+installer's help
+: it finishes the update with the same package. If the FM-1 starts on a USB rescue screen, switch it fully off, unplug USB for at least 10 seconds, and switch it on again without holding any button. If neither helps, start the FM-1 in download mode and restore your backup with M-Flasher. If the FM-1 does not appear in download mode, follow the
+FM-1 rescue guide
+.
+
+Updating JamesOS
+
+Plug the FM-1 into your computer by USB. In the
+installer
+, choose
+Find instruments
+and allow MIDI access. Follow the steps on screen and stay connected until the FM-1 restarts. It opens the last saved project.
+
+Switching between stable and the Public Test Realm
+
+From JamesOS 1.0 or later, you can switch between stable and the
+PTR
+. Some songs made on the PTR need that version to play.
+
+JamesOS is community firmware. M-VAVE does not make or endorse it. Installing it may affect your hardware warranty. JamesOS comes without warranty under the
+GNU GPL v3, sections 15 and 16
+.
+
+Installing from other firmware
+
+Use the
+stable installer
+or
+PTR installer
+. Choose your firmware below for connection and export options. JamesOS can show a slot written by other firmware as
+USED DATA
+.
+
+Direct install.
+Close other MIDI apps and choose
+Find instruments
+while the FM-1 is running.
+
+H1 0.1.0 through 0.4.0
+. From 0.3.1 you can save the loop as MIDI on the review screen. This saves notes and timing. A full backup also includes sounds and settings.
+
+LOOM-8 0.7 through 0.40
+and
+LOOM-8 SD 0.30 through 0.40
+. On standard LOOM-8, choose
+Save LOOM-8 backup
+for saved projects, presets and samples. For the SD edition, use the linked backup page and copy the SD card separately.
+
+Felucca 1.8.2 through 1.8.5
+. On the review screen choose
+Save Felucca backup
+to download a file you can use in the Felucca editor.
+
+Other firmware.
+For backup and connection steps, choose
+SHRUB
+,
+JIANT
+,
+ChoralRoot
+,
+Skiff
+or
+another firmware
+. You can switch without first installing M-VAVE firmware.
+
+If you’re running JIANT V10.9.26, Skiff 2.6 through 2.8 or ChoralRoot 0.47, stop playback and choose
+Find instruments
+while your firmware is running. Choose
+Save backup
+for your firmware. Keep the JSON file to restore your music with the original editor or installer. If the option doesn’t appear, use the backup link in the guide.
+
+Leave USB connected. Hold
+PLAY
+as you switch the FM-1 on, then release it when the boot menu appears. Select
+MIDI MODE
+with
+OCT+
+and press
+PLAY
+. Keep the installer tab open. Choose
+Find instruments
+if the FM-1 doesn’t appear automatically.
+
+If the FM-1 has no MIDI MODE
+
+Start with the
+browser installer
+. If you need download mode, follow the
+M-Flasher guide
+.
+
+Connect only the FM-1. Open M-Flasher and choose
+Download Mode
+. On SHRUB, hold both octave buttons while switching on with USB connected. In Skiff, hold both octave buttons for five seconds while it’s running. Check that M-Flasher shows
+FM-1
+and
+DOWNLOAD MODE
+.
+
+If you already have an official FM-1 release of m-bootloader 2.2, 2.3, 2.4, 3.0 or 3.1, skip this step. Otherwise choose
+Flash Bootloader
+, select
+m-bootloader
+and check that it’s version 3.0 or 3.1 for the FM-1. Choose
+Review & Flash
+, then
+Write … sectors
+. Keep the FM-1 connected until it finishes.
+
+Check the bootloader version in M-Flasher, then download the FM-1 application from the
+stable installer
+or the
+PTR installer
+. In M-Flasher choose
+Flash Firmware
+, then
+Choose File
+. Select the downloaded
+.fwsc
+. Choose
+Review & Flash
+and check that only the application will change. Choose
+Write … sectors
+.
+
+Wait for the write to finish. Restart the FM-1 and check the build under
+TEMPO
+.
+
+If you’d prefer to finish in the browser after installing the bootloader, close M-Flasher, restart holding
+PLAY
+and follow the
+MIDI MODE steps
+.
+
+If M-Flasher cannot identify the FM-1, stop here and follow the recovery instructions for your current firmware.
+
+Projects made with JamesOS 1.0a
+
+If a slot says
+OLD FORMAT
+, the
+Editor
+can convert a saved 1.0a project for 1.0b or 1.0. Choose an empty slot for the new version so the two can sit side by side.
+
+Open the Editor, connect the FM-1 and select the old project.
+Choose
+Download original
+. The slot on the instrument stays as it is.
+Choose
+Download upgraded project
+and read the conversion notes.
+Select an empty slot, choose the upgraded file and confirm. Load that slot on the instrument to hear the result.
+
+Conversion can approximate some settings, or refuse a project it cannot convert safely. A converted project can sound a little different.
+
+Patterns and arrangement
+
+You can fit up to eleven patterns in a project. How many fit depends on how much space the song uses. Press
+OCT− + SEQ
+to open
+PATTERNS
+; from PATTERNS or ARRANGE, press it again to return to SEQUENCER. The eleven black keys select patterns; during playback a selection queues for the next bar. To create a repeating chain, hold the first pattern key, tap each following pattern key in order, then release the first key. Tap a pattern again to repeat it in the chain. A single pattern press ends the chain. Hold a source pattern key and press
+REC
+to copy, then hold a destination key and press
+PLAY
+to paste.
+
+PATTERNS
+
+On PATTERNS, turn
+KNOB 4
+from PATTERN to ARRANGE to open
+ARRANGER
+. Stop playback before changing modes. Then:
+
+Turn KNOB 1 to move the cursor between blocks and gaps.
+
+Press a black key on a block to change its pattern, or at a gap or END to insert a block.
+
+KNOB 2 sets the selected block’s length, or the length of the next block when the cursor is at a gap or END.
+
+KNOB 3 switches LOOP MODE on or off for the whole arrangement.
+
+Hold OCT− and press REC to remove the selected block.
+
+PLAY starts the arrangement at its first block.
+
+Turn KNOB 4 back to PATTERN to select or queue patterns with the black keys.
+
+A pattern change waits for the next bar line, in PATTERN and in ARRANGE, and an arrangement that does not loop stops at its end.
+
+ARRANGER
+
+An arrangement can contain up to
+64 blocks
+, with
+1–16 bars
+per block. Save the project to keep its pattern bank and arrangement.
+
+BLOCK: mutes, fills and song values
+
+ARRANGE / BLOCK
+
+On ARRANGE, press
+SEQ
+to open
+BLOCK
+, the settings of the block under the cursor. Press
+SEQ
+again to go back. To set several blocks at once, select them first: on ARRANGE, hold
+OCT−
+and turn
+KNOB 1
+. The BLOCK knobs then set every selected block. With the cursor at a gap or END the screen shows NO BLOCK HERE.
+
+Knob
+What it does
+KNOB 1
+MUTES
+NONE, DRUMS, SYNTHS or ALL: those tracks are silent while the block plays. For single mutes, press the first seven
+WHITE KEYS
+: T1, T2, T3, then drum lanes D1 to D4. The knob then shows the muted ones by number, with a dash for each that sounds, for example
+1-- -2--
+. The order is T1, T2, T3, then D1 to D4, so that example has T1 and D2 muted.
+KNOB 2
+FILL
+OFF, LAST BAR, LAST 2 or LAST 4. The fill state is on for the last bars of the block, so steps with the FILL condition play there and steps with NO FILL rest. A block can end on its own fill.
+KNOB 3
+SONG A
+KNOB 4
+SONG B
+Two values, 0 to 127. They appear as SONG A and SONG B in the PATCH source list, so a patch can open a filter, raise a level or lift a send in the blocks you choose.
+
+On the ARRANGE ribbon, a block shows its mutes in its top strip and its fill bars along its foot. Block settings save with the project.
+
+Editor: project transfer
+
+The
+JamesOS Editor
+moves saved projects between a compatible FM-1 and a computer. The Editor checks that the connected firmware supports project transfer. In Chrome or Edge, connect the powered-on instrument by USB, open Editor and allow MIDI access. Choose
+Connect FM-1
+, then select a saved slot. Save changes on the instrument first: the Editor transfers saved projects, not unsaved changes.
+
+Choose
+Download project
+to save the selected slot as a
+.jproject
+file.
+Download all saved projects
+downloads a ZIP with a separate project file for each occupied slot; empty slots are skipped. To restore one, extract it from the ZIP, select a destination slot, choose the
+.jproject
+file, review the replacement and confirm. Loading replaces the saved slot but does not open it on the FM-1; load the slot on the instrument to play it. When the connected firmware supports deletion, the Editor enables Delete project. Deleting permanently removes the selected slot; download a copy first if you want to keep it.
+
+Polyphony
+
+Each synth track is MONO or POLY. Select a synth on the first HOME page and press OCT− + PLAY to switch it. The screen shows POLYPHONY ON or POLYPHONY OFF, and the cue line shows the shortcut.
+
+With the sequencer stopped and the arpeggiator off, a POLY track takes every voice the instrument has. The HOME badge shows POLY and the voice count; the number of voices depends on the sound engine, from 3 to 8, and is 3 while MODEL is modulated. The other synth tracks and the drums make no sound while the voices are in use; their settings and sequences are kept. Punch ECHO can be unavailable while the voices are in use.
+
+While the sequencer plays, a POLY track still plays chords. Each key you hold, the first too, takes one of the chord voices that
+chord steps
+use, as far as voices and processor room allow. The notes you hold and the track's steps do not cut each other off, and a held note ends when you let it go. The badge shows POLY. Near the instrument's limit a chord can sound with fewer notes: a note that finds no chord voice plays on the track's own voice, and one chord voice may fade out so that the sound stays clean. The tracks' own voices are never taken.
+
+Three engines play one note at a time while the sequencer plays: SPEECH, PARTICLES and STRING. So does a track whose MODEL is being modulated. The badge then shows MONO.
+
+With the arpeggiator on, the keys you hold go to the arpeggiator, which plays them one at a time, and the badge shows MONO. A MONO track plays one note at a time. When playback stops, full polyphony returns once the notes still sounding have faded.
+
+6. The CPU monitor
+
+How many notes can you hold? It depends on the engine, effects and the other tracks. Watch the meter as you add notes to a chord.
+
+TEMPO with MONITOR enabled
+
+Press
+OCT− + GLO
+to open
+TEMPO
+and turn
+KNOB 4
+,
+MONITOR
+, to ON. Its setting is saved with the project.
+
+If the processor keeps falling behind, the instrument switches MONITOR on and shows
+CPU USAGE HIGH. MONITOR ENABLED.
+It does this once after each power-on.
+
+The bottom two pixel rows show the average audio load, with a marker for the maximum. The meter turns red when the sound could not keep up. The MONITOR card shows AVG (average), MAX (highest) and OVR (how many times the sound could not keep up).
+
+The meter shows an average, so a single click can still happen below the limit. If you hear clicks and the meter is near the limit, reduce effect sends or simplify the sound. The global mixer and KIT LEVEL show signal level; this bottom bar shows processor load.
+
+7. MIDI and USB audio
+
+Use MIDI for notes, controllers and timing. Use USB audio to record the sound itself. See the
+MIDI chart
+for the messages the instrument understands.
+
+To read a pattern or edit steps from a computer, use the
+JamesOS command line
+. To write your own app, see the
+JamesOS Control Protocol (JCP)
+.
+
+MIDI input channels can be assigned to
+T1
+–
+T3
+and drum lanes D1–D4. Program Change chooses a synth track's engine; CC 7 controls synth track or drum-lane level, CC 71 controls
+COLOR
+/
+MORPH
+and CC 74 controls
+TIMBRE
+. Pitch bend bends a synth track by up to two semitones, and one synth track can receive
+MPE
+. MIDI Start, Continue and Stop control the sequencer, and USB/MIDI clock can be selected as the timing source. See the
+MIDI chart
+.
+
+USB audio output is stereo, 16-bit, and appears to the computer as a 48 kHz device.
+
+8. Specifications and limits
+
+Use these limits when planning a set or transferring a song from another sequencer.
+
+Item
+Limit
+Tracks
+3 synth tracks and 1 drum track with 4 lanes.
+Synth engines
+24 Plaits engines.
+Kit engine
+The PLAITS kit, with three voice choices per lane.
+Starting sounds
+128 synth sounds and 9 drum-kit starting points.
+Sequencer
+Up to 64 steps per track, in four banks of 16. Up to 4 notes on a synth step, within 31 semitones.
+Patterns and arrangement
+Up to 11 patterns per project. Up to 64 blocks of 1–16 bars, each with mutes, a fill span and two song values.
+Tempo
+60–240 BPM.
+Retriggers
+Up to 7 extra hits per drum step.
+Projects
+12 slots; names up to 12 characters; each project contains a pattern bank.
+Modulation
+2 LFOs and 2 PATCH slots per track, plus 1 global LFO. LFOs run free or at 16 tempo-synced lengths.
+Delay and reverb
+One shared delay and one shared reverb; per-track sends.
+MIDI
+USB and 3.5 mm MIDI IN. Pitch bend of two semitones. MPE receive on one synth track.
+Audio
+44.1 kHz internally; stereo 16-bit USB audio at 48 kHz.
+Processing
+Heavy projects can use the whole processor; the CPU monitor shows how much.
+
+9. Troubleshooting
+
+Start with the symptom below. If an update stopped, go straight to
+installer recovery
+.
+
+Problem
+What to check
+No sound from a track
+Check these in turn.
+
+The mixer.
+Press GLO: the track's level, whether it is muted, and whether another track is soloed. For a drum lane, its level, mute and solo on KIT LEVEL.
+
+The master filter.
+Turning SELECT on most pages sweeps it, so it is easy to close without meaning to. Hold GLO and turn SELECT to open GLOBAL / FILTER, then hold OCT− and turn KNOB 1 until the filter is at the open middle.
+
+A POLY track.
+With the sequencer stopped and the arpeggiator off, a POLY track takes every voice, and the other synth tracks and the drums make no sound. Press PLAY, or switch that track to MONO with OCT− + PLAY on the first HOME page. See
+polyphony
+.
+
+The arranger.
+A block's MUTES setting silences the drums, the synths or single tracks while that block plays.
+
+MIDI.
+A track or drum lane whose channel is OFF takes no notes from another instrument. With an MPE track chosen, every channel plays that track and no other. See
+routing and clock
+.
+
+The volume.
+The hardware volume, and your headphones or speakers.
+
+One drum lane is silent
+KIT LEVEL's lane level, M/S state, chosen voice,
+GATE
+and that step's length. A mute takes precedence over solo.
+The drum knobs do nothing
+On RETRIGGER, hold a lit step first.
+ALGORITHM
+does nothing on the drum mixer
+Leave KIT LEVEL before changing track.
+A filter-envelope route seems inactive
+Check whether an enabled PATCH uses FILTER ENV as its source; it takes over the SETUP route.
+Clicks or dropouts
+Enable MONITOR and simplify effects or sound settings if load approaches the limit.
+SAFE AUDIO: SAVE+RESTART
+The instrument is running in a reduced audio mode. Save your work and restart; polyphony is unavailable until you do.
+PRESETS shows KITS: SEL on the drum track
+The drum track has one engine. Press SEL to browse the starting kits.
+A chord step plays fewer notes than it holds
+No chord voice was free, or the processor had no room for one. Fewer chords at once, shorter notes or lighter sounds leave more room. MONITOR shows the load.
+4 NOTES MAX or CHORD TOO WIDE
+A step holds up to four notes within 31 semitones.
+PLAY does not start at once
+The click track is on, so PLAY counts in one bar. Hold GLO and press PLAY to switch the click off.
+STOP MIDI CLOCK
+SAVE, LOAD and INIT wait while an external MIDI clock runs. Stop the clock at its source.
+MIDI notes all play one track
+MPE is set to that track on MIDI / 1. Turn knob 4 to OFF.
+USED DATA in a slot
+The slot holds data this firmware does not read, for example from other firmware. It is left alone until you save into that slot.
+STORE FULL
+The project cannot fit in the available storage. Reduce its contents, then try saving again; keep another backup.
+OLD FORMAT or OLD PROJECT NOT LOADED
+The project format is not supported. Preserve your backup and do not overwrite a slot you need; see
+project storage
+.
+A recovery tool reports the flash as protected
+Keep your full backup and do not write to the instrument until the cause is found.
+The FM-1 is stuck after an update
+Keep your backup. Hold
+REC
+while switching the FM-1 on to start it in download mode (the screen stays dark), and restore the backup with M-Flasher. If the FM-1 does not appear there, follow the
+FM-1 rescue guide
+for the device mode you see. See
+backups and recovery
+.
+A project fails to load
+Preserve your work and backup, note the firmware build number and report what happened.
+
+MIDI implementation
+
+JamesOS receives MIDI over USB and the FM-1’s 3.5 mm MIDI IN jack. Use a compatible 5-pin MIDI-to-3.5 mm adapter to connect an external sequencer or controller. JamesOS also appears to the computer as a USB-MIDI and USB-audio device.
+
+Routing and clock
+
+Press
+OCT−
++
+GLO
+to open TEMPO, and use knob 3 to select
+CLOCK SOURCE
+. Press GLO once for
+MIDI / 1
+, where knobs 1–3 set the input channels for
+T1
+–
+T3
+and knob 4 chooses the
+MPE
+track. Press
+GLO
+for
+MIDI / 2
+, where knobs 1–4 assign D1–D4. The defaults are channels 1–3 for
+T1
+–
+T3
+and 4–7 for D1–D4. Each destination can use any channel 1–16, including a shared channel, or OFF to disable its MIDI input and keyboard MIDI output. Any note on a drum lane’s assigned channel triggers that lane’s selected voice. Channel 10 needs an explicit assignment. These settings are saved with the project, except the MPE track, which is not saved. Loading another project can therefore change the channels.
+
+JamesOS 1.0.1.
+With
+CLOCK SOURCE
+set to
+USB/MIDI
+, the FM-1 follows clock and transport received over USB or the MIDI IN jack. Use one clock source at a time. It waits for a stable incoming MIDI clock and stops playback if clock is lost. Start begins at the beginning. Continue resumes the locally stopped position. Song Position Pointer (F2) stops synchronized playback and requires a new Start.
+
+1.1
+Public Test Realm
+.
+Set knob 3 on TEMPO to
+CLK/PLAY
+to follow MIDI clock, Start, Stop and Continue over USB or MIDI IN. The FM-1 plays step one on the first clear clock pulse while it measures the tempo. Send clock through one route. Several pulses arriving together can delay the start. Choose
+CLOCK
+to follow only the tempo and start by hand.
+
+Start plays from the beginning. After Stop, Continue resumes the paused position. A Song Position Pointer of zero before Continue cues the beginning and keeps the tempo. The FM-1 cannot jump to a later position. If you see
+SPP NOT SUPPORTED
+, send Start from the beginning.
+
+Notes from another instrument play whichever track or drum lane their channel names. With a POLY track selected and the sequencer stopped, notes for the other tracks and the drums play too: polyphony steps aside while they arrive and returns a few seconds after the last. If a note is played again while it is still sounding, the first note-off ends it.
+
+If the instrument on the MIDI IN jack sends Active Sensing, unplugging it ends the notes it held. With one that does not, a note can be left sounding. To end it, play the same note again and let it go, or save the project: saving ends every held note first.
+
+Messages received
+
+Message
+Effect
+Note On (velocity above 0)
+Plays a note on the track; velocity sets level. While
+REC
+is armed it is recorded into the pattern.
+Note Off, or Note On with velocity 0
+Releases the note.
+Program Change
+Loads a sound onto the track (below). A number the track cannot take shows
+PRESET ROLE LOCKED
+.
+CC 7
+Synth track level or assigned drum-lane level (0 to 127).
+CC 71
+Track
+COLOR
+(0 to 127).
+CC 74
+Track
+TIMBRE
+(0 to 127).
+CC 120, CC 123
+All sound off or all notes off for that track.
+Pitch Bend
+Bends the track on that channel by up to two semitones. With MPE on, see
+MPE
+.
+Channel Pressure
+With MPE on, raises
+COLOR
+for the note on that channel. Otherwise ignored.
+Start (0xFA)
+Start the sequencer.
+Continue (0xFB)
+Resume the locally stopped position.
+Stop (0xFC)
+Stop the sequencer.
+Clock (0xF8)
+Supply timing when USB/MIDI clock is selected.
+
+Polyphonic aftertouch, modulation wheel, RPN/NRPN and bank select are not implemented.
+
+MPE
+
+MIDI / 1 with MPE on track 1
+
+JamesOS receives MPE on one synth track. On MIDI / 1, turn
+KNOB 4
+,
+MPE
+, to OFF, TRACK 1, TRACK 2 or TRACK 3. With a track chosen, notes on every MIDI channel play that track, and the other tracks and the drums get no MIDI notes. Channel 1 is the master channel; channels 2 to 16 carry one note each.
+
+Message
+On channel 1
+On channels 2 to 16
+Pitch Bend
+Bends the whole track by up to 2 semitones.
+Bends that channel's note by up to 48 semitones.
+Channel Pressure
+No effect.
+Raises COLOR for that note, from the knob's value.
+CC 74
+Track TIMBRE, as without MPE.
+Moves TIMBRE for that note around the knob's value. 64 means no change.
+
+Control of single notes needs the track to be playing with full
+polyphony
+: a POLY track that is the selected track, with the sequencer stopped and its arpeggiator off. Otherwise every channel still plays the track, but only the pitch bend on channel 1 applies.
+
+Two channels playing the same note share one voice. The bend ranges are fixed: pitch-bend sensitivity (RPN 0) and the MPE configuration message are not read. JamesOS does not send MPE, and expression is not recorded into steps. The MPE setting is not saved: it is OFF at power-on.
+
+Program numbers
+
+Program
+Sound
+Tracks
+52 to 75
+The 24 synth engines, in the order of the table below
+Synth tracks 1 to 3
+76
+PLAITS KIT
+Drum track
+
+Programs 0 to 51 are not selectable on these tracks. Select the starting kits, such as 80S and 90S, in DRUM KITS. The 128 bank sounds on the
+SEL
+page are sets of settings, not program numbers.
+
+Program
+Engine
+Program
+Engine
+Program
+Engine
+52
+ANALOG VCF
+60
+DUAL WAVE
+68
+GRAIN CLOUD
+53
+PHASE DIST
+61
+WAVEFOLDER
+69
+FILTER NOISE
+54
+FM BANK 1
+62
+2 OP FM
+70
+PARTICLES
+55
+FM BANK 2
+63
+FORMANT
+71
+STRING
+56
+FM BANK 3
+64
+HARMONIC
+72
+MODAL
+57
+TERRAIN
+65
+WAVETABLE
+73
+KICK
+58
+STRING MACH
+66
+CHORDS
+74
+SNARE
+59
+CHIP CHORD
+67
+SPEECH
+75
+HI HAT
+
+Drum notes
+
+Any note received on a drum lane’s assigned MIDI channel plays that lane. Choose the lane’s voice with
+PRESETS
+on the drum sequencer, KIT LEVEL or RETRIGGER. If multiple lanes share a channel, a note triggers each assigned lane. Drum notes all sound however short they are, even when several arrive at the same moment.
+
+Messages sent
+
+When you play the keyboard, JamesOS sends Note On (velocity 100) and Note Off on the track's channel, so a DAW or other synth can follow what you play. Keyboard output uses USB MIDI channels 1–3 for synth tracks and channel 4 for drums. Channel assignments do not change these output channels, but setting a track or drum lane to OFF suppresses its keyboard MIDI output. It does not send clock, CC, or Program Change.
+
+System exclusive
+
+USB SysEx is used by the installer, compatible Editor project transfers and diagnostic tools. JamesOS also supports the FM-1 community screen-reader protocol over USB MIDI: a compatible screen reader can announce the current screen, controls and status messages. The device stays silent until a reader connects. To use it, connect the instrument by USB, open the
+FM-1 Screen Reader
+page in Chrome or Edge and choose Connect. SysEx received through the MIDI IN jack is ignored. Avoid sending unrelated SysEx during an update.
+
+Audio
+
+USB audio output, stereo, 16-bit, at 48 kHz.
+
+Free, open-source firmware for making music on the move.
+JamesOS
+Home
+What's new
+Install
+Editor
+Public Test Realm
+Learn
+Virtual FM-1
+Plaits engines
+FM-1 manual
+SMK-37 Pro manual
+Quick start
+Videos
+↗
+Build
+JamesOS CLI
+JamesOS Control Protocol
+JamesOS source
+↗
+Plaits source
+↗
+About
+Licences
+Privacy
+Gjelly
+JamesOS is a
+Gjelly
+project.
+Back to top ↑

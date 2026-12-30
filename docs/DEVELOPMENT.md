@@ -106,13 +106,23 @@ xcodebuild -project FirmwareHub.xcodeproj \
 Build and package a release, including the docs beside the app:
 
 ```sh
-tools/package_release.sh 1.2.0
+tools/package_release.sh 1.3.0
 ```
 
 The app version in `MARKETING_VERSION` must match the script argument. The
 script builds, ad-hoc signs, verifies, copies `README.md`, `LICENSE`,
-`THIRD_PARTY.md` and `QUICKSTART.txt` beside the app, and writes the zip and
-SHA-256 to `dist/`.
+`THIRD_PARTY.md`, `MANUALS-NOTICE.md` and `QUICKSTART.txt` beside the app, and
+writes the zip and SHA-256 to `dist/`.
+
+Refresh bundled maker manuals before packaging when the catalogue changes:
+
+```sh
+python3 tools/fetch_manuals.py
+```
+
+The script records each source URL, licence and digest in
+`FirmwareHub/Resources/Manuals/manifest.json`. Failures stay available through
+the online maker-guide link and the on-demand cache.
 
 The app is **not sandboxed**, because a full-flash backup needs the FM-1's USB
 download disk, which macOS only releases to a root-owned helper. The app itself
@@ -370,7 +380,7 @@ The suite covers the parts that can be checked without an FM-1:
 - CoreMIDI client creation and endpoint discovery inside the sandboxed app host.
 
 ```text
-83 tests, 0 failures
+84 tests, 0 failures
 ```
 
 **Hardware status.** CoreMIDI detection, handshake, identity parsing and

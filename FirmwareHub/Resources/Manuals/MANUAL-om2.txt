@@ -1,0 +1,576 @@
+Source: https://owimahn.de/om-2/#om2e-keys
+Firmware: OM-2 (om2)
+Licence: MIT
+
+OM-2 – Owi Mahn
+
+/" title="owi mahn" rel="home">owi mahn
+
+contemporary
+
+← Alle FM-1-Projekte
+
+OM-2 ist eine eigene Firmware für den Synthesizer M-VAVE FM-1: acht handgezeichnete Monster mit 88 Klängen für House, Acid und Trance, ein Pianoroll und acht Tapes. Alles daran ist neu, auch die Klänge. Hier lässt sie sich direkt aus dem Browser installieren.
+
+English
+Installieren
+Anleitung
+Alle Tasten
+Zurück zum Original
+Downloads und Lizenzen
+
+Installieren
+
+Du brauchst einen M-VAVE FM-1 (nicht den SMK-37), ein USB-Kabel, das auch Daten überträgt, und einen Computer mit Chrome oder Edge.
+
+Sichere zuerst deine Arbeit.
+Presets, Projekte und Samples der bisherigen Firmware können beim Installieren verloren gehen. Sichere sie vorher mit deren eigener Backup-Funktion.
+
+Lade den FM-1 auf. Läuft darauf eine Originalfirmware vor V15, bring sie zuerst mit
+M-VAVEs Updater
+auf V15 oder neuer.
+
+Verbinde den eingeschalteten FM-1 direkt mit dem Computer und schließe andere Programme, die MIDI benutzen.
+
+Drück „OM-2 installieren“ und erlaube dem Browser den Zugriff auf MIDI-Geräte.
+
+OM-2 v0.072
+, frühe Testversion
+
+OM-2 installieren
+
+Zieh das Kabel nicht ab und schalte den FM-1 nicht aus, bis hier „Fertig“ steht. Das kann einige Minuten dauern.
+
+Fortschritt
+
+Der Installer braucht JavaScript.
+
+Heißt der FM-1 am Computer anders?
+
+Manche Computer zeigen ihn unter dem Namen eines anderen Geräts. Steht er in dieser Liste, drück daneben auf „Versuchen“.
+
+OM-2 ist eine frühe Testversion und kann Fehler haben. Getestet ist es auf einem echten FM-1: von der Originalfirmware V15 und von OM-1 aus installiert, und wieder zurück zu OM-1. Die Installation geschieht auf eigene Gefahr und ohne Gewähr. OM-2 hat mit M-VAVE nichts zu tun. Wenn du etwas Ausgereifteres suchst, nimm
+OM-1
+.
+
+Wenn etwas hängt
+
+Die Installation bricht ab:
+Kabel ab- und wieder anstecken, dann noch einmal auf „OM-2 installieren“. Der FM-1 wartet so lange im Update-Modus.
+
+OM-2 startet nicht:
+Nach zwei Fehlstarts erscheint SAFE MODE. Ton gibt es dann keinen, aber USB geht, und du kannst neu installieren.
+
+Gar nichts geht mehr:
+Halte REC beim Einschalten gedrückt und öffne die
+Rettungsseite des Firmware Hub
+(englisch).
+
+Anleitung
+
+Der erste Ton
+
+Einschalten. Nach gut drei Sekunden Gewitter kannst du spielen. Jede Taste überspringt den Vorspann.
+
+Drück PLAY: Demotape 1 läuft. Halte HOME gedrückt, um zu den acht Tapes zu kommen; auf 1 bis 4 liegen Demos.
+
+Mit PRESETS wählst du das Monster, mit ALGORITHM einen seiner Klänge.
+
+KNOB 1 bis 4 formen den Klang. Jeder Klang merkt sich seine eigene Einstellung.
+
+SELECT stellt das Tempo ein, MASTER die Lautstärke. OCT − und OCT + wechseln die Oktave.
+
+Die Monster
+
+BOOM
+Schlagzeug: Kick, Snare, Clap, Toms, Hats
+TUNE, DECAY, PUNCH, DRIVE
+TSS
+Hats, Shaker, Ride, Congas, Glocke
+TONE, DECAY, SPREAD, CRUSH
+SUB
+Bässe, von tief bis ACID
+CUTOFF, WEIGHT, GLIDE, DIRT; ACID: CUTOFF, RESO, ENVMOD, DECAY
+HAUS
+Piano, Orgel und Akkorde
+BRIGHT, LENGTH, CHORD, WIDTH
+SAW
+Trance- und Rave-Synths
+CUTOFF, DETUNE, SYNC, WIDTH
+VOX
+Stimmen und Chöre
+VOWEL, CHOP, PITCH, ROBOT
+VIRUS
+Flächen und Sequenzen im Stil virtuell-analoger Synths
+CUTOFF, SPREAD, MORPH, SPACE
+ORIG
+32 FM-Klänge vom E-Piano bis zum Log Drum
+BRIGHT, LENGTH, VIBE, CHORUS
+
+Die Seiten
+
+TAPES
+Acht Songs, auf 1 bis 4 liegen Demos
+HOME gedrückt halten
+PIANOROLL
+Noten setzen und verschieben, auch mit Zufall
+SEQ
+GLOBAL
+Tempo, Swing, Stimmung, Helligkeit
+GLO
+MIDI
+Kanal, Bend, Modulationsrad, Pedal
+ARP, dann SELECT eins weiter
+TRACKS
+Alle Spuren: Stumm, Solo, Lautstärke
+SEQ gedrückt halten
+EDIT
+Kopieren, Verdoppeln, Rückgängig und mehr
+im Pianoroll EDIT gedrückt halten
+FX
+Echo, Hall, Filter und Pump
+FX
+KEYS
+Grundton, Tonleiter, Glide, Akkorde
+SEL
+ENV
+Hüllkurve: wie ein Ton an- und ausklingt
+ENV
+LFO
+Langsame Welle, die den Klang bewegt
+LFO
+ARP
+Arpeggiator: spielt Akkorde Ton für Ton
+ARP
+PLAY
+Effekte, Lautstärkegrenze, Anschlag, Transponieren
+ARP, dann SELECT zwei weiter
+
+Aufnehmen
+
+REC schaltet die Aufnahme ein, PLAY startet. Was du spielst, landet auf der Spur des gewählten Monsters. Ein Tape ist 1, 2, 4 oder 8 Takte lang und läuft im Kreis.
+
+Löschen:
+REC 1,6 Sekunden gedrückt halten löscht die Spur des Monsters. Hältst du 3,2 Sekunden und drückst REC noch einmal, ist das ganze Tape leer.
+
+Pianoroll
+
+SEQ öffnet das Pianoroll. KNOB 1 wandert durch die Zeit, KNOB 2 durch die Tonhöhe, KNOB 3 ändert die Länge und KNOB 4 den Anschlag. EDIT setzt oder löscht eine Note, SEL greift sie. Steht der Zeiger auf einer Note, stellt ALGORITHM ein, wie wahrscheinlich sie gespielt wird: von 100 bis 10 Prozent. EDIT gedrückt halten öffnet die Werkzeuge, etwa Kopieren, Verdoppeln und Rückgängig.
+
+Spuren
+
+SEQ gedrückt halten zeigt alle acht Spuren mit Stummschaltung, Solo und Lautstärke.
+
+Acht Tapes
+
+HOME gedrückt halten öffnet die Tapes. Die weißen Tasten 1 bis 8 wechseln, beim Spielen zum nächsten Taktanfang. KNOB 1 bis 4 stellen Tempo, Swing, Länge und Click ein. Tapes sichern sich von selbst, sobald es still ist. SAVE sichert sofort, dabei setzt der Ton kurz aus.
+
+Tape löschen, auch eine Demo:
+bei den Tapes REC gedrückt halten und dann einmal antippen, oder einfach gut drei Sekunden halten. EDIT holt das zuletzt gelöschte Tape zurück.
+
+LFO
+
+LFO öffnet eine langsame Welle für jeden Klang: SHAPE ist ihre Form, RATE das Tempo und DEPTH die Stärke. TO wählt, was sie bewegt: Tonhöhe, KNOB 1 oder 2, Lautstärke, Panorama oder LOWPASS, ein Filter, das sich öffnet und schließt.
+
+Zurücksetzen
+
+SAVE gedrückt halten setzt erst den Klang zurück, nach gut zwei Sekunden das ganze Monster. Nach vier Sekunden sind alle Einstellungen auf Anfang und auf den Tapes 1 bis 4 wieder die Demos. Was dort lag, ist dann weg.
+
+Effekte und Tonart
+
+FX stellt für jedes Monster ECHO und SPACE (Hall) ein, dazu FILTER und PUMP für alles zusammen. PUMP drückt die Musik im Takt der Kick weg. KEYS stellt Grundton und Tonleiter ein.
+
+MIDI und Anschlag
+
+Drück ARP und dreh SELECT eins weiter: Auf der Seite MIDI stellst du Kanal, Bend, Modulationsrad und Pedal ein. Steht CHAN auf ALL, spielt Kanal 1 das gewählte Monster, Kanal 2 bis 9 spielen die acht einzeln. Noch eins weiter liegt die Seite PLAY. Dort stellt KNOB 3 (KEY VEL) ein, ob OM-2 darauf reagiert, wie fest du spielst.
+
+Am Computer erscheint OM-2 über USB als MIDI-Gerät und als Audio-Eingang, du kannst es also direkt aufnehmen.
+
+Alle Tasten
+
+PRESETS
+Monster
+
+ALGORITHM
+Klang des Monsters; im Pianoroll auf einer Note deren Wahrscheinlichkeit
+
+KNOB 1 bis 4
+Klang formen; auf einer Seite deren vier Spalten
+
+SELECT
+Tempo; auf einer Einstellungsseite die nächste Seite
+
+FX, SEL, ENV, LFO, GLO, ARP
+Einstellungsseite öffnen, noch einmal drücken schließt sie. SEL öffnet KEYS
+
+SEQ
+Pianoroll; halten: alle Spuren
+
+HOME
+Zurück zum Monster; halten: Tapes
+
+PLAY
+Start und Stopp
+
+REC
+Aufnahme; 1,6 Sekunden halten: Spur löschen; 3,2 Sekunden und noch einmal REC: alles löschen
+
+SAVE
+Tape sichern; halten: zurücksetzen
+
+EDIT
+Reglerwerte dauerhaft anzeigen; im Pianoroll Note setzen oder löschen, halten öffnet die Werkzeuge
+
+OCT − und OCT +
+Oktave; beide zusammen: Bilder pro Sekunde und Auslastung
+
+Zurück zum Original
+
+Du kannst jederzeit M-VAVEs Firmware wieder aufspielen. Tapes und Einstellungen von OM-2 können dabei verloren gehen.
+
+Lade M-VAVEs Datei herunter:
+FM-1.fwsc
+
+Wähle die heruntergeladene Datei aus:
+
+Verbinde den FM-1 über USB und drück den Knopf. Der Fortschritt steht oben im Installer.
+
+Originalfirmware installieren
+
+Downloads und Lizenzen
+
+Firmware OM-2 v0.072
+(ZIP mit der .fwsc-Datei, 0,4 MB)
+
+Quellcode OM-2 v0.072
+(ZIP, 0,5 MB)
+
+Der Quellcode liegt auch auf
+GitHub
+.
+
+OM-2 von Owi Mahn (MIT). Klang, Zeichnung und Bedienung sind neu geschrieben, die Monster sind nach Zeichnungen von Owi Mahn. Darunter arbeiten
+fm1-base
+von Charles Vestal und
+felucca-bsp
+von Leo Kuroshita, Hügelton Instruments (beide MPL-2.0). Die Startwerte des Bildschirms stammen aus
+h1
+von Jake Handy (MIT). Die 32 Klänge von ORIG kommen überwiegend aus M-VAVEs
+fm1_open
+, Hüllkurven und Algorithmen folgen msfa und Dexed (Apache-2.0). Der Installer auf dieser Seite ist eine deutsche Fassung des Installers aus fm1-base (MPL-2.0); sein Quelltext liegt auf
+GitHub
+. M-VAVE und FM-1 sind Marken ihrer Inhaber.
+
+Vor dem Installieren
+
+Das Installieren kann löschen, was auf dem FM-1 gespeichert ist.
+
+Ich habe meine Arbeit gesichert oder brauche nichts davon.
+
+Während des Schreibens zeigt der FM-1 UPDATING oder bleibt dunkel. Zieh das Kabel nicht ab und schalte ihn nicht aus, bis hier „Fertig“ steht.
+
+Abbrechen
+Installieren
+
+OM-2 in English
+
+OM-2 is a firmware for the M-VAVE FM-1 synthesizer: eight hand-drawn monsters with 88 sounds for house, acid and trance, a pianoroll and eight tapes. All of it is new, the sounds too. You can install it right here, from your browser.
+
+Install
+Manual
+All controls
+Back to the original
+Downloads and licences
+Deutsch
+
+Install
+
+You need an M-VAVE FM-1 (not the SMK-37), a USB cable that carries data, and a computer with Chrome or Edge.
+
+Back up your work first.
+Presets, projects and samples of the firmware you have now can be lost when you install. Save them with that firmware’s own backup.
+
+Charge the FM-1. If it runs a stock firmware older than V15, bring it to V15 or newer with
+M-VAVE’s updater
+first.
+
+Switch the FM-1 on, connect it straight to the computer, and close other programs that use MIDI.
+
+Press “Install OM-2” and allow the browser to use MIDI devices.
+
+OM-2 v0.072
+, early test version
+
+Install OM-2
+
+Don’t unplug the cable or switch the FM-1 off until it says “Done” here. This can take a few minutes.
+
+Progress
+
+The installer needs JavaScript.
+
+Does your computer call the FM-1 something else?
+
+Some computers show it under another device’s name. If it is in this list, press “Try” next to it.
+
+OM-2 is an early test version and can have bugs. It is tested on a real FM-1: installed from M-VAVE’s V15 and from OM-1, and left again for OM-1. You install it at your own risk, without any warranty. OM-2 has nothing to do with M-VAVE. If you want something more mature, take
+OM-1
+(page in German).
+
+If something gets stuck
+
+The installation stops:
+unplug the cable, plug it in again and press “Install OM-2” once more. The FM-1 waits in its update mode until then.
+
+OM-2 doesn’t start:
+after two failed starts you see SAFE MODE. There is no sound then, but USB works and you can install again.
+
+Nothing works any more:
+hold REC while you switch it on and open
+The Firmware Hub’s rescue page
+.
+
+Manual
+
+The first sound
+
+Switch it on. After a good three seconds of thunderstorm you can play. Any key skips the intro.
+
+Press PLAY: demo tape 1 runs. Hold HOME to get to the eight tapes; there are demos on 1 to 4.
+
+PRESETS picks the monster, ALGORITHM one of its sounds.
+
+KNOB 1 to 4 shape the sound. Every sound keeps its own settings.
+
+SELECT sets the tempo, MASTER the volume. OCT − and OCT + change the octave.
+
+The monsters
+
+BOOM
+Drums: kick, snare, clap, toms, hats
+TUNE, DECAY, PUNCH, DRIVE
+TSS
+Hats, shaker, ride, congas, bell
+TONE, DECAY, SPREAD, CRUSH
+SUB
+Basses, from deep to ACID
+CUTOFF, WEIGHT, GLIDE, DIRT; ACID: CUTOFF, RESO, ENVMOD, DECAY
+HAUS
+Piano, organ and chords
+BRIGHT, LENGTH, CHORD, WIDTH
+SAW
+Trance and rave synths
+CUTOFF, DETUNE, SYNC, WIDTH
+VOX
+Voices and choirs
+VOWEL, CHOP, PITCH, ROBOT
+VIRUS
+Pads and sequences in the style of virtual analogue synths
+CUTOFF, SPREAD, MORPH, SPACE
+ORIG
+32 FM sounds from e-piano to log drum
+BRIGHT, LENGTH, VIBE, CHORUS
+
+The pages
+
+TAPES
+Eight songs, demos on 1 to 4
+hold HOME
+PIANOROLL
+Set and move notes, with chance if you like
+SEQ
+GLOBAL
+Tempo, swing, tuning, brightness
+GLO
+MIDI
+Channel, bend, mod wheel, pedal
+ARP, then SELECT one step on
+TRACKS
+All tracks: mute, solo, volume
+hold SEQ
+EDIT
+Copy, double, undo and more
+hold EDIT in the pianoroll
+FX
+Echo, reverb, filter and pump
+FX
+KEYS
+Root note, scale, glide, chords
+SEL
+ENV
+Envelope: how a note fades in and out
+ENV
+LFO
+A slow wave that moves the sound
+LFO
+ARP
+Arpeggiator: plays chords note by note
+ARP
+PLAY
+Effects, volume limit, velocity, transpose
+ARP, then SELECT two steps on
+
+Recording
+
+REC arms the recording, PLAY starts it. What you play lands on the track of the monster you have picked. A tape is 1, 2, 4 or 8 bars long and loops.
+
+Clearing:
+hold REC for 1.6 seconds to clear the monster’s track. Hold it for 3.2 seconds and press REC once more, and the whole tape is empty.
+
+Pianoroll
+
+SEQ opens the pianoroll. KNOB 1 moves through time, KNOB 2 through pitch, KNOB 3 changes the length and KNOB 4 the velocity. EDIT sets or deletes a note, SEL grabs it. With the cursor on a note, ALGORITHM sets how likely it is to play: from 100 down to 10 percent. Hold EDIT for the tools, such as copy, double and undo.
+
+Tracks
+
+Hold SEQ to see all eight tracks, with mute, solo and volume.
+
+Eight tapes
+
+Hold HOME to open the tapes. The white keys 1 to 8 switch between them, at the next bar while playing. KNOB 1 to 4 set tempo, swing, length and click. Tapes save themselves as soon as it is quiet. SAVE saves at once; the sound drops out for a moment.
+
+Clearing a tape, a demo too:
+on the tapes page hold REC and then tap it once, or just hold it for a good three seconds. EDIT brings back the tape you cleared last.
+
+LFO
+
+LFO opens a slow wave for every sound: SHAPE is its form, RATE its speed and DEPTH its strength. TO picks what it moves: pitch, KNOB 1 or 2, level, panorama or LOWPASS, a filter that opens and closes.
+
+Reset
+
+Hold SAVE to reset the sound first, and after a good two seconds the whole monster. After four seconds all settings are as new, and the demos are back on tapes 1 to 4. Whatever was there is gone then.
+
+Effects and key
+
+FX sets ECHO and SPACE (reverb) for each monster, plus FILTER and PUMP for everything together. PUMP ducks the music in time with the kick. KEYS sets the root note and the scale.
+
+MIDI and velocity
+
+Press ARP and turn SELECT one step: on the MIDI page you set channel, bend, mod wheel and pedal. With CHAN on ALL, channel 1 plays the monster you have picked and channels 2 to 9 play the eight one by one. One step further is the PLAY page. There KNOB 3 (KEY VEL) sets whether OM-2 reacts to how hard you play.
+
+On a computer OM-2 shows up over USB as a MIDI device and as an audio input, so you can record it directly.
+
+All controls
+
+PRESETS
+Monster
+
+ALGORITHM
+The monster’s sound; on a note in the pianoroll, its probability
+
+KNOB 1 to 4
+Shape the sound; on a page, its four columns
+
+SELECT
+Tempo; on a settings page, the next page
+
+FX, SEL, ENV, LFO, GLO, ARP
+Open a settings page, press again to close it. SEL opens KEYS
+
+SEQ
+Pianoroll; hold: all tracks
+
+HOME
+Back to the monster; hold: tapes
+
+PLAY
+Start and stop
+
+REC
+Record; hold 1.6 seconds: clear the track; 3.2 seconds and REC once more: clear everything
+
+SAVE
+Save the tape; hold: reset
+
+EDIT
+Keep the knobs‘ values on screen; in the pianoroll set or delete a note, hold for the tools
+
+OCT − and OCT +
+Octave; both together: frames per second and load
+
+Back to the original
+
+You can put M-VAVE’s firmware back at any time. OM-2’s tapes and settings can be lost when you do.
+
+Download M-VAVE’s file:
+FM-1.fwsc
+
+Choose the file you downloaded:
+
+Connect the FM-1 over USB and press the button. The progress shows in the English installer above.
+
+Install the original firmware
+
+Downloads and licences
+
+Firmware OM-2 v0.072
+(ZIP with the .fwsc file, 0.4 MB)
+
+Source code OM-2 v0.072
+(ZIP, 0.5 MB)
+
+The source code is also on
+GitHub
+.
+
+OM-2 by Owi Mahn (MIT). Its sound, drawing and controls are newly written, the monsters are after drawings by Owi Mahn. Underneath work
+fm1-base
+by Charles Vestal and
+felucca-bsp
+by Leo Kuroshita, Hügelton Instruments (both MPL-2.0). The screen’s start-up values come from
+h1
+by Jake Handy (MIT). ORIG’s 32 sounds come mostly from M-VAVE’s
+fm1_open
+, their envelopes and algorithms follow msfa and Dexed (Apache-2.0). The installer on this page is made from fm1-base’s (MPL-2.0); its source is on
+GitHub
+. M-VAVE and FM-1 are trademarks of their owners.
+
+Before you install
+
+Installing can delete what is stored on the FM-1.
+
+I have backed up my work, or I don’t need any of it.
+
+While it is being written, the FM-1 shows UPDATING or stays dark. Don’t unplug the cable or switch it off until it says “Done” here.
+
+Cancel
+Install
+
+OM-2
+
+Written by
+adminowi
+.
+Posted on
+25. Dezember 2026
+.
+
+FM-1
+Vita
+Impressum
+Datenschutz
+The Theremin Files
+Data Art
+Monsters and Lemons
+éclat+
+Contact
+
+owi mahn
+
+0176-63220291
+
+email@owimahn.de
+
+All content is © owi mahn
+
+|
+
+WordPress 7.1.5
+
+|
+
+Sandbox
+
+|
+
+Neutica

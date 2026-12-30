@@ -1,0 +1,653 @@
+Source: https://raw.githubusercontent.com/krachmaninoff/TALA-FM1/main/TALA-Cheat-Sheet.pdf
+Firmware: TĀLA (tla)
+Licence: MPL-2.0
+
+M-VAVE FM-1     /     01   OF   07
+Control map
+Tap a control or page number to jump to the instructions. Hold = 0.6 s.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+M-VAVE  FM-1
+MASTER
+Volume  p. 2
+SELECT
+Mode  p. 2
+PRESET
+Voice  p. 5
+ALGO
+Scale  p. 5
+K1
+Sa  p. 2
+K2
+Cycle  p. 2
+K3
+Tempo  p. 2
+K4
+Drums  p. 2
+OCT −
+Down
+p. 5
+OCT +
+Up
+p. 5
+FX
+Rack
+p. 3
+SEL
+Action
+p. 3
+ENV
+Bend
+p. 6
+LFO
+Motion
+p. 6
+EDIT
+Lane
+p. 3
+GLO
+Clock
+p. 5
+HOME
+Exit
+p. 2
+SAVE
+Undo
+p. 4
+ARP
+Drone
+p. 2
+SEQ
+Fill
+p. 2
+PLAY
+Start
+p. 4
+REC
+Arm
+p. 4
+F3
+F#3
+G3
+G#3
+A3
+A#3
+B3
+C4
+C#4
+D4
+D#4
+E4
+F4
+F#4
+G4
+G#4
+A4
+A#4
+B4
+C5
+C#5
+D5
+D#5
+E5
+F5
+F#5
+G5
+27 KEYS    /    MELODY & LIVE SPLIT    ·    p. 2
+Turn the knobs
+MASTER
+Set overall volume
+p. 2
+SELECT
+Choose mode or editor page
+p. 2
+PRESET
+Choose the lead instrument
+p. 5
+ALGO
+Select a scale or Chromatic
+p. 5
+K1 / K2
+Set Sa and rhythm cycle
+p. 2
+K3 / K4
+Set tempo and tabla level
+p. 2
+Hold and combine
+ARP
+Mix, Tanpura, Shruti and tuning
+p. 2
+EDIT
+Record setup in Compose
+p. 4
+SAVE
+Sessions, favorites and presets
+p. 6
+LFO
+Legato, slide, ornaments and touch
+p. 6
+ENV + K1
+Set the bend range, 1–7 semitones
+p. 6
+GLO
+Open the Ensemble lobby
+p. 7
+Play and record
+PLAY
+Start or stop the internal clock
+p. 4
+REC
+Arm or punch in / out in Compose
+p. 4
+SEQ / FILL
+Cue or cancel a one-shot fill
+p. 2
+EDIT
+Switch Compose lanes
+p. 3
+SAVE
+Undo one gesture or recording pass
+p. 4
+GLO
+Choose the clock while stopped
+p. 5
+Context and shortcuts
+SEL
+Clear Drone or toggle the Live split
+p. 2
+SEL
+Rest in Compose; KEY + SEL ties
+p. 3
+SEL
+Acknowledge a lost clock first
+p. 5
+FX
+Open the rack; SEL toggles bypass
+p. 3
+OCT − / +
+Shift new notes up to three octaves
+p. 5
+HOME
+Leave the editor or return to Riyaz
+p. 2
+PLAY + REC
+Together: silence everything. To record, release REC before tapping PLAY.
+
+M-VAVE FM-1     /     02   OF   07
+Play & perform
+Turn SELECT to change modes. HOME closes an editor or returns to Riyaz.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+Quick start
+RIYAZ  /  INT
+01 · Set MASTER low. SELECT: Riyaz; GLO while stopped: INT.
+02 · K1 tunes Sa (C2–B3). K2 picks a cycle. K3 sets 20–300 BPM. K4 sets tabla level. ARP adds backing.
+03 · PLAY starts the rhythm. PRESET picks a sound; ALGO picks a scale. Play the keys; hold ENV to bend.
+FILL   /   Tap SEQ during playback
+Look for FILL in gold at the top right. Tap SEQ again to cancel. In any mode,
+the tabla adds a flourish over the last two counts and returns to the pattern
+on sam (count 1).
+1
+2
+3
+4
+5
+6
+7
+RUPAK   /   3 + 2 + 2
+After the final subdivision, a late cue rolls to the next cycle. In stopped Compose,
+SEQ switches lanes instead.
+Backing  /  Hold ARP
+SELECT CHANGES PAGE
+PAGE
+K1
+K2
+K3
+K4
+Mix
+Tanpura level
+Reed level
+Tanpura pan
+Reed pan
+Tanpura
+Speed
+Jawari
+Decay
+Human
+Shruti
+Bellows speed
+Depth
+Beating
+Brightness
+Tap ARP to hear Reed, Tanpura, Both or Off. EDIT: Pa / Ma / Ni / Sa. ALGO: global fine
+tuning (±100 cents). Read Sa in Hz at the bottom. HOME exits.
+Try Both: pan tanpura left and reed right as shown. Set tanpura speed (50–200%) on the Tanpura page. Raise Jawari for
+more buzz or Human for variation. On Shruti, raise Depth to hear the bellows breathe.
+Drone  /  Build a sustained chord
+Tap a key to latch or release it. LATCH 2/4 means two of four slots are in use. SEL clears them
+all. PRESET changes the latched sound. Balance keys with K2 and backing with K3. Drone K4
+sets the repeat rate of latched plucked sounds only. Sustained sounds hold.
+Live  /  Split the keyboard
+SEL switches between 27 melody keys and seven low tabla pads with melody from C4 up, even
+during playback. PAD shows your stroke; BOL shows the automatic stroke. The lowest key
+lights TIN in gold. K4 sets drum level.
+Explore  /  Roll a chord
+PLAY: hold notes for a rising, repeating eighth-note arpeggio with evolving timbre. HELD
+counts the keys in the roll. Release them all to end it. Play freely when stopped.
+F3
+Tin
+F#3
+Na
+G3
+Dhin
+G#3
+Dha
+A3
+Ge
+A#3
+Ke
+B3
+Ta
+
+M-VAVE FM-1     /     03   OF   07
+Step entry & effects
+Compose: stop to write steps. For live recording, turn to page 4.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+Melody  /  Write one count at a time
+STEP   /   STOPPED, FX CLOSED
+WRITE = entry position
+LEN 3 = three counts of C4
+Use the panel keys. MIDI notes
+record only in REC / DUB.
+Tap
+One note = one count. Release before the next separate entry.
+Chord
+Overlap up to three keys within 90 ms of the first attack; they share a
+gate.
+Hold / SEL
+Hold: each full beat adds a count. Key(s) + SEL: one extra count per tap;
+the first tap stops automatic lengthening. Limit: one cycle, including ties
+across its boundary.
+Rest
+With no entry held, SEL writes a silent count and advances. Entry wraps at
+the cycle length.
+Bend
+Use ENV or the MIDI wheel during step entry. TĀLA captures the bend
+from the attack, including a bend already held. Live takes have a separate
+curve (p. 4).
+Rupak groups seven counts as
+3 + 2 + 2. Try muting count 4.
+Drums  /  Edit the cycle
+EDIT TO SWITCH LANES
+Playback
+PLAY loops steps and live notes together. In Auto, steps follow PRESET.
+K2 selects another pattern’s loop and mutes at the next cycle boundary
+while running.
+Drum lane
+Press EDIT, or SEQ when stopped. In the example, keys 1–7 match
+Rupak’s seven counts. Tap a key to audition and mute or restore that
+count, including offbeats and fills.
+Tap SAVE
+Undo the last step (including chord, ties and bend), drum edit, live pass
+or erase. One undo, no redo. Changing patterns clears undo. Hold SAVE
+for Sessions (p. 6).
+Effects rack
+SIGNAL PATH   /   K1–K4
+FX opens / closes the rack; HOME closes it. SELECT changes page; SEL bypasses /
+restores that page, keeping its settings. The rack overrides SELECT, K1–K4 and SEL;
+ENV + K1 still sets bend range. Opening FX ends live capture. In Compose, audition
+without writing notes or changing mutes. Close FX to edit or undo. REC in FX is panic.
+Try it: Delay is on, but LEVEL is 0%. Raise K1 to hear the echoes. Press SEL to compare
+with delay bypassed.
+SIGNAL ORDER
+K1
+K2
+K3
+K4
+01 EQ
+Low gain
+Mid gain
+High gain
+Mid frequency · 250–4,000 Hz
+02 Chorus
+Mix
+Rate
+Depth
+Stereo width
+03 Phaser
+Mix
+Rate
+Depth
+Feedback
+04 Tremolo
+Depth
+Rate
+Shape
+Stereo width
+05A Reverb
+Level
+Decay
+Tone
+Room / Hall / Plate
+05B Delay
+Level
+Time
+Feedback
+Dual / Tape / Bounce
+Parallel sends: Reverb and Delay both receive the signal after Tremolo. Their returns mix with the dry signal. EQ gains
+span ±12 dB. Delay time and modulation rates are independent of tempo.
+
+M-VAVE FM-1     /     04   OF   07
+Record a live loop
+Compose  /  Melody     •     Close FX and menus before you tap REC.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+First take  /  Start from silence
+INT CLOCK   /   EMPTY MELODY
+01 Arm
+Stopped? Tap REC and release it. Look for ARM. Tap REC again to
+cancel. Pressing PLAY + REC together triggers panic.
+02 Start
+Tap PLAY. Count along for one full cycle by default. When IN gives
+way to BEAT 1, start playing.
+03 Play
+In REC, play the panel or MIDI keys. You hear notes immediately.
+The loop repeats them on the next lap.
+04 Listen
+Tap REC to punch out. In PLAY, try another part without recording.
+Tap PLAY to stop and return to STEP.
+Read the timeline: the red playhead is on beat 6. Gold marks each attack. Bar length shows duration; stacked bars show
+a chord. The line underneath traces the bend.
+TRY IT    /    Come in on count 4
+1
+2
+3
+4
+5
+6
+7
+Choose Rupak (3 + 2 + 2). After the count-in, leave 1–2–3 empty. Play on 4. On 7, hold a note through sam and
+release it on 2. Listen for one smooth note across the wrap. A hold can last up to one cycle.
+Punch in  /  Add or correct a part
+REC / DUB
+While playing, tap REC to punch in immediately. DUB means a melody already exists. Tap REC again
+to punch out. You can keep playing between passes.
+Correction
+Match the pitch, patch and onset of a live note to replace just that event. Try a softer attack or a
+longer hold. A different pitch, patch or start time adds a note.
+Expression
+Live notes keep their velocity, length and preset. Bend with ENV or the MIDI wheel while playing. All
+live notes in the cycle share one pitch curve.
+Tap SAVE
+Undo the whole pass, even if you played several laps. To store the result, stop and hold SAVE (p. 6).
+Record setup  /  Hold EDIT in Compose
+HOME TO EXIT
+K1 Grid
+Snap new notes to 1/4, 1/8, 1/16 (default) or 1/8T (triplets). Off
+keeps clock resolution: 24 pulses per quarter note (24 PPQN).
+K2 Count in
+Cycle (default), 4 Beats (four clicks) or Off for an immediate start.
+K3 Loop voice
+Auto: live notes keep their sounds; steps follow PRESET. Choose
+1–13 to override both (Bansuri here).
+K4 Erase
+Stop. Choose Melody (steps + live notes and bends) or Drum edits
+(mutes). Tap SEL twice within 3.5 seconds. HOME, then tap SAVE
+to undo.
+FULL / Each cycle holds up to 96 live notes and 96 bend points. Session space is shared across patterns. Save regularly
+and check for SAVED (p. 6).
+
+M-VAVE FM-1     /     05   OF   07
+Library & MIDI
+Find a sound, count a cycle or sync to another instrument.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+13 synthesized lead sounds
+PRESET ORDER
+Harmonium · Bansuri · Sitar · Vowel · Pad · Sarod · Santoor · Veena · Sarangi · Shehnai · Ravanhatta · Dotara · Jaltarang
+20 rhythm cycles
+COUNTS  /  GROUPING
+Rupak
+7  /  3+2+2
+Tisra Triputa
+7  /  3+2+2
+Tintal
+16  /  4+4+4+4
+Khanda Eka
+5  /  5
+Jhaptal
+10  /  2+3+2+3
+Matya
+10  /  4+2+4
+Dadra
+6  /  3+3
+Misra Jhampa
+10  /  7+1+2
+Keharwa
+8  /  4+4
+Khanda Ata
+14  /  5+5+2+2
+Deepchandi
+14  /  3+4+3+4
+Keharwa Lift
+8  /  4+4
+Ektaal
+12  /  2+2+2+2+2+2
+Dadra Reply
+6  /  3+3
+Dhamar
+14  /  5+2+3+4
+Bass Weave
+8  /  3+3+2
+Adi
+8  /  4+2+2
+Nine Steps
+9  /  2+2+2+3
+Rupaka
+6  /  2+4
+Eleven Echo
+11  /  3+2+4+2
+97 pitch choices
+EDIT SKIPS GROUPS IN RIYAZ, LIVE AND EXPLORE
+Chromatic + 24 named scales + all 72 Melakarta. Bhairav · Yaman · Bhupali · Kafi · Bhairavi · Bilawal · Asavari · Marwa · Purvi ·
+Miyan Ki Todi · Malkauns · Durga · Deshkar · Madhuvanti · Hamsadhwani · Mohanam · Hindolam · Shuddha Saveri · Abhogi ·
+Madhyamavati · Revati · Valaji · Amritavarshini · Shivaranjani. Scales map consecutive panel keys to ascending degrees,
+relative to Sa (C4 key = Sa one octave up at OCT 0). Chromatic keeps the printed notes; K1 tunes the backing. These are
+pitch constraints, not full raga grammar.
+OCT − / + shifts new panel notes up to three octaves in either direction. In Riyaz, Live and Explore, EDIT jumps to the next
+scale group.
+Voices: live, loop and latched notes share five melodic voices. Backing and tabla are separate. Each pattern has a step
+phrase, live take and drum mutes. Hold SAVE to open Sessions, choose a slot and tap SAVE twice to store the set (p. 6).
+Mode changes release panel / loop notes and latches; backing / clock can continue.
+MIDI input & clock
+USB DEVICE / TRS INPUT
+Notes
+Both ports, all 16 channels: Note On / Off (zero velocity = off). Panel scales, octave, split and latches do not
+remap MIDI. Compose records MIDI notes and velocity in REC / DUB, not STEP.
+Expression
+CC64 sustain is per port / channel. Pitch wheel is fixed ±2 semitones; CC1 or channel pressure controls
+shared expression. Bend / expression are shared across channels and inputs, not per-note MPE.
+Programs
+Program Change 0–12 selects the sounds listed above (some controllers use 1–13). CC123 releases that
+channel; CC120 or MIDI Reset performs global panic.
+Clock
+Stopped: GLO selects INT, USB or TRS. Only the selected external input supplies 24 PPQN clock and Start /
+Stop / Continue. Arm with REC, then send Start. PLAY stops locally. K3 cannot set external tempo.
+Position
+Start resets to cycle start; Continue resumes. Send Song Position Pointer while stopped, then Continue:
+one SPP unit = six clock ticks (one sixteenth note); 24 ticks = one pattern count.
+LOST / POS?
+Clock loss stops sequencing. Exit any editor, then tap SEL to acknowledge LOST. This does not restart
+playback. Restore clock and send a fresh Start to realign, or use stopped SPP + Continue.
+MIDI input / clock following only; no MIDI output / thru, Bluetooth or USB audio.
+Playing with others? Tap GLO to select INT before joining. Hold GLO to open the Ensemble lobby (p. 7). The host sets the
+group tempo. Leave the room before switching back to USB or TRS clock.
+
+M-VAVE FM-1     /     06   OF   07
+Sessions & expression
+Save a complete set, recall a favorite pair or shape a phrase.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+Sessions  /  Hold SAVE for 0.6 s, then release
+HOME TO CANCEL / EXIT
+Prepare
+Stop, release all notes and lower MASTER before recall.
+SELECT
+Select one of three slots. Name it with K1 (cursor) and K2 (character).
+SAVE ×2
+Check the write or overwrite prompt. Tap again within 3.5 seconds. Look
+for SAVED.
+SEL ×2
+Tap twice within 3.5 seconds to recall. Here, one more tap loads AIR.
+Check for LOADED.
+Each slot: steps, live takes, loop voices and mutes for 20 patterns, plus record settings, tuning, backing, instrument, FX,
+expression, scale, rhythm and favorites. FAILED: edits not saved. Dense sets can exceed slot space.
+Silent startup: the last saved session loads stopped, drones off. Recall it to restore backing. Power-off loses unsaved
+edits, held notes and undo.
+EDIT cycles pages
+SELECT chooses
+Save the session to keep these changes
+Favorites
+4 scale / rhythm pairs
+Tap SAVE to pin the current pair. Tap SEL to recall.
+Factory
+Practice, Air, Pluck or Bowed
+Tap SEL twice within 3.5 s to apply a setup. Your compositions
+and favorites stay intact.
+Expression  /  Hold LFO for 0.6 s
+TAP LFO OR HOME TO EXIT
+K1 / K2
+K1: Poly, Legato or Slide. K2: glide time in Slide only, 0–1,000 ms in 10 ms
+steps.
+SELECT
+Off, Andolan (slow sway), Gamak (stronger oscillation) or Vibrato. K3 /
+K4: ornament depth / rate.
+ALGO
+Normal, Soft, Firm or fixed 100. MIDI stays polyphonic and keeps
+incoming velocity.
+PRESET
+Change instrument. Hold ENV to bend up, then release to return. ENV +
+K1: set the range from 1 to 7 semitones.
+Riyaz / Live: Legato and Slide favor the newest panel note. Try Bansuri at 180 ms in Slide. Overlap two keys, then lift
+the newer finger to glide back. Release both for a fresh attack.
+Panel velocity
+ALGO   /   EXPRESSION
+CURVE
+How the built-in keys respond
+Normal
+Use the standard panel response.
+Soft
+Bring out light touches with less finger pressure.
+Firm
+Keep light touches quieter and lean into accents.
+Fixed 100
+Every note starts at the same velocity.
+
+M-VAVE FM-1     /     07   OF   07
+Ensemble
+Share timing, cues and phrases. Each player makes sound locally. No audio streaming.
+TĀLA   /   v1.3
+01 Controls
+02 Perform
+03 Steps / FX
+04 Record
+05 Library / MIDI
+06 Sessions / Expression
+07 Ensemble
+2-player rehearsal  /  Web only
+ONE TAB   /   NO WI-FI OR MIDI
+Enable both players. Use the numbered buttons: 1 Host (A), 2 Join (B), 3 Confirm (A), 4 Ready (B), 5 Play / stop (A).
+Click A or B to direct the keyboard. Use Home to play and Menu to return.
+Wi-Fi mode  /  Lobby
+FM-1   /   TAP GLO FOR INT   /   HOLD GLO FOR 0.6 S
+Connect
+Stop on INT and disarm REC on both units. SELECT HOST or JOIN, tap SEL.
+Host: hold ARP for the four-character code.
+Guest
+SELECT the network, tap SEL. Set one character per knob, K1–K4 from left to
+right. Tap SEL once to join.
+Host
+Select ASK and tap SEL to approve. To remove a guest, select their seat and
+tap ENV twice.
+PLAY
+Guest: tap once. Host: wait for READY TO START, then tap PLAY. Tap again to
+queue END. On an active guest, PLAY leaves.
+EDIT cycles six pages. HOME shows the instrument. Hold GLO to return. SAVE twice in Lobby leaves. REC in the menu is
+panic.
+Circle & Practice  /  Set up a round
+HOST: SEL TO APPLY
+PAGE
+SELECT
+K1
+K2
+K3
+K4
+Circle
+—
+Tabla player
+Drone player
+Scale lock
+Local guide
+Practice
+Style
+Span: 1 / 2 / 4
+Local capture
+BPM
+Tāla
+GUIDE lets you hear local backing even if another player covers it. Leave it off on shared speakers. In JUGALBANDI, trade
+the lead every 1, 2 or 4 cycles. CAPTURE keeps your last nonempty cycle on your turn.
+Live stage  /  Your first duet
+SEL PASSES THE LEAD
+Play on YOUR TURN or ANSWER. LISTEN mutes keys, pads and MIDI notes. Press again on
+your turn. Choose Free to play together.
+Signals: tap SEQ for FILL. Hold SEQ, SELECT Fill, Break, Return, Solo, Swap or End (host
+only). K1 targets Solo/Swap. SEL sends.
+Sections: SELECT A–D. K1 picks a local pattern of matching length. SAVE maps it. Host
+SEL cues it.
+Phrases  /  Pass a turn
+MEMORY ONLY
+K1 chooses YOUR TURN or INBOX. Turn SELECT to an action and tap SEL. SHARE sends
+the selected phrase. During play, choose INBOX and LISTEN to hear it next cycle.
+REPEAT loops it; ANSWER captures a reply. REVOICE uses your preset. TRANSPOSE
+follows Sa plus K2 (±24 semitones). CLEAR empties the selected source.
+Before leaving: wait for the host’s END. Stay linked. Press HOME. In stopped Compose,
+match the cycle length. Return to Phrases, pick the source and choose KEEP to replace
+the live take or LAYER to add to it. Tap SEL twice within 3.5 s. Leave, then save your
+session (p. 6).

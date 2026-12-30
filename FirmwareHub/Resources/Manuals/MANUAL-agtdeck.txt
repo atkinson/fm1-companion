@@ -1,0 +1,243 @@
+Source: https://kevinelliott.github.io/fm-1-agent-deck/cheatsheet.html
+Firmware: AGTDECK (agtdeck)
+Licence: GPL-3.0
+
+Agent Deck cheat sheet
+
+Agent
+Deck
+cheat sheet
+
+Firmware 0.7 for the M-VAVE FM-1. Every action goes to the selected agent
+unless a chord names another one. The deck needs its daemon running on the computer.
+
+Colours and key LEDs
+
+Amber
+, blinking
+BLOCKED: the agent is waiting on you
+
+White
+, solid
+WORKING
+
+Green
+, solid 2 s
+DONE: it just finished a turn
+
+Red
+, fast blink
+ERROR
+
+Grey
+, dim glow
+IDLE: waiting for input
+
+Off
+no agent on this key
+
+Answer an agent
+
+REC
+approve the prompt
+
+SAVE
+approve and don't ask again (blinks when offered)
+
+FX
+deny (Esc)
+
+ENV
+interrupt (Ctrl-C)
+
+SEL
+Enter
+
+K2
+
+K3
+Up / Down, Left / Right
+
+LFO
+cycle the agent's mode (Shift+Tab)
+
+Start and prompt
+
+PLAY
+start / continue; on an empty key, start a new agent there
+
+PRESETS
+arm a prompt preset (shown on the footer)
+
+SEQ
+send it; to a BLOCKED agent it is queued (
+Q
+)
+
+SEQ
+held 1 s
+repeat mode: send again after every turn (
+R
+)
+
+ARP
+auto-approve on / off for this agent (
+A
+)
+
+Get around
+
+Keys,
+SELECT
+pick an agent
+
+K4
+next agent that needs you
+
+HOME
+GRID; again: list / boxes
+
+EDIT
+DETAIL; again: OUTPUT / INFO / DIFF
+
+GLO
+APPROVALS; again: the longest-waiting agent
+
+ALGORITHM
+GRID, DETAIL, APPROVALS, MENU, ABOUT
+
+K1
+scroll DETAIL; a page at a time in MENU
+
+OCT−
+
+OCT+
+previous / next page of 27 slots
+
+MASTER
+volume of the sounds
+
+Chords: hold a button, tap a key
+
+REC
++ key
+approve that agent
+
+FX
++ key
+deny that agent
+
+ENV
++ key
+interrupt that agent
+
+PLAY
++ key
+start that agent, or a new one on an empty key
+
+SEQ
++ key N
+send preset N to the selected agent
+
+SEL
++ key N
+answer option N of the prompt
+
+SAVE
++ key
+move the selected agent to that key
+
+LFO
++ key
+mark / unmark that agent (
++
+)
+
+ARP
++ key
+auto-approve on that agent
+
+Everyone at once: hold GLO
+
+GLO
++
+REC
+approve every BLOCKED agent
+
+GLO
++
+FX
+deny every BLOCKED agent
+
+GLO
++
+ENV
+interrupt every WORKING agent
+
+GLO
++
+SEQ
+send the preset to every IDLE / DONE agent
+
+GLO
++
+ARP
+auto-approve off everywhere
+
+GLO
++
+LFO
+clear the marks
+
+While any agents are marked, these act on the marked ones only.
+
+Knobs with a button held
+
+PLAY
++
+PRESETS
+which agent PLAY starts
+
+SEQ
++
+PRESETS
+how many times repeat mode sends
+
+SEL
++
+K1
+scroll DETAIL a page at a time
+
+LFO
++
+K4
+step through the marked agents
+
+MENU: SELECT moves, SEL picks, FX backs out
+
+THIS AGENT
+view, repeat, auto-approve, mark, mute, queue, commands, focus, copy reply, open folder
+
+FLEET
+every agent on one screen; mark all
+
+NEW AGENT
+pick a CLI and a directory, optionally a new git worktree
+
+SEND PROMPT
+send now or queue; again; recent prompts; the presets
+
+EVENT LOG
+who blocked, finished, was approved
+
+CLOSE AGENT
+close the pane, after a yes / no
+
+SETTINGS
+sounds, alert, nag, notifications, follow
+
+Full reference, setup and the daemon's options:
+
+the README
+.
+Auto-approve checks prompts against a list of risky patterns (and an allow-list, if you set one); it is a text match, not a sandbox.

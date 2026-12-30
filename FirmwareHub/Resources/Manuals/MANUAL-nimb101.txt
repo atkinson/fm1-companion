@@ -1,0 +1,202 @@
+Source: https://Tower0fSilence.github.io/NIMB-101/cheat/
+Firmware: NIMB-101 (nimb101)
+Licence: MPL-2.0
+
+NIMB-101 — Cheat Sheet
+
+NIMB
+-101
+cheat sheet
+
+No-input mixing board for the FM-1. Four identical strips, each a feedback loop through four effect inserts. No oscillators — the desk sings from its own noise.
+
+Signal flow (per strip):
+board noise → preamp → strip EQ →
+4 inserts
+(mono) → post-EQ trim → out gain/pan →
+own loop only
+→ back round again.
+The 4×4 matrix is
+post-loop monitor routing only
+— strips never feed each other.
+
+First boot (factory)
+
+Blank desk
+Every insert slot empty (
+NONE
+), every OUT volume
+0
+(unity)
+
+Every strip
+Gain
+0
+· EQ low/mid/high
+0 / 0 / 0
+· pan
+0
+· loop
+420
+samples
+
+Drift
+Depth 25 · rate 0.5 Hz OU walk · unit noise 3 · 2× clippers on
+
+Knobs, by page
+
+SEL / LFO buttons
+Previous / next channel — on
+every
+page
+
+HOME & MIXER pages
+SELECT
+knob = channel ·
+ALGO
+= pan ·
+PRESET
+= input gain
+
+K1–K4 CORE row:
+LOW / MID / HIGH / VOL
+. Long EDIT swaps to OUTPUT row:
+GAIN / PAN / LOOP / MUTE
+(both rows stay visible; long EDIT swaps back)
+
+EFFECT page
+SELECT
+= insert slot (announces that slot's effect) ·
+ALGO
+= jump effect family ·
+PRESET
+= step effects in catalogue order
+
+K1–K4 = the four controls on the current FX page. Empty page 2 shows
+PAGE 2 EMPTY
+and K1–K4 do nothing
+
+CORE page (black keys 5–8)
+K1–K4 =
+LOW / MID / HIGH / VOL
+of the selected channel (long EDIT → OUTPUT page)
+
+OUTPUT page (black keys 9–11)
+K1–K4 =
+GAIN / PAN / LOOP / MUTE
+of the selected channel (CW mutes, CCW unmutes; long EDIT → CORE page)
+
+LOOP page (PLAY)
+K1–K4 = loop length CH1–CH4 (max =
+FREEZE
+)
+
+DRIFT page (SEQ)
+K1 depth · K2 rate · K3 unit noise · K4 2× clippers
+
+USER page (presets)
+See “Saving presets” below — SELECT walks preset slots silently
+
+Buttons & keys
+
+White keys 1–16
+Short: open that insert · Long (~0.6 s): toggle its bypass
+
+Black keys 1–11
+1–4 select channel on HOME · 5–8 open the CORE page (LOW/MID/HIGH/VOL) · 9–11 open the OUTPUT page (GAIN/PAN/LOOP/MUTE)
+
+FX button
+Open the effect catalogue (family headline). SELECT/PRESET step, ALGO jumps family; press FX or short EDIT to assign to the first empty slot (CH1 FX1 first)
+
+GLO
+Mute / unmute selected channel
+
+PLAY / SEQ
+LOOP page / DRIFT page (press again → HOME)
+
+HOME short
+HOME mixer ↔ detailed MIXER page
+
+HOME long
+Reset everything to factory defaults
+
+EDIT short
+Toggle bypass of selected insert (on USER page: load the preset)
+
+EDIT long
+Swap CORE ↔ OUTPUT bank (mixer pages) or CORE ↔ FX bank (elsewhere; on USER: load the preset)
+
+ENV short / long
+Randomize the visible page only / previous insert slot
+
+ARP
+Tap tempo, 0.01–20 Hz (shown in Hz) — scales tempo/LFO effect rates and delay times
+
+REC
+Panic mute
+: short press mutes every channel and the main out; long press unmutes everything
+
+OCT− / OCT+
+FX page 1 / FX page 2
+
+Saving presets
+
+Long-press SAVE
+opens the preset menu (four big-text slots, nothing written yet) →
+
+turn SELECT
+to choose a slot (the HERE cursor follows the knob) →
+
+one short SAVE press
+writes the whole live patch — every channel, loop length
+and insert — into that slot:
+SAVED SLOT n
+.
+Saved slots read
+SAVED
+in bright ink; never-saved slots read
+EMPTY
+in dim ink.
+Short SAVE elsewhere commits straight to the current channel's slot.
+EDIT
+on the
+preset menu loads the selected preset.
+
+Rules worth remembering
+
+Knob speed:
+every detent counts in full. K1–K4 accelerate per detent (×1, then ×2 under 120 ms, ×4 under 60 ms). Switches move one state per action; OUTPUT-row MUTE is by direction (clockwise mutes).
+
+Pitch comes from loop length
+(discrete comb teeth). EQ only selects
+which
+tooth wins — turning LOW up with MID/HIGH down jumps the pitch to the fundamental and locks there; that is mode selection, not a fault.
+
+FREEZE:
+set a loop to maximum and it replays forever through the inserts; shorten it to thaw.
+
+Bypass is true bypass
+— the bare loop still sings. Bypassed inserts show
+crimson
+. To silence a strip use GLO mute, OUT (VOL) or GAIN.
+
+Randomizer (ENV short)
+touches only the visible page; nothing reaches flash until SAVE.
+
+New insert / new effect
+returns to FX page 1 with that effect's defaults loaded.
+
+More detail:
+Manual
+·
+
+Browser emulator
+·
+
+Install
+·
+
+Backup & restore
+·
+
+Companion settings file

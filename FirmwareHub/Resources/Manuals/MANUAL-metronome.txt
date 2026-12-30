@@ -1,0 +1,215 @@
+Source: https://daviddwlee84.github.io/fm1-metronome/web/cheatsheet.html
+Firmware: METRONOME (metronome)
+Licence: GPL-3.0
+
+METRONOME Cheatsheet
+
+METRONOME cheatsheet
+
+Firmware 0.3, every page and control. A stage metronome: 16 songs on the white keys.
+
+setlist editor
+·
+try it in the browser
+·
+
+source and install
+·
+
+print
+
+How it is laid out
+
+SET: the stage
+Pick songs, see and change the tempo. Little else to touch, so little to
+get wrong mid-song.
+
+HOME
+⇄
+
+The song's own page
+Each song is one of two kinds (
+SEL
+switches):
+
+GRID
+, detailed: every step of the bar, beats, meter presets;
+
+CLASSIC
+, quick: four volumes and an accent, enough for practice without ever leaving it.
+
+Settings save themselves 3 s after the last change. After a show:
+REC
+, hold
+
+SEL
+2 s,
+PLAY
+clears the set for the next one.
+
+Everywhere
+
+PLAY
+start / stop
+
+HOME
+SET ⇄ the song's GRID or CLASSIC page
+
+SELECT
+tempo ±1 (30–300); turned fast, ±5 a click
+
+ALGO
+the song's sound: CLICK, WOOD, BEEP (0.5: SET EDIT
+K3
+may set one for all)
+
+black keys
+tap tempo (the last four taps); they flash with the beat. On SET while playing
+they do nothing (a stray touch on stage): tap in EDIT
+
+MASTER
+volume
+
+The tempo's marking shows beside the BPM: LARGHISSIMO <40, LARGO 40, LARGHETTO 60, ADAGIO 66,
+ANDANTE 76, MODERATO 108, ALLEGRO 120, PRESTO 168, PRESTISSIMO 200 (the metronome's scale).
+
+SET: the setlist
+
+white key
+play that song; while playing it starts at the next bar (the key blinks until then)
+
+OCT-
+
+OCT+
+tempo ±5
+
+K1
+switch songs at the NEXT BAR or NOW
+
+K2
+jump to the next tempo marking: 35, 50, 63, 70, 92, 112, 132, 184, 208
+
+REC
+EDIT on / off
+
+Stored songs' keys glow, the playing one is lit. The screen: tempo, marking, meter, a pendulum,
+and the 16 songs with their tempos.
+
+SET: EDIT
+
+white key
+pick it (an empty one starts as a copy of the song on); press it again on the beat
+to tap its tempo
+
+SELECT
+,
+OCT±
+its tempo exactly
+
+SEL
++ white key
+clear that song (the last one stays)
+
+SEL
+held 2 s
+CLEAR ALL?
+
+PLAY
+clears every song (one at 120,
+4/4 stays); any other button, or 5 s, keeps them
+
+K3
+0.5: one sound for every song: OWN SOUND (each its own), CLICK, WOOD, BEEP (kept).
+The songs keep their own sounds, heard again at OWN SOUND; the volumes and accents stay theirs
+
+K4
+Bluetooth on / off (kept; on by default). The header shows
+BT
+,
+grey until a computer connects, then blue. (0.5: EDIT's footer shows K3 and K4 in turn, 3 s each)
+
+REC
+leave EDIT
+
+GRID: detailed
+
+white key
+a step of the bar: off → ghost → normal → accent. The key is as bright as it sounds
+
+K1
+beats a bar, 1–9
+
+K2
+a beat in quarters, 8ths, triplets, 16ths (16 steps at most)
+
+K3
+meter presets: 2/4 3/4 4/4 5/4, 6/8, 6/8 IN 6, 9/8, 12/8, 5/8 3+2, 7/8 2+2+3
+
+OCT±
+tempo ±5
+
+REC
+tap tempo
+
+SEL
+this song becomes CLASSIC
+
+K1 and K2 reset the pattern (accent on 1, normal beats, ghosts between). In triplets the meter
+reads 6/8, 9/8, 12/8 and the
+BPM is the dotted quarter's
+(eighth = 120 is 40 here). 6/8 IN 6, 5/8 and
+7/8 count the eighth.
+
+CLASSIC: quick
+
+K1
+–
+K4
+volume 0–7 of the quarter, eighth, triplet and sixteenth layers, mixed
+
+OCT-
+
+OCT+
+BEAT: an accent every 1–9 beats, 0 none
+
+any key,
+REC
+tap tempo
+
+SEL
+this song becomes GRID
+
+The rhythm-watch way. Lamps: red on the accent, green on the other beats.
+
+With a computer
+
+setlist editor
+edit the 16 songs, hear them, save a file; read from or send to
+the FM-1 (USB, Chrome or Edge; 0.4: Bluetooth too)
+
+live
+(0.4)
+play along: a conductor beating the song's meter, the bar and the
+beat; start, stop, pick songs, change the tempo from the page; the clicks from the computer (the header shows
+
+MUTE
+: the FM-1 is silent until the page lets go, or goes away)
+
+a setlist arrives
+the screen asks
+LOAD THIS SETLIST?
+
+PLAY
+yes,
+
+HOME
+no
+
+command line
+python -m fm1_metronome backup FILE
+/
+restore FILE
+/
+
+watch
+(0.4: what plays, as the FM-1 says it)

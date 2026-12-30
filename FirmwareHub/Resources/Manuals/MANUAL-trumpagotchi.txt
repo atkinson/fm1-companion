@@ -1,0 +1,91 @@
+Source: https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/releases/download/v1.0.0/trumpagotchi-quick-start.pdf
+Firmware: Trumpagotchi (trumpagotchi)
+Licence: GPL-3.0
+
+TRUMPAGOTCHI
+QUICK START  /  M-VAVE FM-1
+Feed. Praise. Clean. Let him nap. Then play something ridiculous.
+MASTER
+SELECT
+PRESET
+ALGO
+K1
+K2
+K3
+K4
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+HOME
+SAVE
+ARP
+SEQ
+PLAY
+STOP
+REC
+OCT-
+OCT+
+C
+D
+E
+G
+A
+C
+D
+E
+G
+A
+C
+D
+E
+G
+A
+C
+1
+2
+3
+4
+FIRST FOUR LIT UPPER KEYS = CARE
+OTHER UPPER KEYS: NO CARE ACTION
+LOWER / WHITE KEYS = MUSICAL NOTES
+UPPER / BLACK KEYS: THE FIRST FOUR, LEFT TO RIGHT
+1
+FEED
+Give him a burger.
+2
+PRAISE
+Lift his mood.
+3
+CLEAN
+Remove the mess.
+4
+REST
+Sleep / wake.
+LOWER / WHITE KEYS: PLAY MUSIC
+Goofy pentatonic notes. When happy, he joins on bongos - except during the news.
+BUTTONS & SELECT
+SOUND & SAVING
+PLAY / STOP
+Pause or continue. Needs, time and animation freeze.
+SELECT / SEL
+In GLO only: SELECT chooses; SEL confirms and lights.
+HOME
+Open / close Status and the key guide.
+GLO
+Start Over defaults to No. HOME / GLO cancels.
+MASTER
+Overall volume.
+KEYBOARD SOUND
+Dry notes, without reverb or delay. K1-K4 are unused.
+SAVE
+Save when music and speech are quiet. Changed progress
+also autosaves every minute.
+YOUR THREE BARS
+Food, Mood and Energy. Rest refills energy and helps
+mood; nights pass faster while asleep.
+GAME OVER
+All three bars at zero? A short sound plays. Press any button to start fresh.
+Greyed controls are unused in this version. Unofficial parody; no endorsement implied.

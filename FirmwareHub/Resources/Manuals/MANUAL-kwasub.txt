@@ -1,0 +1,356 @@
+Source: https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/cheatsheet.html
+Firmware: K-WASUB (kwasub)
+Licence: GPL-3.0
+
+K-WASUB Cheat Sheet
+
+K-
+WASUB
+cheat sheet
+modern bass synth · M-VAVE FM-1 · firmware 1.1 beta
+
+BUTTON
+press
+BUTTON
+HOLD
+keep it pressed
+K1
+a knob
+
+Print / PDF
+Light / dark
+
+The basics
+
+SELECT
+choose a row
+
+ALGO
+change the row chosen
+
+K1
+–
+K4
+the view's first four settings
+(written at the bottom)
+
+PRESETS
+sounds on HOME and the lists ·
+elsewhere: the views
+
+page button
+first view ·
+again: next view
+
+OCT−
+
+OCT+
+octave down / up
+
+Holds
+
+PLAY
+HOLD
+HOLD: keys stay on
+
+SEL
+HOLD
+COMPARE with the saved sound
+
+FX
+HOLD
+FX PADS: keys play effects
+
+HOME
+HOLD
+BASS
+
+GLO
+HOLD
+HELP
+: what each key does here
+(“GLO ?” on screen)
+
+EDIT
+
+SEQ
+HOLD
+RANDOM: shake the view
+
+Shortcuts
+
+OCT−
++
+OCT+
+PANIC, any time
+
+OCT−
+/
+OCT+
+HOLD
+UNDO / REDO
+
+REC
+HOLD
+stopped: PANIC ·
+playing + knob: AUTOMATION, alone: erase
+
+REC
+TAP tempo
+(off the SEQ views)
+
+PERFORM
+OCT+
+HOLD
+keys are FX PADS
+
+SAVE
+HOLD
++
+OCT
+UNDO / REDO window
+
+Modulation
+
+LFO
+HOLD
++
+knob
+LFO 2 on that setting
+(+OCT− LFO 1 · +OCT+ LFO 3)
+
+ENV
+HOLD
++
+knob
+MOD envelope on it
+
+LFO
+HOLD
++
+white 1–8
+WOBBLE TAP
+1/2 1/4 1/8 1/16 1/32 1/4T 1/8T 1/16T
+
+MIDI CC
+1 wheel · 74 cutoff · 71 reso · 123 notes off ·
+any CC: MIDI LEARN
+
+SEQ BASS
+SEQ button
+
+PLAY
+start / stop bass + drums
+
+white keys
+the 16 steps · tap: on / off
+
+white
+HOLD
++
+K1
+note
+K2
+length
+K3
+condition
+K4
+velocity
+
+OCT−
+
+OCT+
+page of 16 steps
+
+REC
+write notes ·
+playing: record live
+
+SEQ
+again
+PIANO ROLL ·
+SAVE
+names the pattern
+
+DRUMS
+SEQ, third view
+
+black 1–8
+choose the instrument, play it
+
+black 9 · 10
+mute the track · clear it
+
+OCT−
+HOLD
++ black 10
+clear the whole pattern
+
+(DRUMS, SEQ BASS)
+
+METRONOME
+ticks while recording
+
+Quick start
+GROOVE: K1 style · PLAY · SEQ BASS + REC
+
+white keys
+its steps ·
+held + K1–K4: locks
+
+OCT−
+HOLD
++
+black
+mute that instrument
+
+OCT−
+
+OCT+
+page of 16 steps
+
+kits
+808 · 909 · dub techno · acoustic
+
+FX PADS
+FX held
+
+white 1–8
+wobble speed
+
+white 9–16
+wobble depth, shape
+
+black 1–4
+REVERSE · stutter 1/8 · 1/16 · PITCH DIVE
+(held)
+
+black 5–11
+tape stop · DJ low · DJ high · pump · saturate · FREEZE · crush
+
+K1
+–
+K4
+cutoff · reso · filter type · morph A/B
+
+ALGO
+QUANTIZE: bar … 1/64
+
+Sounds & saving
+
+SAVE
+×1
+SAVE ·
+keys type the name
+
+SAVE
+×2 · ×3
+SELECT PATCH A
+(factory)
+· B
+(yours)
+
+SAVE
+HOLD
+on SAVE: WRITE ·
+in a list: favourite
+
+SEL
+on SAVE
+LOAD the slot chosen
+
+K4
+in a list
+CAT: SUB · REESE · GROWL · WOBBLE · PLUCK · 808 · DRONE · SYNTH
+
+K4
+×2 on SAVE
+left NEW PRESET · right NEW SONG
+
+The menus
+press the button again for the next view
+
+HOME
+play
+CURRENT PATCH
+LIVE MIX
+
+EDIT
+the bass
+BASS
+(A + B · MUTATE · BOUNCE)
+OSC A
+OSC B
+SUB + NOISE
+OSC C · SAMPLE
+
+ENV
+envelopes
+AMP ENV
+PITCH / MOD ENV
+
+SEL
+filter & live
+FILTER
+(+ ENV)
+PERFORM
+MORPH X/Y
+FX LIVE
+MACROS
+MORPH A/B
+
+SEQ
+sequencers
+SEQ BASS
+PIANO ROLL
+DRUMS
+GROOVE
+(+ KIT)
+
+LFO
+movement
+LFO 1 · WOBBLE
+(RECIPES)
+LFO 2
+LFO 3 · GLOBAL
+STEP FX
+MOD MATRIX
+
+FX
+effects
+DIRT
+SPACE
+DYNAMICS
+EQ
+MASTER
+
+SAVE
+sounds
+SAVE
+SELECT PATCH A
+SELECT PATCH B
+
+ARP
+arpeggio
+ARPEGGIATOR
+(OCT · notes)
+
+GLO
+system
+GLOBAL SETUP
+ADVANCED
+MIDI
+
+Each effect's first row is its ON / OFF · DYNAMICS = compressor + OTT · DIRT = saturation + crush · SPACE = reverb, delay, chorus, phaser · MACROS: GROWL · WOBBLE · DIRT · SPACE · DEEP BASS and SUB HARMONICS: GLO › GLOBAL SETUP.
+
+K-WASUB · free and open source (GPL-3.0) · born from KAWA · not affiliated with M-VAVE
+
+Home & emulator
+·
+Full manual
+·
+Install
+·
+PDF
+·
+Français

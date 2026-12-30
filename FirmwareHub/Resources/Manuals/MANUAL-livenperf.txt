@@ -1,0 +1,1534 @@
+Source: https://livenperf.jimmhy.band/
+Firmware: LIVEnPERF (livenperf)
+Licence: GPL-3.0
+
+LIVEnPERF · live firmware for the FM-1 and SMK-37
+
+LIVE
+n
+P
+E
+R
+F
+
+On stage
+En escena
+
+Navigation
+Navegación
+
+Controls
+Controles
+
+Sounds
+Sonidos
+
+Community
+Comunidad
+
+How a show works
+Cómo funciona
+
+Controllers
+Controladores
+
+Try it
+Probar
+
+Editor
+Editor
+
+Manual
+Manual
+
+EN
+
+ES
+
+v2.7.2 · FM-1 · SMK-37 PRO · SMK-37 ELITE
+v2.7.2 · FM-1 · SMK-37 PRO · SMK-37 ELITE
+
+Your
+M-VAVE,
+ready for
+the stage
+Tu
+M-VAVE,
+listo para
+el escenario
+
+LIVEnPERF is free firmware made for playing live on the
+M-VAVE FM-1
+, the
+SMK-37 Pro
+and the
+SMK-37 Elite
+. Sound first: 23 engines, with every sound and control carefully tested to keep glitches and artifacts out of your show. Then the stage tools: tap tempo that finds the band's 1, riffs and arps from one key, changes on the bar, MIDI and pedals, and a SHOW mode that never overwrites anything.
+LIVEnPERF es un firmware libre hecho para tocar en vivo en el
+M-VAVE FM-1
+, el
+SMK-37 Pro
+y el
+SMK-37 Elite
+. Primero el sonido: 23 motores, con cada sonido y cada control cuidadosamente probados para dejar los glitches y artefactos fuera de tu show. Después, las herramientas de escenario: tap tempo que encuentra el 1 de la banda, riffs y arpegios desde una tecla, cambios en el compás, MIDI y pedales, y un modo SHOW que nunca sobrescribe nada.
+
+Beta firmware: compatibility may break.
+LIVEnPERF and Yei Edition are in beta testing. We are making major changes to the sound engines, and some updates may not keep the sounds, songs or settings you saved with earlier versions. We need this freedom now so that old limits don't hold back future versions. Before you update, back up anything you want to keep, and note that older backups may not load in newer versions. We will clearly announce the first release that guarantees backward compatibility.
+Firmware en beta: la compatibilidad puede romperse.
+LIVEnPERF y Yei Edition están en pruebas beta. Estamos haciendo cambios importantes en los motores de sonido, y algunas actualizaciones pueden no conservar los sonidos, canciones o ajustes que guardaste con versiones anteriores. Necesitamos esta libertad ahora para que las limitaciones de antes no frenen las versiones futuras. Antes de actualizar, respalda lo que quieras conservar, y ten en cuenta que los respaldos antiguos pueden no cargar en versiones nuevas. Avisaremos claramente cuál es la primera versión que garantiza la compatibilidad hacia atrás.
+
+Version 2.7.2:
+release notes
+·
+known problems
+.
+Versión 2.7.2:
+notas de la versión
+(en inglés) ·
+problemas conocidos
+.
+
+Play it in your browser
+Tócalo en el navegador
+
+Read the manual
+Leer el manual
+
+Quick-start sheet
+Hoja de inicio rápido
+
+The emulator runs the same firmware, no hardware needed.
+El emulador corre el mismo firmware, sin necesidad de un equipo.
+
+VIBE FM is in production and not on sale yet: try LIVEnPERF 2.6 for it in the Playground
+La VIBE FM está en producción y aún no se vende: prueba LIVEnPERF 2.6 para ella en el Playground
+·
+2.6 download for VIBE FM
+Descarga de la 2.6 para VIBE FM
+
+Sound quality and reliability first
+Primero, calidad de sonido y confiabilidad
+
+Before any feature, the work goes into how each engine sounds and behaves on stage. This is what was checked and corrected, version by version.
+Antes que cualquier función, el trabajo va en cómo suena y se comporta cada motor en el escenario. Esto es lo que se revisó y corrigió, versión a versión.
+
+Engines, one by one
+Motor por motor
+Each version goes back over the engines. In 2.4, a repeated note stopped clicking on ten of them; in 2.5, LADDER and POLYMOD lost the whistle with the filter near the top.
+Cada versión vuelve a revisar los motores. En la 2.4, una nota repetida dejó de hacer clic en diez de ellos; en la 2.5, LADDER y POLYMOD perdieron el silbido con el filtro cerca del tope.
+
+Knobs without clicks
+Perillas sin clics
+Every control you move live is smoothed sample by sample. Version 2.5 removed clicks from eight more places, among them WHEEL, VOICE, INSERT, MUTE and PUNCH.
+Cada control que mueves en vivo se suaviza muestra a muestra. La versión 2.5 quitó clics en ocho lugares más, entre ellos WHEEL, VOICE, INSERT, MUTE y PUNCH.
+
+Changes that ring out
+Cambios que no cortan
+Change the preset under held notes and the old sound keeps its tail instead of being cut with a click.
+Cambia de preset con notas sostenidas y el sonido anterior conserva su cola, en vez de cortarse con un clic.
+
+A touch for each engine
+Un toque para cada motor
+A velocity curve for each engine, so a piano, an organ and an acid bass each answer your hands their own way. On the SMK-37 the factory curve was measured engine by engine; on the FM-1 it shapes the notes that arrive over MIDI.
+Una curva de velocidad para cada motor: un piano, un órgano y un bajo ácido responden a tus manos cada uno a su manera. En el SMK-37 la curva de fábrica se midió motor por motor; en el FM-1 actúa sobre las notas que llegan por MIDI.
+
+Levelled presets
+Presets nivelados
+Factory presets are levelled against each other. In 2.4, eight ACID presets came up by 3 to 13 dB and ten loud ones came down by 2 to 6 dB. Since 2.4.1 they are dry or nearly dry, ready for your own reverb.
+Los presets de fábrica se nivelan entre sí. En la 2.4, ocho presets ACID subieron entre 3 y 13 dB y diez que sonaban fuerte bajaron entre 2 y 6 dB. Desde la 2.4.1 vienen secos o casi secos, listos para tu propia reverb.
+
+Measured, not assumed
+Medido, no supuesto
+The sound of 2.4 was recorded on a real SMK-37 Elite in 72 cases. In 2.5, on that unit, USB audio went from 16 gaps in 52 automatic saves to none in 104. Each version passes automatic tests and a code review before release.
+El sonido de la 2.4 se grabó en un SMK-37 Elite real, en 72 casos. En la 2.5, en ese equipo, el audio por USB pasó de 16 cortes en 52 guardados automáticos a ninguno en 104. Cada versión pasa pruebas automáticas y una revisión de código antes de publicarse.
+
+Fine-tuned engines
+Motores afinados a fondo
+
+Each engine is inspired by a classic synthesizer. We are going back over all of them, studying the key information on how those instruments work, their service documentation and circuit values, and measuring our engines against it with our own programs, so that each version sits closer to how they originally were.
+Cada motor está inspirado en un sintetizador clásico. Los estamos repasando todos: estudiamos la información clave de cómo funcionan esos instrumentos, su documentación de servicio y los valores de sus circuitos, y medimos nuestros motores contra ella con programas propios, para que cada versión quede más cerca de cómo eran originalmente.
+
+Our own simplified drawing of the J-106 voice, in the style of an old blueprint. It is an illustration, not a manufacturer's schematic.
+Dibujo propio y simplificado de la voz del J-106, al estilo de un plano antiguo. Es una ilustración, no el esquema de un fabricante.
+
+1
+Pulse width.
+The slider and the LFO take the pulse from a square wave to a thin pulse, 97 % of the cycle.
+Ancho de pulso.
+El control y el LFO llevan el pulso desde una onda cuadrada hasta un pulso fino, 97 % del ciclo.
+2
+LFO to the filter.
+The LFO can sweep the filter up to three and a half octaves each way.
+LFO al filtro.
+El LFO puede barrer el filtro hasta tres octavas y media hacia cada lado.
+3
+Noise.
+It is not plain white: a gentle low-pass near 4.8 kHz softens it before the mixer.
+Ruido.
+No es blanco puro: un pasabajos suave cerca de 4,8 kHz lo ablanda antes de la mezcla.
+4
+Filter.
+Four stages, 24 dB per octave. With the resonance all the way up it sings a note of its own that follows the keys.
+Filtro.
+Cuatro etapas, 24 dB por octava. Con la resonancia al máximo canta una nota propia que sigue a las teclas.
+
+This is work in progress, and it does not stop at one version. Six instruments have been studied this way so far. The first results are in the
+Yei Edition
+, which is in testing, and they have been part of LIVEnPERF since version 2.6. The code is open: anyone can read it, check it or port it. LIVEnPERF is not affiliated with the makers of the instruments that inspired its engines.
+Es un trabajo en curso, y no termina en una versión. Hasta ahora se han estudiado así seis instrumentos. Los primeros resultados están en la
+Yei Edition
+, que está en prueba, y desde la versión 2.6 ya son parte de LIVEnPERF. El código es abierto: cualquiera puede leerlo, revisarlo o portarlo. LIVEnPERF no tiene relación con los fabricantes de los instrumentos que inspiraron sus motores.
+
+An instrument in the band
+Un instrumento en la banda
+
+Made for awkward spots: one hand on another instrument, a dark stage, no time to look at menus. Everything is prepared at rehearsal; on stage, each change is one simple gesture.
+Hecho para lugares incómodos: una mano en otro instrumento, un escenario oscuro, sin tiempo para mirar menús. Todo se prepara en el ensayo; en el escenario, cada cambio es un gesto simple.
+
+One hand
+Una mano
+Every stage action works with one hand. The other stays on your instrument.
+Cada acción de escenario funciona con una mano. La otra sigue en tu instrumento.
+
+One gesture
+Un gesto
+One button, one result: next bank, tap tempo, a preset. Changes land in time.
+Un botón, un resultado: siguiente banco, tap tempo, un preset. Los cambios caen a tiempo.
+
+Ready before
+Listo antes
+Presets, arpeggiator patterns and drum grooves are set at rehearsal and saved with each bank.
+Presets, patrones de arpegiador y grooves de batería se preparan en el ensayo y se guardan en cada banco.
+
+Pedals and MIDI
+Pedalera y MIDI
+A foot controller does the same actions, and the clock can follow the band.
+Una pedalera hace las mismas acciones, y el reloj puede seguir a la banda.
+
+Its own clock
+Su propio reloj
+Three taps from the band's one start a clock that counts the bars, even in silence. A new bank comes in on the bar.
+Tres toques desde el uno de la banda arrancan un reloj que cuenta los compases, aunque no suene nada. Cada banco nuevo entra en el compás.
+
+One show, any unit
+Un show, cualquier equipo
+Build the show on the FM-1 and play it on the SMK-37, or the other way round: the web editor moves it from one unit to the other.
+Arma el show en el FM-1 y tócalo en el SMK-37, o al revés: el editor web lo pasa de un equipo al otro.
+
+What only LIVEnPERF does
+Lo que solo hace LIVEnPERF
+
+The functions LIVEnPERF adds to the stock firmware: the stage problem each one solves and how it works. Free to share.
+Las funciones que LIVEnPERF agrega al firmware original: el problema de escenario que resuelve cada una y cómo funciona. Libres para compartir.
+
+←
+→
+
+Presets, banks, bank order
+Presets, bancos, orden de bancos
+
+Start from the presets, gather them in banks, put the banks in order for the show. A bank works like a song: it keeps its tempo, key, drums and up to 16 presets. A show is a BANK ORDER of up to 32 banks.
+Empieza por los presets, júntalos en bancos y ordena los bancos para el show. Un banco funciona como una canción: guarda su tempo, su tonalidad, su batería y hasta 16 presets. Un show es un BANK ORDER (orden de bancos) de hasta 32 bancos.
+
+01 · ALL PRESETS
+Every preset in one list, on the list pages that SAVE opens from STAGE. Turn KNOB 1 and each one plays; filter by type and engine. SAVE puts the one you like in the bank.
+Todos los presets en una lista, en las páginas de listas que SAVE abre desde STAGE. Giras KNOB 1 y cada uno suena; filtras por tipo y motor. SAVE pone el que te gusta en el banco.
+
+02 · BANKS
+Name, BPM, swing, key, scale and time signature, its drums and 16 places for presets, factory or USER, played as they are. 27 banks fit in the unit.
+Nombre, BPM, swing, tonalidad, escala y compás, su batería y 16 lugares para presets, de fábrica o USER, que suenan tal como están. Caben 27 bancos en el equipo.
+
+03 · BANK ORDER
+The order of the show. While the music plays, the next bank waits cued and loads when you stop.
+El orden del show. Mientras suena la música, el siguiente banco queda en espera y se carga al parar.
+
+A bank can be a song
+Un banco puede ser una canción
+Use banks your way: one per song, with its tempo, key and drums, or as sets of 16 presets, like a classic synth. BANKS lists them all; BANK ORDER puts them in order for a show.
+Usa los bancos a tu manera: uno por canción, con su tempo, su tonalidad y su batería, o como grupos de 16 presets, como en un sinte clásico. BANKS los muestra todos; BANK ORDER los ordena para un show.
+The list of banks
+La lista de bancos
+A bank on STAGE
+Un banco en STAGE
+
+A colour for every bank
+Un color para cada banco
+One of 8, chosen on its DRUMS page. A glance says where you are; the
+SMK-37
+pads light in it too.
+Uno de 8, elegido en su página DRUMS. Una mirada basta para saber dónde estás; los pads del
+SMK-37
+también se encienden en ese color.
+
+On the one.
+With ARP ON THE 1, the arpeggio or pattern starts on the next bar. Beat dots on STAGE show where the bar is.
+En el 1.
+Con ARP ON THE 1, el arpegio o patrón parte en el compás siguiente. Los puntos de pulso en STAGE muestran en qué tiempo va.
+
+Never lost in menus
+Nunca perdido en menús
+
+Three levels and one rule: SAVE goes down, HOME goes up. From STAGE, SAVE opens BANK PRESETS with the cursor on the preset that plays, and SAVE again edits it; the help line says so.
+Tres niveles y una regla: SAVE baja, HOME sube. Desde STAGE, SAVE abre BANK PRESETS (presets del banco) con el cursor en el preset que suena, y SAVE de nuevo lo edita; la línea de ayuda lo dice.
+
+SAVE
+One level down
+Baja un nivel
+from STAGE to the lists, BANK PRESETS first; on a list, into what is on the cursor: on BANK PRESETS, the preset's EDIT pages. Held 1 s, it saves the bank
+de STAGE a las listas, primero BANK PRESETS; en una lista, entra a lo que está en el cursor: en BANK PRESETS, las páginas EDIT del preset. Mantenido 1 s, guarda el banco
+
+HOME
+One level up
+Sube un nivel
+back where you were, changing nothing. Held 3 s, SHOW
+vuelve a donde estabas, sin cambiar nada. Mantenido 3 s, SHOW
+
+PRESETS
+Preset, or the row
+Preset, o la fila
+on STAGE, the previous / next preset, three steps in a row; the fourth shows the list. On a list, it moves through the rows
+en STAGE, el preset anterior / siguiente, tres pasos seguidos; el cuarto muestra la lista. En una lista, recorre las filas
+
+SELECT
+Bank, or the page
+Banco, o la página
+on STAGE in rehearsal, the previous / next bank at once; on the lists, the four pages: BANK PRESETS 1/4, BANKS 2/4, ALL PRESETS 3/4, BANK ORDER 4/4
+en STAGE en ensayo, el banco anterior / siguiente al instante; en las listas, las cuatro páginas: BANK PRESETS 1/4, BANKS 2/4, ALL PRESETS 3/4, BANK ORDER 4/4
+
+The LIVEnPERF mark at the top left of every screen lights up to the level you are on.
+La marca de LIVEnPERF, arriba a la izquierda de cada pantalla, se enciende hasta el nivel en que estás.
+
+STAGE
+play the bank's presets
+tocar los presets del banco
+
+BANK PRESETS · BANKS · ALL PRESETS · BANK ORDER
+the bank's 16 presets, every bank, every preset, the order of the show
+los 16 presets del banco, todos los bancos, todos los presets, el orden del show
+
+BANK · NAME · DRUMS · LAYER · MIX
+the pages of a bank, opened with SAVE on BANKS: tempo and key, name, drums, layers, mix
+las páginas de un banco, que se abren con SAVE en BANKS: tempo y tonalidad, nombre, batería, capas, mezcla
+
+EDIT · ENV · LFO · FX · SEL · ARP · SEQ
+the preset's pages and the drums open with their own button, from anywhere; HOME takes you back
+las páginas del preset y la batería se abren con su propio botón, desde cualquier parte; HOME te devuelve
+
+On stage, one gesture each
+En escena, un gesto por acción
+
+EDIT
+GLO
+Previous / next bank (in SHOW)
+Banco anterior / siguiente (en SHOW)
+cued while playing; on the bar with QUANT. ENV and LFO do the same.
+queda en espera mientras suena; en el compás con QUANT. ENV y LFO hacen lo mismo.
+
+PLAY
+Start / stop
+Iniciar / detener
+grooves, arpeggiator and clock
+grooves, arpegiador y reloj
+
+REC
+Tap tempo
+the pedal's TAP also resyncs to the band
+el TAP de la pedalera además resincroniza con la banda
+
+PRESETS
+Previous / next preset
+Preset anterior / siguiente
+of the bank, shown big on STAGE; three steps in a row change it, the fourth shows the list. Not saved. In SHOW too; after a tap of SAVE it sets the drums’ volume
+del banco, en grande en STAGE; tres pasos seguidos lo cambian, el cuarto muestra la lista. No se guarda. También en SHOW; tras un toque de SAVE fija el volumen de la batería
+
+SELECT
+Previous / next bank
+Banco anterior / siguiente
+at once, no list; with unsaved changes, NOT SAVED asks first
+al instante, sin lista; si hay cambios sin guardar, primero pregunta NOT SAVED
+
+ALGORITHM
+Tempo
+on STAGE, not saved; in SHOW, after a tap of SAVE, the volume of the preset; on other pages it turns the intensity of what is on the screen
+en STAGE, no se guarda; en SHOW, tras un toque de SAVE, el volumen del preset; en otras páginas mueve la intensidad de lo que se ve
+
+SEQ
+Drums off / on
+Batería fuera / dentro
+the next bank brings its own
+el siguiente banco trae la suya
+
+FX
+SEL
+Hold: PUNCH or DROP
+Mantener: PUNCH o DROP
+the whole mix through the KNOB 4 effect, or the drums out until you let go
+toda la mezcla por el efecto de KNOB 4, o la batería fuera hasta soltar
+
+ARP
+LATCH
+the preset plays on by itself: hands free for another instrument
+el preset sigue solo: manos libres para otro instrumento
+
+PEDAL
+All of the above, with one foot
+Todo lo anterior, con un pie
+CC or note per action, with LEARN; Program Change picks banks
+un CC o nota por acción, con LEARN; Program Change elige bancos
+
+MIDI
+Or from another keyboard
+O desde otro teclado
+every button and knob by MIDI CC, ready from the factory, with LEARN
+cada botón y perilla por CC MIDI, listo de fábrica, con LEARN
+
+REH
+Rehearsal: build banks and design presets. Everything is saved.
+Ensayo: arma bancos y diseña presets. Todo se guarda.
+
+SHOW
+Only the stage gestures work, and nothing is written to memory.
+Solo funcionan los gestos de escenario, y nada se escribe en la memoria.
+
+Hold HOME for 3 seconds to switch modes.
+Mantén HOME 3 segundos para cambiar de modo.
+
+Four knobs for the performance
+Cuatro perillas para la performance
+
+On the STAGE screen the knobs become live effects on the whole mix, in the same colours as SLOOP's knob caps.
+En la pantalla STAGE las perillas pasan a ser efectos en vivo sobre toda la mezcla, con los mismos colores de las perillas de SLOOP.
+
+Filter
+Filtro
+A DJ filter: low-pass one way, high-pass the other. Back to centre on each new bank.
+Un filtro DJ: pasa bajos hacia un lado, pasa altos hacia el otro. Vuelve al centro en cada banco.
+
+Space
+Espacio
+Throws reverb and echo for builds and endings.
+Lanza reverb y eco para subidas y finales.
+
+Dust
+Polvo
+Lo-fi grit, from warm to broken.
+Textura lo-fi, de cálida a rota.
+
+Punch
+Picks a punch-in effect (stutter, loop, stop, reverse…) that a pedal fires while you hold it.
+Elige un efecto punch (stutter, loop, stop, reverse…) que una pedalera dispara mientras lo pisas.
+
+Every control, at a glance
+Cada control, de un vistazo
+
+What each knob, button and pad does in SHOW. Open a sheet to see it full size, or print it.
+Qué hace cada perilla, botón y pad en SHOW. Abre una lámina para verla en grande, o imprímela.
+
+M-VAVE FM-1
+
+M-VAVE SMK-37 Pro / Elite
+
+Twenty-three engines, from classic synths to the accordion
+Veintitrés motores, de los sintes clásicos al acordeón
+
+The same engines on the
+FM-1
+and the
+SMK-37
+. Many are modelled on classic instruments, and every engine except J-DX7 has an INIT preset to start from; all have factory example presets.
+Los mismos motores en el
+FM-1
+y el
+SMK-37
+. Muchos se inspiran en instrumentos clásicos, y cada motor, salvo J-DX7, tiene un preset INIT para empezar; todos tienen presets de fábrica de ejemplo.
+
+J-MINI
+A monophonic synth voice in the 1970s style: three oscillators into a ladder filter with its own envelope.
+Una voz monofónica al estilo de los 70: tres osciladores hacia un filtro ladder con envolvente propia.
+Sound reference: Moog Minimoog Model D
+Referencia sonora: Moog Minimoog Model D
+
+J-PRO
+A late-1970s style polysynth voice: two oscillators, sync and poly modulation.
+Un polifónico al estilo de fines de los 70: dos osciladores, sync y modulación poly.
+Sound reference: Sequential Prophet-5
+Referencia sonora: Sequential Prophet-5
+
+J-OBX
+Two oscillators, a 12 or 24 dB filter and voices that drift apart: brass, strings and wide pads.
+Dos osciladores, filtro de 12 o 24 dB y voces que se separan: bronces, cuerdas y colchones anchos.
+Sound reference: Oberheim OB-X series
+Referencia sonora: serie Oberheim OB-X
+
+J-8
+Two oscillators with sync and cross modulation, a high-pass and a 12 or 24 dB low-pass. Built on Mini-Ju08.
+Dos osciladores con sync y modulación cruzada, pasa altos y pasa bajos de 12 o 24 dB. Basado en Mini-Ju08.
+Sound reference: Roland Jupiter-8
+Referencia sonora: Roland Jupiter-8
+
+J-106
+An early-1980s polysynth voice: one oscillator, sub, high-pass and its stereo chorus. Built on Jr-106.
+Un polifónico de comienzos de los 80: un oscilador, sub, pasa altos y su chorus estéreo. Basado en Jr-106.
+Sound reference: Roland Juno-60 and Juno-106
+Referencia sonora: Roland Juno-60 y Juno-106
+
+ACID
+A classic acid bass line synth: slide and accent.
+El clásico bajo ácido: slide y acento.
+Sound reference: Roland TB-303
+Referencia sonora: Roland TB-303
+
+STRINGS
+A 1970s string machine.
+Una máquina de cuerdas de los 70.
+Sound reference: ARP Solina String Ensemble
+Referencia sonora: ARP Solina String Ensemble
+
+TINE
+A tine electric piano.
+Un piano eléctrico de lengüetas metálicas.
+Sound reference: Fender Rhodes and Wurlitzer 200A electric pianos
+Referencia sonora: pianos eléctricos Fender Rhodes y Wurlitzer 200A
+
+CLAV
+A funk keyboard with plucked strings.
+Un teclado funk de cuerdas pulsadas.
+Sound reference: Hohner Clavinet D6
+Referencia sonora: Hohner Clavinet D6
+
+J-DX7
+Six-operator FM, on the msfa core of Dexed.
+FM de seis operadores, sobre el núcleo msfa de Dexed.
+Sound reference: Yamaha DX7
+Referencia sonora: Yamaha DX7
+
+J-CZ1
+Phase distortion in the style of mid-1980s digital synths, with two lines.
+Distorsión de fase al estilo de los sintes digitales de mediados de los 80, con dos líneas.
+Sound reference: Casio CZ series
+Referencia sonora: serie Casio CZ
+
+J-B3
+A tonewheel organ: nine drawbars, percussion, drive and a rotary speaker.
+Un órgano de ruedas fónicas: nueve barras, percusión, saturación y parlante rotativo.
+Sound reference: Hammond B-3 organ with a Leslie speaker
+Referencia sonora: órgano Hammond B-3 con parlante Leslie
+
+J-FISA
+Transistor combo organs of the 1960s.
+Órganos combo a transistores de los 60.
+Sound reference: Vox Continental and Farfisa
+Referencia sonora: Vox Continental y Farfisa
+
+ANALOG
+Virtual analog: two oscillators into a resonant filter, with WAVE SYNC and SUB.
+Analógico virtual: dos osciladores hacia un filtro resonante, con WAVE SYNC y SUB.
+Sound reference: late-1990s virtual analog synths such as the Nord Lead and Roland JP-8000
+Referencia sonora: analógicos virtuales de fines de los 90, como el Nord Lead y el Roland JP-8000
+
+PHYS
+Physical models: plucked and bowed strings, struck bars, bells and drum heads.
+Modelos físicos: cuerdas pulsadas y frotadas, barras, campanas y parches.
+Sound reference: Mutable Instruments Rings and Elements
+Referencia sonora: Mutable Instruments Rings y Elements
+
+SAMPLE
+Plays your recordings and the optional example sets (piano, bass, vibes, horns…).
+Reproduce tus grabaciones y los sets de ejemplo opcionales (piano, bajo, vibráfono, bronces…).
+Sound reference: classic samplers and ROMplers
+Referencia sonora: samplers y ROMplers clásicos
+
+VOICE
+Formant synthesis that sings vowels: choirs, vocal pads, talk-box leads.
+Síntesis de formantes que canta vocales: coros, colchones vocales, leads tipo talk-box.
+Sound reference: formant synths and the talk box (Yamaha FS1R)
+Referencia sonora: sintes de formantes y talk box (Yamaha FS1R)
+
+NOISE
+Shaped noise: wind, rain, vinyl, risers and metallic hits.
+Ruido con forma: viento, lluvia, vinilo, subidas y golpes metálicos.
+Sound reference: the noise sources of analog synths (ARP 2600) and game consoles
+Referencia sonora: las fuentes de ruido de los sintes analógicos (ARP 2600) y de las consolas
+
+SLICE
+Cuts a drum break or your own recording into 4 to 32 slices across the keys, forward or reversed.
+Corta un break de batería o tu propia grabación en 4 a 32 trozos repartidos en las teclas, al derecho o al revés.
+Sound reference: Akai MPC and E-mu SP-1200 chopping
+Referencia sonora: el troceo de Akai MPC y E-mu SP-1200
+
+SUPERSAW
+Up to seven detuned saws per voice, with a tracking high-pass and drive: trance leads and big pads.
+Hasta siete sierras desafinadas por voz, con pasa altos que sigue la nota y saturación: leads de trance y colchones grandes.
+Sound reference: Roland JP-8000
+Referencia sonora: Roland JP-8000
+
+LA
+A short attack of its own over a synthesised sustain: bells, breathy pads, digital pianos.
+Un ataque corto propio sobre un sostenido sintetizado: campanas, colchones con aire, pianos digitales.
+Sound reference: Roland D-50
+Referencia sonora: Roland D-50
+
+REED
+Free reeds with registers, bellows and air: accordion, bandoneon and harmonica, for cumbia, folk and tango.
+Lengüetas libres con registros, fuelle y aire: acordeón, bandoneón y armónica, para cumbia, folclor y tango.
+Sound reference: the accordion and the bandoneon
+Referencia sonora: el acordeón y el bandoneón
+
+J-C80
+Two layers a voice that your touch opens, with a ring modulator: film brass and swelling pads.
+Dos capas por voz que abre el toque, con modulador en anillo: bronces de cine y colchones que crecen.
+Sound reference: Yamaha CS-80
+Referencia sonora: Yamaha CS-80
+
+Velocity tuned for each engine
+Velocidad a la medida de cada motor
+Each engine has its own curve: CURVE, MIN and MAX, in GLO > KEY VELOCITY.
+Cada motor tiene su propia curva: CURVE, MIN y MAX, en GLO > KEY VELOCITY.
+TINE · HARD, 67–127
+TINE · HARD, 67–127
+ACID · almost flat, 87–99
+ACID · casi plana, 87–99
+ANALOG · S curve, 20–127
+ANALOG · curva S, 20–127
+SMK-37
+: keys and pads.
+FM-1
+: a keyboard over MIDI. The screens above are from the
+FM-1
+.
+SMK-37
+: teclas y pads.
+FM-1
+: un teclado por MIDI. Las pantallas de arriba son del
+FM-1
+.
+
+DX7 voices from any library
+Voces DX7 de cualquier biblioteca
+Open a .syx bank in the web editor, hear each voice on the unit, tick the ones you want. Each becomes a USER preset, ready to play.
+Abre un banco .syx en el editor web, escucha cada voz en el equipo y marca las que quieras. Cada una queda como preset USER, lista para tocar.
+Where to find DX7 voices
+Dónde encontrar voces DX7
+
+Every preset in one list, 504 of your own
+Todos los presets en una lista, 504 propios
+ALL PRESETS, one of the list pages that SAVE opens from STAGE, holds your favourites, your own presets and the factory ones in one list. Turn a knob and each one plays at once; filter by type and engine. SAVE puts the one you like into one of the bank's 16 places, in two steps (PUT IN BANK). USER holds 504 presets on the FM-1 and 672 on the SMK-37.
+ALL PRESETS (todos los presets), una de las páginas de listas que SAVE abre desde STAGE, reúne tus favoritos, tus presets propios y los de fábrica en una lista. Giras una perilla y cada uno suena al instante; filtras por tipo y por motor. SAVE deja el que te gusta en uno de los 16 lugares del banco, en dos pasos (PUT IN BANK). USER guarda 504 presets en el FM-1 y 672 en el SMK-37.
+ALL PRESETS · type, name, engine
+ALL PRESETS · tipo, nombre, motor
+PUT IN BANK · pick the place, SAVE
+PUT IN BANK · eliges el lugar, SAVE
+
+Sound references are given only to describe how each engine sounds. The names are trademarks of their owners; LIVEnPERF has no connection with those companies, and its engines are its own work or built on open-source code credited in LICENSING.md, not products of those companies.
+Las referencias sonoras sirven solo para describir cómo suena cada motor. Los nombres son marcas de sus dueños; LIVEnPERF no tiene relación con esas empresas, y sus motores son trabajo propio o construido sobre código abierto acreditado en LICENSING.md, no productos de esas empresas.
+
+The factory recordings are optional examples: the installer writes them into your sample slots (3 on the
+FM-1
+, 1 on the
+SMK-37
+). The space they freed in the firmware went to the new engines. The
+FM-1
+'s keys have no velocity, so TINE, CLAV and ACID's accent show more on the
+SMK-37
+or with a velocity keyboard by MIDI.
+Las grabaciones de fábrica son ejemplos opcionales: el instalador las escribe en tus espacios de samples (3 en el
+FM-1
+, 1 en el
+SMK-37
+). El espacio que liberaron en el firmware se usó para los motores nuevos. Las teclas del
+FM-1
+no tienen velocidad: TINE, CLAV y el acento de ACID se aprovechan más en el
+SMK-37
+o con un teclado con velocidad por MIDI.
+
+Guide to each engine, setting by setting
+Guía de cada motor, ajuste por ajuste
+
+Presets made by the community
+Presets hechos por la comunidad
+
+Make a preset, share it, take others' presets. No account needed to download.
+Crea un preset, compártelo, usa los de otros. Para descargar no se necesita cuenta.
+
+The web editor already holds thousands of ready presets: in the
+Presets
+tab, set
+Origin
+to
+Community
+and hear each one on your unit before you keep it. Among them, presets adapted from Helm (CC BY 4.0), Surge XT and Odin 2 (GPL-3.0), each credited to its original author.
+El editor web ya trae miles de presets listos: en la pestaña
+Presets
+, pon
+Origen
+en
+Comunidad
+y escucha cada uno en tu equipo antes de quedarte con él. Entre ellos, presets adaptados de Helm (CC BY 4.0), Surge XT y Odin 2 (GPL-3.0), cada uno con el crédito de su autor original.
+
+1
+Find
+Busca
+Web editor,
+Presets
+tab, Origin
+Community
+: filter by type or engine and hear each one.
+Editor web, pestaña
+Presets
+, Origen
+Comunidad
+: filtra por tipo o motor y escucha cada uno.
+
+2
+Save it on your unit
+Guárdalo en tu equipo
+One button puts it in a free USER slot.
+Un botón lo deja en un espacio USER libre.
+
+3
+Make yours
+Crea el tuyo
+Edit it in the editor and hear it on the unit or the emulator.
+Edítalo en el editor y escúchalo en el equipo o en el emulador.
+
+4
+Share it
+Compártelo
+Sign in with Google, add a note, press
+Share with the community
+.
+Inicia sesión con Google, agrega una nota y pulsa
+Compartir con la comunidad
+.
+
+Under CC BY 4.0: free to use, naming the author.
+Bajo CC BY 4.0: libres de usar, nombrando al autor.
+
+Open the community library
+Abrir la biblioteca de la comunidad
+
+How it works
+Cómo funciona
+
+On the SMK-37 Pro: pads, faders, pressure
+En el SMK-37 Pro: pads, faders, presión
+
+The same LIVEnPERF, with more hands on the show.
+El mismo LIVEnPERF, con más control sobre el show.
+
+16 pads, five modes
+16 pads, cinco modos
+KNOB BANK + FADER BANK changes the mode. The pads light in the colours of the banks.
+KNOB BANK + FADER BANK cambia el modo. Los pads se encienden en los colores de los bancos.
+PRESETS
+· pad n = the bank's preset n, at once
+PRESETS
+· pad n = preset n del banco, al instante
+BANKS
+· banks above; PRESET − / +, STOP ▶, DRUMS, LATCH, previous / next bank below
+BANKS
+· bancos arriba; PRESET − / +, STOP ▶, DRUMS, LATCH, banco anterior / siguiente abajo
+STAGE
+· banks above; PRESET − / +, TAP tempo, DRUMS, PUNCH, DROP, LATCH, END below
+STAGE
+· bancos arriba; PRESET − / +, TAP (tempo), DRUMS, PUNCH, DROP, LATCH, END abajo
+PLAY
+· notes in the bank's scale, with pressure
+PLAY
+· notas en la escala del banco, con presión
+ENGINE
+· pads 1–8 the switches of the preset’s engine; 9–16 FILTER, FILTER ENV, VOL ENV, LFO, GLIDE, MONO, UNISON, RESET
+ENGINE
+· pads 1–8 los interruptores del motor del preset; 9–16 FILTER, FILTER ENV, VOL ENV, LFO, GLIDE, MONO, UNISON, RESET
+
+Pressure
+Presión
+Press harder for a deeper PUNCH. In PLAY, each preset chooses what pressure moves.
+Presiona más para un PUNCH más profundo. En PLAY, cada preset elige qué mueve la presión.
+
+Faders you assign
+Faders que tú asignas
+Two sets of four (A and B): levels, effects, any preset parameter or a MIDI CC. Each one waits for its value after a bank change.
+Dos grupos de cuatro (A y B): volúmenes, efectos, cualquier parámetro del preset o un CC MIDI. Cada uno espera su valor tras cambiar de banco.
+
+A pedal for the next bank
+Un pedal para el siguiente banco
+A footswitch in the pedal jack cues the next bank, on the bar with QUANT.
+Un interruptor de pie en la entrada de pedal deja en espera el siguiente banco, en el compás con QUANT.
+
+Your phone beside it
+Tu teléfono al lado
+
+The LIVEnPERF Companion app connects by USB cable. In SHOW the unit saves nothing, so nothing on the phone can change the show.
+La app LIVEnPERF Companion se conecta por cable USB. En SHOW el equipo no guarda nada, así que nada en el teléfono puede cambiar el show.
+
+SET
+The bank list, the banks and their lyrics, with an automatic backup of the unit on every connection.
+La lista de bancos, los bancos y sus letras, con un respaldo automático del equipo en cada conexión.
+
+STAGE
+ESCENARIO
+Follows the show: the bank, its lyrics and the next bank.
+Sigue el show: el banco, su letra y el próximo banco.
+
+PERFORM
+An XY pad for FILTER and SPACE, DUST, and PUNCH, DROP, LATCH, MUTE and END under your finger.
+Un pad XY para FILTER y SPACE, DUST, y PUNCH, DROP, LATCH, MUTE y END bajo el dedo.
+
+REC
+GRABAR
+Records the rehearsal from USB audio, marked at every bank, with a tuner.
+Graba el ensayo desde el audio USB, con marcas en cada banco, y un afinador.
+
+Made to be read from a distance
+Hecho para leerse a distancia
+
+Amber on black, easy on the eyes under stage lights. Colour only where it means something: the knobs, the bank's colour, a preset still playing and the alerts. Real screens from the emulator.
+Ámbar sobre negro, cómodo bajo las luces del escenario. Color solo donde significa algo: las perillas, el color del banco, un preset que sigue sonando y las alertas. Pantallas reales del emulador.
+
+Boot screen
+Pantalla de inicio
+
+STAGE, readable at 1 m: the bank in its colour, the preset big on an amber band, tempo, what's next
+STAGE, legible a 1 m: el banco en su color, el preset en grande en una franja ámbar, tempo, lo que sigue
+
+Where the show is: BANK ORDER in SHOW
+Dónde va el show: BANK ORDER (orden de bancos) en SHOW
+
+BANK PRESETS: the bank's 16 presets, one SAVE from STAGE
+BANK PRESETS: los 16 presets del banco, a un SAVE de STAGE
+
+Preset design from SLOOP: envelope
+Diseño de presets de SLOOP: envolvente
+
+LFO
+
+22 built-in grooves and 8 of your own
+22 grooves incluidos y 8 propios
+
+The drum grid, to make your grooves
+La grilla de batería, para tus grooves
+
+ALL PRESETS: every preset on one page
+ALL PRESETS: todos los presets en una página
+
+←
+→
+
+Which pedalboard or keyboard?
+¿Qué pedalera o teclado?
+
+For the
+FM-1
+'s TRS input (the
+SMK-37
+takes MIDI over USB). Look at the MIDI out, not the brand. Evaluated on paper:
+full table
+.
+Para la entrada TRS del
+FM-1
+(el
+SMK-37
+recibe MIDI por USB). Mira la salida MIDI, no la marca. Evaluado en papel:
+tabla completa
+.
+
+How it's built
+Cómo está hecho
+
+LIVEnPERF is made by one musician working with a team of AI agents.
+LIVEnPERF lo hace un músico trabajando con un equipo de agentes de inteligencia artificial.
+
+Jimmhy Araya leads it: designs, coordinates and reviews the work, tests it on real units and approves every release. The work is done with Claude, Anthropic's AI, as a team of agents, one role each.
+Jimmhy Araya lo dirige: diseña, coordina y revisa el trabajo, lo prueba en equipos reales y aprueba cada versión. El trabajo se hace con Claude, la IA de Anthropic, como un equipo de agentes, uno por rol.
+
+What keeps it honest
+Lo que lo hace confiable
+
+Open source.
+Every line is on GitHub under the GPL-3.0, with its history.
+Código abierto.
+Cada línea está en GitHub bajo GPL-3.0, con su historial.
+
+Built on human work.
+The sound engines and the hardware support come from SLOOP (isod89), Felucca (Leo Kuroshita, Hügelton Instruments), Snoop37 (genkigenki), and Jr-106 (Fabio Lopes Music) with KR-106 (Ultramaster) for the DCO voice. LIVEnPERF adds the live layer on top and keeps their credits.
+Sobre trabajo humano.
+Los motores de sonido y el soporte de hardware vienen de SLOOP (isod89), Felucca (Leo Kuroshita, Hügelton Instruments), Snoop37 (genkigenki), y Jr-106 (Fabio Lopes Music) con KR-106 (Ultramaster) para la voz de DCO. LIVEnPERF agrega la capa para tocar en vivo y mantiene sus créditos.
+
+Tested on real units.
+The firmware has automatic hardware tests for an
+FM-1
+, an
+SMK-37 Pro
+and an
+SMK-37 Elite
+: key and pad latency, faders, pressure, lights and CPU load. Version 2.7 was measured on a real SMK-37 Pro and a real FM-1; it was not measured on an SMK-37 Elite, which runs the same firmware as the Pro. In 76 heavy tests on the Pro it dropped 8 notes, against 133 with 2.6.2. Part of that improvement comes from NORMAL, which lets J-106 and J-8 play one note less than 2.6.2 on the SMK-37. Version 2.6 was measured and listened to on a real FM-1 and a real SMK-37 Pro; it has not been tried on an SMK-37 Elite, which runs the same firmware as the Pro. Version 2.5.1 was checked on a real FM-1 and a real SMK-37 Elite; it was not tried on a real SMK-37 Pro, which runs the same firmware as the Elite. Version 2.5 was checked on one real unit of each model, an FM-1, an SMK-37 Pro and an SMK-37 Elite: the web installer keeping everything stored, playing, the drums, the last bank after a power-off, and USB audio with no gaps. On the Elite also: the volume after a power-off, soft and fast pad hits, the rotary in stereo, a user kit made in the web editor and the screen in Spanish. Everything else was checked on a computer and in the emulator. Version 2.4: its sound was recorded on a real SMK-37 Elite played over USB MIDI (72 cases: the ACID presets, the ten presets whose level changed, DRIVE and the automatic save). The FM-1, the SMK-37 Pro and the handling from the panel were checked in the emulator and the automatic test suites.
+Probado en equipos reales.
+El firmware tiene pruebas automáticas en hardware para un
+FM-1
+, un
+SMK-37 Pro
+y un
+SMK-37 Elite
+: latencia de teclas y pads, faders, presión, luces y carga de CPU. La versión 2.7 se midió en un SMK-37 Pro y un FM-1 reales; no se midió en un SMK-37 Elite, que usa el mismo firmware que el Pro. En 76 pruebas pesadas en el Pro quitó 8 notas, contra 133 de la 2.6.2. Parte de esa mejora se debe a NORMAL, con el que J-106 y J-8 tocan una nota menos que en la 2.6.2 en el SMK-37. La versión 2.6 se midió y se escuchó en un FM-1 real y en un SMK-37 Pro real; no se ha probado en un SMK-37 Elite, que usa el mismo firmware que el Pro. La versión 2.5.1 se revisó en un FM-1 real y en un SMK-37 Elite real; no se probó en un SMK-37 Pro real, que usa el mismo firmware que el Elite. La versión 2.5 se revisó en un equipo real de cada modelo, un FM-1, un SMK-37 Pro y un SMK-37 Elite: el instalador web conservando todo lo guardado, tocar, la batería, el último banco tras apagar y el audio USB sin cortes. En el Elite además: el volumen tras apagar, golpes suaves y rápidos en los pads, el rotary en estéreo, un kit propio hecho en el editor web y la pantalla en español. Todo lo demás se revisó en computador y en el emulador. Versión 2.4: su sonido se grabó en un SMK-37 Elite real tocado por MIDI USB (72 casos: los presets ACID, los diez presets que cambiaron de nivel, DRIVE y el guardado automático). El FM-1, el SMK-37 Pro y el manejo desde el panel se revisaron en el emulador y en las pruebas automáticas.
+
+A person decides.
+Nothing ships without Jim's approval.
+Decide una persona.
+Nada se publica sin la aprobación de Jim.
+
+It is also a case study: a working instrument firmware, built in public, by a musician directing AI agents. Claude is a product of Anthropic. LIVEnPERF is an independent project, not affiliated with or endorsed by Anthropic.
+Es también un caso de estudio: un firmware de instrumento real, hecho en público por un músico que dirige agentes de IA. Claude es un producto de Anthropic. LIVEnPERF es un proyecto independiente, sin relación ni respaldo de Anthropic.
+
+Jimmhy Araya live at La Buena Barra, November 2026. Photo: band archive.
+Jimmhy Araya en vivo en La Buena Barra, noviembre de 2026. Foto: archivo de la banda.
+
+Why it exists
+Por qué existe
+
+“I needed a firmware made for playing, not for composing.”
+“Necesitaba un firmware hecho para tocar, no para componer.”
+
+I am Jimmhy Araya, a musician who plays live. I wanted the
+FM-1
+on stage next to my guitar, and the firmwares I found were made for composing and sequencing. So I am designing LIVEnPERF for my own shows.
+Soy Jimmhy Araya, músico que toca en vivo. Quería el
+FM-1
+en el escenario junto a mi guitarra, y los firmwares que encontré estaban hechos para componer y secuenciar. Por eso diseño LIVEnPERF para mis propios shows.
+
+My commitment:
+to use it myself on stage, and to keep it and its manual up to date. Comments and bug reports are welcome on GitHub.
+Mi compromiso:
+usarlo yo mismo en el escenario, y mantenerlo al día junto con su manual. Comentarios y reportes de errores son bienvenidos en GitHub.
+
+LIVEnPERF 2.7: each synth with its own panel
+LIVEnPERF 2.7: cada sinte con su propio panel
+
+For the FM-1, the SMK-37 Pro, the SMK-37 Elite and the VIBE FM. Many of your saved sounds will sound different: make a backup first and play through your banks before a show.
+Para el FM-1, el SMK-37 Pro, el SMK-37 Elite y la VIBE FM. Muchos de tus sonidos guardados sonarán distinto: haz antes un respaldo y revisa tus bancos antes de un show.
+
+In 2.7.1: SHOW and SAVE
+En la 2.7.1: SHOW y SAVE
+
+For the FM-1, the SMK-37 Pro and Elite. In rehearsal, the warning about an edited preset now comes when you choose another one, and SHOW no longer asks about presets.
+Para el FM-1 y el SMK-37 Pro y Elite. En ensayo, el aviso sobre un preset editado ahora aparece al elegir otro, y SHOW ya no pregunta por presets.
+
+SAVE held on a preset’s page stores the preset, not the bank. The new screen messages are in English only for now.
+Mantener SAVE en una página del preset guarda el preset, no el banco. Los mensajes nuevos de pantalla están solo en inglés por ahora.
+
+Full notes:
+2.7.1 release notes
+.
+Notas completas (en inglés):
+notas de la 2.7.1
+.
+
+In 2.7
+En la 2.7
+
+The J synths are edited on their own panels: two rows of knobs under the sections and names of the originals. J-PRO brings its switches, with lamps, and the Prophet’s signal path.
+Los sintes J se editan con su propio panel: dos filas de perillas bajo las secciones y los nombres de los originales. J-PRO trae sus interruptores, con luces, y el recorrido del Prophet.
+
+In SHOW, tap SAVE and turn PRESETS for the drums’ volume or ALGORITHM for the preset’s (on the SMK-37, PARA, K3 and K4). Nothing is written.
+En SHOW, toca SAVE y gira PRESETS para el volumen de la batería o ALGORITHM para el del preset (en el SMK-37, PARA, K3 y K4). No se escribe nada.
+
+Filter knobs turn in a smooth ramp, without audible steps.
+Las perillas de filtro giran en una rampa continua, sin escalones audibles.
+
+23 engines: CHIP (with TRIO), OPS4 and WAVE are retired. Stored sounds of those engines load a near preset on another engine. The web editor converts USER presets made with CHIP or OPS4, not those made with WAVE. Some factory bank presets change.
+23 motores: se retiran CHIP (con TRIO), OPS4 y WAVE. Los sonidos guardados de esos motores cargan un preset cercano de otro motor. El editor web convierte los presets USER hechos con CHIP u OPS4, no los hechos con WAVE. Cambian algunos presets de los bancos de fábrica.
+
+Going back to 2.6: J-PRO USER presets saved in 2.7 show as empty, and return when you install 2.7 again. On J-PRO, MIDI LEARN takes CUTOFF, not every new value.
+Si vuelves a la 2.6: los presets USER de J-PRO guardados en la 2.7 se ven vacíos y vuelven al instalar la 2.7 otra vez. En J-PRO, MIDI LEARN toma CUTOFF, pero no todos los valores nuevos.
+
+Full notes:
+2.7 release notes
+·
+Known problems
+.
+Notas completas (en inglés):
+notas de la 2.7
+·
+Problemas conocidos
+.
+
+In 2.6.2: VINTAGE and a lighter engine load
+En la 2.6.2: VINTAGE y menos carga de los motores
+
+For the FM-1, the SMK-37 Pro and Elite.
+VINTAGE
+, 0 to 10 for each sound, gives every voice a small difference of its own in tuning, filter and envelope. At 0, the default, the sound is as before.
+Para el FM-1 y el SMK-37 Pro y Elite.
+VINTAGE
+, de 0 a 10 en cada sonido, da a cada voz una pequeña diferencia propia de afinación, filtro y envolvente. En 0, el valor de fábrica, el sonido queda como antes.
+
+Fewer notes dropped in busy passages: nine engines do less work for each note.
+Menos notas quitadas en pasajes densos: nueve motores trabajan menos en cada nota.
+
+With several parts playing, a waiting note can no longer take a voice that is still being computed for another part.
+Con varias partes sonando, una nota en espera ya no puede tomar una voz que todavía se está calculando para otra parte.
+
+Full notes:
+2.6.2
+. Reload the web editor if it was already open.
+Notas completas (en inglés):
+2.6.2
+. Si el editor web ya estaba abierto, recárgalo.
+
+In 2.6.1: two fixes
+En la 2.6.1: dos correcciones
+
+For the FM-1, the SMK-37 Pro and Elite. Changing the name or the TYPE of a USER sound made with a J engine no longer changes the sound. In 2.6 it did, permanently: update before renaming. A sound already renamed is not repaired; it can be recovered from a backup made before.
+Para el FM-1 y el SMK-37 Pro y Elite. Cambiar el nombre o el TYPE de un sonido USER hecho con un motor J ya no cambia el sonido. En la 2.6 lo cambiaba de forma permanente: actualiza antes de renombrar. Un sonido ya renombrado no se repara; se puede recuperar desde un respaldo anterior.
+
+BROWSE by TYPE now shows the USER sounds of the J engines; in 2.6 they appeared under no TYPE.
+BROWSE por TYPE ya muestra los sonidos USER de los motores J; en la 2.6 no aparecían en ningún TYPE.
+
+Full notes:
+2.6.1
+.
+Notas completas (en inglés):
+2.6.1
+.
+
+In 2.6
+En la 2.6
+
+26 engines. J-MINI, J-PRO, J-106, J-CZ1, J-C80, J-DX7 and J-B3 take the place of the engines they grew from; J-8, J-OBX and J-FISA arrive.
+26 motores. J-MINI, J-PRO, J-106, J-CZ1, J-C80, J-DX7 y J-B3 toman el lugar de los motores de los que nacieron; llegan J-8, J-OBX y J-FISA.
+
+More to edit on the J engines: up to two more pages, and on six of them an envelope of its own for the filter or the timbre.
+Más para editar en los motores J: hasta dos páginas más, y en seis de ellos una envolvente propia para el filtro o el timbre.
+
+One preset list, ordered by type and then by engine.
+Una sola lista de presets, ordenada por tipo y luego por motor.
+
+On the FM-1, J-106 with the drums playing holds 4 notes; with 5 or 6, many of its presets lose 1 or 2. With TONE or FILTER moved, a heavy preset can lose a note with fewer.
+En el FM-1, J-106 con la batería sonando sostiene 4 notas; con 5 o 6, muchos de sus presets pierden 1 o 2. Con TONE o FILTER movidos, un preset pesado puede perder una nota con menos.
+
+No hiss from the J-106 chorus under a note that fades, and no tick after a note with TONE turned to the left (2.5.1 had it).
+El chorus de J-106 ya no deja soplido bajo una nota que se apaga, y no hay tic al terminar una nota con TONE girado a la izquierda (la 2.5.1 lo tenía).
+
+Going back to 2.5.1: USER presets saved in 2.6 with the J engines, all but J-B3 and J-FISA, show as empty, and return when you install 2.6 again. Do not save over them.
+Si vuelves a la 2.5.1: los presets USER guardados en la 2.6 con los motores J, salvo J-B3 y J-FISA, se ven vacíos, y vuelven al instalar la 2.6 otra vez. No guardes encima de ellos.
+
+Full notes:
+2.6
+.
+Notas completas (en inglés):
+2.6
+.
+
+In 2.5.1: fixes for the stage
+En la 2.5.1: correcciones para el escenario
+
+No more false NOT SAVED marks: a bank you have not touched no longer shows as edited or asks before a bank change.
+No más marcas NOT SAVED falsas: un banco que no tocaste ya no aparece como editado ni pregunta antes de cambiar de banco.
+
+Muting the drums is a gesture, not an edit: no red mark and no question.
+Silenciar la batería es un gesto, no una edición: sin marca roja y sin preguntas.
+
+At power-on in rehearsal the unit returns to the last bank and also to the last preset.
+Al encender en ensayo, el equipo vuelve al último banco y también al último preset.
+
+The screen says what still needs SAVE, and KNOB 3 of the drums' GROOVE page is now the drums' level.
+La pantalla dice qué falta guardar con SAVE, y KNOB 3 de la página GROOVE de la batería ahora es el nivel de la batería.
+
+Twelve sound fixes, among them far fewer clicks between PUNCH effects.
+Doce arreglos de sonido, entre ellos muchos menos clics entre efectos de PUNCH.
+
+In 2.5: your own drum kits
+En la 2.5: tus propios kits de batería
+
+Drum kits of your own, K1 to K16: each drum takes its sound from any kit and gets its own TUNE, DECAY and LEVEL.
+Kits de batería propios, K1 a K16: cada tambor toma su sonido de cualquier kit y tiene su propio TUNE, DECAY y LEVEL.
+
+A language for the screen, loaded from the web editor. Spanish is reviewed; Portuguese, Italian, French, German and Russian are drafts.
+Idioma de pantalla, cargado desde el editor web. El español está revisado; portugués, italiano, francés, alemán y ruso son borradores.
+
+The editor's backup carries each bank's drum tuning and your user kits.
+El respaldo del editor incluye la afinación de batería de cada banco y tus kits.
+
+The unit opens the bank you played last, and USB audio has no gap when it saves.
+El equipo abre el último banco que tocaste, y el audio USB no se corta cuando guarda.
+
+SELECT turns the pages on every screen with more than one, the WHEEL rotary is in stereo, and many clicks are gone.
+SELECT pasa las páginas en todas las pantallas que tienen más de una, el rotary de WHEEL es estéreo y desaparecen muchos clics.
+
+Back up before returning to 2.4: its first save erases your user kits and the drum tuning of the banks that used them.
+Respalda antes de volver a la 2.4: su primer guardado borra tus kits y la afinación de batería de los bancos que los usaban.
+
+Full notes:
+2.5.1
+and
+2.5
+.
+Notas completas (en inglés):
+2.5.1
+y
+2.5
+.
+
+In 2.4: the drum grid saves by itself
+En la 2.4: la grilla de batería se guarda sola
+
+The drum grid saves by itself. Edit the steps on the GRID and stop: 5 seconds after your last edit the groove is written as a USER groove and the bank plays it (AUTO SAVED: GRV USER 3). Nothing is written while you play, in the COUNT IN or in SHOW. GLO > DEVICE SETUP, KNOB 2 SAVING chooses AUTO (the factory value) or MANUAL, where the grid, the tempo and the name wait for SAVE held. Presets, drum tuning, the kit, the mix and the layers still need SAVE held: see
+what saves itself
+.
+La grilla de batería se guarda sola. Edita los pasos en la GRID y detén la música: 5 segundos después de tu última edición, el groove se escribe como groove USER y el banco lo toca (AUTO SAVED: GRV USER 3). No se escribe nada mientras tocas, en la cuenta (COUNT IN) ni en SHOW. GLO > DEVICE SETUP, KNOB 2 SAVING elige AUTO (el valor de fábrica) o MANUAL, donde la grilla, el tempo y el nombre esperan a que mantengas SAVE. Los presets, la afinación de la batería, el kit, la mezcla y los layers siguen necesitando SAVE mantenido: mira
+qué se guarda solo
+.
+
+Drum tuning per bank. TUNE and DECAY now belong to the bank, not to the kit: the same kit can be tuned differently in each bank (song). Hold SAVE to keep a tuning; until then the bank shows NOT SAVED. Tunings made in 2.3 are not carried over: after the update the drums are back at 0, so tune again in each bank. The tuning does not travel in the editor's backup. See
+Each bank keeps its tuning
+.
+Afinación de batería por banco. TUNE y DECAY ahora son del banco, no del kit: el mismo kit puede tener una afinación distinta en cada banco (canción). Mantén SAVE para conservar una afinación; hasta entonces el banco muestra NOT SAVED. Las afinaciones hechas en la 2.3 no se traspasan: después de actualizar, la batería vuelve a 0, así que afina de nuevo en cada banco. La afinación no viaja en el respaldo del editor. Mira
+Cada banco guarda su afinación
+.
+
+SMK-37
+only: LIVEnPERF Controls. In controller mode (MODE CONTROL), moving a knob, a fader or a wheel shows its name, its value, a bar and its CC on the screen for about 2 seconds (see
+the screen in controller mode
+). The controller protocol is open and documented: another firmware or host can name the controls and send their values and colours. It is described in
+the manual
+.
+Solo
+SMK-37
+: LIVEnPERF Controls. En modo controlador (MODE CONTROL), al mover una perilla, un fader o una rueda, la pantalla muestra su nombre, su valor, una barra y su CC durante unos 2 segundos (mira
+la pantalla en modo controlador
+). El protocolo del controlador es abierto y está documentado: otro firmware o host puede nombrar los controles y enviar sus valores y colores. Está descrito en
+el manual
+.
+
+SMK-37
+only: the wheels. GLO > MIDI OPTIONS > BEND (1 to 12 semitones) now also sets the range of the keyboard's own pitch wheel; it was fixed at 2. GLO > DEVICE SETUP, KNOB 4 WHEELS calibrates the two wheels without repeating the full panel calibration (see
+Calibration
+).
+Solo
+SMK-37
+: las ruedas. GLO > MIDI OPTIONS > BEND (1 a 12 semitonos) ahora también fija el rango de la rueda de pitch del propio teclado; antes era fijo, de 2. GLO > DEVICE SETUP, KNOB 4 WHEELS calibra las dos ruedas sin repetir toda la calibración del panel (mira
+Calibración
+).
+
+Sound fixes. Playing a note again while the one before still sounds no longer clicks (LADDER, POLYMOD, SUPERSAW, WAVE, STRINGS, BLADE, REED, LA, OPS4 and TINE presets). Changing preset under held notes lets the old sound's tail ring out instead of cutting it with a click. The PUNCH effects LOOP, STUTTER, REWIND, ECHO and FREEZE come in and go out without clicks, and INSERT on FLANGE or CHORUS comes on without a click. Known issue: eight PHASE presets still give a small jump in the sound when the same note is repeated.
+Arreglos de sonido. Tocar de nuevo una nota mientras la anterior sigue sonando ya no hace clic (presets de LADDER, POLYMOD, SUPERSAW, WAVE, STRINGS, BLADE, REED, LA, OPS4 y TINE). Al cambiar de preset con notas sostenidas, la cola del sonido anterior termina de sonar en vez de cortarse con un clic. Los efectos de PUNCH LOOP, STUTTER, REWIND, ECHO y FREEZE entran y salen sin clics, e INSERT en FLANGE o CHORUS entra sin clic. Problema conocido: ocho presets de PHASE todavía dan un pequeño salto en el sonido al repetir la misma nota.
+
+GROOVE > CLEAR asks first when other banks play the groove: on a USER groove shared with other banks it says how many (AGAIN: CLEAR, 2 BANKS). SAVE again erases it for all of them; any other control cancels.
+GROOVE > CLEAR pregunta antes cuando otros bancos tocan el groove: sobre un groove USER compartido con otros bancos dice cuántos son (AGAIN: CLEAR, 2 BANKS). SAVE otra vez lo borra para todos ellos; cualquier otro control cancela.
+
+For the
+FM-1
+, the
+SMK-37 Pro
+and the
+SMK-37 Elite
+.
+2.5:
+drum kits of your own (K1 to K16), a language for the screen loaded from the web editor, a backup that carries your drum tuning and kits, the last bank back at power-on, and a long list of sound fixes. Update straight from any version from 2.0 on: your banks, bank order, presets, grooves and settings are kept, with nothing to convert. Back up before returning to 2.4: its first save erases your user kits and the drum tuning of the banks that used them. All the changes are in the
+release notes
+.
+Para el
+FM-1
+, el
+SMK-37 Pro
+y el
+SMK-37 Elite
+.
+2.5:
+kits de batería propios (K1 a K16), un idioma para la pantalla que se carga desde el editor web, un respaldo que lleva tus afinaciones de batería y tus kits, el último banco de vuelta al encender, y una larga lista de arreglos de sonido. Actualiza directo desde cualquier versión a partir de la 2.0: tus bancos, el orden de bancos, los presets, los grooves y los ajustes se conservan, sin nada que convertir. Respalda antes de volver a la 2.4: su primer guardado borra tus kits de usuario y la afinación de batería de los bancos que los usaban. Todos los cambios están en las
+notas de la versión
+(en inglés).
+
+In 2.3.1: SAVE keeps what you see
+En la 2.3.1: SAVE guarda lo que ves
+
+SAVE held saves what is on the screen. On a preset's own pages, or on BANK PRESETS with the edited preset marked, it stores the preset (a factory one into the first free USER: PRESET SAVED AS U01), then saves the bank. Everywhere else it saves the bank, and says PRESET NOT STORED if an edit is left out.
+Mantener SAVE guarda lo que está en pantalla. En las páginas propias de un preset, o en BANK PRESETS con el preset editado marcado, guarda el preset (uno de fábrica va al primer USER libre: PRESET SAVED AS U01) y luego el banco. En el resto guarda el banco, y dice PRESET NOT STORED si queda una edición fuera.
+
+Messages you can read: they stay about a third longer, and questions stay until you can answer them.
+Mensajes que se alcanzan a leer: duran cerca de un tercio más, y las preguntas se quedan hasta que puedas responderlas.
+
+On the
+SMK-37
+, the GRID page's pads follow the screen: steps 1-8 on top, 9-16 below.
+En el
+SMK-37
+, los pads de la página GRID siguen la pantalla: pasos 1-8 arriba, 9-16 abajo.
+
+MIDI CC 120 (ALL SOUND OFF) also ends LATCH, and a panic on one channel releases only that channel. GLO's CLICK, TUNE and DUCK are saved about 2 s after you change them.
+El CC 120 MIDI (ALL SOUND OFF) también termina LATCH, y un pánico en un canal suelta solo ese canal. CLICK, TUNE y DUCK de GLO se guardan unos 2 s después de cambiarlos.
+
+Same data as 2.0 to 2.3: update straight from any of them, nothing to convert. All the changes are in the
+release notes
+.
+Los mismos datos de la 2.0 a la 2.3: actualiza directo desde cualquiera de ellas, sin nada que convertir. Todos los cambios están en las
+notas de la versión
+(en inglés).
+
+In 2.3: drums in fewer steps
+En la 2.3: la batería en menos pasos
+
+Three example banks on a new unit: MYGIRLS (pop, 104 BPM), MYATUN (rock, 100 BPM) and MYMILA (funk, 112 BPM), 15 presets each and the drums on: press PLAY and it plays. An update never adds them and never touches your banks.
+Tres bancos de ejemplo en un equipo nuevo: MYGIRLS (pop, 104 BPM), MYATUN (rock, 100 BPM) y MYMILA (funk, 112 BPM), 15 presets cada uno y la batería encendida: aprietas PLAY y suena. Una actualización nunca los agrega ni toca tus bancos.
+
+Drums in fewer steps: on GROOVE, choosing a groove loads it into the bank, with no LOAD and nothing to confirm. Edit the GRID and hold SAVE: the groove goes into a USER slot and the bank is saved in one go. SEQ walks GROOVE, GRID, KIT and DRUM.
+La batería en menos pasos: en GROOVE, elegir un groove lo carga en el banco, sin LOAD y sin confirmar. Edita la GRID y mantén SAVE: el groove queda en un espacio USER y el banco se guarda de una vez. SEQ recorre GROOVE, GRID, KIT y DRUM.
+
+Each kit keeps its own TUNE and DECAY, the same in every bank that uses it (up to 16 tuned kits, marked TUNED). Since 2.4, TUNE and DECAY belong to each bank.
+Cada kit guarda su propio TUNE y DECAY, igual en todos los bancos que lo usan (hasta 16 kits afinados, marcados TUNED). Desde la 2.4, TUNE y DECAY son de cada banco.
+
+GLO, page by page: the wheels only turn the page, a setting changes only with the knob under it, and GLO keeps what you set by itself.
+GLO, página por página: las ruedas solo pasan la página, un ajuste cambia solo con la perilla que tiene debajo, y GLO guarda solo lo que ajustas.
+
+Nothing lost without a word: changing bank or entering SHOW with an edited preset or drum grid asks first (NOT SAVED), and GROOVE's STORE and CLEAR wait until you stop (STOP TO STORE / STOP TO CLEAR).
+Nada se pierde sin aviso: cambiar de banco o entrar a SHOW con un preset o la grilla de batería editados pregunta antes (NOT SAVED), y STORE y CLEAR de GROOVE esperan a que detengas (STOP TO STORE / STOP TO CLEAR).
+
+The unit answers a DAW's MIDI panic (CC 123 and CC 120), and nothing saves itself during the COUNT IN, so the clicks are never cut.
+El equipo responde al pánico MIDI de un DAW (CC 123 y CC 120), y nada se guarda solo durante el COUNT IN, así que los clics nunca se cortan.
+
+A full backup in the editor keeps GLO's CLICK, TUNE and DUCK. The drums' TUNE and DECAY do not travel in the backup.
+El respaldo completo del editor guarda CLICK, TUNE y DUCK de GLO. TUNE y DECAY de la batería no viajan en el respaldo.
+
+For the
+FM-1
+, the
+SMK-37 Pro
+and the
+SMK-37 Elite
+. Banks, bank orders and backups from 2.0, 2.0.1 and 2.2 load as they are: there is nothing to convert. Back up before returning to 2.2: with a kit tuned, 2.2 resets the SYN drum kits and the MIDI settings. All the changes are in the
+release notes
+.
+Para el
+FM-1
+, el
+SMK-37 Pro
+y el
+SMK-37 Elite
+. Los bancos, el orden de bancos y los respaldos de la 2.0, la 2.0.1 y la 2.2 se cargan tal como están: no hay nada que convertir. Respalda antes de volver a la 2.2: con un kit afinado, la 2.2 repone los kits de batería SYN y los ajustes MIDI. Todos los cambios están en las
+notas de la versión
+(en inglés).
+
+In 2.2: presets first
+En la 2.2: primero los presets
+
+SAVE on STAGE opens BANK PRESETS, the bank's 16 presets, with the cursor on the one that plays. SAVE again edits it. STAGE's help line says so: SAVE: BANK PRESETS.
+SAVE en STAGE abre BANK PRESETS (presets del banco), los 16 presets del banco, con el cursor en el que suena. SAVE de nuevo lo edita. La línea de ayuda de STAGE lo dice: SAVE: BANK PRESETS.
+
+Four list pages, turned with SELECT (K2 or < > on the
+SMK-37
+): BANK PRESETS 1/4, BANKS 2/4, ALL PRESETS 3/4 (every preset: KNOB 1 plays each one, SAVE puts it in the bank) and BANK ORDER 4/4 (the order of the show). SAVE on a bank loads it and opens its pages: BANK, NAME, DRUMS, LAYER and MIX.
+Cuatro páginas de listas, que se pasan con SELECT (K2 o < > en el
+SMK-37
+): BANK PRESETS 1/4, BANKS 2/4, ALL PRESETS 3/4 (todos los presets: KNOB 1 hace sonar cada uno, SAVE lo pone en el banco) y BANK ORDER 4/4 (el orden del show). SAVE sobre un banco lo carga y abre sus páginas: BANK, NAME, DRUMS, LAYER y MIX.
+
+One word for each thing: PRESET (was SOUND), BANK (was SONG) and BANK ORDER (was SETLIST). A bank can be a song: it keeps its tempo, key and drums. The NAMES setting (SONGS / BANKS) is no longer needed.
+Una palabra para cada cosa: PRESET (antes SOUND), BANK (antes SONG) y BANK ORDER (antes SETLIST). Un banco puede ser una canción: guarda su tempo, su tonalidad y su batería. El ajuste NAMES (SONGS / BANKS) ya no hace falta.
+
+On STAGE, the PRESETS wheel (K3 on the
+SMK-37
+) changes the preset for three steps in a row; the fourth shows the list. In rehearsal, SELECT (K2) changes bank at once; with unsaved changes, NOT SAVED asks first. In SHOW, HOME opens BANK ORDER.
+En STAGE, la rueda PRESETS (K3 en el
+SMK-37
+) cambia el preset en tres pasos seguidos; el cuarto muestra la lista. En ensayo, SELECT (K2) cambia de banco al instante; si hay cambios sin guardar, primero pregunta NOT SAVED. En SHOW, HOME abre BANK ORDER.
+
+STAGE reads from a metre away: the bank big in its colour, the tempo in white, the preset in large black letters on an amber band, the four knobs FILTER, SPACE, DUST and PUNCH under it, and the previous and next banks in their colours. SHOW shows PCH, DRP and LAT in three large boxes. On the
+SMK-37
+, an icon shows the pad mode.
+STAGE se lee a un metro: el banco en grande en su color, el tempo en blanco, el preset en letra negra grande sobre una franja ámbar, las cuatro perillas FILTER, SPACE, DUST y PUNCH debajo, y los bancos anterior y siguiente en sus colores. SHOW muestra PCH, DRP y LAT en tres casillas grandes. En el
+SMK-37
+, un icono muestra el modo de pads.
+
+Tuned for the stage: no clicks when you move a control live. Sends, SPACE, DUST, FILTER, drums, delay, USB mute, FLANGER, each engine's own knobs (DRIVE, filter TYPE, ENV and LFO amounts), the reverb's SIZE and DAMP, the chorus DEPTH and a bank change with the knobs up glide, smoothed sample by sample. Changing bank while you play, count in or in SHOW writes nothing to memory: your edits are saved after you stop.
+Afinado para el escenario: sin clics al mover un control en vivo. Envíos, SPACE, DUST, FILTER, batería, delay, mute USB, FLANGER, las perillas propias de cada motor (DRIVE, TYPE del filtro, cantidades de ENV y LFO), SIZE y DAMP de la reverb, DEPTH del chorus y el cambio de banco con las perillas arriba se deslizan, suavizados muestra a muestra. Cambiar de banco mientras tocas, en la cuenta previa o en SHOW no escribe nada en la memoria: tus cambios se guardan al detener.
+
+Still here from 2.0.1: ALGORITHM sets the tempo on STAGE in REH, the
+SMK-37
+'s ENGINE pad mode, and SEQ opens the bank's own groove.
+Sigue desde la 2.0.1: ALGORITHM ajusta el tempo en STAGE en REH, el modo de pads ENGINE del
+SMK-37
+, y SEQ abre el groove del propio banco.
+
+Since 2.0
+Desde la 2.0
+
+The first screen shows the presets you play, not T1, T2 and T3.
+La pantalla principal muestra los presets que tocas, no T1, T2 y T3.
+
+Sixteen presets per bank, with LAYER and LATCH.
+Dieciséis presets por banco, con LAYER y LATCH.
+
+Every bank has its own drums: its groove and its kit.
+Cada banco tiene su propia batería: su groove y su kit.
+
+The FM6 algorithm is drawn on the unit's screen.
+El algoritmo FM6 se dibuja en la pantalla del equipo.
+
+New artwork and a new screen font, distinct from SLOOP.
+Nueva imagen y nueva tipografía de pantalla, distintas de SLOOP.
+
+A redesigned
+web editor
+, with graphics for each engine: design your show bank by bank, preset by preset, gesture by gesture.
+Un
+editor web
+rediseñado, con gráficos por motor: diseña tu show banco a banco, preset a preset, gesto a gesto.
+
+LIVEnPERF for the VIBE FM, as a native Vibe, since 2.0. The VIBE FM is in production and not on sale yet; today LIVEnPERF runs on it in the
+Playground
+and as a DAW plugin (beta).
+LIVEnPERF para la VIBE FM, como Vibe nativa, desde la 2.0. La VIBE FM está en producción y aún no se vende; hoy LIVEnPERF funciona en ella en el
+Playground
+y como plugin de DAW (beta).
+
+Install it from the
+web installer
+. Back up your unit first: a 2.x backup cannot be restored on 1.x.
+Instálala desde el
+instalador web
+. Respalda el equipo antes: un respaldo de 2.x no se puede restaurar en la 1.x.
+
+In development (no release dates)
+En desarrollo (sin fechas de publicación)
+
+REZO, a physical-modelling engine. Prototype, not released.
+REZO, un motor de modelado físico. Prototipo, no publicado.
+
+A Linux image for the Orange Pi Zero 2W, and a case design. Not released.
+Una imagen Linux para el Orange Pi Zero 2W, y un diseño de caja. No publicados.
+
+The team
+El equipo
+
+LIVEnPERF is developed by specialized roles: core firmware, port development, Linux image, layout, UX, product, web, DevOps, QA, audit and marketing.
+LIVEnPERF se desarrolla con roles especializados: firmware central, desarrollo de ports, imagen Linux, diseño de placa, UX, producto, web, DevOps, QA, auditoría y marketing.
+
+Known problems
+Problemas conocidos
+
+Known in LIVEnPERF 2.7.2 on the
+FM-1
+and the
+SMK-37
+. We are working on them for a later version.
+Conocidos en LIVEnPERF 2.7.2 en el
+FM-1
+y el
+SMK-37
+. Se trabaja en ellos para una versión posterior.
+
+Starting a USB recording at maximum load (SMK-37).
+Empezar a grabar por USB con carga máxima (SMK-37).
+
+With a very heavy sound, eight notes, the drums and KILL MID at once, the sound may cut out for an instant in the first second of the recording, and one or two notes may drop. In our tests of 2.7 on the SMK-37 Pro it happened in 9 of 60 starts, once at most in each, and in none of 20 at a normal load. At that same maximum load, 2.6.2 cut out in 13 of 60, when the chord was struck.
+Con un sonido muy pesado, ocho notas, la batería y KILL MID a la vez, el sonido puede cortarse un instante en el primer segundo de la grabación, y pueden perderse una o dos notas. En nuestras pruebas de la 2.7 en el SMK-37 Pro ocurrió en 9 de 60 inicios, una vez como máximo en cada uno, y en ninguno de 20 con carga normal. Con esa misma carga máxima, la 2.6.2 se cortó en 13 de 60, al tocar el acorde.
+
+USB recording at 48 kHz.
+Grabación USB a 48 kHz.
+
+At 48 kHz, a very heavy sound with drums and a PUNCH effect may record with dropouts. Measured on the SMK-37 Pro; not measured on the FM-1. The factory setting is 44.1 kHz.
+A 48 kHz, un sonido muy pesado con batería y un efecto PUNCH puede quedar grabado con cortes. Medido en el SMK-37 Pro; sin medir en la FM-1. De fábrica viene en 44.1 kHz.
+
+Saving while stopped, in rehearsal.
+Guardar con la música detenida, en ensayo.
+
+A note played at the moment the unit saves your last change may click or cut out for an instant. It does not happen in SHOW or during PLAY.
+Una nota tocada en el momento en que el equipo guarda tu último cambio puede sonar con un clic o cortarse un instante. No ocurre en SHOW ni durante PLAY.
+
+SMK-37, ENGINE pads on J-PRO.
+SMK-37, pads ENGINE en J-PRO.
+
+With SAW and PULSE both on in OSC A, pads 1 and 2 light up but do not change the sound. Pad 8 (POLY MOD) does nothing audible on a sound with no POLY MOD destination on, such as POLY BRASS or POLY PAD.
+Con SAW y PULSE encendidos a la vez en OSC A, los pads 1 y 2 se encienden pero no cambian el sonido. El pad 8 (POLY MOD) no produce cambios audibles en un sonido sin destinos de POLY MOD activos, como POLY BRASS o POLY PAD.
+
+SAVE light in SHOW.
+Luz de SAVE en SHOW.
+
+The SAVE light stays off in SHOW although the button works.
+La luz de SAVE queda apagada en SHOW aunque el botón funciona.
+
+J-PRO, LFO page.
+J-PRO, página LFO.
+
+After a shape is set on the J-PRO panel, WAVE on the LFO page shows -- and has no effect on that sound.
+Después de definir una forma en el panel J-PRO, WAVE en la página LFO muestra -- y no tiene efecto en ese sonido.
+
+SHOW may open on BANK ORDER when HOME is let go. Tap HOME to go to the stage screen.
+SHOW puede abrir en BANK ORDER al soltar HOME. Un toque a HOME lleva a la pantalla del escenario.
+
+2.7.2 release notes
+.
+Notas de la versión 2.7.2
+(en inglés).
+
+Try it today
+Pruébalo hoy
+
+LIVEnPERF runs in the emulator, and installs on the
+FM-1
+, the
+SMK-37 Pro
+and the
+SMK-37 Elite
+.
+Version 2.7.2 is the current version:
+release notes
+and
+known problems
+.
+LIVEnPERF funciona en el emulador, y se instala en el
+FM-1
+, el
+SMK-37 Pro
+y el
+SMK-37 Elite
+.
+La versión 2.7.2 es la actual:
+notas de la versión
+(en inglés) y
+problemas conocidos
+.
+
+1
+Play
+Toca
+Open the emulator: same firmware, computer keyboard as keys, what you save stays in your browser.
+Abre el emulador: el mismo firmware, el teclado del computador como teclas, y lo que guardes queda en tu navegador.
+Open the emulator
+Abrir el emulador
+
+2
+Learn
+Aprende
+The manual explains every screen, in English and Spanish, with a navigation map.
+El manual explica cada pantalla, en inglés y en español, con un mapa de navegación.
+Manual
+Manual
+
+Quick-start sheet
+Inicio rápido
+
+3
+Edit
+Edita
+The web editor, in Chrome or Edge on a computer: your bank order, banks, presets and samples, and full backups, with the unit connected by USB.
+El editor web, en Chrome o Edge en un computador: tu orden de bancos, bancos, presets y samples, y respaldos completos, con el equipo conectado por USB.
+Open the editor
+Abrir el editor
+
+4
+Install it on your unit
+Instálalo en tu equipo
+Install it from the browser on the
+FM-1
+, the
+SMK-37 Pro
+or the
+SMK-37 Elite
+(Chrome or Edge on a computer), and report what you find on GitHub. Read the manual's install section first.
+Instálalo desde el navegador en el
+FM-1
+, el
+SMK-37 Pro
+o el
+SMK-37 Elite
+(Chrome o Edge en un computador), y reporta lo que encuentres en GitHub. Lee antes la sección de instalación del manual.
+Open the installer
+Abrir el instalador
+
+How to install
+Cómo instalar
+
+New address since 8 December: what the browser saved at jimmhyaraya.github.io stays there; the unit keeps everything.
+Dirección nueva desde el 8 de diciembre: lo guardado en el navegador en jimmhyaraya.github.io queda allá; el equipo conserva todo.
+
+Three devices, one firmware
+Tres equipos, un firmware
+
+M-VAVE FM-1
+·
+compact and battery powered: 27 keys, four knobs and a TRS MIDI input for a keyboard and a pedalboard.
+compacto y a batería: 27 teclas, cuatro perillas y una entrada MIDI TRS para un teclado y una pedalera.
+
+M-VAVE SMK-37 Pro
+
+and
+y
+
+SMK-37 Elite
+·
+the same screens, engines and presets, with 37 keys, 16 pressure-sensitive pads, 4 faders and 8 endless knobs for the stage. Its hardware layer builds on Snoop37 by genkigenki (GPL-3.0).
+las mismas pantallas, motores y presets, con 37 teclas, 16 pads sensibles a la presión, 4 faders y 8 perillas sin fin para el escenario. Su capa de hardware se basa en Snoop37 de genkigenki (GPL-3.0).
+
+VIBE FM
+·
+in production and not on sale yet. LIVEnPERF 2.3 runs on it as a native Vibe in the
+Playground
+and as a DAW plugin, with nothing to install on a unit; see the
+quick start
+, pages 4 and 5.
+en producción y aún no se vende. LIVEnPERF 2.3 funciona en ella como Vibe nativa en el
+Playground
+y como plugin de DAW, sin instalar nada en un equipo; ver el
+inicio rápido
+, páginas 4 y 5.
+
+Unofficial firmware, at your own risk.
+Keep the unit connected until the installer says it has finished. On the SMK-37, an interrupted LIVEnPERF update resumes at the next power-on. Last resort: a rescue cable (Seeed XIAO
+RP2040
+with
+FM-1
+Transporter
+), see
+how to recover a unit
+.
+Firmware no oficial, bajo tu propio riesgo.
+Mantén el equipo conectado hasta que el instalador diga que terminó. En el SMK-37, una actualización de LIVEnPERF cortada se retoma al volver a encender. Último recurso: un cable de rescate (Seeed XIAO
+RP2040
+con
+FM-1
+Transporter
+), ver
+cómo recuperar un equipo
+.
+
+Free software under
+GPL-3.0
+. Built on
+SLOOP
+by isod89 and
+Felucca
+by Leo Kuroshita / Hügelton Instruments; the sound engine is theirs.
+Software libre bajo
+GPL-3.0
+. Basado en
+SLOOP
+de isod89 y
+Felucca
+de Leo Kuroshita / Hügelton Instruments; el motor de sonido es de ellos.
+
+M-VAVE
+,
+FM-1
+and
+SMK-37
+are trademarks of their owners;
+VIBE FM
+is a trademark of its owner. LIVEnPERF is not affiliated with
+M-VAVE
+or with the makers of the
+VIBE FM
+.
+M-VAVE
+,
+FM-1
+y
+SMK-37
+son marcas de sus dueños;
+VIBE FM
+es marca de su titular. LIVEnPERF no tiene relación con
+M-VAVE
+ni con los creadores de la
+VIBE FM
+.
+·
+GitHub

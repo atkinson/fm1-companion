@@ -1,0 +1,232 @@
+Source: https://mammothcheese.github.io/obscuraline/guide.html
+Firmware: Obscura Line (obscuraline)
+Licence: GPL-3.0
+
+OBSCURA LINE guide
+
+OBSCURA
+LINE
+
+23:47
+NOW
+DEPARTURE
+NEXT
+CONTROLS
+0.0 km
+
+Controls
+
+The map
+
+Driving
+
+Stations
+
+Rides
+
+Play in browser
+
+Get it
+
+An M-VAVE FM-1 GAME
+
+Obscura
+
+Line
+
+Blending driving, mechanical puzzles, synth jams and rhythm games, OBSCURA LINE is mysterious railway adventure designed for the unique FM-1 hardware. Journey around a synthwave loop, repair forgotten machines through sound and logic, and uncover the mystery at its heart.
+
+OBSCURA LINE
+SERVICE 2347
+
+YOUR FM-1 →
+HEART OF THE LOOP
+
+The Firmware Hub
+Download on GitHub
+
+PLATFORM
+FM-1
+ADMIT ONE
+
+Controls
+The map
+
+Driving the train
+Stations
+The rides
+Beyond the loop
+
+Controls that work everywhere
+
+Most controls are explained in the game as you meet them. These few work everywhere.
+
+PLAY
+go on: start, next page, confirm
+
+HOME
+back to the map (twice: the title)
+
+SAVE
+held
+skip a puzzle or drive you're stuck on
+
+EDIT
+show the instruction card again
+
+any knob
+on the map, choose a station or a line
+
+MASTER
+volume
+
+The lit buttons are the ones that do something.
+Each puzzle's card lists its own controls, and the bar at the bottom of the screen reminds you.
+
+The map
+
+Where you choose stations and lines, and see your grades.
+
+Turn any knob to step through the stations you've reached and the lines out of them.
+PLAY
+plays a station's puzzles, or drives a line.
+
+Solve a station's puzzles to
+restore
+it, and the next line opens.
+
+FX
+shows the train's blueprint: the parts you've restored and the button each one uses.
+
+Each restored station opens the next line.
+
+Driving the train
+four things to know
+
+Before your first drive, the game shows you the basics on four cards. Here they are, with a little more.
+
+1 · Wake the cab
+
+Every drive starts with the cab's start-up. The screen tells you each step:
+
+PLAY
+powers on, and the lamps light one by one.
+
+The cab sings a short phrase.
+Play it back
+on the keys, the right notes in order.
+
+SEQ
+sets the reverser forward, then
+ARP
+closes the doors.
+
+Missed the phrase?
+
+PLAY
+hears it again. After a couple of wrong tries, the next key blinks.
+
+2 · Power and brake
+
+One knob drives the train:
+PRESETS
+.
+
+Turn it
+right
+for power on five notches.
+
+Turn it
+left
+for the brake on eight notches. The last is the emergency brake, which costs a point in scoring.
+
+In the middle, the train coasts.
+
+Brake early and gently.
+A train is heavy: it carries on much further than you expect.
+
+3 · Speed limits and the stop
+
+The round sign is the
+speed limit
+. The small numbers beside it show the next limit and how far away it is.
+
+Near the end, the metres count down to the
+marker
+. Stop with the front of the train on it: the closer, the better.
+
+Once you have the pocket watch, there's a timetable too: arrive on time for more points.
+
+At the platform
+you get a score for the stop, the time and what happened on the way, graded F to S. Drive any line again to beat it.
+
+Try it: stop on the mark
+
+Coming into a platform at 50 km/h. Brake so the front stops on the marker: start braking around 200 m out.
+←
+
+→
+or the buttons move the controller, like
+PRESETS
+. The train and the grades are the game's own.
+
+◀ BRAKE
+POWER ▶
+
+DEPART AGAIN
+
+4 · The train grows as you go
+
+Puzzles give back parts of the train. Each one brings something to do on the way, and a point for doing it:
+
+REC
+horn
+a fox or people on the line ahead
+
+SEL
+call
+yellow speed boards: point and call
+
+ARP
+whistle
+W boards, before tunnels and bridges
+
+FX
+dimmer
+a train coming the other way
+
+The synth:
+once the cab's synth is back, the keys play along. In a
+synth break
+the line holds your speed while you play on the beat. Later,
+SEQ
+changes its voice.
+
+Twelve stations, twelve puzzles
+
+At every station something has stopped working. Each puzzle opens with a card that says what to do and which controls it uses.
+
+Most are solved by ear as much as by eye: listen for clicks, beats, throbs and tunes.
+
+Some give hints if you take a while.
+
+Truly stuck? Hold
+SAVE
+to watch the answer play out.
+
+The rides
+
+Two lines are rhythm games instead of drives.
+
+You can't fail a ride; how close you are sets your grade.
+
+Something
+beats
+beneath it all
+
+Drive the whole loop to find out the mystery.
+
+Finish the game to unlock two more modes.
+
+OBSCURA LINE by MammothCheese, an Eastlake Games production · built on Dinghy (zvenson), on Felucca's platform (Leo Kuroshita, Hugelton Instruments) and SLOOP (isod89) · open source, GPL-3.0 · get it from
+The Firmware Hub

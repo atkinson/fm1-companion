@@ -1,0 +1,161 @@
+Source: https://owimahn.de/the-theremin-files/#fm1
+Firmware: The Theremin Files (thethereminfiles)
+Licence: MIT
+
+The Theremin Files – Owi Mahn
+
+/" title="owi mahn" rel="home">owi mahn
+
+contemporary
+
+The Theremin Files
+– Clara muss Iwor aus Area 51 befreien und das Hypertheremin zerstören. Zwei Spiele in einem: die Originalversion mit 4 Leveln und die Version mit 12 Leveln tief unter die Erde – auf dem Startbildschirm mit TAB umblättern.
+
+KLICKEN ZUM SPIELEN
+
+Vollbild
+
+← → / A D
+laufen
+
+↑ ↓ / W S
+Leiter klettern
+
+Leertaste
+springen (länger drücken = höher)
+
+Enter
+Start / weiter
+
+H · R · M · L
+Home · Level neu starten · Ton an/aus · Sprache wechseln
+
+Auf dem Synthesizer FM-1 spielen
+
+The Theremin Files gibt es auch als Firmware für den Synthesizer M-VAVE FM-1. Gespielt wird auf den Klaviertasten, die Musik läuft live auf der FM-Klangmaschine, in acht Stilen von Game bis Exotica. Beide Fassungen sind drin, mit 4 und mit 12 Leveln, auf Englisch.
+
+Installieren
+
+Du brauchst einen M-VAVE FM-1 (nicht den SMK-37), ein USB-Kabel, das auch Daten überträgt, und einen Computer mit Chrome oder Edge.
+
+Sichere zuerst deine Arbeit.
+Das Spiel ersetzt die Firmware, die jetzt auf dem FM-1 läuft. Was dort gespeichert ist, kann dabei verloren gehen.
+
+Lade den FM-1 auf. Läuft darauf eine Originalfirmware vor V15, bring sie zuerst mit
+M-VAVEs Updater
+auf V15 oder neuer.
+
+Verbinde den eingeschalteten FM-1 direkt mit dem Computer und schließe andere Programme, die MIDI benutzen.
+
+Drück den Knopf und erlaube dem Browser den Zugriff auf MIDI-Geräte.
+
+The Theremin Files für den FM-1, v0.07
+, frühe Testversion
+
+Auf dem FM-1 installieren
+
+Zieh das Kabel nicht ab und schalte den FM-1 nicht aus, bis hier „Fertig“ steht. Das kann einige Minuten dauern.
+
+Der Installer braucht JavaScript.
+
+Heißt der FM-1 am Computer anders?
+
+Steht er in dieser Liste, drück daneben auf „Versuchen“.
+
+Bricht die Installation ab, steck das Kabel neu an und drück den Knopf noch einmal. Der FM-1 wartet so lange. Die Installation geschieht auf eigene Gefahr und ohne Gewähr. Das Spiel hat mit M-VAVE nichts zu tun.
+Firmware herunterladen
+(ZIP).
+
+Bedienung am FM-1
+
+F und A
+nach links und rechts laufen
+
+Erste drei schwarze Tasten, G
+Leiter hoch, Leiter runter
+
+Alle Tasten ab C
+springen, länger drücken springt höher
+
+PLAY, HOME
+starten und Pause, zurück
+
+SELECT
+Level wählen
+
+OCT − und OCT +
+im Startbild: 4 Level oder 12 Level
+
+PRESET
+Musikstil: Game, Ambient, House, Techno, Synthwave, Reggae, Jazz, Exotica
+
+KNOB 1 bis 4
+Klang, Tonlänge, Hall und Echo, Bildgröße
+
+GLO
+Musik an oder aus
+
+Zurück zu einer anderen Firmware
+
+OM-2
+und
+OM-1
+installierst du über ihre eigenen Seiten. Für die Originalfirmware:
+
+FM-1.fwsc von M-VAVE
+herunterladen.
+
+Die Datei hier auswählen:
+
+Originalfirmware installieren
+
+Startet gar nichts mehr: Halte REC beim Einschalten gedrückt und öffne die
+Rettungsseite des Firmware Hub
+(englisch).
+
+Unter dem Spiel arbeiten fm1-base (Charles Vestal) und felucca-bsp (Leo Kuroshita, Hügelton Instruments), beide MPL-2.0. FM-Klänge aus M-VAVEs Werksbank (fm1_open), Hüllkurven nach msfa und Dexed, beide Apache-2.0. Startwerte des Bildschirms aus h1 (Jake Handy, MIT).
+
+Vor dem Installieren
+Das Installieren kann löschen, was auf dem FM-1 gespeichert ist.
+Ich habe meine Arbeit gesichert oder brauche nichts davon.
+Abbrechen
+Installieren
+
+The Theremin Files
+
+Written by
+adminowi
+.
+Posted on
+2. Dezember 2026
+.
+
+FM-1
+Vita
+Impressum
+Datenschutz
+The Theremin Files
+Data Art
+Monsters and Lemons
+éclat+
+Contact
+
+owi mahn
+
+0176-63220291
+
+email@owimahn.de
+
+All content is © owi mahn
+
+|
+
+WordPress 7.1.5
+
+|
+
+Sandbox
+
+|
+
+Neutica

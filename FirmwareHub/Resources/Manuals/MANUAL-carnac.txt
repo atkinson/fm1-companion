@@ -1,0 +1,469 @@
+Source: https://owenkirby.github.io/carnac-os/guide/
+Firmware: Carnac OS (carnac)
+Licence: GPL-3.0
+
+Carnac Button Guide
+
+CARNAC
+MANUAL
+
+THEME
+
+<
+
+SAMHAIN
+
+>
+
+CARNAC
+
+What every button on the FM1 does, drawn in the screen's own runes and stones.
+
+Most buttons open a page. Press the same button again for its next page. The letters below find each control on the drawing. THEME, top right, repaints this manual in any palette from GLOBAL > THEME.
+
+THE PANEL
+A-K
+
+A
+MASTER
+Volume. The one knob no page uses.
+
+B
+SELECT
+Moves the cursor up and down the page.
+
+C
+PRESETS
+Loads the next saved patch, performance, sequence or arp.
+
+D
+ALGORITHM
+Changes the value under the cursor.
+
+E
+OCT- / OCT+
+Octave down / up. Held with HOME, SAVE or a key, a second job.
+
+F
+SCREEN
+The open page, its rows, the moon (battery).
+
+G
+KNOBS 1-4
+Follow the page. Their names are on the screen.
+
+H
+SOUND BUTTONS
+FX SEL ENV LFO EDIT GLO shape the sound.
+
+I
+HOME SAVE ARP SEQ
+The performance, saving, arp and sequencer.
+
+J
+PLAY / REC
+Start, stop, and record into the SEQ or ARP.
+
+K
+KEYS
+Play notes. On SEQ and ARP some become steps and switches.
+
+THE SOUND BUTTONS
+H
+
+Each press moves to the next stone in the row, and after the last one back to the first. Only the button of the open page lights. These pages edit the layer you have picked on HOME.
+
+OSC 1
+OSC 2
+ATTACK
+OSC MIX
+BACK TO OSC 1
+
+OSC 1
+WAVE SCAN
+OCTAVE
+FINE TUNE
+PITCH MOD
+
+Outlined stones show only on some voices: OSC 2 on DUAL OSC and STACK, ATTACK on STRIKE.
+
+FILTER 1
+FILTER 2
+FILTER MIX
+BACK TO FILTER 1
+
+FILTER
+TYPE MORPH
+CUTOFF
+RESONANCE
+MOD AMOUNT
+
+FILTER 2 on DUAL FILTER and STACK voices. FILTER MIX on those and BINAURAL.
+
+ENV 1
+ENV 2
+ENV 3
+BACK TO ENV 1
+
+ATTACK
+DECAY
+SUSTAIN
+RELEASE
+
+LFO 1
+LFO 2
+LFO 3
+BACK TO LFO 1
+
+SHAPE
+RATE
+DELAY
+FADE
+
+MOD 1
+MOD 2
+MOD 3
+BACK TO MOD 1
+
+Each MOD page is one modulation slot, drawn as a ring of destination stones. Turn a destination's amount to route the slot to it.
+
+AMP
+EFFECTS
+BACK TO AMP
+
+AMP
+DRIVE
+AMP MOD
+DELAY SEND
+REVERB SEND
+
+EFFECTS
+DELAY TIME
+DELAY FDBK
+REVERB TIME
+REVERB DAMP
+
+One press flips between the sends and the effects they feed.
+
+THE ENCODERS
+B C D
+
+SELECT, THEN ALGORITHM
+
+SELECT
+
+L1 FLT1
+MULTI
+
+TYPE MORPH
+40
+
+CUTOFF
+84
+
+RESONANCE
+22
+
+MOD AMOUNT
++12
+
+MORPH MOD
+0
+
+ALGORITHM
+
+SELECT
+moves the lit row. Dim rows are skipped.
+
+ALGORITHM
+changes the lit row's value. While it turns, a large tablet shows the row and its value. The tablet goes away 1.5 s after you stop.
+
+PRESETS LOADS WHAT THE PAGE IS ABOUT
+
+Each click steps to the next saved slot and loads it at once. A list of names stays up 2 s after the last click.
+
+ON THIS PAGE
+PRESETS LOADS
+
+SOUND PAGES
+A PATCH, INTO THE PICKED LAYER
+
+HOME
+A WHOLE PERFORMANCE
+
+SEQ
+A SEQUENCE
+
+ARP
+AN ARP PATTERN
+
+While HOME is held PRESETS does nothing, so a slip of the hand loads nothing.
+
+HOME
+I
+
+LAYER
+ZONES
+PERF
+GLOBAL
+BACK TO LAYER
+
+PAGE
+KNOBS
+WHAT IT IS
+
+LAYER
+VELOCITY, MOD WHEEL, CC1, PORTA
+The layer you are editing.
+
+ZONES
+SPLIT, FADE, VEL SPLIT, VEL FADE
+Where the layers meet. DUAL and SPLIT only.
+
+PERF
+L1 PATCH, L2 PATCH, SEQ LINK, ARP LINK
+What the performance holds.
+
+GLOBAL
+TUNE, CURVE, CLOCK, TEMPO
+The instrument, not the sound. THEME is here.
+
+A PERFORMANCE IS A DOLMEN
+
+The capstone is the performance. It rests on four pillars: the two patches, the sequence and the arp. A pillar grows with how far its part is from the factory one. On a SINGL performance the layer 2 pillar lies in rubble.
+
+HOLD HOME TO PICK THE LAYER
+
+HELD +
+
+< OCT-  L1
+L2  OCT+ >
+
+Hold
+HOME
+and this strip appears at the foot of the screen.
+OCT-
+picks layer 1,
+OCT+
+layer 2. The picked layer's OCT button lights and the other one flashes. In DUAL the keys then play the picked layer. Used like this, HOME does not change the page when you let go.
+
+SAVE
+I
+
+THREE MOVES
+
+Press
+SAVE
+. The save page opens on what the page you came from holds: a sound page the picked layer's PATCH, HOME the PERFORMANCE, SEQ the SEQUENCE, ARP the ARP.
+
+Turn
+ALGORITHM
+or knob 2 to choose the slot. Knobs 3 and 4 write the name on a keyboard of runes.
+
+Press
+SAVE
+again while it flashes. You go back to the page you came from.
+
+READ THE MOON
+
+FULL MOON: EMPTY
+
+CRESCENT: OVERWRITES
+
+The bank is a hill of slots, a mark for each one in use. The chosen slot is a stone. An empty slot saves at once. A used one asks first:
+
+OVERWRITE?
+SLOT 024  OLD DUSK
+NO
+YES
+
+Turn ALGORITHM to YES and press SAVE.
+
+COPY AND PASTE: HOLD SAVE
+
+< OCT-  COPY PATCH
+PASTE  OCT+ >
+
+Hold
+SAVE
++
+OCT-
+to copy what SAVE would save here.
+
+Hold
+SAVE
++
+OCT+
+to paste it over the current one. The save page opens and asks PASTE? first.
+
+128 patch slots. 32 each of performances, sequences and arps.
+
+SEQ
+I K
+
+On the SEQ page the 16 white keys are the 16 steps of the lane on screen. Each step is a stone that grows with its value. Press
+SEQ
+again for the next lane.
+
+IN THE PICTURE
+MEANS
+
+BRIGHTEST STONE
+THE PLAYHEAD
+
+LIT STONES 5-8
+THE FOUR STEPS ON KNOBS 1-4
+
+CAPSTONE 9-10
+A TIE: STEP 9 RINGS ON
+
+CRUMBLING STONE
+A MUTED STEP
+
+GRASS
+THE LOOP. DIM STONES PLAY NOT
+
+EDIT STEPS
+
+Tap a white key: that step and the three after it go on knobs 1-4 (from 13 on, steps 13-16).
+
+The knobs set those steps: a note, or the lane's value.
+
+SELECT
+walks the steps four at a time, then the settings at the foot of the screen: scale, root, mode, target.
+
+The black keys are silent here.
+
+LOOP AND RECORD
+
+Hold
+OCT-
++ a white key: the loop starts on that step.
+
+Hold
+OCT+
++ a white key: the loop ends on that step.
+
+A tap of OCT- / OCT+ with no key still moves the octave.
+
+REC
+: step record. The keys play as usual and write into the record step. Hold keys together for a chord of up to 4 notes.
+
+ARP
+I K
+
+On the ARP page the keyboard splits. The low 13 keys play chords. The white keys above are the pattern's 8 steps, and the black keys between them are switches.
+
+CHORDS AND STEPS
+
+Hold a chord key to hear its chord arpeggiated. While the ARP plays, a chord key moves the pattern to its key.
+
+Hold a step key + a chord key: the chord goes into that step, with the four knob settings.
+
+Hold a step key + turn a knob: that step changes at once.
+
+Knobs: RATE, OCTAVE, STYLE, RHYTHM.
+
+THE SWITCHES
+
+LATCH
+THE ARP PLAYS ON AFTER YOU LET GO
+
+TIE + STEP
+THE CHORD BEFORE RINGS ON
+
+CLEAR + STEP
+THE STEP RESTS
+
+COPY + STEPS
+FIRST TAPPED IS COPIED TO THE REST
+
+ACCENT + STEP
+ACCENT ON OR OFF
+
+REC
+CHORD KEYS RECORD INTO STEPS 1, 2, 3...
+
+PLAY, REC, OCTAVE
+J E
+
+PLAY FOLLOWS THE PAGE
+
+ON SEQ
+STARTS OR STOPS THE SEQUENCER
+
+ON ARP
+STARTS OR STOPS THE ARP
+
+ANYWHERE ELSE
+BOTH
+
+If one already plays, the other waits for its next bar, so the two stay in time.
+
+REC RECORDS INTO THE PAGE
+
+ON SEQ
+STEP RECORD ON / OFF
+
+ON ARP
+CHORD RECORD ARMED / OFF
+
+PLAY lights green while playing and red while recording.
+
+A tap moves the keys down or up an octave, three each way. The button stays lit while you are off the middle octave, where the keys run F3 to G5.
+
+LIGHTS AND HOLDS
+ALL
+
+The lit button is the page on screen. The rest stay dark.
+
+Green: playing. Red: recording.
+
+Flashing: a press of SAVE saves now.
+
+The moon on every page is the battery: new when empty, full when full, a ring of stars on USB power.
+
+EVERY HOLD
+
+HOLD
+PRESS
+DOES
+
+HOME
+OCT- / OCT+
+EDIT LAYER 1 / 2
+
+SAVE
+OCT-
+COPY
+
+SAVE
+OCT+
+PASTE (ASKS FIRST)
+
+OCT- ON SEQ
+A WHITE KEY
+LOOP STARTS THERE
+
+OCT+ ON SEQ
+A WHITE KEY
+LOOP ENDS THERE
+
+A STEP ON ARP
+CHORD KEY / KNOB
+WRITE INTO THE STEP
+
+OCT- + OCT+
+AT POWER-ON
+HARDWARE CALIBRATION
+
+OCT- + OCT+
+FOR 5 S
+CHIP RESCUE MODE (RECOVERY ONLY)
+
+After two failed starts the FM1 opens SAFE MODE: no sound, USB on, so the web installer still reaches it. PLAY tries again.
+
+THE FULL MANUAL
+·
+CARNAC OS HOME
+CARNAC IS FREE GPL FIRMWARE FOR THE M-VAVE FM1. THE RUNES, STONES AND MOONS HERE ARE DRAWN BY THE SAME CODE AS ON ITS SCREEN.

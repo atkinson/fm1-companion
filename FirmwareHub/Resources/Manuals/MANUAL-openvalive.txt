@@ -1,0 +1,174 @@
+Source: https://tom-rfid.github.io/OpenVALive_FM-1/
+Firmware: OpenVALive (openvalive)
+Licence: MIT
+
+OpenVALive FM-1 — a live-first firmware for the M-VAVE FM-1
+
+OpenVALive FM-1
+A live-first firmware for the M-VAVE FM-1
+
+Layers
+Menus
+Buttons
+Sounds
+
+Sound lab →
+OpenVALive CORE →
+OpenVALive SMK-37 →
+
+Install in the browser
+Try the emulator
+Download
+Download Kids
+Manual
+Guide
+Source
+Français
+
+An open-source firmware made for playing live: four looping tracks, a virtual analog synth, seven drum kits, CAPTURE, LOOP EDIT, scenes and Morph. No menus on stage. It installs from the browser, in two minutes.
+
+A live instrument, not a sequencer to program
+Play, and it loops
+Play freely; one gesture and your phrase becomes a loop, in time. Four tracks, each with its sound and its loop, one clock, USB MIDI in and out.
+Everything at hand
+No menus on stage: a layer button + a key, and the screen shows the gesture before it goes. Four knobs a page (SOUND, MOOD, LIVE, SETUP, USER); MAP CONTROL picks what the USER page does.
+A real synth inside
+A virtual analog synth (81 sounds in 9 families, your USER sounds) and seven drum kits, all computed live: no samples.
+Nothing is lost
+Undo / redo on 8 steps a track, scenes and Morph between two scenes, a Creative Engine that mutates, humanizes, fills or simplifies what you played.
+
+One shared base: OpenVALive CORE
+The synth, the Live Core (loops, CAPTURE, scenes, undo, perform effects) and the app are one open project (MIT), OpenVALive CORE, shared by the FM-1 and the SMK-37: the same sounds, the same gestures, the same live set. On the FM-1 it runs on fm1-base. CORE also runs on a computer (a desktop app).
+OpenVALive CORE
+
+Completely new
+OpenVALive is not SLOOP, nor X0X, nor Schrub, nor a variant of them: its synth engine and its Live Core are written for it, made for playing in front of people. It stands on fm1-base, the FM-1’s open platform.
+
+Quick access
+The whole firmware at a glance: pick a card.
+Press, release
+Take a gesture or give it up
+Loops
+LOOP REC, GRAB, PUNCH, REC in layers, LOOP EDIT
+Menus step by step
+How you get in and out
+Layers
+The keys on screen, one by one
+Set-up screens
+OPTION, SOUNDS, LOOP EDIT, MAP, SOUND EDIT
+Buttons
+Alone and held
+The 81 sounds
+Nine families and USER
+The emulator
+The FM-1 in the browser, nothing to install
+Install
+Browser, Windows, back to factory
+
+Press, release: take it or give it up
+Nearly everything is a layer button held (SEL, SEQ, GLO, ARP, HOME, FX, SAVE, REC) and a key. The screen shows the gesture before it goes; the order you let go decides.
+1
+Hold the button
+The layer shows: every key wears its name.
+2
+Press the key
+The title says what will happen, the key turns pink.
+3a
+Let the button go first
+Taken: the title turns green (mint), done.
+3b
+Let the key go first
+Given up: the title turns red, nothing changes.
+The exceptions, at once: the mutes (SEL + keys 1–4), SEQ’s effects (held = while held, a short tap = latched), SEL + black key 3 (LOOP EDIT). FX held + a knob: the other tracks come to the selected track’s value in 5 detents (mint bars).
+
+Loops
+Three gestures to record, all while playing (stopped: "PLAY FIRST"): GLOBE tapped makes a loop, GLOBE held grabs what you just played, REC adds (tapped) or replaces (held). Always on the bar lines. Each take is one undo step: ENV undoes, LFO redoes (8 steps a track).
+LOOP REC — a new loop
+EDIT tapped
+Half a bar either side: press a little late, it starts on the next “1”; a little early, what you just played is in. At the end, pressed late, the bar being played is finished first. 1 to 12 bars, 3, 5, 7 too; on the right of the line, the next guide (a multiple of the track’s loop): “4 BARS” in mint, the length that fits. While it is taken, the track’s old loop goes quiet.
+GRAB — after the fact
+GLOBE held 0.4 s (SMK-37: the LOOP REC pad held)
+For free playing: nothing to plan. The phrase runs from your last pause (a bar of silence) to the bar line nearest the press, 12 bars at most. “LOOP CAPTURED T1 3 BARS”; ENV takes it back.
+PUNCH — replace
+REC held + keys
+Play a passage over again: the track’s old loop goes quiet from the first key, the take plays back on the next pass. Letting REC go does not turn recording on.
+REC — add in layers
+REC tapped (on release)
+"LIVE OVERDUB": the loop runs and each note enters when its key is let go, with its real length; QUANTIZE recalls it to the grid when the take ends (below). Layer after layer, pass after pass.
+LOOP EDIT — note by note
+HOME + black key 4, or SEL + black key 3 (SMK-37: also LIVE 1’s pad 14)
+The track’s loop in detail, without stopping it. HOME or a menu button closes the screen.
+
+Quantize: in time, still played
+When a take ends (REC off, CAPTURE, STOP), its notes are recalled in two steps. First the first note goes on the nearest 16th and the whole take moves with it: the gaps between your notes do not change. Then each note goes part of the way to its grid line: that is the force. Move the slider.
+
+Force
+60 %
+
+OFF
+1/16
+AUTO
+
+recalled
+roll (1/32 or triplet)
+left (triplet, pushed note)
+
+0 %: your playing as it is. 100 %: every note on the grid, the “robot” sound. 60 % (the default): a note played 30 ms late ends 12 ms late, in time and still played. A note a third of a 16th or more from the grid stays where it is (triplets, notes pushed on purpose); a flam moves as one. AUTO (the default) finds rolls, three hits or more very close together, and puts them on the 32nd or the triplet; 1/16 keeps the 16th everywhere. Set in OPTION CONTROL (HOME + white key 7): QUANTIZE and QUANT FORCE (by 10 %), kept with the settings. One bar at 120 BPM: a 16th = 125 ms.
+
+Menus step by step
+From the play screen, each set-up screen opens with one gesture and closes with HOME or the MENU line at the bottom.
+
+Layers
+
+Holding a layer button shows the keys, each with its name (3 characters at most). The dark orange line marks each C. The FM-1 has 27 keys, from F: the functions are counted in white and black keys from the left.
+
+valid on release
+
+active
+
+available
+
+pressed
+
+set-up screen
+
+track muted
+
+Set-up screens
+
+The screens as the firmware draws them. On each, HOME or the MENU line at the bottom goes back to the play screen.
+
+Buttons
+
+Every FM-1 button, alone and held.
+
+Sounds
+
+PRESET goes through them in this order, the most played first in each family; OCT− / OCT+ jump from family to family. The 5 drum kits are in DRUMS. Then USER 1–8 ("US"), named after the sound they came from: "U3 ACID 303".
+
+Install
+In the browser
+The simplest: open the installer in Chrome or Edge, plug the FM-1 in over USB and follow the page (Web MIDI). The emulator lets you try first.
+install/
+·
+emu/
+
+Windows
+Download OpenVALive-FM1-X.Y.zip from the Releases, unzip, double-click FLASH-FM1.bat (Python 3.12 gets ready on the first run).
+Releases
+
+Back to M-VAVE
+Felucca’s web installer puts M-VAVE’s official firmware back (V15 or V16). Back up your presets and projects before any flash.
+Felucca
+
+A unit that no longer starts
+jieli-usbkey-unbrick (a Raspberry Pi through the USB cable, the unit stays closed), then M-Flasher.
+jieli-usbkey-unbrick
+
+The family
+OpenVALive SMK-37 (the same firmware for the 37-key keyboard, its pads, faders and wheels) · OpenVALive CORE (the synth, the Live Core, the desktop app). The Firmware Hub: FM-1_023.
+SMK-37
+·
+CORE
+
+OpenVALive FM-1 and OpenVALive CORE — MIT; OpenVALive SMK-37 — GPL-3.0. Not affiliated with or endorsed by M-VAVE.

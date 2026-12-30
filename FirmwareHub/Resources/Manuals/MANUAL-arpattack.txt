@@ -1,0 +1,1764 @@
+Source: https://raw.githubusercontent.com/TechRabble/ArpAttack/main/docs/guide/Arp-Attack-User-Guide.pdf
+Firmware: ArpAttack (arpattack)
+Licence: GPL-3.0
+
+F I R M W A R E  1 . 2 . 0  F O R  T H E  M - V A V E  F M - 1
+Arp Attack
+A generative arpeggiator and sequencer for eight tracks. Play a chord and a whole band
+follows it: arpeggios, bass, pads, melodies and drums, with lanes, human feel, evolving
+patterns and live performance controls.
+P L A Y
+What Arp Attack does Build "Exploring Arp Attack"
+Performance recipes Connections
+R E F E R E N C E
+The panel Tempo, mix and sounds
+Key, scale and chords Patterns
+Step lanes Human feel
+Rhythm and evolution Movement
+MIDI keyboard Performing
+Settings Before you flash
+What Arp Attack does
+Arp Attack turns the M-VAVE FM-1 into a generative band that follows you. Hold a chord, on the FM-1 or
+on any MIDI keyboard, and eight parts answer at once: a pad, a walking bass, arpeggios, plucked counter-
+lines, a melody and drums. Every part moves in its own rhythm and register, and all of them stay in key
+with whatever you play. Change the chord and the whole band follows on the next beat. Turn a knob and
+you hear it straight away, without stopping the music.
+It starts playing the moment you switch on, with "Exploring Arp Attack", an eight-track piece in D dorian
+ready to take apart and remix. When you want to build your own, every part can be shaped step by step:
+patterns, lanes of notes and accents, human feel, slow evolving modulation, and scenes you switch
+between in time with the bar.
+Play right away
+Eight tracks playing from power-on, over a
+four-chord progression.
+Hold any chord and every track follows it from
+the next beat.
+Every change is heard as it plays; REC undoes
+the last one.
+A colour screen shows what each knob does
+on every page, with its value and a moving
+icon.
+Play it from your keyboard
+Any MIDI keyboard or controller plays all eight
+parts: the chord you hold is the chord the
+band plays.
+Hold to play, or latch the chord and keep your
+hands free.
+Sustain pedal, and one-finger triads or
+seventh chords from your key.
+Follows your DAW's clock, start, stop and song
+position.
+Harmony that follows you
+A key and 14 scales, from major and the
+modes to blues, pentatonic and whole tone.
+Chord detection with voice leading, so
+changes move smoothly.
+A progression that plays itself, with changes
+snapped to the beat or bar.
+Eight parts, each with its own job
+Ten patterns: up, down, up-down, random, as
+played, whole chords and step lanes.
+Rates from whole notes to 1/64, triplets and
+dotted.
+Bass, canon and drum modes.
+Octaves, transpose, range, gate, velocity and
+latch per track.
+Rhythm and groove
+Eight step lanes per track, up to 32 steps:
+pitch, velocity, gate, octave, probability,
+ratchets, timing and CC.
+Lanes of different lengths, directions and
+speeds for drifting polyrhythms.
+Euclidean rhythms, density and swing on
+every track.
+Human feel and evolution
+Feel profiles: straight, loose, jazz, organic,
+mechanical.
+Timing drift, push or lay-back, velocity and
+gate variation.
+Mutation rewrites patterns as they repeat;
+freeze or keep the moment you like.
+Movement and performance
+Four LFOs and eight modulation routes,
+including from your controller's CCs.
+Four macros, each moving up to eight settings.
+Eight scenes, mutes and fills, all landing on
+the next bar.
+Sound and connections
+The FM-1's own DX7, 303, 808, chip and
+pluck sounds, with reverb and echo per track.
+Every part and MIDI clock out over USB to
+other gear or a DAW.
+Free and open: GPLv3 firmware on M-VAVE's
+open FM-1 kit.
+Start playing
+Switch the FM-1 on. Arp Attack starts with "Exploring Arp Attack": eight tracks in D dorian at 96 BPM,
+over a progression of four chords, two bars each.
+1. Press PLAY . The band starts: a pad, a walking bass, a piano arpeggio, a plucked counter-line,
+kalimba sparkles, a choir melody and drums.
+2. Hold any chord on the keys. From the next beat the whole band plays your chord, each part in its own
+register. Let go and the band stays on it.
+3. Turn ALGORITHM : the selected track (track 1 to start) changes pattern while it plays. Turn SELECT
+to pick another track.
+4. Press FX . On the FX pages the keys are performance controls (counted from the lowest key, F3, as
+key 1, black keys included). Press key 6 (A ♯ 3): the woodwind canon comes in at the next bar, echoing
+the piano. Keys 17 to 19 (A4, A ♯ 4, B4) switch between the three scenes.
+5. Press SCL  twice and turn K4  (CHAIN) off and on to bring the progression back.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+G
+A#
+D
+Press PLAY: "Exploring Arp Attack" starts on D minor 9. Hold any chord (here G minor: G, B ♭ , D) to take over.
+Every knob change is heard straight away and nothing stops the music: explore freely. REC  undoes the
+last change on the ARP and FX pages, and GLO, LOAD brings "Exploring" back.
+Build "Exploring Arp Attack" from scratch
+This walkthrough builds the start-up project one track at a time, from a blank project. It shows how a
+piece is put together in Arp Attack: harmony first, then one part per track, then movement and
+performance. It takes about twenty minutes. Keep the music playing: you hear each step as you make it.
+Every step below was performed on the real firmware, and the result was checked to be identical to
+the built-in preset. The screens are drawn by the firmware's own screen code at each step, exactly as
+the FM-1 shows them.
+Arrows show what a knob shows before and after: UP→CHORD. Knob turns are clicks of the encoder;
+most settings move one value per click, some (GATE, DENS) five.
+1 Start from a blank project
+Open GLO, then press GLO until the title shows LOAD (4/4). Turn K2 (BLANK) one click to the right.
+GLO LOAD K2 BLANK TURN → TURN
+The screen says BLANK PROJECT. All eight tracks are reset; only track 1 is switched on.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start from a blank project: the FM-1 screen at this point. Highlighted: the controls used in this part.
+2 Tempo, key and the chord progression
+On HOME, set TEMPO (K1) to 96.
+HOME MIX K1 TEMPO 120 → 96
+On SCL, set KEY (K1) to D and SCALE (K2) to DOR (dorian): every track now plays in D dorian.
+SCL KEY K1 KEY C → D SCL KEY K2 SCALE MAJ → DOR
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tempo, key and the chord progression: the FM-1 screen at this point. Highlighted: the controls used in this
+part.
+Press SCL again for the CHORDS page and turn CHAIN (K4) on. This starts the built-in progression: Dm9,
+Bbmaj7, Fmaj9, Cadd9, two bars each.
+SCL CHORDS K4 CHAIN OFF → ON
+Press PLAY. Track 1 plays a sixteenth-note arpeggio that follows the chords. Keep it playing while you
+build: every change is heard at once.
+PLAY press
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tempo, key and the chord progression: the FM-1 screen at this point. Highlighted: the controls used in this
+part.
+3 Track 1: the pad
+Turn SELECT to track 1. On ARP (PATTERN), set ALGO to CHORD, RATE to 1/1 and GATE to 95%: each bar
+now plays the whole chord, held almost to the next bar.
+SELECT track 1 ARP PATTERN K1 ALGO UP → CHORD
+ARP PATTERN K2 RATE 1/16 → 1/1 ARP PATTERN K4 GATE 50% → 95%
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 1: the pad: the FM-1 screen at this point. Highlighted: the controls used in this part.
+Press ARP again (FEEL) and lower VELO (K2) to 58 so the pad sits quietly underneath.
+ARP FEEL K2 VELO 100 → 58
+4 Track 2: the bass
+Turn SELECT to track 2. On HOME, set MUTE (K3) to OFF.
+SELECT track 2 HOME MIX K3 MUTE ON → OFF
+On ARP, press until SOURCE, and set SRC (K1) to BASS: the track now plays the chord from its root, low
+down.
+ARP SOURCE K1 SRC SET → BASS
+Back on PATTERN: ALGO LANE (the notes come from the PITCH lane), RATE 1/8, GATE 60%. On FEEL:
+VELO 92.
+ARP PATTERN K1 ALGO UP → LANE ARP PATTERN K2 RATE 1/16 → 1/8
+ARP PATTERN K4 GATE 50% → 60% ARP FEEL K2 VELO 100 → 92
+Now the lanes. A lane is a row of values, one per step. On SEQ (LANE), K1 picks the lane and K2 its length;
+on EDIT, a key picks the step and K3 sets its value. PITCH counts chord notes up from the root: 0 root, 1
+third, 2 fifth, 3 seventh.
+PITCH lane, 8 steps
+STEP 1 2 3 4 5 6 7 8
+Value 0 0 +2 0 +1 0 +2 +3
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 2: the bass: the FM-1 screen at this point. Highlighted: the controls used in this part.
+GATE makes some notes long and some short (percent of a step, added to GATE):
+GATE lane, 8 steps
+STEP 1 2 3 4 5 6 7 8
+Value +50 -30 0 -35 +80 -30 +10 -20
+PROB gives a step a chance to rest (percent): the bass line breathes differently every bar.
+PROB lane, 8 steps
+STEP 1 2 3 4 5 6 7 8
+Value 0 45 0 10 0 60 0 25
+VELO accents the downbeats:
+VELO lane, 8 steps
+STEP 1 2 3 4 5 6 7 8
+Value +20 -20 0 -15 +12 -25 0 -10
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 2: the bass: the FM-1 screen at this point. Highlighted: the controls used in this part.
+5 Track 3: the piano arpeggio
+Select track 3 and unmute it on HOME. On ARP: ALGO UPDN+ (up then down), OCT 2, GATE 45%; on
+FEEL, VELO 80.
+SELECT track 3 HOME MIX K3 MUTE ON → OFF ARP PATTERN K1 ALGO UP → UPDN+
+ARP PATTERN K3 OCT 1 → 2 ARP PATTERN K4 GATE 50% → 45%
+ARP FEEL K2 VELO 100 → 80
+On ENV, set FEEL (K1) to LOOSE: timing, velocity and length now vary a little, like a player. Then on ARP
+FEEL set SWING to +8.
+ENV FEEL K1 FEEL STRT → LOOSE ARP FEEL K1 SWING 0 → +8
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 3: the piano arpeggio: the FM-1 screen at this point. Highlighted: the controls used in this part.
+Two lanes of different lengths: GATE repeats every 5 steps and VELO every 3, so the accents and note
+lengths keep shifting against each other.
+GATE lane, 5 steps
+STEP 1 2 3 4 5
+Value 0 -15 +25 -10 +45
+VELO lane, 3 steps
+STEP 1 2 3
+Value +14 -10 -4
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 3: the piano arpeggio: the FM-1 screen at this point. Highlighted: the controls used in this part.
+6 Track 4: the pluck counter-line
+Select track 4 and unmute it. On ARP PATTERN set RATE to 1/8T (triplets) and GATE 35%; on FEEL, VELO
+70 and TRANS +12 (an octave up).
+SELECT track 4 HOME MIX K3 MUTE ON → OFF
+ARP PATTERN K2 RATE 1/16 → 1/8T ARP PATTERN K4 GATE 50% → 35%
+ARP FEEL K2 VELO 100 → 70 ARP FEEL K3 TRANS 0 → +12
+On SOURCE, set FOLLW (K2) to CHORD: every note snaps to the current chord.
+ARP SOURCE K2 FOLLW REINT → CHORD
+On FX (RHYTHM), set DENS (K4) to 65%: each triplet now has a 65% chance to play, so the line is
+different every time.
+FX RHYTHM K4 DENS 100% → 65%
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 4: the pluck counter-line: the FM-1 screen at this point. Highlighted: the controls used in this part.
+7 Track 5: the kalimba sparkle
+Select track 5 and unmute it. ARP PATTERN: ALGO RAND, OCT 2, GATE 160% (notes ring past the next
+step). FEEL: VELO 66, TRANS +24. SOURCE: FOLLW REGEN (a new random order for each chord).
+SELECT track 5 HOME MIX K3 MUTE ON → OFF ARP PATTERN K1 ALGO UP → RAND
+ARP PATTERN K3 OCT 1 → 2 ARP PATTERN K4 GATE 50% → 160%
+ARP FEEL K2 VELO 100 → 66 ARP FEEL K3 TRANS 0 → +24
+ARP SOURCE K2 FOLLW REINT → REGEN
+On FX RHYTHM, set HITS 5, OF 16 and ROT 2: a Euclidean rhythm, five hits spread as evenly as possible
+over sixteen steps.
+FX RHYTHM K1 HITS 0 → 5 FX RHYTHM K2 OF 16 → 16
+FX RHYTHM K3 ROT 0 → 2
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 5: the kalimba sparkle: the FM-1 screen at this point. Highlighted: the controls used in this part.
+8 Track 6: the woodwind canon
+Select track 6 (leave it muted for now). On ARP SOURCE set SRC to MIRR: K4 changes to OF. Set OF to T3
+and DELAY to 3: this track copies the piano three steps later.
+SELECT track 6 ARP SOURCE K1 SRC SET → MIRR ARP SOURCE K4 OF T5 → T3
+ARP SOURCE K3 DELAY 0 → 3
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 6: the woodwind canon: the FM-1 screen at this point. Highlighted: the controls used in this part.
+On PATTERN set GATE 70%; on FEEL, VELO 60 and TRANS +12.
+ARP PATTERN K4 GATE 50% → 70% ARP FEEL K2 VELO 100 → 60
+ARP FEEL K3 TRANS 0 → +12
+9 Track 7: the choir melody
+Select track 7 and unmute it. ARP PATTERN: ALGO LANE, RATE 1/4. (dotted quarter), GATE 90%. FEEL:
+VELO 72, TRANS +12.
+SELECT track 7 HOME MIX K3 MUTE ON → OFF ARP PATTERN K1 ALGO UP → LANE
+ARP PATTERN K2 RATE 1/16 → 1/4. ARP PATTERN K4 GATE 50% → 90%
+ARP FEEL K2 VELO 100 → 72 ARP FEEL K3 TRANS 0 → +12
+SOURCE: FOLLW PASS and STRCT 60%. On off-beats the melody may step through the scale between
+chord notes (passing notes).
+ARP SOURCE K2 FOLLW REINT → PASS ARP SOURCE K4 STRCT 0% → 60%
+ENV FEEL: ORGNC (organic), for a sung, slightly loose phrase.
+ENV FEEL K1 FEEL STRT → ORGNC
+The melody, its note lengths and its rests, seven steps long:
+PITCH lane, 7 steps
+STEP 1 2 3 4 5 6 7
+Value 0 +2 +1 +4 +3 +1 +2
+GATE lane, 7 steps
+STEP 1 2 3 4 5 6 7
+Value +40 0 -30 +80 0 -25 +15
+PROB lane, 7 steps
+STEP 1 2 3 4 5 6 7
+Value 0 0 30 0 45 0 20
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 7: the choir melody: the FM-1 screen at this point. Highlighted: the controls used in this part.
+10 Track 8: the drums
+Select track 8 and unmute it. Track 8 is a drum track (SRC DRUM): its PITCH lane picks the drum, 0 kick, 1
+snare, 2 closed hat, 3 open hat. On PATTERN set GATE 40%; on FEEL, SWING +8 and VELO 92.
+SELECT track 8 HOME MIX K3 MUTE ON → OFF ARP PATTERN K4 GATE 50% → 40%
+ARP FEEL K1 SWING 0 → +8 ARP FEEL K2 VELO 100 → 92
+The beat: kick, hats and snare. The EDIT strip shows each step's drum by name.
+ 
+PITCH lane, 16 steps
+STEP 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Value KCK HAT HAT HAT SNR HAT HAT KCK HAT KCK HAT HAT SNR HAT HAT OPN
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 8: the drums: the FM-1 screen at this point. Highlighted: the controls used in this part.
+Softer hats, louder kick and snare:
+VELO lane, 16 steps
+STEP 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Value +10 -40 -25 -40 +6 -40 -25 -6 -40 -8 -25 -40 +6 -40 -25 -18
+Some hats left to chance, and a quick hat roll (one ratchet) on step 15:
+PROB lane, 16 steps
+STEP 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Value 0 35 0 35 0 35 0 0 35 0 0 35 0 35 0 0
+RATCH lane, 16 steps
+STEP 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Value 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Track 8: the drums: the FM-1 screen at this point. Highlighted: the controls used in this part.
+11 Movement: LFOs
+On LFO, press until LFOS. LFO 1: SHAPE SINE, CYCLE 4BAR. LFO 2: SHAPE TRI, CYCLE 2BAR.
+LFO LFOS K1 LFO 1 → 1 LFO LFOS K2 SHAPE SINE → SINE
+LFO LFOS K3 CYCLE 1BAR → 4BAR LFO LFOS K1 LFO 1 → 2
+LFO LFOS K2 SHAPE SINE → TRI LFO LFOS K3 CYCLE 2BAR → 2BAR
+Back on ROUTE: slot 1 sends LFO1 to GATE with DEPTH +30; on TARGET, choose track T3. The piano's
+notes now slowly lengthen and shorten over four bars.
+LFO ROUTE K1 SLOT 1 → 1 LFO ROUTE K2 FROM NONE → LFO1
+LFO ROUTE K3 TO NONE → GATE LFO ROUTE K4 DEPTH 0 → +30
+LFO TARGET K2 TRACK ALL → T3
+Slot 2 sends LFO2 to VELO with DEPTH +28, on track T4: the pluck swells and fades every two bars.
+LFO ROUTE K1 SLOT 1 → 2 LFO ROUTE K2 FROM NONE → LFO2
+LFO ROUTE K3 TO NONE → VELO LFO ROUTE K4 DEPTH 0 → +28
+LFO TARGET K2 TRACK ALL → T4
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Movement: LFOs: the FM-1 screen at this point. Highlighted: the controls used in this part.
+12 Performance: macros
+Macros move several settings with one knob. On FX, press until MAP. Macro 1, slot 1: PARAM DENS on ALL
+tracks; on MAP RNG, MIN 35 and MAX 100.
+FX MAP K1 MACRO 1 → 1 FX MAP K2 SLOT 1 → 1
+FX MAP K3 PARAM RATE → DENS FX MAP K4 TRACK T1 → ALL
+FX MAP RNG K2 MIN 0 → +35 FX MAP RNG K3 MAX 0 → +100
+Macro 2 (three slots): GATE on T3 from 20 to 150, on T4 from 15 to 120, on T5 from 40 to 200.
+FX MAP K1 MACRO 1 → 2 FX MAP K2 SLOT 1 → 1
+FX MAP K3 PARAM RATE → GATE FX MAP K4 TRACK T1 → T3
+FX MAP RNG K2 MIN 0 → +20 FX MAP RNG K3 MAX 0 → +150
+FX MAP K2 SLOT 1 → 2 FX MAP K3 PARAM RATE → GATE
+FX MAP K4 TRACK T1 → T4 FX MAP RNG K2 MIN 0 → +15
+FX MAP RNG K3 MAX 0 → +120 FX MAP K2 SLOT 2 → 3
+FX MAP K3 PARAM RATE → GATE FX MAP K4 TRACK T1 → T5
+FX MAP RNG K2 MIN 0 → +40 FX MAP RNG K3 MAX 0 → +200
+Macro 3: MUTN (mutation) on ALL tracks, 0 to 80. Macro 4: HTIME (human timing) on ALL tracks, 0 to 200
+(20 ms).
+FX MAP K1 MACRO 2 → 3 FX MAP K2 SLOT 3 → 1
+FX MAP K3 PARAM RATE → MUTN FX MAP K4 TRACK T1 → ALL
+FX MAP RNG K2 MIN 0 → 0 FX MAP RNG K3 MAX 0 → +80
+FX MAP K1 MACRO 3 → 4 FX MAP K2 SLOT 1 → 1
+FX MAP K3 PARAM RATE → HTIME FX MAP K4 TRACK T1 → ALL
+FX MAP RNG K2 MIN 0 → 0 FX MAP RNG K3 MAX 0 → +200
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Performance: macros: the FM-1 screen at this point. Highlighted: the controls used in this part.
+13 Performance: scenes
+Press PLAY to stop. On any FX page the keys are performance controls: the upper keys (A4 to E5) are
+scenes 1 to 8. Hold SAVE and press A4 to store this band as scene 1.
+PLAY press SAVE + key 17
+Scene 2, the breakdown: press keys 2, 3, 4 and 8 (the lower keys are track mutes) so only the pad, bells
+and choir play. Hold SAVE and press scene key 2.
+key 2 key 3 key 4 key 8 SAVE + key 18
+Scene 3, everything: unmute tracks 2, 3, 4, 6 (the canon) and 8, then hold SAVE and press scene key 3.
+key 2 key 3 key 4 key 6 key 8 SAVE + key 19
+Press scene key 1 to go back to the full band, then PLAY. While playing, a scene key changes the band at
+the next bar.
+key 17 PLAY press
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Performance: scenes: the FM-1 screen at this point. Highlighted: the controls used in this part.
+That is "Exploring Arp Attack". To keep it as your start-up project, leave GLO START on EXPLR.
+Performance recipes
+Each recipe starts the same way: you play into Arp Attack from a MIDI keyboard, and the band answers.
+Then four tweaks, one at a time, each turning a different corner of the instrument. By the fourth the music
+sounds quite different, but it never stops making sense. Along the way each recipe opens a part of Arp
+Attack that is easy to miss: one-finger chords, canons, swing and push, routes from your own controller,
+and patterns that rewrite themselves.
+Before you start: connect a keyboard (see Connections) sending on MIDI channel 1, and leave GLO,
+MIDI IN at INPUT ALL and CHAN 1. A controller with a sustain pedal and two knobs or faders that send
+CC 16 and CC 17 lets you play every recipe.
+Every recipe begins by loading "Exploring" (GLO, LOAD, turn K1), so you can try them in any order and
+always start from the same band.
+Chips show each move: MIDI  is something you play on your keyboard; a page chip, then the knob,
+shows what to turn and the value before and after.
+Every recipe was performed on the real firmware with MIDI sent in exactly as a keyboard would send
+it. What each track played was measured at every step to check the descriptions, and the screens are
+drawn by the firmware's own screen code.
+R1 The One-Finger Orchestra
+D I S C O V E R one-finger chords, how the scale shapes harmony, chord quantising and the octave anchor.
+Start: one key, one chord
+Load "Exploring" (GLO, LOAD, turn K1). On GLO, MIDI IN set KEYS to LATCH, so the band keeps playing
+when you let go, and 1-KEY to TRIAD. Now tap D3 on your keyboard.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS PLAY → LATCH
+GLO MIDI IN K4 1-KEY OFF → TRIAD MIDI play D3 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: one key, one chord: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+One key starts all eight parts on D minor (D, F, A): the triad Arp Attack builds on D from the key's D
+dorian scale. Tap G3 next and the band moves to G major; any white key gives you a chord that
+belongs to the key.
+Tweak 1: seventh chords
+GLO MIDI IN K4 1-KEY TRIAD → 7TH MIDI play G3 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: seventh chords: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+1-KEY 7TH adds the seventh: G now plays G7 (G, B, D, F). Every arpeggio gains a fourth note, so the
+patterns take longer to come round and the harmony sounds jazzier. Same finger, richer chord.
+Tweak 2: the same keys in a new mode
+SCL KEY K2 SCALE DOR → MIXO MIDI play D3 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: the same keys in a new mode: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+SCALE MIXO (mixolydian) changes the chord every key builds. D, which gave D minor 7, now gives
+D7: bright and bluesy instead of dark. Try your old key sequence again: the same fingering plays a
+different song. The choir's passing notes follow the new scale too.
+Tweak 3: let the bar catch your chords
+SCL CHORDS K3 QUANT 1/4 → BAR MIDI play A3 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: let the bar catch your chords: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+QUANT BAR holds every new chord until the next downbeat. Play the next chord anywhere in the
+bar, early or late, and the whole band changes together on beat 1. Your hands can wander; the
+changes stay tight.
+Tweak 4: let the band follow your finger
+SCL KEY K4 VLEAD ON → OFF SCL CHORDS K1 OCTAV C3 → C4 MIDI play G3
+MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: let the band follow your finger: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+With VLEAD (SCL, KEY, K4) off, chords no longer slide to the nearest inversion: each one stands in
+root position above the octave anchor, which OCTAV (SCL, CHORDS, K1) has just raised to C4. Walk
+one finger up the scale and the whole band climbs with you, brighter and more open; walk down and
+it sinks back. Turn VLEAD on again for smooth, close changes.
+R2 The Pedal Cathedral
+D I S C O V E R building chords note by note under the sustain pedal, the echo and reverb sends, and the
+macros.
+Start: build a chord one note at a time
+Load "Exploring". On GLO, MIDI IN set KEYS to PLAY and 1-KEY to OFF. Press the sustain pedal and keep
+it down, then play A2, C3, E3 and G3 one after another, letting go of each.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS LATCH → PLAY
+GLO MIDI IN K4 1-KEY 7TH → OFF MIDI sustain pedal down MIDI play A2
+MIDI let go MIDI play C3 MIDI let go MIDI play E3 MIDI let go
+MIDI play G3 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: build a chord one note at a time: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+The first note starts the band; each new note under the pedal joins the chord, so it grows from A to A
+minor to A minor 7 while every part follows. Nothing stops when your fingers leave the keys, because
+the pedal holds them.
+Tweak 1: echo on the piano
+SELECT track 3 HOME MIX K2 ECHO 0 → 6
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: echo on the piano: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+ECHO 6 on track 3 sends the piano's sixteenths into the FM-1's tempo-synced delay. Each note
+repeats in time, filling the gaps with a shimmering trail: the cathedral starts to ring.
+Tweak 2: let the notes ring
+FX MACROS K2 MAC2 0 → 126
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: let the notes ring: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+MAC2 is the gate macro in "Exploring": at the top it stretches the piano, pluck and bells from short
+and detached to long and overlapping. The same notes now blur into each other like held strings.
+Tweak 3: open the room
+SELECT track 1 HOME SOUND K4 VERB 0 → 12
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: open the room: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+VERB 12 on the pad (track 1) puts its chords in a large space behind everything else.
+Tweak 4: thin the band to a whisper
+FX MACROS K1 MAC1 0 → 20
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: thin the band to a whisper: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+MAC1 is the density macro: turned low, every track keeps only some of its steps. The band breathes,
+with space between the notes, and the long echoes and gates fill the space. A breakdown in one
+knob. Lift the pedal to end the piece: with KEYS PLAY the band stops as the last note is released.
+MIDI sustain pedal up
+R3 Canon Fodder
+D I S C O V E R MIRR tracks that copy another track, canon delay, augmentation and transposed answers.
+Start: a held chord
+Load "Exploring". On GLO, MIDI IN set KEYS to LATCH. Play F3, A3, C4 and E4 together (F major 7) and let
+go.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS PLAY → LATCH
+MIDI play F3 A3 C4 E4 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: a held chord: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+F major 7 everywhere. Track 6 is silent: it is a canon, a copy of the piano waiting to come in.
+Tweak 1: let the canon in
+SELECT track 6 HOME MIX K3 MUTE ON → OFF
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: let the canon in: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+Unmuting track 6 brings in the woodwind, playing the piano's line three sixteenths later and an
+octave up. The two lines chase each other like a round.
+Tweak 2: answer half a bar later
+ARP SOURCE K3 DELAY 3 → 8
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: answer half a bar later: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+DELAY 8 moves the copy eight steps (half a bar) behind. Instead of a close echo, the woodwind now
+answers each phrase: call and response from one part.
+Tweak 3: augmentation
+ARP PATTERN K2 RATE 1/16 → 1/8
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: augmentation: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+RATE 1/8 on the canon plays the piano's line at half speed: an old contrapuntal trick called
+augmentation. The woodwind sings a slow, stately version of the busy piano part above it.
+Tweak 4: answer from below
+ARP FEEL K3 TRANS +12 → -12
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: answer from below: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+TRANS −12 drops the canon two octaves from where it was, below the piano. The slow answer
+becomes a moving bass-register counter-melody, like a cello under the band.
+R4 Swing Shift
+D I S C O V E R swing per track, pushing and laying back a part, and the human-feel profiles on ENV.
+Start: a straight groove
+Load "Exploring". On GLO, MIDI IN set KEYS to LATCH. Play E3, G3, B3 and D4 (E minor 7) and let go.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS LATCH → LATCH
+MIDI play E3 G3 B3 D4 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: a straight groove: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+E minor 7 on an almost straight sixteenth-note grid.
+Tweak 1: shuffle the drums
+SELECT track 8 ARP FEEL K1 SWING +8 → +30
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: shuffle the drums: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+SWING +30 on the drums delays every second sixteenth: the hats now skip in a shuffle while the
+rest of the band stays straight. The tension between the two feels pulls you along.
+Tweak 2: swing the piano with them
+SELECT track 3 ARP FEEL K1 SWING +8 → +30
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: swing the piano with them: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+With the piano swung the same amount, the two busiest parts lock into one shuffle. The groove
+relaxes into a hip-hop or neo-soul lilt.
+Tweak 3: lay the bass back
+SELECT track 2 ENV DETAIL K1 PUSH 0.0 → 12.0
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: lay the bass back: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+PUSH +12.0 ms plays the bass slightly behind the beat, as a relaxed player would. It feels heavier
+and lazier without changing a single note.
+Tweak 4: a jazz player on piano
+SELECT track 3 ENV FEEL K1 FEEL LOOSE → JAZZ
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: a jazz player on piano: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+FEEL JAZZ gives the piano a human player's timing, velocity and note-length variations, plus its own
+swing. No two bars are quite the same, yet the line stays in the groove.
+R5 The Puppeteer
+D I S C O V E R turning knobs and faders on your controller into performance moves through the LFO page's
+routes (CC 16 and 17 arrive as CC1 and CC2).
+Start: a chord and a fader at zero
+Load "Exploring". On GLO, MIDI IN set KEYS to LATCH. Play B ♭ 2, D3, F3 and A3 (B ♭  major 7) and let go. Set
+a fader or knob on your controller that sends CC 16 to zero, and one that sends CC 17 to zero.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS LATCH → LATCH
+MIDI play B ♭ 2 D3 F3 A3 MIDI let go MIDI CC 16 → 0 MIDI CC 17 → 0
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: a chord and a fader at zero: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+B ♭  major 7, the full band.
+Tweak 1: a fader that thins the band
+T I P
+A new route starts on ALL tracks. Set its TRACK on LFO, TARGET before you choose FROM and TO,
+and keep the controller at zero while you set it up, or every track hears it for a moment.
+LFO ROUTE K1 SLOT 1 → 3 LFO ROUTE K2 FROM NONE → CC1
+LFO ROUTE K3 TO NONE → DENS LFO ROUTE K4 DEPTH 0 → -60
+LFO TARGET K2 TRACK ALL → ALL MIDI CC 16 → 127
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: a fader that thins the band: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+Route 3 goes FROM CC1 TO DENS, DEPTH −60, on ALL tracks. Push the CC 16 fader up and every
+part drops steps until only about four in ten remain: a breakdown you ride with one hand, and pull
+back to zero for the drop.
+Tweak 2: the same fader makes the piano sing
+MIDI CC 16 → 0 LFO TARGET K1 SLOT 3 → 4 LFO TARGET K2 TRACK ALL → T3
+LFO ROUTE K2 FROM NONE → CC1 LFO ROUTE K3 TO NONE → GATE
+LFO ROUTE K4 DEPTH 0 → +60 MIDI CC 16 → 127
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: the same fader makes the piano sing: the FM-1 screen as it plays. Highlighted: the controls this step
+uses.
+W H A T  C H A N G E S
+Route 4 sends the same CC1 TO GATE on the piano: pick SLOT 4 and TRACK T3 on LFO, TARGET first,
+then FROM, TO and DEPTH +60 on ROUTE, with the fader down. Now one move does two things: as
+the band thins out, the piano's notes grow long and legato. Fewer notes, more singing.
+Tweak 3: a second knob throws the pluck upward
+MIDI CC 16 → 0 LFO TARGET K1 SLOT 4 → 5 LFO TARGET K2 TRACK ALL → T4
+LFO ROUTE K2 FROM NONE → CC2 LFO ROUTE K3 TO NONE → OCTAV
+LFO ROUTE K4 DEPTH 0 → +100 MIDI CC 17 → 127
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: a second knob throws the pluck upward: the FM-1 screen as it plays. Highlighted: the controls this
+step uses.
+W H A T  C H A N G E S
+Pull the CC 16 fader back down first: the full band returns. Route 5 (TRACK T4 on TARGET) takes
+CC2, your CC 17 knob, TO OCTAV on the pluck, DEPTH +100. Turning that knob up lifts the triplet
+counter-line up to two octaves: from a mid-range figure to a sparkling top line.
+Tweak 4: the same knob rolls the drums
+MIDI CC 17 → 0 LFO TARGET K1 SLOT 5 → 6 LFO TARGET K2 TRACK ALL → T8
+LFO ROUTE K2 FROM NONE → CC2 LFO ROUTE K3 TO NONE → RATCH
+LFO ROUTE K4 DEPTH 0 → +100 MIDI CC 17 → 127
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: the same knob rolls the drums: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+Turn CC 17 back to zero, then set route 6 (TRACK T8 on TARGET first) FROM CC2 TO RATCH, DEPTH
++100. Now the same knob also turns every drum hit into a fast roll. Pull CC 17 down and pluck and
+drums settle back together: a build-up and release on one knob.
+R6 Happy Accidents
+D I S C O V E R mutation that rewrites a pattern as it repeats, Euclidean polyrhythm, and freezing the moment
+you like.
+Start: a held chord
+Load "Exploring". On GLO, MIDI IN set KEYS to LATCH. Play D3, F3, A3 and C4 (D minor 7) and let go.
+GLO LOAD K1 EXPLR turn right GLO MIDI IN K3 KEYS LATCH → LATCH
+MIDI play D3 F3 A3 C4 MIDI let go
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Start: a held chord: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  Y O U  H E A R
+D minor 7 with every part playing its written pattern, repeating exactly.
+Tweak 1: let the bass improvise
+SELECT track 2 FX EVOLVE K1 MUTAT 0% → 40%
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 1: let the bass improvise: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+MUTAT 40 on the bass changes a few of its lane values each time the pattern comes round: a
+different note here, a longer note there, a rest moved. It stays a bass line in D minor 7, but it never
+loops quite the same.
+Tweak 2: the drums improvise too
+SELECT track 8 FX EVOLVE K1 MUTAT 0% → 30%
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 2: the drums improvise too: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+MUTAT 30 on the drums varies their accents, rests and rolls in the same way. Now the rhythm
+section plays like two musicians listening to each other rather than a loop.
+Tweak 3: a polyrhythm on the bells
+SELECT track 5 FX RHYTHM K1 HITS 5 → 7 FX RHYTHM K2 OF 16 → 12
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 3: a polyrhythm on the bells: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+HITS 7 OF 12 spreads seven kalimba notes over twelve sixteenths. Twelve against the band's
+sixteen means the bell figure starts somewhere new every bar and only lines up again after three
+bars: a polyrhythm that floats over the groove.
+Tweak 4: freeze the moment
+FX EVOLVE K3 FREEZ OFF → ON
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+Tweak 4: freeze the moment: the FM-1 screen as it plays. Highlighted: the controls this step uses.
+W H A T  C H A N G E S
+FREEZ ON holds every track's current variation: the bass and drum lines you are hearing now repeat
+exactly. When you like what you hear, turn KEEP on a track to make that variation its new pattern;
+FREEZ OFF lets it evolve again.
+Connections
+Arp Attack listens and talks over MIDI. Notes and CCs you play come in and steer the band; the band goes
+out as MIDI, eight parts on their own channels, so it can play other instruments or be recorded in a DAW.
+It also plays the FM-1's own sounds, so the simplest setup needs nothing at all.
+CONNECTION MIDI IN (PLAYS ARP ATTACK) MIDI OUT (ARP ATTACK
+PLAYS)
+USB Yes: from a computer, iPad, iPhone or a USB MIDI
+host box. The FM-1 is a USB device, so a USB
+keyboard cannot plug straight into it.
+Yes: all eight tracks, plus
+clock, start and stop
+with CLOCK SEND.
+TRS MIDI jack
+(units that have
+one)
+Yes: from any keyboard or sequencer with 5-pin
+MIDI out, through a TRS-to-DIN adapter.
+No.
+Bluetooth MIDI Yes: when a phone, tablet or computer connects to
+the FM-1. Connecting a Bluetooth keyboard straight
+to the FM-1 is not available in this version.
+No.
+USB MIDI 5-pin / TRS MIDI Bluetooth MIDI audio
+On its own
+audioFM-1
+Arp Attack
+Headphones
+or speakers
+The FM-1 by itself: its own keys play Arp Attack, its own sounds play the band.
+Nothing to connect. Hold chords on the FM-1's keys and the band plays them on its DX7, 303, 808, chip
+and pluck sounds. This is how the walkthrough and most of this guide work.
+A keyboard with 5-pin MIDI out
+TRS adapter audioKeyboard
+5-pin MIDI OUT
+FM-1
+Arp Attack
+Headphones
+or speakers
+The most direct live setup: no computer and no host box.
+1. Connect the keyboard's MIDI OUT to the FM-1's TRS MIDI IN with a TRS-to-DIN adapter. There are
+two kinds of adapter (type A and type B); use the type M-VAVE specifies for the FM-1, or the one that
+came with it.
+2. On GLO, MIDI IN set INPUT to ALL or TRS and CHAN to the keyboard's channel.
+3. Hold a chord: the band starts. GLO, SETUP counts the messages on its MIDI IN line, which is the
+quickest way to check the cable.
+A USB keyboard or controller, without a computer
+USB USB
+audio
+USB keyboard
+or controller
+USB MIDI host
+box
+FM-1
+Arp Attack
+Headphones
+or speakers
+Two USB devices need a host between them: a small USB MIDI host box does the job of the computer.
+USB keyboards and the FM-1 are both USB devices; neither can be the host that a USB connection needs,
+so plugging one straight into the other does nothing. A USB MIDI host box (for example Kenton's MIDI
+USB Host, CME's H4MIDI WC or Doremidi's UMH series) has USB ports for both and passes MIDI between
+them. Many can also power them.
+Arp Attack's USB output comes back into the box too. Many boxes send everything to everything: if yours
+does, set GLO, MIDI IN, CHAN to the keyboard's channel and keep the keyboard off channels 1 to 7 and
+10, which the tracks send on, so the band never hears itself.
+With a computer and a DAW
+USB in + out
+8 tracks
+Keyboard
+USB
+Computer
+DAW
+FM-1
+Arp Attack
+Software synths
+or recording
+The computer is the hub: your keyboard goes in through the DAW, Arp Attack's eight parts come back out.
+Connect the FM-1 by USB: Windows, macOS and Linux see it as a MIDI device with an input and an
+output, with no driver to install. It is listed as FM-1 (the stock firmware calls it USB-Midi). GLO, SETUP
+shows USB READY once the computer has connected.
+Windows remembers a device's name. If it still shows USB-Midi after you install Arp Attack, open
+Device Manager, uninstall the FM-1 under Sound, video and game controllers and plug it in again.
+Play it from your keyboard: the DAW has to pass the keyboard on to the FM-1. Make a MIDI track with
+the keyboard as input, the FM-1 as output and monitoring (or MIDI thru) on. On Windows, MIDI-OX can
+route without a DAW; on a Mac, MidiPipe can (Audio MIDI Setup cannot route between devices).
+Record or re-voice the band: arm MIDI tracks with the FM-1 as input. Each part arrives on its own
+channel (table below), so a track per channel records each part separately, or plays it on any software
+instrument.
+Keep time with the DAW: CLOCK SEND (GLO, SETUP) makes the DAW follow Arp Attack. CLOCK EXT
+makes Arp Attack follow the DAW: its tempo, start, stop and song position.
+Avoid loops: never route the FM-1's own output back into it. If a DAW echoes all MIDI, keep the
+keyboard on a channel the tracks do not use.
+With an iPad or iPhone
+MIDI USB or BT
+Arp Attack out
+Keyboard
+USB or Bluetooth
+iPad / iPhone
+AUM or a DAW
+FM-1
+Arp Attack
+iOS synths
+An iPad or iPhone works like a pocket computer: it hosts the keyboard and routes MIDI between apps and the
+FM-1.
+USB: a USB-C cable on newer devices, or Apple's Lightning-to-USB camera adapter on older ones. The
+FM-1 appears in your apps as a MIDI device named FM-1.
+Bluetooth MIDI: connect to the FM-1 from the app's Bluetooth MIDI settings (or a utility such as
+midimittr). The FM-1 normally starts in the mode that lets a phone or tablet connect to it. Over
+Bluetooth, Arp Attack listens; its output goes out over USB only.
+Routing: AUM, MIDI Wrench or a DAW such as Cubasis passes the keyboard on to the FM-1, and Arp
+Attack's USB output on to iOS instruments.
+What Arp Attack sends
+PART MIDI
+CHANNEL
+NOTES
+Tracks 1 to 7 1 to 7 Unless you change them on GLO, MIDI OUT. One channel per
+track: in "Exploring", 1 pad, 2 bass, 3 piano, 4 pluck, 5 kalimba, 6
+canon, 7 choir.
+Track 8 (drums) 10 Also changeable on GLO, MIDI OUT. General MIDI drum notes:
+kick 36, snare 38, closed hat 42, open hat 46, clap 39, rim 37,
+tom 45, cymbal 49.
+Clock and
+transport
+(system) MIDI clock, start and stop with CLOCK SEND. None with INT or
+EXT.
+MOD lane and CC
+OUT routes
+the track's
+channel
+Control changes for an external synth's filter or effects.
+To send a part on another channel, open GLO, MIDI OUT, choose the track with SELECT and turn K1. Only
+the USB output changes; the FM-1's own sounds keep their parts. GLO, SETUP, USB switches the notes
+out over USB on or off for every track, and SYNTH does the same for the FM-1's own sounds: turn SYNTH
+off to hear only your external instruments, or USB off to keep the band inside the FM-1. During a set, hold
+SAVE and tap REC to drop the FM-1's sounds out and back in from any page; an orange X on the info line
+shows they are off.
+R E F E R E N C E
+The panel at a glance
+Arp Attack uses every control on the FM-1. The screen reads from the top down:
+Title. The page name on pale blue, the subpage and its number (1/4), and the selected track in its own
+colour.
+Knob tiles. Four tiles, K1 K2 above K3 K4. Each shows what that knob does on this page: an icon, a
+name and the current value. Dials turn with the value, toggles switch, the gate pulse widens. The tile
+you turn lights up in amber.
+Beat strip. The 16 steps of the bar, with the playhead in amber; changes queued for the next bar land
+when it wraps.
+Info line. Playing or stopped, tempo, the chord now sounding, bar and beat, scene. An orange X before
+the scene means the FM-1's own synth is off (SAVE + REC). Messages and page hints appear here for a
+moment.
+Body. On most pages, the eight tracks on a pale blue field: pattern, rate and sound, with * when a track
+plays a note. A muted track turns dark.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+The FM-1 with Arp Attack: page buttons right, the four K knobs above them, SELECT, PRESETS and
+ALGORITHM left of the screen.
+CONTROL WHAT IT DOES
+HOME ARP SCL SEQ
+EDIT ENV LFO FX
+GLO
+Open a page. Press the same button again for the page's next subpage (the
+title shows 1/4, 2/4 and so on).
+K1–K4 Change the four values in the tiles at the top of the screen (K1 and K2 the
+upper pair, K3 and K4 the lower).
+SELECT Choose the track (1 to 8). Most pages edit the selected track.
+ALGORITHM Change the selected track's pattern from any page.
+PRESETS Go to scene 1 to 8 (at the next bar while playing). Empty scenes are skipped
+with a message.
+PLAY Start and stop.
+REC Undo the last change made on the ARP or FX pages.
+SAVE On GLO: save the start-up setting. On FX: hold it and press a scene key to
+store a scene.
+SAVE + REC Hold SAVE and tap REC to switch the FM-1's own synth off or on, from any
+page, without stopping the band. Notes already sounding finish; USB MIDI
+out keeps playing. The same switch as GLO, SETUP, SYNTH.
+OCT− OCT+ Move the chords an octave down or up. On EDIT: steps 1–16 or 17–32.
+MASTER The FM-1's volume.
+Keys Play chords for every track. On EDIT they pick steps; on FX they are
+performance keys.
+HOME: tempo, mix and sounds
+HOME lists the eight tracks with their pattern, rate and state. A star at the right shows which tracks are
+playing a note.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+HOME, MIX: the eight tracks of "Exploring Arp Attack" while it plays.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 TEMPO Tempo in beats per minute. Every track, the MIDI clock and the
+progression follow it.
+20 to
+300
+K2 ECHO How much of the selected track goes to the shared echo (delay). 0 is dry. 0 to 15
+K3 MUTE Silence the selected track at once. On FX, the lower keys mute tracks at
+the next bar instead.
+OFF, ON
+K4 SOLO Hear only the soloed tracks. OFF, ON
+Press HOME again for SOUND: the same list with each track's FM-1 voice and level.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+HOME, SOUND: each track's engine, voice and level.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 ENGIN The FM-1 sound engine on this track: DX7 (FM), 303 (bass synth),
+808 (drum machine), PSG (chip tones), PLUCK (string).
+DX7 303 808
+PSG PLUCK
+K2 VOICE The voice (program) of the engine. The list on screen shows each
+DX7 voice by name.
+0 to 127
+K3 LEVEL The track's volume in the FM-1 mix. 0 to 127
+K4 VERB How much of the track goes to the shared reverb. 0 to 15
+W H A T  Y O U  H E A R
+Turning ECHO up on the piano (track 3) makes each note repeat in time with the tempo. On the bass
+it would blur the low end, which is why the bass in "Exploring" stays dry.
+T R Y  I T
+Select track 1 (the pad), press HOME twice for SOUND and turn VOICE: the chords keep playing
+while you browse the FM-1's 128 DX7 voices.
+SCL: key, scale and chords
+Arp Attack has one shared harmony: a key, a scale and the current chord. Every track that follows it
+changes with the chord, so one hand on the keys moves the whole band.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+SCL, KEY: D dorian, the current chord and its notes.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 KEY The key's root note. C C# D D# E F F# G G# A A# B
+K2 SCALE The scale. Passing notes, PITCH-lane moves on
+PASS tracks and AUTO use it.
+MAJ MIN DOR PHRYG LYD MIXO LOCR
+HMIN MMIN PMAJ PMIN BLUES WHOLE
+CHROM
+K3 AUTO When a chord does not fit the key, borrow the
+best-fitting scale on that chord's root.
+OFF, ON
+K4 VLEAD Voice leading: each new chord takes the
+inversion nearest the last one, so the harmony
+moves smoothly.
+OFF, ON
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+SCL, CHORDS: where the chords sit and how played chords are taken.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 OCTAV The octave the chords sit in (always a C: C3 puts D minor at D3). C1 to C5
+(octaves)
+K2 ROOT How a played chord is named: LOW takes the lowest note as the
+root; DETCT recognises inversions.
+LOW DETCT
+K3 QUANT When a new chord from the keys takes effect: at once, or on the
+next 1/16, 1/8, beat or bar (a slightly late chord still counts).
+OFF 1/16 1/8
+1/4 BAR
+K4 CHAIN The built-in progression (Dm9, Bbmaj7, Fmaj9, Cadd9, two bars
+each). Holding a chord on the keys takes over; turn CHAIN on again
+to bring it back at the next bar.
+OFF, ON
+W H A T  Y O U  H E A R
+Hold any chord on the keys: from the next beat (QUANT 1/4) the pad, bass, piano and bells all move
+to it, each in its own register. The bass finds the new root on its own.
+T R Y  I T
+With "Exploring" playing, hold E, G and B (E minor). Then turn CHAIN off and on: the progression
+comes back at the next bar.
+ARP: patterns
+The ARP pages shape the selected track. There are four: PATTERN, FEEL, SOURCE and RANGE.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ARP, PATTERN on track 3, the piano.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 ALGO The pattern: which chord note plays on each
+step. The ALGORITHM encoder changes it too.
+UP DOWN UPDN- UPDN+ DNUP- DNUP+
+RAND PLAYD CHORD LANE
+K2 RATE Step length, from whole notes to 1/64. T =
+triplets, a dot = dotted.
+1/1 1/2 1/4 1/8 1/16 1/32 1/64
+1/4T 1/8T 1/16T 1/32T 1/4. 1/8.
+1/16.
+K3 OCT How many octaves the pattern climbs before
+it repeats.
+1 to 4
+K4 GATE Note length as a percentage of a step. Over
+100% notes overlap the next step.
+5% to 200%
+UP, DOWN: through the chord notes and octaves.
+UPDN-, DNUP-: up then down without repeating the top and bottom notes; UPDN+, DNUP+ repeat them,
+which gives an even, rolling feel.
+RAND: random order, the same every time the pattern comes round (so it is a melody, not noise).
+PLAYD: the order you pressed the keys.
+CHORD: the whole chord on every step: stabs, pads, comping.
+LANE: the PITCH lane chooses the note on each step: bass lines, melodies, drum beats.
+W H A T  Y O U  H E A R
+On the piano, changing RATE from 1/16 to 1/8T turns a running line into a lilting triplet feel, still on
+the same chord notes. GATE at 20% makes it plucked and dry; at 150% the notes ring into each
+other.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ARP, FEEL: swing, velocity, transpose, latch.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 SWING Delays (+) or rushes (−) every second step, as a percentage of a step. -50 to +50
+K2 VELO Base velocity (loudness) of the track's notes. 1 to 127
+K3 TRANS Transposes the track in semitones (12 = an octave). -24 to +24
+K4 LATCH With FOLLW KEYS: keep playing the last chord after you let go. OFF, ON
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ARP, SOURCE on track 6, the woodwind canon: SRC MIRR, so K4 shows OF (the track it copies).
+KNOB SHOWS WHAT IT DOES VALUES
+K1 SRC Where the notes come from. SET: the chord (or your keys). BASS:
+the chord from its root, low. MIRR: another track, a few steps
+later (a canon). DRUM: a fixed drum kit.
+SET BASS MIRR
+DRUM
+K2 FOLLW How the track follows chord changes (see the list below). KEYS HOLD REINT
+REGEN CHORD
+PASS
+K3 DELAY MIRR only: how many of this track's steps the copy runs behind. 0 to 16
+K4 STRCT FOLLW PASS only: the chance that an off-beat stays on a chord
+note instead of passing through the scale. On a MIRR track this
+knob shows OF instead.
+0% to 100%
+KEYS ignores the progression and arpeggiates only the keys you hold.
+HOLD keeps the chord that was playing when you chose HOLD: the track stays put while the others
+move on.
+REINT (reinterpret, the default) plays the same pattern on each new chord, so the line keeps its shape.
+REGEN (regenerate) rolls new random choices for every chord: RAND patterns change with the harmony.
+CHORD snaps every note to the current chord, even after transposing or lane moves.
+PASS (passing) plays chord notes on the beat and lets PITCH-lane moves walk through the scale in
+between.
+W H A T  Y O U  H E A R
+A MIRR track copies another track a few steps later: the woodwind answers the piano like a round.
+Unmute track 6 to hear it.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ARP, RANGE: note range and taking turns.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 LOW Lowest note. Notes below are folded up by octaves. Off when HIGH is not
+above LOW.
+C-1 to
+G9
+K2 HIGH Highest note. Notes above are folded down by octaves. C-1 to
+G9
+K3 TURNS Take turns by bar: the number of tracks sharing the turns (1 = always
+play).
+1 to 8
+K4 MYBAR Which bar of the turn this track plays. 1 to 8
+T R Y  I T
+Give two tracks TURNS 2, one with MYBAR 1 and the other MYBAR 2: they trade bars like two
+players.
+SEQ and EDIT: step lanes
+Each track has eight lanes: rows of values, one per step, added to whatever the pattern plays. Lanes can
+have their own lengths, so a 5-step gate lane against a 3-step accent lane gives a pattern that takes 15
+steps to repeat.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+SEQ, LANE on the bass: the GATE lane, 8 steps. Lanes in use have a star.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 LANE Which lane to show and edit. PITCH VELO GATE OCTAV
+PROB RATCH DELAY MOD
+K2 LEN The lane's length in steps. SYNC follows the track's
+STEPS. Different lengths make patterns that drift against
+each other.
+SYNC, 1 to 32
+K3 DIR Playback direction: forward, reverse, ping-pong or
+random.
+FWD REV PING RAND
+K4 DIV The lane moves on every Nth step, so one lane value can
+cover several steps.
+1 to 16
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+SEQ, TOOLS.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 STEPS The track's pattern length, used by SYNC lanes and by mutation. 1 to 32
+K2 ROT Rotates the lane: starts it from a later step. 0 to 31
+K3 GEN Writes a fresh random pattern into the lane. turn right
+K4 CLEAR Clears the lane (and switches it off). turn right
+EDIT shows 16 steps at a time. Press a key from F3 up to pick a step (the highlighted cell), then turn K3 to
+set it.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+1
+2
+3
+4
+5
+6
+7 8
+9
+10
+11
+12 13
+14
+15
+16
+EDIT on track 8: a DRUM track's PITCH lane shows drum names.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 LANE Which lane to show and edit. PITCH VELO GATE OCTAV PROB
+RATCH DELAY MOD
+K2 STEP The step being edited. The lower keys pick steps 1
+to 16 directly (OCT+ for 17 to 32).
+1 to 32
+K3 VALUE The value of that step (meaning depends on the
+lane, see below).
+depends on the lane
+K4 MODCC The MIDI CC number the MOD lane sends, or OFF. OFF, 0 to 127
+LANE A STEP'S VALUE WHAT YOU HEAR
+PITCH chord notes up or down (−24 to +24); on a DRUM track, the
+drum (KCK, SNR, HAT, OPN, CLP, RIM, TOM, CYM)
+melody and bass lines
+from the chord
+VELO added to the velocity; top value ACC (accent), bottom MUTE accents and ghost notes
+GATE added to the gate, in percent; TIE continues the previous note,
+SLIDE overlaps into the next
+long and short notes,
+legato
+OCTAV octaves up or down (−4 to +4) leaps
+PROB chance the step rests (0 always plays, 100 never) a line that breathes
+differently each bar
+RATCH extra repeats inside the step (0 to 7) rolls and stutters
+DELAY moves the step early or late (in 96ths of a step) pushed and laid-back
+notes
+MOD a CC value sent on the MODCC number filter sweeps on an
+external synth
+W H A T  Y O U  H E A R
+On the bass, a PROB value of 60 on step 6 means that eighth note is left out about six bars in ten, so
+the line never sounds looped.
+ENV: human feel
+ENV makes a track sound played rather than programmed. It moves only that track's notes; the tempo
+and clock stay exact.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ENV, FEEL on the piano: the LOOSE profile.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 FEEL A starting feel: STRT (straight), LOOSE, JAZZ, ORGNC
+(organic), MECH (mechanical). Editing any detail makes it
+CUSTM.
+STRT LOOSE JAZZ
+ORGNC MECH CUSTM
+K2 TIME How far notes drift from the grid, in milliseconds either way. 0 to 50 ms
+K3 VELO How much velocity varies from note to note. 0 to 64
+K4 GATE How much note length varies, as a percentage of the gate. 0% to 50%
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+ENV, DETAIL.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 PUSH Pushes the whole track early (−) or late (+), in milliseconds: playing on
+top of or behind the beat.
+-25 to 25
+ms
+K2 CHNCE The share of steps that are humanised. 0% to 100%
+K3 MODE FIXED repeats the same small variations every cycle; EVOLV keeps
+changing them.
+FIXED
+EVOLV
+K4 ACCNT An extra accent on the first step of every phrase of this many steps (0 =
+off).
+0 to 64
+W H A T  Y O U  H E A R
+PUSH −80 (8 ms early) on the drums makes the groove urgent; +80 on the bass sits it back, behind
+the beat.
+FX: rhythm and evolution
+The FX pages decide which steps play and how the patterns change over time.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+FX, RHYTHM on track 5, the kalimba: 5 hits over 16 steps.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 HITS Euclidean rhythm: how many hits. Setting hits on a track with no steps
+sets OF to 16.
+0 to 32
+K2 OF Over how many steps the hits are spread as evenly as possible (0 = off). 0 to 32
+K3 ROT Rotates the hits to start later. 0 to 31
+K4 DENS The share of steps that play; the rest rest. Each step decides the same
+way every time it comes round.
+0% to
+100%
+W H A T  Y O U  H E A R
+Euclidean rhythms are the patterns of many traditional musics: 3 over 8 is a tresillo, 5 over 16 a
+bossa-like figure. Change OF while the rest plays and the kalimba finds a new rhythm against the
+same beat.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+FX, EVOLVE.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 MUTAT How much the track's lanes vary as the pattern repeats (mutation). 0% to 100%
+K2 EVERY How many passes before the variation changes. 1 to 16
+K3 FREEZ Holds the current variation on every track. OFF, ON
+K4 KEEP Keeps the variation you are hearing as the track's new pattern. turn right
+T R Y  I T
+Set MUTAT to 30 on the bass: each time round, a few steps change. When you hear a version you
+like, turn KEEP: it becomes the pattern.
+LFO: movement
+Eight routes connect moving sources to settings on any track. The ROUTE page shows all eight as a table.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+LFO, ROUTE: in "Exploring", LFO1 moves the piano's gate and LFO2 the pluck's velocity.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 SLOT One of eight modulation routes (shown as a table
+on screen).
+1 to 8
+K2 FROM The moving source: LFOs, random, an envelope
+or ramp per phrase, the macros, incoming MIDI
+CCs, or the track's MOD lane.
+NONE LFO1 LFO2 LFO3 LFO4 RND1
+RND2 ENV PHRAS MAC1 MAC2 MAC3
+MAC4 CC1 CC2 CC3 CC4 LANE
+K3 TO What it moves: velocity, gate, transpose, octave,
+swing, timing, density, probability, ratchets,
+mutation, a CC out, or another route's depth.
+NONE VELO GATE TRANS OCTAV
+SWING TIME DENS PROB RATCH
+MUTN CCOUT SLOT
+K4 DEPTH How far, and in which direction. -100 to +100
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+LFO, TARGET.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 SLOT One of eight modulation routes (shown as a table on screen). 1 to 8
+K2 TRACK Which track it affects, or ALL. ALL, T1 to T8
+K3 PARAM For CCOUT: the CC number. For SLOT: which route's depth to move. 0 to 127
+K4 ON Switches the route on or off. OFF, ON
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+LFO, LFOS: four tempo-locked waves.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 LFO Which of the four LFOs to set. 1 to 4
+K2 SHAPE Wave shape. SINE TRI SAW+ SAW- SQUAR
+K3 CYCLE How long one cycle takes, locked to the tempo
+(1/16 to 8 bars).
+1/16 1/8 1/4 1/2 1BAR 2BAR
+4BAR 8BAR
+K4 UNIPL ON: moves in one direction only (0 to +). OFF:
+swings both ways.
+OFF, ON
+W H A T  Y O U  H E A R
+LFO1 on the piano's GATE with DEPTH +30 over 4 bars: the notes slowly get longer and shorter, like
+a player relaxing and tightening.
+Play from a MIDI keyboard
+Connect a keyboard or controller over USB, Bluetooth MIDI or (on units that have one) the TRS MIDI jack,
+and play it like a hardware MIDI arpeggiator. The chord you hold is the chord every track plays, exactly as
+if you held it on the FM-1's own keys: chord detection, voice leading and every track's pattern follow it on
+the next step.
+DO THIS WHAT HAPPENS
+Hold a chord on
+channel 1
+With the transport stopped, the arps start at once on that chord. Change
+chords and the whole band follows. The built-in progression stops, and your
+chords take over.
+Let go of every note KEYS PLAY (the default): the arps stop, like a classic arpeggiator. KEYS
+LATCH: they keep playing the last chord until you press PLAY.
+Hold the sustain pedal
+(CC 64)
+Released notes stay held until the pedal comes up.
+1-KEY TRIAD or 7TH One key plays the chord built on it from the key's scale: in C major, D plays
+D minor, G plays G major (or G7). The newest key wins.
+Turn a knob that sends
+a CC
+CCs 16 to 19 arrive as the modulation sources CC1 to CC4: pick one on LFO,
+ROUTE and send it to any destination. All Notes Off (CC 123) releases
+everything.
+Play on another
+channel, bend, change
+program
+Goes to the FM-1's own sounds as on the stock firmware.
+Start your DAW with
+CLOCK EXT
+Arp Attack follows its tempo, Start, Stop, Continue and song position, and
+keeps in phase with it. If the clock stops arriving, the transport stops and
+the screen says NO CLOCK.
+If the transport is already running (you pressed PLAY), letting go never stops it: your chords simply change
+the harmony. Arp Attack's own MIDI output never comes back into its input, but a DAW set to echo MIDI
+on the same channel would: give the keyboard a channel no track sends on.
+W H A T  Y O U  H E A R
+Set GLO, MIDI IN to INPUT ALL and CHAN 1, plug in a keyboard and hold C, E and G: all eight tracks
+of "Exploring" play C major. Let go and they stop. Turn 1-KEY to TRIAD and play single keys up the C
+major scale to walk the band through its chords.
+Performing: macros, mutes, fills and scenes
+On any FX page the keyboard becomes a performance surface:
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+M1
+M2
+M3
+M4
+M5
+M6
+M7 M8
+×2
+RAT
++8
+ALL RND S1
+S2
+S3 S4
+S5
+S6
+S7
+S8
+FX keys: M1–M8 mute tracks at the next bar, the next five hold fills, S1–S8 recall scenes (hold SAVE to store).
+KEYS (FROM
+F3)
+WHAT THEY DO
+keys 1–8 Mute or unmute tracks 1 to 8 at the next bar.
+keys 9–13
+(hold)
+Fills on the selected track while held: ×2 double speed, RAT three extra hits per step,
++8 an octave up, ALL every step plays, RND random order over one more octave.
+Letting go returns exactly to before.
+keys 17–24
+(A4 to E5)
+Scenes 1 to 8 at the next bar. Hold SAVE and press one to store the band as it is.
+REC Undo the last change.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+FX, MACROS: what each macro moves, with a bar for its position.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 MAC1 Macro 1. 0 to 127
+K2 MAC2 Macro 2. 0 to 127
+K3 MAC3 Macro 3. 0 to 127
+K4 MAC4 Macro 4. 0 to 127
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+FX, MAP: choose what a macro moves.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 MACRO Which macro to set up. 1 to 4
+K2 SLOT One of the macro's eight
+targets.
+1 to 8
+K3 PARAM What the target moves. RATE OCT GATE VELO SWING DENS TRANS RATCH EUCLK
+MUTN MORPH HTIME SLOT
+K4 TRACK On which track, or ALL. ALL, T1 to T8
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+FX, MAP RNG: the range and curve.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 MACRO Which macro to set up. 1 to 4
+K2 MIN The value at the macro's lowest position. -100 to
++200
+K3 MAX The value at its highest position. -100 to
++200
+K4 CURVE How the knob travels between them: linear, exponential or
+logarithmic.
+LIN EXP LOG
+W H A T  Y O U  H E A R
+In "Exploring", MAC1 thins every track at once (density 35% at the bottom, everything at the top):
+turn it down for a breakdown and back up for the drop. MAC2 stretches the piano, pluck and bell
+notes from staccato to ringing.
+GLO: settings
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+GLO, SETUP: the firmware version, start-up project and MIDI outputs, with timing diagnostics.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 START What the FM-1 starts with: EXPLR ("Exploring Arp Attack") or BLANK.
+Press SAVE to keep it.
+EXPLR
+BLANK
+K2 CLOCK INT: Arp Attack keeps its own tempo. SEND: its own tempo, with MIDI
+clock, start and stop sent on USB. EXT: follow the MIDI clock, start, stop
+and song position of a DAW or other gear (it sends none itself, and PLAY is
+left to the host). Press SAVE to keep EXT.
+INT SEND
+EXT
+K3 SYNTH Play the tracks on the FM-1's own sounds. Shortcut from any page: hold
+SAVE and tap REC.
+OFF, ON
+K4 USB Send the tracks' notes out on USB MIDI. OFF, ON
+The first line names the firmware: ARP ATTACK 1.2.0 for this guide. Check it after an update to be sure the
+new version is the one running.
+To start with a blank project every time: set START to BLANK and press SAVE. The setting is stored on the
+FM-1 and kept when it is switched off.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+GLO, MIDI IN: which keyboard plays the arps, and how.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 INPUT Which inputs play Arp Attack: ALL, USB, BT (Bluetooth MIDI) or TRS (on
+units with a TRS MIDI jack). Other inputs keep playing the FM-1's own
+sounds.
+ALL USB
+BT TRS
+K2 CHAN The MIDI channel of your keyboard, or OMNI for every channel. Notes
+on other channels play the FM-1's sounds as before.
+1 to 16,
+OMNI
+K3 KEYS PLAY: hold notes to play, let go to stop. LATCH: the first chord starts the
+arps and they keep playing it after you let go (PLAY stops).
+PLAY
+LATCH
+K4 1-KEY OFF: the notes you hold are the chord. TRIAD or 7TH: one key plays the
+three- or four-note chord built on it from the key's scale.
+OFF TRIAD
+7TH
+The MIDI IN settings, MIDI OUT channels and CLOCK EXT are stored like START: press SAVE on a GLO
+page to keep them. The status lines count the MIDI messages taken (MIDI IN) and any lost in a burst too
+fast to keep up with (LOST).
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+GLO, MIDI OUT: every track with the channel it sends on over USB.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 CHAN The MIDI channel the selected track sends on over USB (SELECT picks the
+track). It changes only what goes out over USB: the FM-1's own sounds
+keep playing the part as before. Press SAVE on a GLO page to keep it.
+1 to
+16
+The list shows all eight tracks, like HOME: turn SELECT to move up and down it, and K1 to set the selected
+track's channel. The last column says USB when the track sends over USB, or OFF when GLO, SETUP, USB
+is off. Use it to point each part at a different synth, or to move a part off a channel your keyboard uses.
+Notes still sounding when you change a channel are ended first, so nothing hangs on the old channel.
+F M - 1
+MASTER SELECT
+PRESETS ALGORITHM
+K1 K2 K3 K4
+OCT− OCT+
+FX SCL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+GLO, LOAD: switch projects without restarting.
+KNOB SHOWS WHAT IT DOES VALUES
+K1 EXPLR Load "Exploring Arp Attack" now (stops playback). turn right
+K2 BLANK Start a blank project now (stops playback). turn right
+Before you flash
+Arp Attack runs on the FM-1. MIDI in and following an external clock are tested in the FM-1 emulator and
+in host tests; check them on your own setup before a gig.
+Back up your FM-1 with M-VAVE's flasher first, and make sure you can restore the stock firmware.
+Arp Attack uses the FM-1's sample storage area for its own settings: stock sample banks are not
+available while it is installed. Stock projects and the DX7 voice library are left untouched.
+Notes go out on a 10 ms grid in this version (the timing is exact; the moment of sending can be up to
+one control pass late).

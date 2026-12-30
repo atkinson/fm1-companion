@@ -1,0 +1,109 @@
+Source: https://github.com/shipbuilding/prism-fm1/blob/main/docs/cheatsheet.pdf
+Firmware: PRISM (inspired by ALM MCO MkII) (prism)
+Licence: GPL-3.0
+
+PRISMcheat sheet · multi-engine chord voice for the MVAVE FM1 · v2.0
+BUTTONS
+pages HOME ENV LFO GLO FX EDIT ARP SEQ;
+again 2 …): the next page
+ARP arpeggiator on; on its page: off. SEQ stops
+PLAY start / stop (blinks on the beat)
+REC step record (stopped): keys, SEL a rest
+SAVE save dialog (blinks: unsaved)
+FX the effect page; held: see below
+OCT OCT octave 2
+SEL SHIFT (alone: nothing; a dialog: NO
+KNOBS ON THE LEFT
+SELECT engine 12
+ALGORITHMchord 16, last: POLY 4 voices)
+PRESETS preset 124; on SEQ pattern 116
+SHIFT: HOLD SEL
+SEL+SAVE load the factory sound
+SEL+PRESETS SEQ copy the pattern
+SEL+REC empty the pattern
+SEL+ARP arp LATCH on / off
+SEL+LFO LFO1 / LFO2
+SEL+ENV FENV the same as ENV again
+SEL+KNOB2 ARP the tempo
+SEL+knob fine: one step at a time
+HOLD FX: THE KEYS
+16 white the 16 chords, UNISONQUARTAL
+black 18 patterns 18 (or 916
+black 911 POLY · ARP · LATCH on / off
+CHORDS: ALGORITHM
+UNISON OCTAVE FIFTH POWER MAJOR MINOR
+SUS2 SUS4 MAJ7 MIN7 DOM7 MIN9 ADD9 DIM
+AUG QUARTAL POLY
+MONO one key, one chord; last key wins, legato back to held
+keys. POLY 4 voices, each its own envelope and filter.
+THE FOUR KNOBS, PAGE BY PAGE
+KNOB1 KNOB2 KNOB3 KNOB4
+HOME HOME TIMBRE COLOR CUTOFF RESO
+HOME 2 FILT TYPE ENVF CUTOFF RESO
+ENV ENV ATTACK DECAY SUSTAIN RELEASE
+ENV 2 FENV ATTACK DECAY SUSTAIN RELEASE
+LFO LFO1 RATE DEPTH DEST ENVF
+LFO 2 SHP1 SHAPE KEYSYNC PHASE FADE
+LFO 3 LFO2 RATE DEPTH DEST SHAPE
+LFO 4 SHP2 SHAPE KEYSYNC PHASE FADE
+GLO GLO INVERT WIDTH GLIDE DRIVE
+GLO 2 SYS OUTPUT SYNC
+GLO 3 TMPO LOW HIGH BY EVERY
+FX FX TYPE * * MIX
+EDIT MTX ROUTE SOURCE DEST AMOUNT
+ARP ARP MODE RATE OCTAVE GATE
+SEQ SEQ TEMPO LENGTH GATE DIR
+SEQ 2 SEQ2 CHANCE ROTATE RATCHET OCTAVE
+FILT TYPE LP12 LP24 BP HP COMB LADDER · SHAPE SINE TRI SAW SAW
+SQUARE S&H SMOOTH · SYNC INT / EXT MIDI clock) · BY OFF WALK · MODE
+UP DOWN UPDN RAND ORDER · DIR FWD REV PING RAND WALK
+ENGINES: HOME KNOB1 / KNOB2
+WAVE MORPH WARP 8 waves morphing; WARP sync-like
+SUPER DETUNE MIX 7 detuned saws; MIX the side ones
+VA PWM DETUNE saw + pulse, 2 oscillators
+FM INDEX RATIO 2-op FM, 12 ratios 0.58
+ADD BRIGHT ODD 16 harmonics; ODD evens out
+CHIP WAVE COLOR SID-style 8-bit: 8 waves, see below
+CHIPARP WAVE COLOR CHIP, the chord as a 50 Hz arpeggio
+FORMANT VOWEL SIZE vowels A E I O U; SIZE of the voice
+PLUCK DECAY PICK a plucked string; PICK where
+BELL DECAY SPREAD bells, gongs; DECAY full: rings on
+BOWED PRESS POS a bowed string; POS where
+BLOWN AIR TONE a pipe; AIR the breath
+CHIP WAVE COLOR does)
+TRI · CRUSH SAW · CRUSH PULSE · WIDTH NOISE · CRUSH
+TRI&SAW · CRUSH SAW&PUL · WIDTH RING · RATIO SYNC · RATIO
+EFFECTS: FX KNOB2 / KNOB3 (*)
+DELAY TIME · FEEDBK TAPE TIME · FEEDBK
+REVERB PREDLY · DECAY SHIMMER OCTAVE · DECAY
+CRUSH BITS · RATE PHASER RATE · FEEDBK
+CHORUS RATE · DEPTH FLANGER RATE · FEEDBK
+PAN RATE · SHAPE
+MATRIX: EDIT
+8 routes: SOURCE  DEST  AMOUNT 127…127, saved per
+preset. An LFO pageʼs DEPTH and DEST are its first route.
+SOURCE LFO1 LFO2 S&H ENV VELO KEY MODWH
+AFTER RAND
+DEST TIMBRE COLOR CUTOFF RESO PITCH 12
+VIBRATO 2 AMP WIDTH LFO1 HZ LFO2 HZ
+FX KNOB2 / 3 FX MIX
+SAVE
+ SAVE the dialog, target P1P24
+ PRESETS another target (shows what it holds)
+ SAVE again: YES · SEL NO 15 s: NO
+Unsaved (*) and PRESETS turned: SAVE?  turn again to
+discard, SAVE to keep.
+SEQUENCER & ARP
+patterns 16; PRESETS on SEQ; while playing: at the end of
+the pattern
+transpose a key while playing (from C4
+record REC, keys, SEL  rest, REC ends 16 ends)
+CHANCE how likely a step sounds · ROTATE where it starts
+RATCHET how often 23 hits · OCTAVE how often it leaps
+TMPO BY WALK the tempo wanders from LOW to HIGH
+LATCH SELARP; new chord after letting go replaces
+MIDI
+CC74 / CC71 cutoff / resonance
+CC1 · AT MODWH · AFTER sources; pitch bend 2
+clock SYS SYNC EXT clock, start, stop
+Rescue: hold OCT while switching on USB rescue). Try it in a browser: shipbuilding.github.io/prism-fm1 oasi instruments · github.com/shipbuilding/prism-fm1

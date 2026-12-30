@@ -1,0 +1,152 @@
+Source: https://provostprovost.github.io/castletunia/
+Firmware: Castletunia (castletunia)
+Licence: GPL-3.0
+
+Castletunia — Web Installer for M-VAVE FM-1
+
+Castletunia
+v1.4.0
+
+Generative Dungeon-Synth & 16-Bit RPG Battle Soundtrack Firmware for M-VAVE FM-1
+
+Before you flash:
+Use
+Chrome, Edge, or Opera
+on desktop (WebMIDI with SysEx is required; Safari/Firefox do not support WebMIDI). Connect your
+M-VAVE FM-1
+with a USB-C data cable and power it on. Back up any stock patterns you want to keep first.
+
+Disclaimer:
+Flashing custom firmware is at your own risk. This software is provided as-is without warranty, and the author is not responsible if flashing or using it damages or bricks your device.
+
+Connect & Install Castletunia v1.4.0
+
+▶ Play in Browser
+
+Use Custom .fwsc
+
+Package:
+castletunia.fwsc
+(v1.4.2, FM-1)
+
+Ready. Plug in your FM-1 and click Install.
+
+Boot Splash & 9 Fantasy Stages
+
+Boot Splash
+
+1 · The Crypt
+
+2 · The Tavern
+
+3 · The Tundra
+
+4 · The Sands
+
+5 · The Glade
+
+6 · The Manor
+
+7 · The Palace
+
+8 · The Spire
+
+9 · The Chasm
+
+Select a Stage (or Auto-Advance):
+Boots onto a random realm, or turn
+SELECT
+to travel across 9 realms (Crypt, Tavern, Tundra, Sands, Glade, Manor, Palace, Spire, Chasm). Survive
+8–10
+turns & a Boss counter-attack to trigger an
+FF6 scanline Boss Defeat
+, a
+1-bar key-matched Victory Fanfare
+, and automatic beat-synced progression to the next realm (press
+SAVE
+anytime to toggle
+Stage Lock
+).
+
+Play a Phrase & Attack:
+Play
+1–16
+notes on the 27-key scale keyboard (or MIDI In) to arm your Party. Hit
+PLAY/STOP
+to launch the 4-bar
+A / B / A / C
+battle loop:
+Fighter → Cleric → Sorceress
+step up in turn, firing flying notes at the Boss.
+
+Boss Counter-Attacks:
+After 3, 4, or 5 player turns (depending on the Boss), a 3-beat accelerating drum-roll buildup (
+> BOSS CHARGING!
+) culminates in a chord sting, lunge, ripple, and a 1-bar musical curse (half-time freeze, chromatic shift, snare flood, ghost notes, mirror reversal, and more).
+
+Cast Spells, Specials & Weather:
+Press
+LFO
+for
+Haste
+,
+EDIT
+for
+Mirror
+,
+ARP
+for
+Character Special Attack
+(Fighter
+OMNISLASH
+, Cleric
+PURIFY
+[cures Party], Sorceress
+METEOR
+),
+SEQ
+for 2-measure
+Stage Weather
+(Mist, Ale Bubbles, Snowfall, Sandstorm, Fireflies, Crimson Rain, Confetti, Starfall, Embers), tap
+GLO
+to
+Provoke Boss
+, and hold
+HOME
++ any knob
+to dial
+VHS Hiss & Full-Screen CRT Mode
+. Tap
+FX
+/
+SEL
+/
+ENV
+to cycle
+Slow
+(Sloth),
+Poison
+,
+Berserk
+, and
+Freeze
+(1 s flash preview before audio kicks in).
+
+M-VAVE Chocolate Foot Control (USB & TRS MIDI):
+Footswitch
+A
+= Start/Stop,
+B
+= Provoke Boss,
+C
+= Previous Stage,
+D
+= Next Stage.
+
+Recovery:
+Hold
+OCT-
+while powering on to enter USB Rescue Mode anytime.
+
+Full manual & source code:
+github.com/provostprovost/castletunia

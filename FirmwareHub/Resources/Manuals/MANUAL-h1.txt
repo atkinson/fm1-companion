@@ -1,0 +1,1614 @@
+Source: https://jakehandy.com/h1#hotkeys
+Firmware: h1 (h1)
+Licence: MIT
+
+FM-1 Firmware Hub: h1 Custom Firmware for M-VAVE FM-1 (Free)
+
+jakehandy.com /
+h1
+
+h
+andy-
+1
+
+Custom firmware for the M-VAVE FM-1.
+Sixteen instruments with themed dynamic visuals.
+
+Get it on The Firmware Hub
+
+Install on GitHub
+
+open the simulator
+
+USB audio and MIDI.
+Record the mix, or four stems, straight into a computer or phone over one USB cable. MIDI in over USB and TRS, with velocity. MIDI out over USB.
+How it works
+
+COZY
+
+ORBIT
+
+KOI
+
+HAUNT
+
+TIDE
+
+PIP
+
+BONK
+
+URCHIN
+
+TWANG
+
+LAVA
+
+KNOT
+
+INK
+
+BARD
+
+TURBO
+
+TILT
+
+PLUNK
+
+01
+intro
+
+02
+reference
+
+03
+switching between loop and step
+
+04
+loop settings
+
+05
+step settings
+
+06
+guide for each home instrument
+
+07
+guide for global settings
+
+08
+guide for recording
+
+09
+faqs
+
+intro
+01
+
+h1 (or handy-1) turns the FM-1 into sixteen instruments that feel simple but are deceptively complex. Each instrument sets the stage with a unique themed graphic that shifts and moves with everything you do: play a note for reactions, turn a knob and it changes shape. Explore. There's a lot in here.
+
+PRESETS picks the instrument. ALGORITHM picks one of its eight algorithms (LAVA has nine). We keep it simple with the four knobs working the live modulations for the instrument.
+
+Deeper settings live on small, consistent, nicely designed pages that make it clear what you're changing. Learn one page and you know them all.
+
+USB audio and MIDI
+
+Plug the FM-1 into a computer or a phone with a USB cable that carries data. It shows up as one device that's both an audio input and a MIDI port.
+
+USB audio
+Pick the FM-1 as the input in your DAW, recording app or sound settings and hit record. It has ten channels at 44.1 kHz. Channels 1 and 2 carry the whole mix at the MASTER volume, the same as the speaker. A recording app that wants stereo takes those two. It only goes one way: the FM-1 isn't a sound card for the computer.
+
+stems
+Channels 3 to 10 are four stereo stems, one per instrument, so a DAW gets a track each. The instruments of the loop's layers go on 3–4, 5–6 and 7–8 in the layer view's order, and 9–10 carries everything else. With fewer than three instruments on the layers, the instrument in hand takes the next free stem, so without LAYERS what you play is on 3–4. Stems are dry: ECHO, SPACE, TONE, the metronome and the cue voice are on the mix only. A muted layer keeps its stem, so a take keeps its tracks. To split a ten-channel recording into five stereo files, run
+python3 tools/h1_stems.py REC.wav --split OUTDIR
+from the
+h1 repo
+.
+
+MIDI in
+Over USB or the TRS jack, on any channel (or the one CHAN on the
+MIDI page
+picks). Notes play the instrument in hand at their velocity: about 20 dB from softest to hardest, and darker the softer you play. CC 20 to 23 turn the four knobs, CC 123 stops everything. Pitch bend, the mod wheel and a sustain pedal work once you turn them on on the MIDI page. The FM-1's own keys still play at full.
+
+MIDI out
+Over USB only, on channel 1 or CHAN's (the FM-1's TRS jack is input only). Sends the notes from the keys, the arpeggiator and the sequencer, and CC 20 to 23 as the knobs turn, so a DAW can record your playing as MIDI or h1 can drive another synth. Notes and all-notes-off that came in over MIDI aren't sent back out, so a DAW that echoes its input won't loop.
+
+loop as MIDI
+Send h1 the SysEx message
+F0 7D 68 31 4C F7
+over USB-MIDI and it sends the loop back as SysEx (the screen says SENDING LOOP, then LOOP SENT). Save what comes back to a
+.syx
+file and run
+python3 tools/h1_loop_mid.py loop.syx loop.mid
+from the
+h1 repo
+: one track a layer, at the loop's tempo and meter. If the loop changes while it goes out, the screen says LOOP CHANGED and nothing is kept, so ask again.
+
+USB host
+No computer? Hold OCT − and OCT + together for a second and the USB port turns host: plug in a USB-MIDI keyboard or controller and play h1 from it. The screen shows its name when it connects. The FM-1 doesn't power the port, so the keyboard needs its own power, a powered hub or a powered OTG adapter. While it's a host there's no USB audio and no MIDI to a computer. Hold both again to go back. It's never saved, so the FM-1 always starts as a USB device.
+
+reference
+02
+
+on the FM-1
+
+PRESETS
+Next or previous instrument.
+
+ALGORITHM
+The instrument's eight algorithms (LAVA has nine). Each keeps its own four knob settings, so the knobs stand where you last left them on that algorithm. Dots under the name show which one you are on.
+
+KNOB 1
+2
+3
+4
+Home:
+the instrument's four live modulations.
+On a page:
+its four columns, left to right.
+
+SELECT
+Home:
+tempo.
+On a page:
+next or previous page.
+Writing steps:
+moves the step cursor.
+
+FX
+SEL
+ENV
+LFO
+GLO
+ARP
+SEQ
+Tap to open that settings page. The same button again, or HOME, goes back. SELECT goes on past SEQ to the MIDI, SETUP and PLAY pages, which have no button. GLO, SEQ, EDIT and HOME act when you let go, so holding one does only its hold (below) and never opens the page or pins the strip.
+
+EDIT
+Pins the knob names and values to the top of the home screen.
+On a page:
+back home with the strip up.
+Writing steps:
+leaves a rest.
+
+REC
+PLAY
+The sequencer. Loop: REC records a take, PLAY stops and starts it, and the loop is kept through a power-off. Step: REC turns step-write on and off, PLAY runs the pattern.
+
+HOME
+Back to the instrument. On the home screen it flashes the name again.
+
+SAVE
+Saves now. Everything saves by itself anyway.
+
+OCT −
+OCT +
+Octave down or up, two each way.
+
+MASTER
+Volume of everything. A ring in the middle of the screen shows it while it turns, marked GLOBAL.
+
+MASTER is one knob for two volumes, and it can only say where it stands. After you turn it with EDIT held, the volume of everything stays put until you turn MASTER (without EDIT) back through it. Until then the ring shows the volume that's held, and a small dot outside the ring shows where the knob is.
+
+holds and combos
+
+hold EDIT
+MASTER
+SELECT
+Turn MASTER or SELECT while holding EDIT: the volume of the instrument in hand, 0 to 100 (it starts at full and only turns down), on the same ring, marked INSTRUMENT. MASTER sets it to where the knob stands, SELECT moves it a step a click. Works on the home screen, any settings page and while writing steps. Hold EDIT alone for a third of a second to see where it stands. It's saved with the instrument.
+
+hold SEQ
+Swaps the sequencer between LOOP and STEP, from anywhere, without opening the SEQ page.
+
+hold GLO
+Steps the metronome through CLICK REC, CLICK ON and CLICK OFF, without opening the GLOBAL page. A toast names the new setting.
+
+SEQ
++
+REC
+Both together: LAYERS on and off. It's on by default. With it on, each take keeps its own instrument, algorithm and settings (see
+layers
+).
+
+hold REC
+Clears the loop, or the step pattern. With LAYERS on, it clears what was recorded on the instrument in hand. Keep holding to three seconds and the screen asks TAP REC: CLEAR ALL. Tap REC within three seconds to clear everything, or press any other button to keep it.
+
+hold PLAY
+With LAYERS on: the
+layer view
+. A quick tap of PLAY still stops and starts.
+
+hold PLAY
+OCT +
+OCT −
+EDIT
+SONG
+. OCT+ makes a part of the layers heard now (up to 16), OCT− takes the last part off, EDIT turns the song on and off.
+
+hold HOME
+Silences everything (all notes off).
+
+hold SAVE
+Resets the algorithm in hand: its four knobs go back to default.
+
+hold SAVE 2 s
+Resets this instrument: every algorithm's knobs, its FX, ENV, LFO and ARP pages, and its volume.
+
+hold SAVE 4 s
+Resets every instrument, plus the KEYS and GLOBAL pages. ALL RESET flashes up. The sequencer and what it holds are left alone.
+
+OCT −
++
+OCT +
+Tap both together: back to the middle octave.
+
+hold OCT −
++
+OCT +
+Hold both for a second: the USB port turns host for a USB-MIDI keyboard, or goes back to the computer (see
+USB host
+).
+
+MIDI CC 20–23
+The four knobs, from a controller, and sent back out over USB as they turn. CC 123 is all notes off. See
+USB audio and MIDI
+.
+
+switching between loop and step
+03
+
+One sequencer with two modes.
+Loop
+records what you play in real time.
+Step
+lets you place notes one step at a time (duh).
+
+hold SEQ
+The quick way.
+Hold SEQ from anywhere and it swaps between LOOP and STEP. The new mode flashes up.
+
+SEQ
+KNOB 1
+From the page.
+Tap SEQ to open the sequencer page and turn KNOB 1 (MODE) to LOOP or STEP.
+
+Bars and meter are shared between the two modes. The step pattern is saved with your settings, and a recorded loop is saved as soon as you close a take, even while it keeps playing.
+
+loop settings
+04
+
+Tap
+SEQ
+with MODE on LOOP. Four columns, one per knob:
+
+KNOB 1
+MODE
+LOOP · STEP
+Which sequencer. Set it to LOOP.
+
+KNOB 2
+BARS
+1 · 2 · 4 · 8 · 16 · 32 · 64 · 128
+How long a take is. The loop closes by itself when it gets there. With LAYERS on and a loop recorded, it's the next take's length (see
+layers
+). A loop holds 1,024 notes across all its layers, however many bars it is.
+
+KNOB 3
+METER
+4/4 · 3/4 · 5/4 · 6/8 · 7/8
+Beats in a bar. The click accents follow it: 6/8 is two groups of three, 7/8 is 2 + 2 + 3.
+
+KNOB 4
+SNAP
+FREE · 1/16 · 1/8
+Quantize. FREE keeps your timing exactly, the others pull notes to the grid as you record.
+
+Tempo is SELECT on the home screen, or TEMPO on the GLOBAL page. The line under the page title scrolls through the three sequencer hotkeys (HOLD SEQ, SEQ + REC, HOLD REC) and shows whether LAYERS is on.
+
+step settings
+05
+
+Tap
+SEQ
+with MODE on STEP. Same page, the last column changes:
+
+KNOB 1
+MODE
+LOOP · STEP
+Set it to STEP.
+
+KNOB 2
+BARS
+1 · 2 · 4 · 8 · 16 · 32 · 64 · 128
+Pattern length. A pattern holds up to 64 steps, so long bars of small steps get fewer bars, and the page shows how many you really have.
+
+KNOB 3
+METER
+4/4 · 3/4 · 5/4 · 6/8 · 7/8
+Beats in a bar. Changes how many steps make a bar.
+
+KNOB 4
+GRID
+1/8 · 1/16 · 1/32
+How long one step is. SWING on the GLOBAL page shuffles 1/8 and 1/16 grids.
+
+a step pattern playing
+
+the notches along the bottom, enlarged
+
+Reading the notches.
+Each notch is a step. Gaps split the bars, notches on a beat are taller, and a step that holds notes stands up. The step playing is brightest, and while you write, the cursor blinks under a dot.
+
+Each step holds up to eight notes, so chords work.
+
+guide for each home instrument
+06
+
+COZY
+ORBIT
+KOI
+HAUNT
+TIDE
+PIP
+BONK
+URCHIN
+TWANG
+LAVA
+KNOT
+INK
+BARD
+TURBO
+TILT
+PLUNK
+
+COZY
+
+lo-fi keys
+
+An electric piano with tines, one with reeds, a felted upright, a tape flute and vibes, all played back off a record that's been loved a bit too much.
+
+KNOB 1
+DUST
+Crackle and hiss.
+
+KNOB 2
+WOW
+The record is warped.
+
+KNOB 3
+MUFFLE
+A blanket over the speaker.
+
+KNOB 4
+SWAY
+Tremolo, side to side.
+
+algorithms
+
+TINE
+A soft bar with a short bell on top.
+
+REED
+Barks when you dig in.
+
+FELT
+Detuned partials and a hammer thump.
+
+TAPE
+An airy flute.
+
+VIBES
+A bar with its fourth harmonic and a turning fan.
+
+DUSK
+Two soft triangles. Fog.
+
+TOY
+Bright, out of tune, short
+
+RADIO
+A small speaker with hum.
+
+ORBIT
+
+space
+
+Synths from a long way out: slow strings, a pulsar's ticking filter, tuned dust, radio from a dead probe, an endless riser, a hole.
+
+KNOB 1
+SWEEP
+The filter.
+
+KNOB 2
+SPIN
+How fast everything that turns, turns.
+
+KNOB 3
+SHIMMER
+Octaves glittering on top.
+
+KNOB 4
+GRAVITY
+Notes sag and fall away when you let go.
+
+algorithms
+
+NEBULA
+Pitched noise.
+
+DRIFT
+Slow strings.
+
+PULSAR
+A filter that ticks and jumps.
+
+COMET
+Always falling.
+
+QUASAR
+A disc falling in.
+
+RADIO
+Keyed like a number station.
+
+WARP
+Three saws an octave apart, always climbing.
+
+HOLE
+Nothing, with a bright edge.
+
+KOI
+
+struck metal and wood
+
+Struck metal and wood over still water. Oh, and some koi.
+
+KNOB 1
+MALLET
+Soft felt to hard wood.
+
+KNOB 2
+RIPPLE
+Two bars a hair apart.
+
+KNOB 3
+LINGER
+How long it rings.
+
+KNOB 4
+SINK
+Bends and dulls. Sinking.
+
+algorithms
+
+PAN
+A handpan.
+
+TONGUE
+A tongue drum.
+
+KALIMBA
+A kalimba.
+
+MARIMBA
+A marimba.
+
+DROPS
+Each note comes up to its pitch from below.
+
+GAMELAN
+A gamelan bar.
+
+BOWL
+A singing bowl, long.
+
+RAIN
+Keeps landing while you hold it, octaves up, and harder the more you play.
+
+HAUNT
+
+spooky ambient
+
+Slow, cold, mostly air: a few sines drifting against each other, a wind that whistles at the note's pitch, and a lot of room. Also ghosts.
+
+KNOB 1
+FOG
+The wind.
+
+KNOB 2
+DREAD
+Voices pull out of tune; a shadow a semitone above.
+
+KNOB 3
+SHIVER
+A tremble in level and pitch.
+
+KNOB 4
+DEPTH
+An octave below, and darker.
+
+algorithms
+
+SEANCE
+Plain and spooky.
+
+CRYPT
+An octave down, detuned, hollow.
+
+WRAITH
+Notes sag and waver.
+
+STATIC
+A radio between stations.
+
+CHOIR
+Voices sliding from OO to AH.
+
+BELLS
+Struck, and they toll again (when they like).
+
+DEEP
+Two octaves down.
+
+VOID
+Every swell runs backwards. Reality is drawn towards the infinite.
+
+TIDE
+
+analog pad
+
+Detuned saws through a slow filter.
+
+KNOB 1
+GLOW
+Filter cutoff.
+
+KNOB 2
+HALO
+Resonance.
+
+KNOB 3
+DRIFT
+Detune and wander.
+
+KNOB 4
+SURGE
+Slow swells of filter and level.
+
+algorithms
+
+MOON
+Warm saws with a sub.
+
+SUN
+Brighter, an octave up.
+
+ECLIPSE
+Pulses through a band-pass.
+
+AURORA
+A shimmer that grows in.
+
+STORM
+Noisy and wide.
+
+FOG
+Breathy and muffled.
+
+COMET
+Each note swoops in from an octave up.
+
+ABYSS
+An octave down, dark. Underwater.
+
+PIP
+
+chiptune
+
+An old friend of mine. Pulse waves, a stepped triangle, a little wave RAM and shift-register noise.
+
+KNOB 1
+SHAPE
+Pulse width, or the algorithm's own shape.
+
+KNOB 2
+WOBBLE
+Vibrato that comes in after the note starts.
+
+KNOB 3
+ZAP
+A pitch sweep into each note, down or up.
+
+KNOB 4
+CRUNCH
+Lower sample rate and fewer bits.
+
+algorithms
+
+PULSE
+A square wave, width on SHAPE.
+
+STAIRS
+The 16-step triangle, leaning towards a saw.
+
+PWM
+The pulse width sweeps by itself.
+
+TRIAD
+Every note is a chord, played one note at a time, very fast.
+
+LEAP
+An octave blip in front of each note.
+
+WAVE
+32 steps of 4-bit wave RAM, morphing through four shapes.
+
+NOISE
+Shift-register noise, tuned by the key.
+
+DUO
+Two pulses, detuned, then a fifth or an octave apart.
+
+BONK
+
+drum kit
+
+Twelve synthesised drums, one on every note of the octave. The octave you play in tunes the kit.
+
+KNOB 1
+TUNE
+Every drum up or down.
+
+KNOB 2
+DECAY
+How long they ring.
+
+KNOB 3
+PUNCH
+Pitch drop, click and drive.
+
+KNOB 4
+DIRT
+Noise, grit and crushed samples.
+
+algorithms
+
+Bonk's a bit different. Each algorithm is a whole kit.
+
+BOOM
+Deep, round and long.
+
+SNAP
+Tight and bright.
+
+DUST
+Soft and noisy.
+
+WOOD
+High, short, knocking.
+
+TIN
+Metallic and clangy.
+
+TABLA
+Hits that bend upward.
+
+ZAP
+Laser drops.
+
+JUNK
+Clanks of filtered noise.
+
+URCHIN
+
+FM
+
+FM synthesis with style: two modulators crossfading under one carrier, wired eight different ways.
+
+KNOB 1
+RATIO
+Which overtones the modulator adds.
+
+KNOB 2
+DEPTH
+How hard it modulates.
+
+KNOB 3
+FUZZ
+Modulator feedback, towards noise.
+
+KNOB 4
+TAIL
+How long the brightness, and the note, rings on.
+
+algorithms
+
+KEYS
+Electric piano.
+
+BELL
+Two carriers at clashing ratios.
+
+BASS
+An octave down, heavy modulation.
+
+BRASS
+Swells and bite. Flares.
+
+ORGAN
+A stack of harmonics, sustained.
+
+GLASS
+High, glassy overtones.
+
+METAL
+Ring modulation, inharmonic.
+
+CHAOS
+Carrier feedback; it never plays it straight.
+
+TWANG
+
+plucked strings
+
+Plucked strings, from recordings of real ones: harp, guitars, sitar, banjo, koto, bass, and a bowed cello.
+
+KNOB 1
+DAMP
+How soon the string dies, and how dull.
+
+KNOB 2
+PICK
+Where it is plucked, middle to bridge.
+
+KNOB 3
+TONE
+Soft thumb to hard nail.
+
+KNOB 4
+BUZZ
+The string rattles on its bridge.
+
+algorithms
+
+HARP
+Long ringing strings on a curved neck.
+
+NYLON
+Soft and warm, classical guitar.
+
+TWELVE
+Each note doubled an octave up, in courses of two.
+
+SITAR
+A buzzing bridge and a sympathetic drone.
+
+BANJO
+Bright and short, picked near the bridge, across a drum.
+
+KOTO
+Each note is pressed sharp and settles.
+
+BASS
+An octave down, four thick strings.
+
+BOW
+Keeps sounding while you hold the key. A cat's cradle.
+
+LAVA
+
+wavefolder bass
+
+One oscillator through a wavefolder (drive it harder and the wave doubles back on itself, again and again), then a low-pass filter. This one is my favorite.
+
+KNOB 1
+FOLD
+How many times the wave folds.
+
+KNOB 2
+HEAT
+The filter opens.
+
+KNOB 3
+LEAN
+The fold goes lopsided.
+
+KNOB 4
+SUB
+A sine an octave down.
+
+algorithms
+
+MOLTEN
+A folded sine.
+
+ACID
+A saw with a resonant squelch.
+
+SQUARE
+A folded pulse (LEAN sets its width).
+
+GROWL
+Two detuned saws, a moving filter.
+
+REED
+A folded triangle, hollow and woody.
+
+HOLLOW
+A sine that bends itself.
+
+SHRED
+Folded twice, thin and bright.
+
+QUAKE
+A filter wobble locked to the tempo.
+
+HOOVER
+The rave one: two PWM saws a little apart, a swoop up into every note, a light fold. FOLD sets how far the sweep goes, LEAN how far apart the saws are. The lamp turns into a whirl.
+
+KNOT
+
+additive bells
+
+Bells and pure tones built from sine partials, each dying away at its own rate.
+
+KNOB 1
+BLOOM
+The upper partials.
+
+KNOB 2
+RING
+How long it rings.
+
+KNOB 3
+TWIST
+Partials stretch out of tune.
+
+KNOB 4
+WARP
+The partials bend each other.
+
+algorithms
+
+PURE
+Clean harmonic partials.
+
+BELL
+Church bell partials.
+
+GLASS
+High, inharmonic and short.
+
+ORGAN
+Holds as long as you do.
+
+GONG
+Low, washy, slow to bloom.
+
+BOX
+A music box, tiny and bright.
+
+CHIME
+Tubular chimes.
+
+VOID
+An octave down, dark and long.
+
+INK
+
+gliding lead
+
+A singing lead that slides to each pitch and shakes once it gets there, like a bowed string or a whistle.
+
+KNOB 1
+SLIDE
+How long a note takes to arrive.
+
+KNOB 2
+SHAKE
+Vibrato.
+
+KNOB 3
+PRESS
+Harder: brighter and thicker.
+
+KNOB 4
+DRY
+Breath and scratch.
+
+algorithms
+
+BRUSH
+A saw lead.
+
+REED
+Square and woody.
+
+FLUTE
+Breathy sine.
+
+ERHU
+Nasal, bowed, through a body.
+
+WHISTLE
+Pure and airy.
+
+THEREMIN
+A sine that bends itself.
+
+FUZZ
+A distorted saw.
+
+GLITCH
+Pitch moves only in jumps.
+
+BARD
+
+medieval
+
+Eight old instruments over a drone, all from recordings of real ones: lute, harp, psaltery, gurdy, rebec, shawm, bagpipe and a little pipe organ.
+
+KNOB 1
+DRONE
+The bourdon under everything.
+
+KNOB 2
+COURSE
+A second string, pipe or reed beside it.
+
+KNOB 3
+BITE
+A harder quill or reed: brighter.
+
+KNOB 4
+AGE
+Out of tune, breathy, dull.
+
+algorithms
+
+LUTE
+Plucked, warm and round.
+
+HARP
+Plucked, long and open.
+
+PSALTERY
+Plucked, bright and metallic.
+
+GURDY
+A wheel turns the string, and the dog barks at the start of each note.
+
+REBEC
+Bowed, with a vibrato that comes in late.
+
+SHAWM
+A loud double reed.
+
+BAGPIPE
+It can't stop (aaaahhhggg), and it flicks grace notes between yours.
+
+ORGAN
+A little pipe organ.
+
+TURBO
+
+eighties
+
+The eighties (or so my dad says), at dusk, at speed: polysynth saws, an FM electric piano, slap bass and synth brass, all a little warped.
+
+KNOB 1
+CHORUS
+The oscillators spread apart.
+
+KNOB 2
+TAPE
+Wow, flutter, a tired machine.
+
+KNOB 3
+GLARE
+The filter opens.
+
+KNOB 4
+DRIVE
+Pushed into the red.
+
+algorithms
+
+CRUISE
+Polysynth saws.
+
+KEYS
+FM tine electric piano.
+
+SLAP
+Slap bass.
+
+BRASS
+Synth brass that scoops into the note.
+
+MALL
+Slow, wide, half asleep.
+
+LEAD
+A solo lead.
+
+ARCADE
+Each note repeats every 16th an octave up, fading.
+
+NIGHT
+A glass bell over a soft saw.
+
+TILT
+
+electronic drum kits
+
+Electronic drum kits (8-bit first) on a pinball table. See if you can activate the tilt.
+
+KNOB 1
+TUNE
+Every drum up or down.
+
+KNOB 2
+DECAY
+How long they ring.
+
+KNOB 3
+BOUNCE
+The pitch drops, then the hit comes back again and again, like a ball.
+
+KNOB 4
+BITS
+Fewer samples, fewer levels.
+
+algorithms
+
+8BIT
+A sound chip.
+
+ANALOG
+Sines and hiss, long.
+
+HOUSE
+Short and hard.
+
+FM
+One sine bends another.
+
+ZAP
+Saws that dive.
+
+GLITCH
+Never the same twice.
+
+CLICK
+Tuned blips, hardly there.
+
+RAVE
+Everything through the fuzz.
+
+PLUNK
+
+recorded drum kits
+
+Kits of recorded hits (gong, bells, darbuka, congas, timpani, anvil) on a steel tongue drum. Relaxing 😎
+
+KNOB 1
+TUNE
+Every hit up or down.
+
+KNOB 2
+DECAY
+How long they ring.
+
+KNOB 3
+WIND
+Each hit a little off its pitch and wavering, spread left to right.
+
+KNOB 4
+STORM
+Every hit lands with a splash, harder. At the top, lightning.
+
+algorithms
+
+WORLD
+Darbuka and frame drum under bells, bars and a gong.
+
+HANDS
+Congas, bongo, cajon, and what is shaken and clapped.
+
+HALL
+The back row of an orchestra: bass drum, timpani, cymbal.
+
+SHOP
+Whatever was lying about the workshop: anvils, brake drums.
+
+CHIME
+Every hit a note. It snows.
+
+TAPE
+WORLD slowed down, an octave lower and dull.
+
+TINY
+HANDS, high and short, in a mist.
+
+DICE
+Any hit of them all, anywhere. The rain falls upward.
+
+guide for global settings
+07
+
+Every settings page keeps the same layout to keep it simple. Four columns, each tied to the knob under it, left to right. SELECT steps to the next page. The same button or HOME goes back.
+
+a settings page (ARP)
+
+EDIT pins the knob strip
+
+GLO · GLOBAL
+(shared by every instrument)
+
+KNOB 1
+TEMPO
+40–240 BPM
+Also on SELECT from the home screen.
+
+KNOB 2
+SWING
+0–100
+Shuffle for the arp and 1/8 or 1/16 steps.
+
+KNOB 3
+TUNE
+−50 to +50
+Fine tuning, in cents.
+
+KNOB 4
+BRIGHT
+20–100
+Screen brightness.
+
+The metronome.
+Hold
+GLO
+for about half a second to step through its three settings. The page shows the current one set (as in "HOLD GLO: CLICK REC").
+
+CLICK REC
+The default. It clicks while a take is armed, recording or overdubbing.
+
+CLICK ON
+It always clicks, even with nothing playing, and through loop and step playback.
+
+CLICK OFF
+It never clicks.
+
+The click follows METER.
+
+SEL · KEYS
+(shared)
+
+KNOB 1
+ROOT
+C to B
+The scale's home note.
+
+KNOB 2
+SCALE
+CHROM · MAJOR · MINOR · PENTA · MPENT · BLUES · DORIAN · WHOLE
+Keys will snap to the set scale (bye bye music theory).
+
+KNOB 3
+GLIDE
+0–100
+Portamento between notes.
+
+KNOB 4
+HOLD
+OFF · ON · ARP
+Notes latch until your next chord. ARP latches only while the arpeggiator is on. SEL stays lit while it is on.
+
+FX
+(per instrument)
+
+KNOB 1
+ECHO
+0–100
+Echo level.
+
+KNOB 2
+TIME
+1/32 to 1/2
+Echo time, in tempo.
+
+KNOB 3
+SPACE
+0–100
+Reverb.
+
+KNOB 4
+TONE
+−50 to +50
+Darker or brighter.
+
+ENV
+(per instrument)
+
+KNOB 1
+ATTACK
+How fast a note comes in.
+
+KNOB 2
+DECAY
+How fast it falls to the sustain level.
+
+KNOB 3
+SUSTAIN
+The level while you hold.
+
+KNOB 4
+RELEASE
+How long it lasts after you let go.
+
+LFO
+(per instrument)
+
+KNOB 1
+SHAPE
+SINE · TRI · RAMP · SQR · STEP · DRIFT
+The wave.
+
+KNOB 2
+RATE
+0–100
+How fast.
+
+KNOB 3
+DEPTH
+0–100
+How much.
+
+KNOB 4
+TO
+PITCH · K1–K4 · LEVEL · PAN
+What it moves. K1–K4 show up as the instrument's own knob names.
+
+ARP
+(per instrument)
+
+KNOB 1
+MODE
+OFF · UP · DOWN · UPDN · RAND · ORDER · CHORD
+ORDER plays notes in the order you pressed them. CHORD repeats the whole chord; walking octaves.
+
+KNOB 2
+RATE
+1/4 · 1/8 · 1/8T · 1/16 · 1/16T · 1/32
+Note length, in tempo.
+
+KNOB 3
+RANGE
+1–4
+Octaves it climbs.
+
+KNOB 4
+GATE
+5–100
+How long each note is held. ARP blinks on the beat while it runs.
+
+SEQ
+(shared)
+
+See
+loop settings
+and
+step settings
+.
+
+MIDI
+(shared, SELECT on from SEQ)
+
+KNOB 1
+CHAN
+ALL · 1–16
+The channel h1 listens and sends on. MIDI out uses channel 1 when it's ALL.
+
+KNOB 2
+BEND
+OFF · 2 · 12
+Pitch bend range, in semitones.
+
+KNOB 3
+WHEEL
+OFF · ON
+The mod wheel deepens the live modulation.
+
+KNOB 4
+PEDAL
+OFF · ON
+A sustain pedal on CC 64.
+
+SETUP
+(shared, SELECT on from MIDI)
+
+KNOB 1
+ANIM
+ON · OFF
+OFF shows the instrument's name and algorithm instead of its picture.
+
+KNOB 2
+EGGS
+ON · OFF
+OFF turns off everything hidden in the pictures.
+
+KNOB 3
+SCREEN
+AUTO · FAST · SAFE
+The screen's clock. AUTO is the fast clock on every unit. SAFE is the slow fallback, for a screen that shows noise or wrong colours.
+
+KNOB 4
+LEDS
+PLAYED · SEQ · SCALE
+What the white keys light. SEQ shows the pattern whenever the sequencer runs. SCALE lights the keys in the KEYS scale (the roots, on CHROM), and a played one goes dark.
+
+PLAY
+(shared, SELECT on from SETUP)
+
+KNOB 1
+FX
+EACH · ALL
+ALL gives every instrument the FX of the one in hand, and a change on the FX page goes to all of them, so changing instrument (or a layer on another) no longer changes the echo or the space.
+
+KNOB 2
+MAX VOL
+100% to 20%
+A cap on MASTER. All the way up then gives what it gave at that place, so you can hand the FM-1 to someone without it getting loud.
+
+KNOB 3
+KEY VEL
+127 to 32
+The velocity the FM-1's own keys play at, to sit with an external keyboard's softer notes.
+
+KNOB 4
+TRANSP
+−12 to +12
+The panel's keys up or down, in semitones. Scale and root stay on the keys you play, so a shape you know plays in another key.
+
+Everything on MIDI, SETUP and PLAY starts off, or as before, so nothing changes until you set it.
+
+Per-instrument settings. The four knobs are remembered for each algorithm, and the algorithm and settings pages for each instrument, all saved by themselves once nothing is sounding (half a minute at most, or at once on SAVE). Hold
+SAVE
+to reset the algorithm, keep holding to two seconds to reset the instrument, and to four seconds for everything.
+
+guide for recording
+08
+
+recording a loop
+
+1 · REC
+Arms a take. REC blinks and the click starts counting straight away.
+
+2 · play
+The take starts on your first note, lined up to the start of the bar the click is in. A line grows along the bottom of the screen. With CLICK OFF there's no bar to line up to, so it'll start exactly on your first note.
+
+3 · REC
+Closes the loop and it plays back. Or let it run to BARS and it closes itself. The loop is saved as soon as it closes.
+
+4 · REC
+While it plays: overdub. Play over the top and it adds to the loop. REC again goes back to just playing.
+
+PLAY
+Stops and starts the loop. Playing or stopped, the loop and its layers are there after you turn the FM-1 off and on.
+
+hold REC
+Clears it.
+
+Notes from a MIDI keyboard are recorded with their velocity and played back the same way. With LAYERS on (the default), switching instruments over a loop sets up a new layer, below. With it off, the loop plays notes, so it plays whatever instrument is up. SNAP on the SEQ page will quantize as you record. Hold GLO to set the metronome (see the GLOBAL page above).
+
+the keyboard shows the pattern
+
+On the SEQ page or while you write steps, the 16 white keys light up as a map of the pattern, left to right (same way FM-1's stock firmware does). Set LEDS on the
+SETUP page
+to SEQ and they show it whenever the sequencer runs, or to SCALE to light the keys of your scale instead. A key is lit where its steps hold notes, and the step that's playing flips its key (lit goes dark, dark lights), so you can watch the position run across the keyboard. The cursor's key will blink while you're writing steps.
+
+Each key is one step for a pattern of up to 16 steps, two steps up to 32, three up to 48 and four up to 64. A loop shows the same way, counted in sixteenths: a 2-bar loop in 4/4 is 32 sixteenths (so two to a key).
+
+The rest of the time the keys light up for the notes that are sounding.
+
+writing steps
+
+1 · hold SEQ
+Switch to STEP (if it is not already).
+
+2 · REC
+Step-write on. REC stays lit and the cursor blinks under the step it will write.
+
+3 · a key or chord
+Lands on the blinking step. Up to eight notes per step.
+
+EDIT
+Leaves a rest and moves on.
+
+SELECT
+Moves the cursor back or forward, to fix a step.
+
+PLAY
+Runs the pattern. With write still on, whatever you play lands on the step going by. Yay live step recording!
+
+REC
+Step-write off.
+
+hold REC
+Clears the pattern.
+
+Step-write works from the home screen. The step pattern saves with your settings, so it'll still be there after you turn the FM-1 off and on. Steps keep the velocity of a MIDI keyboard too.
+
+layers
+
+LAYERS lets you stack instruments into a whole track, and it's on by default. Record a loop, change the instrument, press
+REC
+and play over it: that take is a new layer. Record a bass line on TWANG, turn PRESETS to KOI, press REC and play a lead over it.
+
+Each layer keeps its own instrument, algorithm, four knobs, ENV and LFO, as they were when its take ended. So you can record a bass on COZY, turn the same COZY into a pad, and record over it: the bass stays a bass. Steps work the same way: each round of step-write is a layer.
+
+Takes of their own length.
+With a loop recorded, BARS on the SEQ page is the next take's length. Longer than the loop: the loop repeats itself out to it first, so a 2-bar drum take sits under the 8-bar chords you record next. Shorter: the take closes itself once it's that long and repeats over the whole loop, so a 2-bar drum pattern goes under a 16-bar melody without playing it eight times.
+
+The screen keeps track. Changing instrument over a loop says
+REC: NEW LAYER
+, each take says
+LAYER 2
+,
+LAYER 3
+and so on, and a dot for each layer sits by the loop's progress line (the one recording blinks). Up to sixteen layers.
+
+Hold
+REC
+to clear only what was recorded on the instrument in hand (the toast says which). Keep holding to three seconds and the screen asks
+TAP REC: CLEAR ALL
+: tap REC within three seconds to clear everything, or press any other button to keep it. Press
+SEQ
+and
+REC
+together to turn LAYERS off, and everything recorded plays on whatever instrument or algorithm is on screen.
+
+A few limits. The effects are one chain that follows the instrument in hand. An instrument's volume is shared by its layers, so hold EDIT and turn MASTER or SELECT to sit one instrument under another. The eight voices are shared by all the layers, and each step still holds eight notes across all instruments. With ARP on, the loop records the notes the arpeggiator played. A loop holds 1,024 notes across all its layers; a note that doesn't fit says
+LOOP FULL
+instead of going missing.
+
+the layer view
+
+With LAYERS on, hold
+PLAY
+. The sixteen white keys become the sixteen layers, lit where a layer is heard (a soloed one blinks). A quick tap of PLAY still stops and starts the loop, so holding it for the layer view never stops it.
+
+tap a key
+Mutes or unmutes that layer.
+
+hold a key
+Hear only that layer (solo). Hold it again for all of them.
+
+hold a key
+SELECT
+That layer's volume.
+
+hold a key
+REC
+Clears that layer.
+
+Mutes, solo and volumes are saved with the loop.
+
+song
+
+SONG makes parts out of your layers and plays them one after another. In the layer view (PLAY held), mute the layers a part should leave out and press
+OCT +
+: that's a part. Make up to sixteen, then press
+EDIT
+to turn the song on. The loop plays one part a pass, the next as it comes round, and the last goes back to the first.
+
+OCT +
+Adds a part: the layers heard right now.
+
+OCT −
+Takes the last part off.
+
+EDIT
+Song on or off. The view's title says SONG 2/4 while it plays.
+
+With the song on, the part decides what's heard (a solo still wins). A layer recorded after the parts were made plays in all of them. The parts are saved with the loop, and CLEAR ALL clears them. In STEP it works the same, a part a time round the pattern.
+
+faqs
+09
+
+Can I put it on my FM-1 yet?
+
+Yep. h1 is live on
+The Firmware Hub
+, where it installs in about a minute from Chrome or Edge. Every release is also
+on GitHub
+, and you can play it first in my
+FM-1 browser sim
+.
+
+How will I install it?
+
+I recommend
+The Firmware Hub
+, in Chrome or Edge. Back up first: whatever the firmware you are leaving has saved (presets, projects, samples) may be gone or unreadable afterwards, so save it with that firmware's own backup. Charge the FM-1 and use a USB cable that carries data.
+
+1. If the FM-1 runs something older than stock V15, update it to V15 with M-VAVE's updater.
+2. Connect it over USB, open
+thefirmwarehub.com
+, press Connect FM-1 and allow MIDI.
+3. Press Install on h1. It takes about a minute. Keep the cable in until the FM-1 restarts into h1.
+
+There's also a command-line installer in the repo. h1 is community firmware with no warranty and nothing to do with M-VAVE. Install at your own risk! (Though, it's pretty solid)
+
+How do I leave h1 again?
+
+h1's package carries an update loader, so the same installers can replace it. For another custom firmware, press Install on its card at The Firmware Hub, or use that firmware's own installer. To go back to stock, press Back to official V15 in the Hub's Official firmware box. h1 only saves its own settings, so leaving it doesn't bring back what an earlier firmware had saved. That's what the backup is for.
+
+What if an install goes wrong?
+
+If an install stops halfway, plug the FM-1 back in and press Install again, and the loader picks up where it stopped. If h1 fails to start twice, it comes up in SAFE MODE: no sound, but USB works, so the Hub can install h1 again, another firmware or V15. If nothing reaches it at all, hold REC while you switch it on. That's the chip's own update mode, and the Hub's rescue page takes it from there. The chip's bootloader is in ROM and can't be overwritten. After a start that crashed, h1 comes up once on default settings; your saved settings aren't erased.
+
+Does it work on every FM-1?
+
+It's built to. Newer units use a different flash chip (0xB36014 instead of 0x856014), and h1 recognises both, so saves and updates work on either. FM-1s from the newer production run also have a different screen, which showed the wrong colours before v0.3.1. h1 now sets it up the way the stock firmware does, at full frame rate since v0.3.2. If yours shows noise or wrong colours, set SCREEN on the SETUP page to SAFE.
+
+Why does nothing happen when I turn a knob on a settings page and then go home?
+
+The knobs do different jobs in different places: on the home screen they are always the instrument's four modulations, on a page they set that page's four columns. Hit HOME or the page's button to go back to playing.
+
+A note is stuck. How do I stop it?
+
+Hold HOME. Everything goes silent. If HOLD is on (SEL lights), turn it off on the KEYS page or play a new chord to replace what is held.
+
+Is my loop saved when I power off?
+
+Yes. From v0.3.0 the loop and all its layers are saved as soon as you close a take, even while it keeps playing, so give it a second or two before you switch off (a long loop takes a little longer). They come back when you turn the FM-1 on again. The step pattern and every instrument's knobs, algorithm and settings save by themselves.
+
+Why does the ALGORITHM knob change the picture so much?
+
+On purpose. Each algorithm is a different character for the instrument, so the picture changes with it: TIDE's sky swaps a moon for a sun or a storm, BONK re-hangs its whole composition, TWANG's strings become a harp, a banjo or a cat's cradle. If you don't like it... sorry? There's plenty of other firmwares.
+
+Can I play it from a MIDI keyboard?
+
+Yes. Notes in over USB or the TRS MIDI port play it at their velocity, CC 20 to 23 turn the four knobs, and CC 123 stops everything. With no computer, hold OCT − and OCT + for a second and a USB-MIDI keyboard can plug straight in (it needs its own power). Pitch bend, the mod wheel and a sustain pedal are on the MIDI page. MIDI out goes over USB on channel 1 or CHAN's (the TRS jack is input only), and there's no Bluetooth MIDI.
+
+Can I get my loop out as a MIDI file?
+
+Yes, from v0.3.1. A computer asks for it over USB-MIDI with a SysEx message, h1 sends the loop back, and a small script in the repo turns that into a .mid file with one track a layer. The steps are in
+loop as MIDI
+.
+
+Can I record h1 straight into my computer or phone?
+
+Yes, from v0.2.2. Over USB the FM-1 shows up as an audio input: pick it in your DAW or recording app and you get the whole mix at the MASTER volume. From v0.4.0 it also sends four dry stems, one per instrument, on channels 3 to 10 (see
+stems
+). The same cable carries MIDI both ways. More in
+USB audio and MIDI
+.
+
+Does it work with a screen reader?
+
+Yes. With fm1-reader, a screen reader hears the instrument, the algorithm, the page and every control's value even as you change it.
+
+Does the simulator sound like the device?
+
+It runs the same code, so the synthesis and the pictures match as best as I can make them. But it's not running on the FM-1's speaker obviously, or its processor time and the feel of the clicking encoders. The ‹ › buttons beside each slider send single clicks, the way the real encoders step. It lives in its own repo,
+fm1-browser-simulator
+(and can run other FM-1 firmwares, too!).
+
+Is it open source?
+
+The code is public at
+github.com/jakehandy/h1
+. It's MIT licensed, and builds on fm1-base (MPL-2.0). The instrument recordings are public domain (CC0), listed in
+docs/SAMPLES.md
+. Its package identity is FM-1_481, and a release X.Y.Z answers FM-1_481XXYYZZ.
+
+Guide matches h1's current build,
+v0.4.0 (d239dbf)
+, 27 November 2026. This page will change as h1 does.
+
+Not affiliated with M-VAVE. FM-1 is their product. ·
+jakehandy.com

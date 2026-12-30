@@ -43,6 +43,7 @@ mkdir -p "$STAGE"
 ditto "$APP" "$STAGE/FM1Companion.app"
 cp "$ROOT/README.md" "$ROOT/LICENSE" "$ROOT/THIRD_PARTY.md" "$STAGE/"
 cp "$ROOT/FirmwareHub/Resources/QUICKSTART.txt" "$STAGE/"
+cp "$ROOT/FirmwareHub/Resources/MANUALS-NOTICE.md" "$STAGE/"
 
 COPYFILE_DISABLE=1 ditto -c -k --norsrc --keepParent "$STAGE" "$ZIP"
 (

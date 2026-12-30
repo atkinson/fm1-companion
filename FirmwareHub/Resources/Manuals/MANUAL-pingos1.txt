@@ -1,0 +1,248 @@
+Source: https://pingaudio.github.io/PING-OS-1/manual/PING-OS-1-Shortcuts.pdf
+Firmware: PING OS-1 (pingos1)
+Licence: MPL-2.0
+
+PING OS-1 Shortcuts and key combos press hold
+KNOB
+turn 1-16 white keys 1-8 black keys
+VIEWS
+Engine page. Again: layout. Hold:
+engine off / on
+Next effect slot. Hold: bypass the slot
+STEP view. Again: back
+TRACKS view. Again: back
+Mix and global pages
+Modulators
+Line generator. Again there, or held: a
+new line
++ Track rows as a MIXER withmeters
++ Master effects chain
++ Tap tempo
++ PERFORM: master effectamounts
++ Spectrum display
++ LIBRARY: sounds, patterns,project
++ Envelope display and its knobs
+SOUND
+ALGO
+Pick the engine, or the effect in a slot
++
+K1-4
+That parameter: its mode
++ 1-4 The engine: its actions
++ K1-4
+Map the modulator (also MIX level,
+pan, filter)
++ +
+K1-4
+Map TRIG RND to it
++ 1-4 Choose the modulator
++ Clear the modulator maps
++ Together: K1 to K4 play themacros
++ + 1-4
+Assign that macro:
+turn knobs to map
++ 1-16 Store the sound as a preset
++ 1-16 Load a preset into the track
+or Keyboard an octave down /up
+PROJECT
+Start and stop
+Save the project
++ 1-16
+Switch pattern (at the bar while
+playing)
++ + 1-16
+Copy the pattern
+there
++ INIT. Then SAVE: the track,REC: everything
+SEQUENCER
+1-16 Steps on / off. Hold one and turn K1 to K4
+1-8 Choose the lane (and hear it)
+Keys play the track. Again: steps
+The BROWSER: engines, models,
+presets, effects
++
+K1-4
+LENGTH, RATE, DIRECTION,
+SWING
++
+ALGO
+Scale. In TRACKS: tempo
++
+SELECT
+Sequencer page
++ Lane notes: SELECT the lane,K1 the note, SEQ ends
++ 8-11 Jump to page 1 to 4
++ 12-16
+Generators: melody, beat, locks,
+lanes, vary
++ or
+Step knobs: OCT+
+OCTAVE, SEND,
+CYCLE, GATE; OCT-
+back
++ ALGO Track key
++
+SELECT
+Track scale
++
+PRESET
+Lanes a semitone or scale step
+or In STEP: all lanes an octave
++
+SELECT
+On a held step: move it along or
+across lanes
+TRACKS AND MIX
+PRESET
+Choose the track, T1 to T4
++ 1-4 Mute or unmute that track
++ 1-4 Solo that track
++ ALGO Track level, from any view
++
+K1
+Stutter all tracks, 1/8 to 1/64
++
+K2
+Stutter this track
+K1-4
+EDIT mixer: levels of T1-T4
++
+K1-4
+EDIT mixer: master effect amounts
+ALGO Mixer shown: level of the chosen strip
+PRESET Mixer shown: T1-T4, then RETURN
+SELECT
+Turn the pages
+RECORD AND GENERATE
+Live record at the playhead. Hold and
+release: metronome
++ 1-16 Arm steps for parameter locks
++ Clear the track (TRACKS: thepattern)
++ Undo the last generator orclear. Again: redo
++ In TRACKS: a new line,staying there
++ In STEP: a new line, stayingthere
++ On a TRANCE effect: keys playnotes, or set its steps again
+NAME NAME
+H O L D
+EDIT
+FX
+SEQ
+HOME
+GLO
+LFO
+ARP
+EDIT
+H O L D
+GLO
+GLO
+H O L D
+FX
+GLO
+H O L D
+PLAY
+HOME
+H O L D
+FX
+GLO
+H O L D
+HOME
+SAVE
+H O L D
+EDIT
+SEQ
+H O L D
+ENV
+SEQ
+H O L D
+SEQ
+H O L D
+LFO
+H O L D
+LFO
+H O L D
+SEL
+H O L D
+LFO
+H O L D
+LFO
+H O L D
+REC
+OCT- OCT+
+OCT-
+H O L D
+OCT+
+H O L D
+SAVE
+H O L D
+EDIT
+H O L D
+OCT- OCT+
+PLAY
+SAVE
+HOME
+H O L D
+HOME
+H O L D
+SEQ
+H O L D
+SEQ
+H O L D
+SAVE
+ENV
+SEL
+SEQ
+H O L D
+SEQ
+H O L D
+SEQ
+H O L D
+SEQ
+H O L D
+EDIT
+SEQ
+H O L D
+SEQ
+H O L D
+EDIT
+H O L D
+OCT- OCT+
+EDIT
+H O L D
+EDIT
+H O L D
+EDIT
+H O L D
+OCT- OCT+
+SEL
+H O L D
+ENV
+H O L D
+ENV
+H O L D
+SEL
+H O L D
+HOME
+H O L D
+HOME
+H O L D
+FX
+H O L D
+REC
+REC
+H O L D
+SEQ
+H O L D
+REC
+EDIT
+H O L D
+REC
+HOME
+H O L D
+ARP
+SEQ
+H O L D
+ARP
+SEQ
+H O L D
+FX
+Hold the orange button, then press or turn the next control. PING OS-1 1.0

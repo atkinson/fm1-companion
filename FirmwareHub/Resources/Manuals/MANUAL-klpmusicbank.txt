@@ -1,0 +1,92 @@
+Source: https://github.com/Kaikani/klp-music-bank/blob/main/app/docs/cheatsheet.pdf
+Firmware: KLP Music Bank (klpmusicbank)
+Licence: MPL-2.0
+
+KLP Music Bank
+A band in a box for the M-VAVE FM-1 — one button writes the whole song
+CHEAT SHEET
+ﬁrmware 1.2.1 · FM-1_558010201
+Kai Laigo Productions · MPL-2.0
+S TA RT  H E R E
+B U T T O N S
+SEL GENERATE — a new seed, and with it
+a new beat, bassline, progression and
+melody
+ENV A new melody over the same backing
+ARP Hand the lead to you, or take it back.
+Screen says LEAD YOURS / LEAD AUTO
+SEQ Phrase: ROTATE (A A A B), hold A, or
+hold B
+REC Keep this arrangement, or drop it.
+Held, PRESET walks the kept ones
+PLAY Start and stop
+GLO MIX page — the four part levels,
+chords included
+FX Delay and reverb — sends, time,
+feedback, size, damping
+EDIT Patch editor, seven pages
+HOME Leave whichever page is open
+OCT− / OCT+ Move the keys an octave
+SAVE Keep the settings, and the shortlist, in
+ﬂash
+K N O B S
+K1 / K2 / K3 Tempo · style · key
+K4 / SELECT / ALGO Lead · bass · drum levels
+PRESET Walk the seed. Dial back and the same
+arrangement returns
+Keys 1–27 Play the lead, six notes at a time
+T H E  S H O RT L I S T
+REC keeps the arrangement playing. Tap it again on the same one
+to drop it. Eight slots, shown under the SEED knob  —
+lit for a kept slot, white for the one you are hearing.
+Hold REC and turn PRESET to walk the kept ones. Nothing is kept
+when you let go, so you can browse freely.
+A slot stores the style and key as well as the seed — the same
+seed under another style is a diﬀerent piece. SAVE writes the
+shortlist to ﬂash.
+T H E  E I G H T  S T Y L E S
+PHONK HEAVY METAL GOTH VAPORWAVE
+DREAM POP HYPER POP SCHRANZ REGGAE
+Each brings its own scale, tempo, drum kit, chord progressions and
+voices. Four progressions per style; the seed picks which, so
+GENERATE moves the harmony too.
+PAT C H  E D I T O R  —  E D I T
+SELECT swaps lead / bass · ALGO loads a preset · PRESET turns
+the page
+PAGE K1 K2 K3 K4
+TONE Wave A Wave B Crush —
+MIX Level A Level B Drive Noise
+FILTER Type Cutoﬀ Reso Env amt
+FILT ENV Attack Decay Sustain Release
+AMP ENV Attack Decay Sustain Release
+MOD LFO dest LFO rate LFO depth Glide
+TOUCH Vel amp — — —
+T O  A  C O M P U T E R
+One USB cable. The FM-1 is a MIDI device and a four-input audio
+interface at the same time.
+MIDI ch 1 Lead — or what you play, with the lead
+handed to you
+MIDI ch 2 Bass
+MIDI ch 3 Chords
+MIDI ch 10 Drums, General MIDI drum map
+Audio — four dry stems: drums, bass, chords, lead. Taken before
+the delay and reverb, so they arrive clean. 16- and 24-bit both
+oﬀered; the computer picks.
+W O RT H  K N O W I N G
+Every arrangement comes from one 16-bit seed. Dial PRESET back
+and the same piece returns, note for note.
+Nothing is sampled. The wavetables are built at boot from harmonic
+recipes and the drums are synthesised voice by voice, so the whole
+ﬁrmware carries no audio at all.
+A soft limiter sits on the master, so GENERATE never clips however
+busy the arrangement gets.
+github.com/Kaikani/klp-music-bank · theﬁrmwarehub.com Kai Laigo Productions · free and open source
+PLAY starts it. Something is already written.1
+SEL writes a whole new song — beat, bass, chords and
+melody.
+2
+K2 picks the style. K1 tempo, K3 key.3
+ARP hands the lead to you. Play the keys over the
+band.
+4
+REC keeps the one you are on, so it comes back.5

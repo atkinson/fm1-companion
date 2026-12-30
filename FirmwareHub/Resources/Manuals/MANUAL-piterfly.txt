@@ -1,0 +1,141 @@
+Source: https://piotrwozniak.github.io/piterfly/webapp/changes/
+Firmware: Piterfly (piterfly)
+Licence: GPL-3.0
+
+Piterfly 1.2.9 — USB MIDI Host
+
+Installer
+
+Web editor
+
+D MINI setup
+
+English
+Polski
+Español
+
+Piterfly 1.2.9 — 6+2
+
+Tracks 1–6 are synths sharing eight voices. Tracks 7 and 8 are independent 16-lane drum parts with six voices each, separate patterns, kit selection, lane tuning, mixer settings and effects. Kicks from either part trigger DUCK on the six synths.
+
+Default MIDI channels: synths 1–6, drum track 7 on channel 7 (CH7), drum track 8 on channel 10 (DRUM CH). Use the matching protocol-19 editor.
+
+Compatible with 1.2.0 projects.
+FUNB, 6,160 bytes; PER4 settings; protocol 19. No import of FUN1–FUNA. Eight named songs share 352 KiB with the current project. Factory samples remain; user-sample banks are unavailable.
+
+USB MIDI Host without a computer
+
+FM-1 → powered USB hub → up to six USB MIDI synths
+
+Power the hub with its own adapter. Connect its upstream port to the FM-1 and plug each USB MIDI 1.0 synth into its own data port.
+
+Hold HOME and turn SELECT to USB. With USB HOST off, turn K4 to TRACK 1-6. Track 1 goes to hub port 1, track 2 to port 2, and so on. Select ONE DEVICE on K4 to send tracks to a single receiver.
+
+Turn K3 right to enable USB HOST. MIDI READY appears when at least one receiver is found. Match each synth’s receive channel to its track. Set GLO → MIDI 2 → OUT = SEQ to play patterns.
+
+Use TRS MIDI IN and per-track MIDI THRU with an external keyboard. Connect the synths’ audio outputs to your mixer. Turn K3 left to return to the computer, editor, installer or USB Audio.
+
+While USB HOST is off, set K4 to TRACK 1-6.
+
+K3 enables USB HOST. MIDI READY confirms a receiver was found.
+
+HOME: instrument names, engines and numbers
+
+Every track shows its sound name, engine and #XXX number above the left edge of its level bar; both drum tracks show kit numbers. Long names are shortened to keep the engine visible. REC/SOLO/MUTE temporarily replaces the number. Original 36-pixel tracks, fonts, grids, bottom controls and the header position line remain. No extra strip or current/total counter.
+
+HOME 1.2.5: names, engines and numbers above the level bars; original track dimensions.
+
+LEVEL, STEPS and PAN are retained when switching away and back, including ordinary LOAD. Live selection waits for the complete longest LEN/DIV loop: 32 steps at 1/16 take two bars, 64 take four. Stop and wait for PATTERNS SAVED before powering off. SONG positions still use their BARS setting.
+
+Saved songs and visible BARS
+
+After holding REC to clear a track, CLEAR SAVED confirms that the change reached flash.
+
+On the SONGS list, press REC twice within three seconds with playback stopped to clear the working loop, all 24 working patterns and the song order. NEW SONG confirms the reset. Named songs stay in the library.
+
+On SONG, turn ALGORITHM for the named-song list: K1 selects a slot, K2 a name position, K3 a letter; SAVE stores, OCT+ twice loads, OCT− twice deletes. Export each saved song from the editor before deleting it.
+
+BARS is always visible: 1–64 bars per position. The yellow bottom-right counter follows K3. EMPTY means no stored pattern; REC stores the current loop and changes the status to READY. SAVE on this page saves the order.
+
+The selected SONG row has an outline in its pattern colour.
+Named-song list with available KiB. Firmware-rendered examples, not device photographs.
+
+Historical 1.1.0 release, 7+1 — earlier screenshots and hardware acceptance
+
+Piterfly 1.1.0
+
+An alternative OS for the M-VAVE FM-1, built on SLOOP and its Felucca foundation. Tested on the physical FM-1 and accepted by the project owner.
+
+Illustrations reproduce the actual 240 × 240 FM-1 firmware screens with example music data; they are not photographs of the physical display.
+
+Seven synth parts + dedicated drums
+
+Four additional normal synth tracks: engines, presets, notes, effects and MIDI routing. Eight synth voices are shared across the seven parts; drums have their own voices.
+
+See all 64 note steps
+
+Full step views, distinct playback and edit cursors, track-coloured frames, recording indicators and page dots improve readability. The note-step capacity remains 64. PRESETS selects the track; ALGORITHM selects the sound.
+
+24 pattern slots
+
+Banks A1–F4 provide 24 complete pattern slots, up from four. Each pattern holds all eight tracks, sounds and mix.
+
+Hold SAVE and turn KNOB 1: six banks A–F provide 24 pattern slots, four on each device screen. A1/A2 are occupied in this example; the other slots are empty.
+
+SAVE bank A: slots A1–A4.
+
+SAVE bank B: slots B1–B4.
+
+SAVE bank C: slots C1–C4.
+
+SAVE bank D: slots D1–D4.
+
+SAVE bank E: slots E1–E4.
+
+SAVE bank F: slots F1–F4.
+
+128 SONG positions
+The device SONG page arranges up to 128 positions, up from 16. Each position selects a stored pattern for 1–64 bars. These screens show example positions 63–67 and 125–128 using A1/A2. SONG REC captures pattern switches and duration; quick CHAIN retains eight entries.
+Device SONG: positions 63–67.
+
+Device SONG: positions 125–128.
+
+Live granular INSERT
+
+Reshape live audio with SIZE/DENSITY, PITCH/MIX, POS/SPREAD and LIVE/FREEZE. Sound changes retain the active effect and frozen history. Work is balanced across both processor cores. MIX 0 pauses capture and keeps earlier history. BUF displays the available duration.
+
+GRANUL SIZE and DENSITY.
+
+GRANUL PITCH and MIX.
+
+GRANUL POS and SPREAD.
+
+GRANUL FREEZE and available BUF.
+
+Selective kick ducking
+
+FX → FILTER → DUCK enables or disables kick-driven ducking for each synth part. MASTER → DUCK sets the overall depth. Let chords breathe while your lead stays in front.
+
+Per-synth DUCK switch in FX → FILTER.
+
+MIDI THRU: add a physical instrument
+
+Forward incoming Note On/Off and velocity per track to an external synth such as the Behringer D MINI. For USB, use a computer or MIDI host. MIDI carries notes; connect FM-1 and D MINI audio separately to your mixer. CC, sustain and pitch bend are not forwarded.
+
+Three USB data cables, one host, two separate audio outputs. Green: MIDI notes. Yellow: audio. Open the diagram to enlarge it.
+
+Connect the keyboard, FM-1 and D MINI separately to the computer by USB, directly or through a data hub. Keep a MIDI router such as MidiPipe running: keyboard → FM-1, then FM-1 → D MINI. Avoid a parallel keyboard → D MINI route that would duplicate notes.
+
+For this channel-1 example, set the keyboard transmit channel, FM-1 CH1 and D MINI receive channel to 1. On FM-1, use IN = NOTES, TRK1 THRU = ON and track 1 LEVEL = 0. Enable OUT = SEQ to play recorded patterns on D MINI too. Tracks 2–7 and drums remain available for internal sounds.
+
+Connect the FM-1 audio output and D MINI audio output to separate mixer or audio-interface inputs. D MINI enriches the combined sound with its own synthesis; its audio does not pass through FM-1 GRANUL or DUCK.
+
+FM-1 + Behringer D MINI setup guide →
+
+MIDI channel assignments for synth parts 4–7.
+
+Independent THRU switches for synth parts 4–7.
+
+Storage and migration
+
+Back up before upgrading. USR1 retains 80 KiB for samples; USR2/3/4 hold patterns. Factory samples and SYN1–SYN4 remain available. FUN9 projects import FUN1–FUN7, move the old drum part to track 8 and start the added synth parts empty. Live granular audio history is temporary.

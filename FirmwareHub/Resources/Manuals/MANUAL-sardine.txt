@@ -1,0 +1,294 @@
+Source: https://delirioux.github.io/sardine/cheatsheet/
+Firmware: Sardine (sardine)
+Licence: GPL-3.0
+
+Sardine cheat sheet
+
+Sardine
+
+FM-1 · 1.2.1
+
+Four layers that play by themselves while you ride them live, in 20 club styles.
+
+The basics
+
+▶
+Start · stop
+
+▶
+hold
+FADE
+: out over a bar, then stopped
+
+SELECT
+The
+tempo
+, from any page ·
+MASTER
+: the volume
+
+PRESETS
+HOME
+› LEAD › CHORD › BASS › DRUMS
+
+FX
+On a layer: its
+next page
+
+SEQ
+Drop it in
+: changed patterns wait in the second colour, SEQ brings them on the next bar
+
+HOME
+Back, from anywhere · on HOME:
+VIEW
+, a scope per layer and what comes next
+
+Ride the mix
+
+HOME
+1–4
+FILTER
+·
+FEEL
+
+(swing)
+·
+PUMP
+·
+SPACE
+
+(reverb)
+
+HOME
+FX
+SPACE
+: RESO · WIDTH · GLUE
+(the mix's compressor)
+
+HOME
+FX
+× 2
+PARTS
+: PHRASE · A/B
+(by itself every 8 or 16 bars)
+· EVOLVE
+(each part reworked while it rests)
+· PART
+(A or B, on the next phrase)
+
+HOME
+ALGO
+ALGORITHM
+: the STYLE
+(20)
+·
+SEQ
+: a fresh groove in it, on the 1
+
+GLO
+MIXER
+› MUTE › SOLO › STYLE › LIVE › SONG
+
+Hold for a move
+
+ENV
+FILL
+· held on: the next one every bar
+
+ARP
+BREAK
+: drums and bass out · let go: back on the 1
+
+LFO
+SWEEP
+: the filter closes · let go: open
+
+OCT−
+OCT+
+WASH
+
+(all into the reverb)
+·
+THROW
+
+(into the delay)
+
+– tapped: the keys’ octave
+
+EDIT
+●
+TAPE STOP
+·
+WOBBLE
+
+TAP
+A tap still does the button’s own job
+
+A new groove, a new style
+
+SEQ
+hold
+A whole new groove
+· on HOME: the resting part all new
+
+GLO
+› STYLE
+STYLE
+(20)
+· INTRO · ARC
+(groove, break, build, drop)
+·
+SEQ
+: a fresh groove in it
+
+GLO
+› LIVE
+STYLE · START
+(KICK, PAD, EMPTY)
+· BUILD
+(HAND, 8, 16 BARS)
+·
+SEQ
+: one layer in at a time
+
+GLO
+hold
+STYLE MIX
+: TO · KEEP · OUT · IN ·
+SEQ
+blends into it
+– stopped: starts it, fading in
+
+GLO
+› SONG
+STEP · SET · BARS · SONG ON: your sets in a row
+
+Play and write
+
+KEYS
+The layer open
+, as you press them
+– on HOME: LEAD; DRUMS: the drum picked
+
+ALGO
+On a layer: its
+pattern
+
+(54 synth, 24 drum)
+· then
+SEQ
+
+EDIT
+On a layer, or
+REC
+: STEP · LENGTH · NOTE · FILL
+– a key writes the note and goes on
+
+DRUMS
+In EDIT: STEP · FILL · HIT · SOLO
+– the 16 lowest keys are the steps
+
+SCL
+KEY
+· SCALE
+(4)
+· CHORDS
+(10)
+· BARS
+a chord – then
+SEQ
+
+A synth layer’s pages: FX
+
+HOME
+CUTOFF · RESO · DRIVE · ENV
+
+MIX
+VOLUME · TYPE · INSTR · MUTE
+– 145 sounds: 37 bass, 37 keys, 25 pads, 40 leads, 6 FX
+
+MANUAL
+ON:
+yours alone
+, nothing changes by itself
+
+ARP
+MODE
+(10)
+· RATE · RANGE · GATE
+
+PAN
+FIXED, SWEEP, PING-PONG or RANDOM
+
+PAN 3D
+On headphones: FIXED, ORBIT, RANDOM or FLY · HEIGHT · DIST
+– this or PAN
+
+PUMP
+DEPTH · RELEASE · SOURCE · ON
+
+GATE
+A pattern
+(12)
+· DEPTH · WIDTH · SMOOTH
+–
+REC
+: its steps on the keys
+
+MOD
+Bends the pattern: FAST SLOW REV EVERY THIN EUCLID SHIFT LEN OCT PLY
+
+DRUMS’ pages: FX
+
+HOME
+DRUM · INSTR
+(17, in 8 variations)
+· VOLUME · ACCENT
+
+MIX
+VOLUME · KIT · INSTR · MUTE
+– then MANUAL, as above
+
+KIT
+KIT
+(24)
+· TUNE · TONE · DECAY
+
+MOD
+As on a synth layer
+
+Keep and connect
+
+SAVE
+SETS
+: KNOB 1 picks one of eight, or LAST
+(the last groove, kept by itself)
+· KNOB 2: LOAD, STORE, NEW or CLEAR ·
+REC
+does it
+
+HOME
+hold
+MENU
+: COLOR · LOOK ·
+SNAP
+
+(the keys onto the scale)
+·
+CLOCK
+
+(EXT: follows MIDI in)
+
+MIDI OUT
+HOME again in the MENU: each layer’s channel
+– lead
+1
+· chord
+2
+· bass
+3
+· drums
+10
+
+Every detail: the manual in the repository.

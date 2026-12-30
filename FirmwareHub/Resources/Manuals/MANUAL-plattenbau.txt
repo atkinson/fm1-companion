@@ -1,0 +1,74 @@
+Source: https://github.com/sog-maker/plattenbau/raw/main/docs/cheatsheet/PLATTENBAU-Cheat-Sheet.pdf
+Firmware: PLATTENBAU (plattenbau)
+Licence: MPL-2.0
+
+PLATTENBAU · Cheat sheet · M-VAVE FM-1
+A tower block at night. Six floors are six tracks, the 16 windows of a floor are the 16 steps of a bar. Light on, sound on.
+CONTROLS
+On the FM-1 What it does
+PLAY start, stop
+16 white keys windows 1 to 16 of the floor, on and off (in every bar of this house)
+window held + K1 / K2 / K3 pitch (lead, keys, bass) / strength / 1 to 4 hits
+OCT- / OCT+ one floor down / up (in NOTES: octave)
+ALGORITHM floor
+PRESET next or previous house, from the next bar
+SELECT tempo, 50 to 180 BPM
+SEQ white keys play notes instead of windows
+REC opens the notes and starts; playing is written into the windows
+EDIT stay on this part (4 bars) / move on
+ARP a fill until the next bar
+GLO mixer (see page 2)
+SAVE 10 slots: K1 chooses, K2 right loads, SAVE again stores
+HOME close the page; no page open: the house as written
+BLACK KEYS, FROM THE LEFT
+Key What it does
+1 floor LEAD
+2 floor KEYS
+3 floor BASS
+4 floor HATS
+5 floor SNARE
+6 floor KICK
+7 FILTER
+8 STUTTER
+9 TAPE STOP
+10 ECHO
+11 BLACKOUT
+Keys 1 to 6: press the chosen floor again to switch its light off or on. Keys 7 to
+11: a tap latches (tap again to end), a hold lasts as long as you hold.
+Tested in the simulator only, not yet on a real FM-1. Full guide: README.md and INSTALL.md · github.com/sog-maker/plattenbau
+PLATTENBAU · Cheat sheet · M-VAVE FM-1
+A tower block at night. Six floors are six tracks, the 16 windows of a floor are the 16 steps of a bar. Light on, sound on.
+KNOBS AND PAGES
+Open with KNOB 1 KNOB 2 KNOB 3 KNOB 4
+no page TONE LENGTH DIRT SPACE
+FX DUST DRIVE ECHO HALL
+ENV SWING HUMAN PUMP WOW
+LFO WEATHER SKY RAIN SOUND
+SEL KEY SOUND
+GLO (mixer) LEAD level KEYS level BASS level HATS level
+The first row and SEL's SOUND belong to the floor, the other pages to the whole house. Press the page button again to
+close it. In the mixer, SELECT is the SNARE level, PRESET the KICK level, and the white keys set the chosen floor.
+THE SIX HOUSES
+House BPM Key Mood
+KIOSK 86 F minor warm boom bap, rain
+KELLER 70 E Phrygian Memphis, red moon
+HINTERHOF 92 C# harm. minor gloomy piano, few drums
+FAHRSTUHL 78 E flat major elevator jazz
+NACHTBUS 74 A minor strings, snow, the night bus
+DACH 96 G major soul, the sun rises
+SOUNDS (SEL, KNOB 2)
+Floor Choices
+LEAD bell, cowbell, vibes, whistle
+KEYS Rhodes, piano, strings, voices, organ
+BASS round, 808, sub, pick
+HATS hat, shaker, ride
+SNARE snare, clap, rim
+KICK kick, long, felt
+USB
+MIDI in ch 1-6 floors from the top · ch 16 notes 0-15: windows
+· CC 123 on ch 1-6: all notes off
+MIDI out ch 9-14 the house · ch 1-6 the keys you play
+Audio the stereo sum; while the computer records, the FM-
+1's output is silent
+Missing MIDI clock, single tracks over USB audio
+Tested in the simulator only, not yet on a real FM-1. Full guide: README.md and INSTALL.md · github.com/sog-maker/plattenbau

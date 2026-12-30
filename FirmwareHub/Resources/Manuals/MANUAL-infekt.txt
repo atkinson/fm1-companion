@@ -1,0 +1,214 @@
+Source: https://j0kerpack.github.io/InfeKt-FM1/downloads/InfeKt-FM1_Quickstart_EN.pdf
+Firmware: InfeKt-FM1 (infekt)
+Licence: GPL-3.0
+
+FM1
+InfeKt-FM1 Firmware
+Quickstart Guide · MVAVE FM1
+FIRMWARE 1.32.2 · BY J0KERPACK · KO-FI.COM/J0KERPACK
+Two parts · Bluetooth MIDI · USB audio · runs on both FM1 hardware versions
+MASTER SELECT
+PRESET ALGO
+OCT− OCT+
+A001 PATCH
+DISPLAY
+K1 K2 K3 K4
+FX SEL ENV LFO EDIT GLO
+HOME SAVE ARP SEQ PLAY REC
+A MONO POLY B
+F3 G5
+SHIFT  OCT− held 0.5 s
+SHIFT+HOME UNDO
+PLAY held 0.5 s: PLAY mode on/off 8 assignable controls incl.
+MASTER; SELECT  MOD WHEEL as shipped; replaces HOME · in it
+SHIFT+PLAY ASSIGN editor
+SHIFT+SEQ stop sequencers
+SHIFT+C#5 MONO · D#5 POLY
+SHIFT+A#4 Part A · F#5 Part B
+SHIFT+ALGO part volume
+PANIC  OCT−+OCT+ 0.3 s
+Everything fades out: notes, HOLD, sequencers; reverb, delay and shimmer
+are cleared.
+1 CONTROLS
+ELEMENT FUNCTION
+MASTER Volume · assigned in PLAY mode: acts after picking
+up its value
+PRESET Choose patch on any page (first turn: the list),
+within the bank · list open: OCT−/ OCT+ =
+bank
+SELECT Step through blocks, lists, values
+ALGO Tempo BPM, global: no patch changes it; SAVE
+keeps it · GLO › ALGO KNOB another target 7
+instead SEQ pages: still tempo)
+K1 –K4 the four parameters of the lit block · on HOME
+straight to page 1
+OCT− OCT+ Octave 2 · SEQ pages: block of 16
+BUTTON FUNCTION
+HOME HOME screen PLAY mode on: its page) · menus: back ·
+tap on HOME part A  B
+REC HOLD HOME, PLAY mode): notes sound until REC
+again; per part, shared in LAYER · lists, GLO, SAVE,
+questions: open/confirm · SEQ pages: record · held 1 s
+on HOME/PLAY mode: PLAY OVER on/off, in the menus
+and on SEQ A/B HOLD on/off
+SAVE saves what the page is about 4 · lit while something is
+unsaved
+PLAY Sequencer start/stop (anywhere) · held 0.5 s: PLAY
+mode on/off · PLAY mode: red, running: green on the
+beat
+SEQ ARP SEQ  DRUM SEQ  … 6
+Menu
+buttons
+FX SEL ENV LFO EDIT ARP GLO
+2 USING THE MENUS
+1. Menu button: the block shown = K1 –K4, the page's blocks as tabs
+below; title strip: block + position (2/5); names short CUT, RES …), a turn
+shows them in full.
+2. SELECT steps; then the EDIT groups (all other parameters). FX
+ENV LFO again: next block.
+3. List knobs (mode, wave, destination …): first detent shows the list,
+further turning changes. -- = knob does nothing in this mode.
+4. REC opens a group · HOME = one level back · SEL again:
+filters ↔ oscillators · GLO and lists: K4 steps the value under the
+cursor USB HOST right ON, left OFF; not AUTO SAVE, BLUETOOTH,
+AUTO CONNECT.
+3 PLAYING & UNDO
+27 keys F3G5, velocity, send MIDI.
+UNDO patch: SHIFT+HOME, the last step (also a patch
+change, with its edits) · sequencers: 6.
+A patch change discards unsaved edits UNDO brings them back
+once); SAVE keeps them. A MIDI controller on a patch parameter
+edits the patch.
+4 PATCHES & SAVING
+Banks AF, 128 slots each, all yours. The web installer can put the
+factory banks into A and B.
+PRESET browses within the bank; below the first patch INIT,
+below it RANDOMIZE. Empty slots load as INIT. Other bank:
+OCT−/ OCT+.
+RANDOMIZE: each REC a new variation of the patch (turning past
+it changes nothing); UNDO goes back.
+Below it the favorites 116 (load like patches; REC twice removes
+one), then EDIT FAVORITES: REC stars ★ / removes, K1
+moves.
+Patch: SAVE → slot A001F128  SELECT; bank: K1 ,
+OCT−/ OCT+) → REC → name ( SELECT character, K1
+cursor, K2 Aa) → REC (filled: REC again).
+SAVE on a SEQ page = patterns · DRUM KIT  kit · HOME/menus
+= patch + everything pending. GLO settings are stored at once;
+PLAY assignments, HOME slots, USER knobs by themselves.
+While PLAY runs: SAVE PENDING, written at the stop. GLO › AUTO
+SAVE OFF (default): patches, patterns, kit only by SAVE.
+Power-on: favorite 1 (part B favorite 2; no favorites: A001.
+InfeKt-FM1 · Quickstart · Firmware 1.32.2 1 / 2
+5 WHERE IS WHAT?
+BUTTON BLOCKS (K1–K4 EACH) EDIT GROUPS
+FX DLY/REV Mode, Send, Time/Pre-Delay, Colour), then by mode:
+Delay → DELAY, DELAY MOD · REVERB / REVFB 1 / REVFB 2  REVERB
+Decay, Pre-Delay, Room, FEEDBK, SHIMMER¹ Amount, Layers, Mod
+Dpth, Tone)
+then PHASER, CHORUS, DIST, LEVEL Dry, Send, Volume, Pan)
+Delay/Reverb (the delay clock; also sets the reverb
+pre-delay/echo) · Phaser Stages, Freq, Spread) ·
+Chorus Delay, Shape) · EQ · Input · Shimmer Tail,
+Swell, Grain, Width, W Glide)
+SEL 1 FILTER 1, FILTER 2 Cutoff, Reso, Env Amt, Keyfollow) · FLT MODES · FILT
+VELO
+Env polarity · Cutoff Link · Key Base
+SEL 2 OSC 1, OSC 2, OSC 3 · MIX · MIX 2 · FM/SYNC · VOICE, BEND Osc 2 More · Phase/Punch · Velocity · Unison
+ENV · LFO AMP ENV, FILT ENV, SLOPES · LFO 13 Rate, Shape, Amount, Dest), each
+followed by LFO n SET Mode, Keyfollow, Clock, Env mode; LFO 3 Fade-
+In); after LFO 1 and 2 SET LFO n MOD (fixed destinations)
+LFO 1, 2 trigger, symmetry; LFO 1 Osc 2, LFO 2 Pan
+EDIT MATRIX SLOT 16 2 and 3 with 2 / 3 destinations on one source) → source, destination, amount; light = slot in use. Destinations
+incl. effects, velocity amounts VSHP, VPW, VFM, VFENV, VRES, VAMP, VPAN; -- = no effect
+ARP ARP Mode, Pattern, Octaves, Clock) · GROOVE Length, Swing, Hold, Tempo) · button blinks in time while the arp is on
+GLO TEMPO · TRANSPOSE · VELOCITY · MULTI · MIDI Channels, In Ports, Out, Clock with Offset, Thru, MIDI CC CC list/CC SHOW/CC
+7, Prog Chg, Dump, Panic) · USB HOST 8 · BLUETOOTH · AUDIO Latency, Voices: UNI MAX SINGLE 4 · UNI MAX MULTI 2 · MONO
+UNI MAX 6 · UNISON AUTO ON, Synth Vol, Engine, Reverb Half32/Full16/Full32/Auto) · SEQ (pattern defaults: Patch Arp ON,
+Precount 2 bars; Base) · DRUM KIT · LOOK & FEEL Key Lights ON / NIGHT / OFF, Key Notes, Boot Anim, Algo Knob, Filt Knobs,
+Hold Mode LATCH / SUSTAIN · AUTO SAVE · ABOUT (version, Ko-fi, diagnosis)
+¹ Particles Shimmer: only with Bluetooth off GLO › BLUETOOTH OFF, restart), else SHIMMER BT OFF.
+GLO › MULTI MODE SINGLE / LAYER / SPLIT / CHANNELS, MOD WHEEL AB / A · part B green · each part its own patch, HOLD LAYER shared)
+and ARP SEQ SEQ A / SEQ B · delay/reverb shared from part A part B shows CHANGE IN PART A, REC jumps to part A.
+6 SEQUENCER
+ARP SEQ SEQ A / SEQ B
+White keys = steps (block of 16, OCT−/ OCT+): tap on/off ·
+hold (¼ s): the step sounds while held, its sequence pauses · hold +
+turn: EVENT (CHORD, NOTE, FING 28, F POLY, LENGTH, ALIGN,
+VEL, OFFSET 48; SELECT, counter-clockwise raises it) – the
+piano roll shows it.
+No step held: SELECT: pick a step · LENGTH 16/32/64 · KEY ·
+PATTERN NONE, 132 · K4 right: CLEAR?, left: UNDO?, REC
+confirms.
+CHORD: hold step, EVENT  CHORD, release · tap notes on/off
+(max. 6, lit, bars in the piano roll) · OCT−/ OCT+ octave ·
+REC stores, HOME cancels · edit: hold CHORD step, release.
+EDIT SAVE PATTERN · DUPLICATE · COPY TO · UNDO · PATCH
+ARP · KEY LATCH · REC QUANT · PLAY OVER. PATCH ARP ON F
+POLY/CHORD  patch arp; KEY LATCH holds whole chords; PLAY
+OVER ON (also REC held 1 s on HOME; LAYER both): keys play
+the part over the running sequence.
+REC = record (metronome; count-in: GLO › SEQ › PRECOUNT, 2
+bars); REC QUANT OFF keeps the timing · within 50 ms  CHORD ·
+MIDI notes in record too (as sent, no OCT/TRANSPOSE.
+DRUM SEQ · DRUM KIT
+Black keys = instrument: BD CP SD CH OH LT MT HT RS CY CB ·
+white = steps. REC = record; K4 as on SEQ; SHIFT+black
+key erases the instrument.
+MIDI GLO › MIDI › DRUM CHANNEL OFF/116, default 10 plays the
+drums GM 36 BD, 38 SD, 41/45/48 toms, 37 RS, 39 CP, 42/46
+CH/OH, 49 CY, 56 CB; velocity → accent) and is recorded with
+REC.
+Kit ( EDIT › DRUM KIT, GLO › DRUM KIT SOUND, VOICE MODEL
+808/909, BD SKT, SD BRT/HRD, CP CLS/SNP; hi-hats SYN/SMP; a
+new kit: BD 909, hats SMP; Pan, Send), BUS Level above 100 kick
+drive).
+UNDO & saving (shared edit journal)
+SHIFT+HOME / EDIT › UNDO / K4 left: the pattern shown
+back to before its last CLEAR, RECORD pass or DUPLICATE (small
+edits have no undo); edits are never refused: SAVE when "EDITS
+NEARLY FULL" shows.
+Edits survive switching; only SAVE writes (while playing: SAVE
+PENDING).
+7 HOME & LATENCY
+Tiles BPM, HOLD, OCTAVE, TRANSP · LEVEL (red: clip), CPU (red:
+dropout), VOICES (sounding/max.), LAT; lines MIDI (input), LINK
+(USB lit: computer, blue: USB host; BT, PART A, B lit while
+sounding); battery.
+SELECT on HOME the 8 pages (blocks or USER 14, page 1 
+USER 1; then the slot list REC set a slot), EDIT USER n = its POT 1
+4. Targets of USER knobs, PLAY mode, ALGO KNOB any parameter,
+MOD WHEEL, PLAY OVER, ARP ON/OFF (right ON, left OFF; ON the
+patch's arp mode, UP if none).
+GLO › AUDIO › LATENCY LOW 14 · MED 2.9 ms 16 (default) · HIGH
++5.8 ms 16 voices.
+GLO › AUDIO › FILT KNOBS SMOOTH glides cutoff and resonance
+(knobs, MIDI CC, editor); ORIGINAL steps as measured.
+8 BLUETOOTH & USB MIDI
+Find a device only via GLO › BLUETOOTH › SEARCH, device, REC
+; then Auto Connect. Power the FM1 first, then the device. FORGET
+clears pairings. Bluetooth on/off: GLO › BLUETOOTH.
+BT off at power-on: full reverb  Particles Shimmer; BT back on after
+a restart.
+GLO › USB HOST (above BLUETOOTH ON a MIDI keyboard on
+USBC (with its own power); needs Bluetooth OFF first (else
+BLUETOOTH OFF FIRST); a computer there at power-on: stays a
+device (ON PC).
+External clock: tempo displays show its tempo, tempo knobs do
+nothing.
+9 WEB PAGE INFEKT-FM1.HTML
+Installation: unzip the folder · double-click infekt-fm1.html
+Chrome/Edge, no server) · allow MIDI · FM1 via USB data cable ·
+back up your banks first · tab Installation › Install; do not pull the
+cable; back to the stock firmware: bottom of that tab. Ticked
+options: the factory banks (into A and B and Sete's nine wavetables
+(waves 210.
+FM1 not found? USB HOST off.
+Wavetables: own waves 263 from WAV · Patches: banks into AF,
+preview; export: bank/slots, single files or whole bank, .syx/.mid,
+InfeKt format (with shimmer) or compatible · Editor USB only):
+patch live, matrix LEDs live.
+USB audio 44.1 kHz 16 bit; recording: MASTER well up, or GLO ›
+AUDIO › USB LEVEL FIXED (full level; MASTER only for
+speaker/phones).
+InfeKt-FM1 1.32.2 · by J0KERPACK · ko-fi.com/j0kerpack 2 / 2

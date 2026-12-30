@@ -1,0 +1,280 @@
+Source: https://mammothcheese.github.io/somewhereelse/guide.html
+Firmware: Somewhere Else (somewhereelse)
+Licence: GPL-3.0
+
+Somewhere Else - the guide
+
+Somewhere Else
+
+for the M-VAVE FM-1
+
+Visitor guide
+Open all year · Admission free
+
+Choose your journey
+At the wheel
+The groovebox
+Your shelf
+Getting there
+
+See Somewhere Else
+BY ROAD · BY RADIO
+
+Welcome, traveler
+
+A road trip that writes its own soundtrack.
+
+A musical road trip through an ever-changing landscape. Discover new places, listen to an original soundtrack that unfolds as you drive, and play along whenever inspiration strikes. No two journeys are quite the same. Play through the story, drive without a destination or compose with the generative groovebox.
+
+Download the game
+Install with the Firmware Hub
+Play in your browser
+Source on GitHub
+
+Points of interest
+
+1
+Music for the open road
+Generative music across ten genres. Change station and speed to shape it.
+2
+Play along
+The keys play over the song. Mute the generated leads and jam along.
+3
+Take the scenic route
+28 places, from stormy plains and tulip fields to lit-up refineries and the northern lights, in modernist pixel art.
+4
+Roads less traveled
+Choose your road, collect keepsakes, and end with an album cover made from where you went. Every journey is different.
+5
+Nowhere in particular
+Play the free drive mode, with no story and no forks: choose a road and a station and keep driving as long as you like.
+6
+Make your own mixtape
+Use the generative groovebox to build a four-track tape from any station's melody, bass, chords and drums, write your own loops, then take it to the road.
+
+Choose your journey
+The main menu
+
+STORY
+The road trip: eight tracks, the forks, the stories and the keepsakes, ending with your album. With a journey saved, choose to continue it or start a new one.
+
+DRIVE
+Free drive: any road, any station, as long as you like. No story, no destination.
+
+SHELF
+The albums you've made, and the trinkets you've found along the way.
+
+GROOVE
+The groovebox: build a four-track tape from the stations, write your own loops, take it to the road.
+
+At the wheel
+Story and free drive
+
+ALGORITHM
+Change the radio station (on a story, more are found along the road)
+
+PRESETS
+
+KNOB1
+Your speed: the song keeps pace
+
+KNOB2
+
+KNOB3
+
+KNOB4
+Filter, echo and drive
+
+The keys
+Play along, in key (or any MIDI keyboard, by the TRS jack or USB)
+
+FX
+Take the melody out and play it yourself
+
+SEQ
+
+ENV
+
+LFO
+
+ARP
+
+GLO
+Mute the drums, bass, pads, rhythm, lead
+
+REC
+Loop four bars of what you play
+
+PLAY
+Pause; choose at the title, the forks and the stories
+
+SELECT
+The next road (free drive); on a story, the forks choose
+
+SAVE
+The keepsakes you've found (story)
+
+EDIT
+Options: note lock, key lights, the chord on show
+
+HOME
+The menu
+
+Free drive
+Turn
+SELECT
+to choose the road: the scenery fades into the next of the 28 places, and keeps going wherever you leave it.
+ALGORITHM
+changes the station, as on a story.
+
+Kept between drives
+Your journey is saved at every fork: pick
+STORY
+, then continue where you left off. Trinkets go on your shelf the moment you find them, and an album when you save it at the end of a journey. Each of the four tapes keeps its tracks, stations, loops, key and tempo. Free drive starts fresh every time.
+
+In the groovebox
+GROOVE
+
+Make a tape for the road
+
+Mix a synthwave melody with a French house bassline, generate new musical ideas or write your own loops. Shape each track with effects, then take your creation out on the road and watch the world go by.
+
+Four tracks, any station
+
+Write your own parts
+
+Program the drums
+
+Melody, bass, chords and drums, each generated fresh
+
+Instruments from any of the radio stations, mixed together
+
+Four loops of your own on every track, played in or written
+
+A piano roll and a sixteen-step drum machine
+
+Your choice of key, mode and tempo
+
+Filter, echo, drive and tape wobble
+
+Four tapes to keep, and a road to play them on
+
+SELECT
+Move between the tracks and the tape settings
+
+ALGORITHM
+Change the selected setting: a track's station, the tape, the key or the mode
+
+PRESETS
+Set the tempo
+
+PLAY
+Play and pause
+
+KNOB1
+Generate a new musical variation; turn back for the ones before
+
+KNOB2
+Switch between the generated music and your loops A to D
+
+KNOB3
+
+KNOB4
+Filter and echo (
+EDIT
+: drive and tape wobble)
+
+ENV
+
+LFO
+
+ARP
+
+SEQ
+Mute the melody, bass, chords, drums
+
+REC
+Record four bars of what you play into the track
+
+SAVE
+Keep what the track is playing in one of its loops, A to D
+
+SEL
+Set all four tracks to the same radio station
+
+GLO
+Open the track editor
+
+HOME
+Return to the title, or take your tape on the road
+
+Melody, bass and chords
+
+The keys
+Write a note at the cursor (again to remove it)
+
+SELECT
+Move the cursor
+
+KNOB2
+The note length
+
+PRESETS
+Copy the bar onto the next
+
+FX
+Leave a rest
+
+SEL
+Lock to the key, or not (on to start; the keys in key light up)
+
+Drums
+
+White keys
+The sixteen steps of the bar
+
+Black keys
+Choose kick, snare, hat or clap
+
+SELECT
+The bar, one to four
+
+PRESETS
+Copy the bar onto the next
+
+In either editor
+ALGORITHM
+changes the station,
+REC
+records,
+GLO
+goes back.
+
+On the road
+Your tape plays instead of the radio.
+ALGORITHM
+changes the tape,
+SELECT
+the road, the mute buttons work as in the groovebox, and
+HOME
+brings you back.
+
+Your shelf
+SHELF
+
+Every journey ends with an album, its cover made from the places you went. Make it yours with the knobs, then keep it on your shelf beside the trinkets you found on the way.
+
+Getting there
+Free · Open source
+
+Install it from the
+Firmware Hub
+, or download the latest
+.fwsc
+from the
+releases
+and install it like any Felucca-family firmware for the FM-1. Or try it first,
+in your browser
+. Free and open source (GPL-3.0).
+
+Somewhere Else is free software (GPL-3.0), built on Dinghy and the Felucca platform. "M-VAVE" and "FM-1" belong to their owners; this game is not made or endorsed by them.

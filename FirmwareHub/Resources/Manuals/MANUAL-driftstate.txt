@@ -1,0 +1,434 @@
+Source: https://signalstate-studio.github.io/drift-state-public/user-guide.pdf
+Firmware: DRIFT STATE (driftstate)
+Licence: GPL-3.0
+
+SIGNAL STATE STUDIO
+001 / USER GUIDE
+DRIFT
+STATE.
+MULTI-ENGINE SYNTHESIS SYSTEM
+QUICK START & REFERENCE
+Synthesis / Sequencing / Performance
+A WAR AT TARAWA
+V1.0 / RC50
+
+DRIFT STATE  /  USER GUIDE
+01 / START
+Meet DRIFT STATE
+A custom firmware for the M-VAVE FM-1. Six engines, four voices and a
+generative performance workflow.
+06
+Synthesis engines
+224
+Factory patches
+08
+Pattern slots / 32 steps each
+07
+DECAY effects pages
+First sound
+Press EDIT, choose a factory sound with PRESETS and play the keys. Turn
+ALGORITHM to explore engines. The four knobs follow the labels along the
+bottom of the display.
+Inside this guide
+03 Controls / 04 Engines / 05 Modulation / 06 Effects
+07 STEP / 08 Harmony / 09 FLOW & generator / 10 Groove
+11 Mutation / 12 Memory & MIDI / 13 Live recipes / 14 Safety
+SIGNAL STATE STUDIO  /  RC50
+02
+
+DRIFT STATE  /  USER GUIDE
+02 / NAVIGATION
+The controls
+A screen-first interface. The same four knobs become different tools on each
+page.
+ORBIT
+MAIN / EXAMPLE
+RATIO
+2
+INDEX
+45
+FDBK
+12
+DRIFT
+08
+Illustrative screen / not a hardware screenshot
+Control
+Action
+EDIT / HOME
+Return to synth / open HOME menu.
+ALGORITHM
+Engine in EDIT; scale in STEP; mode in ARP.
+PRESETS
+Browse patches; root note in STEP.
+SELECT / SEL
+Rotate to browse or select; press to confirm or change
+pages (context dependent).
+ENV / LFO / FX
+Envelopes and filter / modulation / DECAY.
+ARP / SEQ / GLOBAL
+CONSTELLATION / STEP and FLOW / SIGNAL.
+PLAY / REC / SAVE
+Transport / contextual capture or mutate / contextual save
+or toggle.
+HOME: K1 cutoff, K2 resonance, K3 filter envelope amount, K4 filter type. HOME > REC
+opens LIBRARY; ALGORITHM selects family, SELECT browses, K3 jumps ten IDs, press
+SELECT to load.
+SIGNAL STATE STUDIO  /  RC50
+03
+
+DRIFT STATE  /  USER GUIDE
+03 / SYNTHESIS
+Six sound engines
+Start with a factory patch, then shape it. EDIT opens the engine editor; SELECT
+press cycles pages.
+Engine
+Character / main controls
+ORBIT / FM
+Six operators, eight algorithms. Ratio / index / feedback /
+drift. Metallic bells, bass and complex motion.
+PULSE
+Analog-style oscillators. Shape / detune / PWM or color /
+sub. Deep mode adds independent oscillators and fine
+tuning.
+FUSION
+Two independent sources: FM, TRI, SAW, PULSE, TABLE,
+FOLD, NOISE. Source A / B / blend / LFO mix modulation.
+TERRAIN
+Wavetable scanning. Bank / position / tone / drift. 128
+banks, spectral motion and sculpting.
+FOLD
+Wavefolding. Fold / bias / tone / drift. Multistage folding
+and harmonic shaping.
+DUST
+Noise and resonators. Type / color / tone / drift. Tuned
+textures, percussion and evolving noise.
+Explore the deeper pages
+ORBIT includes operator ratios, waveforms, individual ADSR, phase and harmonic
+sculpting. FUSION adds independent FM and table pages, ring modulation and
+cross modulation. PULSE, FOLD, TERRAIN and DUST have dedicated advanced
+pages.
+Tip: start with small changes to feedback, drive and resonance; extreme settings can alter
+pitch or introduce deliberate harmonic distortion.
+SIGNAL STATE STUDIO  /  RC50
+04
+
+DRIFT STATE  /  USER GUIDE
+04 / SOUND DESIGN
+Shape & motion
+Envelopes, filters and modulation turn a static sound into a playable instrument.
+ENV page
+K1 / K2 / K3 / K4
+AMP
+Attack / Decay / Sustain / Release
+FILTER ENV
+Attack / Decay / Sustain / bipolar cutoff amount
+PITCH ENV
+Pitch offset / Decay / Filter envelope release / Drive
+FILTER / DRIVE
+Cutoff / Resonance / Drive / Type
+Filter types: LP2, HP, BP, NOTCH, LP1, DRY, LADDER, ACIDBP. The filter is
+shared across engines.
+LFO page
+K1 / K2 / K3 / K4
+LFO 1 / LFO 2
+Rate / Amount / Wave / Destination
+MATRIX
+Slot / Source / Destination / bipolar depth
+Four modulation routes can use LFOs, velocity, envelopes, macro, pressure or
+noise-derived random. Destinations include cutoff, FM index, table position, blend,
+drive, fold, pitch and resonance. Availability depends on engine.
+DNA / generate a patch
+HOME > SAVE opens DNA. K1 family, K2 complexity, K3 instability, K4 target
+engine. Press SELECT to generate; REC mutates. EDIT returns to the sound editor.
+SIGNAL STATE STUDIO  /  RC50
+05
+
+DRIFT STATE  /  USER GUIDE
+05 / FX
+DECAY
+Seven pages of texture and space. Press FX and use SELECT to browse the pages.
+Page
+K1 / K2 / K3 / K4
+01 TAPE
+Age / Wear / Wow / Flutter
+02 CHORUS
+Mix / Rate / Depth / Width
+03 SPACE
+Delay / Time / Feedback / Room
+04 ABYSS
+Wet / Decay / Damp / Motion
+05 INFINITE
+Shimmer / Shift / Freeze / Reverse
+06 CLOUD
+Mix / Size / Motion / Width
+07 BLACKHOLE
+Mix / Diffusion / Motion / Width
+Build a deep atmosphere
+Begin with ABYSS wet and decay, then add a little CLOUD or BLACKHOLE.
+INFINITE adds pitch-shifted shimmer, freeze and reverse-delay textures; ABYSS
+wet must be above zero for shimmer/freeze to be audible.
+In SPACE, REC toggles tempo sync; K2 chooses 1/32, 1/16 or dotted 1/16. In
+INFINITE, REC toggles freeze. SAVE on any FX page toggles bypass, not memory
+storage.
+For clean polyphony, build effects gradually and compare with bypass. Not every extreme
+combination has been validated on hardware.
+SIGNAL STATE STUDIO  /  RC50
+06
+
+DRIFT STATE  /  USER GUIDE
+06 / SEQUENCER
+STEP
+Compose monophonic patterns of 1–32 steps. Use SELECT rotation if you prefer
+it to K1.
+STEP
+A01 / MINOR / C
+STEP
+04
+NOTE
+63
+VEL
+100
+LEN
+16
+Illustrative screen / not a hardware screenshot
+Control
+Function
+K1 / SELECT rotate
+Choose step column.
+K2 / K3
+Pitch / velocity.
+K4
+Pattern length; hidden steps retained on resize.
+SELECT press
+Toggle note on/off (rest).
+REC / PLAY
+Enter step recording / start or stop.
+Record a pattern
+Press SEQ to reach STEP. Press REC, enter notes with the keys or MIDI; SELECT
+inserts a rest. Press REC to finish, then PLAY. The first entry replaces the selected
+slot; arming REC alone does not erase it. Physical step entry uses velocity 100;
+MIDI retains velocity.
+Editing works stopped or during playback. Resizing during playback applies at the next
+cycle. Save only when stopped and quiet.
+SIGNAL STATE STUDIO  /  RC50
+07
+
+DRIFT STATE  /  USER GUIDE
+07 / HARMONY
+Change the key.
+Transform the harmony while the sequence plays, without rewriting the original
+melody.
+STEP
+A01 / DORIAN / D
+STEP
+06
+NOTE
+65
+VEL
+100
+LEN
+16
+Illustrative screen / not a hardware screenshot
+Control
+Function
+ALGORITHM
+Change scale (including CHROMATIC).
+PRESETS
+Change root note C through B.
+OCT− / OCT+
+Transpose this slot −2 to +2 octaves.
+Existing notes snap to the nearest allowed scale pitch (lower note on ties).
+Changes affect subsequent triggers; held notes are not retuned. CHROMATIC
+restores unedited original notes. Explicit pitch edits replace the stored note.
+Nine scale modes
+Chromatic / Major / Minor / Dorian / Phrygian / Pentatonic Minor / Harmonic
+Minor / Lydian / Whole Tone.
+Scale, root and octave offset are stored per pattern and used in FLOW. Press SAVE when
+stopped and quiet.
+SIGNAL STATE STUDIO  /  RC50
+08
+
+DRIFT STATE  /  USER GUIDE
+08 / GENERATION
+FLOW / ARP
+Build evolving loops, then arrange them into longer sequences.
+CONSTELLATION  /  ARP
+Page
+K1 / K2 / K3 / K4
+1
+Root / Scale / Density / Mutation
+2
+BPM / Steps / Gate / Octaves
+ALGORITHM chooses RIFF, ARP, MOTIF, EUCLID or EVOLVE. Press SELECT to
+regenerate, REC to mutate, SAVE to freeze generation; rotate SELECT for
+parameter pages. PLAY starts/stops. Hold physical keys in ARP for ascending
+arpeggios across 1–3 octaves.
+FLOW  /  pattern chain
+Control
+Function
+K1 / K2
+Chain position / slot A01–A08
+K3 / K4
+Repeat count 1–16 / chain length 1–8
+Stop playback to edit chain structure. Generate a riff in ARP, then go to FLOW and
+press REC to capture it into the chosen slot. Assign slots to chain entries and press
+PLAY to loop. Empty slots prevent playback.
+All slots use the current synth sound and shared tempo. Gate is set in ARP (5–95%);
+captured patterns retain their gate. No direct per-step gate editor in RC50.
+SIGNAL STATE STUDIO  /  RC50
+09
+
+DRIFT STATE  /  USER GUIDE
+09 / GROOVE
+Make it breathe.
+Swing changes the spacing of alternating steps; probability changes which notes
+actually play.
+GROOVE
+INTERNAL CLOCK
+SWING
+60
+STEP
+04
+PROB
+75
+SLOT
+01
+Illustrative screen / not a hardware screenshot
+From STEP or FLOW, press GLOBAL twice to open GROOVE. GLOBAL or SELECT
+alternates GROOVE and MUTATION; SEQ returns to your previous sequencer
+view. The traditional GLOBAL > SELECT page navigation also works.
+Knob
+Parameter
+K1 SWING
+50–75%. 50% straight; 60% groove; 67% shuffle.
+K2 STEP
+Select step 1–32.
+K3 PROB
+0–100% chance to play that step.
+K4 SLOT
+Select pattern A01–A08.
+Probability applies to enabled notes in STEP/FLOW. It can be set on empty steps too and
+survives new recording or capture. 0% skips; 100% always plays. Swing is global, works on
+the internal clock, and is bypassed with external MIDI clock. SAVE persists both.
+SIGNAL STATE STUDIO  /  RC50
+10
+
+DRIFT STATE  /  USER GUIDE
+10 / MUTATION
+Controlled chance.
+Two independent, non-destructive variation systems for STEP and FLOW.
+MUTATION
+MELODIC / RHYTHMIC
+PITCH%
+25
+SEMI
+3
+GATE%
+35
+DEPTH
+20
+Illustrative screen / not a hardware screenshot
+Knob
+Parameter
+K1 PITCH%
+Chance of pitch variation, 0–100%.
+K2 SEMI
+Maximum pitch change, 1–12 semitones.
+K3 GATE%
+Chance of gate-length variation, 0–100%.
+K4 DEPTH
+Gate variation, 1–50 percentage points.
+Melodic mutation respects the slot scale. Rhythmic mutation varies note duration,
+not onset timing or BPM; gate is clamped to 1–100%. The original sequence is
+untouched and the graph shows the original quantized notes rather than transient
+mutations.
+Set PITCH% and GATE% to zero to disable both. Settings are global and temporary; they
+reset at power-off.
+SIGNAL STATE STUDIO  /  RC50
+11
+
+DRIFT STATE  /  USER GUIDE
+11 / SYSTEM
+Memory & MIDI
+Keep your patches and sessions, and connect DRIFT STATE to a wider setup.
+Save a sound
+In EDIT, ENV, LFO or DNA, press SAVE to open MEMORY. Choose one of eight
+slots using SELECT or K1; press SAVE again to store, or SELECT press to recall an
+occupied slot. This overwrites the chosen slot.
+Save a session
+In STEP, FLOW or GLOBAL, stop playback, release keys and press SAVE. Wait for
+SESSION SAVED; do not power off during a write. Sessions include patterns,
+chain, scale/root, octave, swing and probability. Mutation settings are not stored.
+FX SAVE is bypass; ARP SAVE is freeze.
+GLOBAL page
+K1 / K2 / K3 / K4
+ROUTING
+Input ch / Output ch / BOTH-LOCAL-MIDI / Transpose
+CLOCK
+INT-USB-TRS-ANY / Clock out / BPM / GEN-FLOW
+EXPRESSION
+Target / Depth / Bend range / Macro
+WIRELESS
+Radio on/off / Big Screen mirror / — / —
+USB and TRS MIDI are supported by the build. BLE MIDI and Big Screen are optional; radio
+starts off. External clock follows six MIDI ticks per step; swing is bypassed. Physical sync
+and wireless remain to be fully validated.
+SIGNAL STATE STUDIO  /  RC50
+12
+
+DRIFT STATE  /  USER GUIDE
+12 / PLAY
+Three live recipes
+Suggested starting points for the A War at Tarawa aesthetic. Adjust by ear; these
+are not factory presets.
+01 / NIGHT SIGNAL
+AMBIENT
+Choose a slow TERRAIN or FUSION pad. Use Dorian, 16 steps, swing 54%,
+probability 85% on secondary notes, pitch mutation 20% / 3 semitones, gate
+mutation 30% / depth 20. Add ABYSS gradually.
+02 / BROKEN GRID
+IDM
+Choose an ORBIT pluck or FOLD bass. Set Minor, 7 or 13 steps, swing 62%,
+probability 65% on selected notes, pitch mutation 35% / 5 semitones, gate
+mutation 50% / depth 35.
+03 / DISTANT ORBIT
+EXPERIMENTAL
+Generate EUCLID or MOTIF in CONSTELLATION and capture into FLOW.
+Combine slots in different scales, then add pitch mutation 45% and gate mutation
+40%. Use octave offsets to vary register.
+Tip: keep the main notes at 100% probability, then vary only secondary notes for a
+recognizable melody. Try the artist library via HOME > REC and ALGORITHM.
+SIGNAL STATE STUDIO  /  RC50
+13
+
+DRIFT STATE  /  USER GUIDE
+13 / SUPPORT
+Keep it stable.
+RC50 is the current release candidate, not a fully certified hardware release.
+Performance diagnostics
+HOME > LFO > SELECT opens PERFORMANCE. SAVE resets timing; REC toggles
+graphics. In FUSION, K1 selects FULL or ECO (release notes before switching);
+ECO may change the timbre. Keep radio off when diagnosing audio.
+If audio crackles or distorts, compare FX bypass, fewer held notes and FULL/ECO.
+Check PEAK US and LATE BLOCKS; target zero late blocks. Test N019 Polar Light
+and sustained four-note chords with effects.
+Native audit / RC50
+Resource
+Used / limit
+Code
+267,016 / 581,564 bytes
+RAM
+82,828 / 98,304 bytes
+Pool
+302,776 / 344,064 bytes
+Native audit passed on the developer’s Mac; this does not establish real-time CPU
+stability. Final sustained hardware, MIDI and save/load checks remain open.
+Firmware & credits
+Keep a verified firmware backup and session backup. Use the correct FM-1 package only
+after native PASS; firmware only, never bootloader. Do not downgrade newer session data
+without a backup. GPL-3.0-only; based on FOMA and Felucca-related work. Retain source,
+LICENSE and LICENSING.md when distributing firmware.
+Reference: RC49 archive, src/main.c, DRIFT_STATE_README.md, HARDWARE_TEST_RC28 and
+RC41–49, LICENSING.md. Audit values from the reported native RC50 build.
+SIGNAL STATE STUDIO  /  RC50
+14

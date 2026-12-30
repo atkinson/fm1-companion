@@ -1,0 +1,347 @@
+Source: https://monoeater.github.io/FM-1_Monodrone/manual/
+Firmware: Monodrone (monodrone)
+Licence: MPL-2.0
+
+MONODRONE Manual
+
+MONODRONE
+
+Panel
+Start
+Playing
+Pages
+Macros
+FX
+Engines
+Scenes
+All commands
+Lights
+Install
+
+EN
+ID
+
+A drone instrument for the M-VAVE FM-1
+
+MONODRONE
+
+MUSIC FOR IRRADIATED LANDSCAPES
+
+Four layers of drone, each a held chord on one of twelve engines, all running into one chain of dirt, filter, tape delay and reverb. There is no sequencer. You set things running, bend them live, and move between scenes.
+
+4
+LAYERS
+12
+ENGINES
+12
+PUNCH EFFECTS
+8
+MACROS
+16
+SCENES
+8
+PLACES
+
+REACTOR
+
+THE PANEL
+Click any control · pick what you're holding
+
+Holding
+
+Each control lists everything it does. The buttons above the panel show what changes while you hold SEL, SAVE, GLO, ENV or HOME, or while FX mode is on.
+
+QUICK START
+Sound in under a minute
+
+1
+Press
+PLAY
+. The scene swells in over each layer's SWELL time.
+
+2
+Play a chord on the keys and let go. It keeps sounding: chords latch.
+
+3
+Turn
+K1
+–
+K4
+to shape the layer,
+ALGORITHM
+to change its engine,
+PRESETS
+to move to another scene.
+
+4
+Tap
+FX
+and hold a black key for a punch effect.
+HOME
+to play notes again.
+
+PLAYING
+Layers · chords · the screen
+
+CHORDS THAT STAY
+
+Every key plays a note on the selected layer. Keys held together build a chord of up to four notes; a fifth replaces the last. Let go and the chord keeps sounding. The next key you play afresh starts a new chord, and the voices glide from the old notes to the new over the layer's GLIDE time (3 ms by default).
+
+Press harder on a held key and the chord swells louder and brighter.
+OCT−
+
+OCT+
+move the keyboard through six octave positions; it starts on F1–G3. Hold
+SEL
+and tap them to move the selected layer's chord itself an octave down or up; hold
+GLO
+to move every layer's chord together.
+
+FOUR LAYERS
+
+SELECT
+picks layer 1–4, and
+ALGORITHM
+changes its engine. While you hold a chord, the knobs and ALGORITHM act on that chord's layer.
+
+PLAY
+brings the whole scene in or out and remembers which layers were in.
+SEQ
+brings the selected layer in or out. Hold
+GLO
+and tap white keys 1–4 to bring single layers in or out. Changing notes never brings a layer back in.
+
+HOLDING THE SOUND
+
+ARP
+freezes the reverb and the delay: whatever is in them hangs forever.
+REC
+makes the SMEAR engine's memory record (lit) or hold what it has.
+
+TRY THINGS, THEN SNAP BACK
+
+Hold
+SEL
+and turn anything on any page. Let go and every knob springs back to where it was. A scene recalled or a MUTATE (
+SEL
++
+PLAY
+) while SEL is held stays.
+
+MIDI
+
+USB or the TRS jack. Notes in build chords like the keys. CC1 the layer's K1 · CC7 its level · CC74 cutoff · CC71 resonance · CC91 reverb mix · CC93 delay mix · CC120/123 all notes off · aftertouch is key pressure.
+
+THE SCREEN
+
+1
+
+2
+
+3
+
+4
+
+1
+Scene number and name, the page you're on, and the CPU load (red if it overloads).
+
+2
+The scene's place, alive: smoke, dust, sparks and weather move over it, and punches tear into it.
+
+3
+The four layers: engine, chord root (+ how many more notes) and level. The bright row is the selected layer.
+
+4
+What K1–K4 do on this page, and their values. Messages show here too: SAVED, LATCHED, FOR NOW.
+
+PAGES AND KNOBS
+Each button opens pages · K1–K4 follow them
+
+THE MACROS
+ENV · MACRO and MACRO 2
+
+Each macro moves many settings at once, on top of yours. At 0 they do nothing; the top 40 % goes much further. They are not saved with scenes: they're for playing. The level is trimmed as they push, so a full macro doesn't simply get louder.
+
+QUICK MOVES
+
+Hold
+ENV
+and turn a macro knob: clockwise jumps to full, anticlockwise to off.
+
+Hold
+ENV
+and press
+GLO
+: every macro off.
+
+Press
+ENV
+from any other page to land on MACRO. On MACRO, press again for MACRO 2, then GLOBAL.
+
+FX MODE · PUNCHES
+Twelve effects on the keys
+
+1
+Tap
+FX
+. It lights, and the keys switch effects instead of playing notes.
+
+2
+Hold
+a key: the effect is on while you hold it.
+
+3
+Latch
+it: hold it 2 s, or tap it twice. Press it again to let it go.
+
+4
+FX
+again: the next effects page.
+HOME
+for notes. Latched effects keep going.
+
+HOLD AND TWIST
+
+While you hold an effect's key, the screen shows its name and
+K1
+–
+K3
+become its own controls.
+K4
+is always
+FADE
+: how long it takes to come in and go out, 0 to 10 seconds.
+
+Turning a knob while you hold a key stops the 2-second latch, so you can shape it without it sticking. Let go and you're back on your page. Punch settings are kept when you save.
+
+Several can run at once, and they interact. BURN, VOID, SHATTER, WARBLE, DECIMATE, SCREAM and GATE also show in the picture.
+
+In FX mode,
+ALGORITHM
+turns through the effects chain's four pages: DIRT, FILTER, DELAY, REVERB.
+
+THE TWELVE ENGINES
+ALGORITHM changes it · LAYER page K1–K3 · K4 is LEVEL
+
+Engine
+What it is
+K1 · K2 · K3
+
+SCENES AND PLACES
+Sixteen scenes · eight places
+
+SCENES, SAVING AND SAFETY NETS
+
+PRESETS
+Turn through the scenes. While playing, a new scene glides in over MORPH (LFO › SCENE › K1, 0.1–20 s). Stopped, it loads and waits for PLAY.
+
+SEL + white key
+Jump straight to scene 1–16 (white keys from the left).
+
+SAVE
+Save into the current scene's slot. SAVE glows dimly while there are unsaved changes.
+
+SAVE + white key
+Hold SAVE and tap a white key to save into that slot instead.
+
+SAVE twice
+Rename the scene: K1 moves the cursor, K2 changes the letter (A–Z, 0–9, - . / # µ). SAVE keeps the name and saves; any other button cancels.
+
+SEL + PLAY
+MUTATE: every layer's three engine controls nudged at random. SAVE keeps it; turning away and back drops it.
+
+A scene saves every layer (engine, chord, knobs, SHAPE, OUT), the effects chain, WEATHER, GLOBAL, its place and its name. Macros and FX mode are not saved. Punch settings and the keyboard octave are saved with any scene.
+
+EVERY PLACE IS ALIVE
+
+Any scene can show any place:
+LFO
+twice for SCENE, then
+K2
+PLACE, one place a click. Save to keep it.
+
+ALL COMMANDS
+Every gesture on one list
+
+Search
+
+Control
+Gesture
+What it does
+
+THE LIGHTS
+What lit means
+
+Keys, bright
+The selected layer's chord notes, any key you're holding, and in FX mode the punches that are on.
+
+Keys, dim
+The other layers' chord notes. In FX mode, the twelve punch keys.
+
+Page button
+The button whose page you're on: HOME, EDIT, GLO, FX, ENV or LFO.
+
+FX
+FX mode is on: keys are effects.
+
+PLAY (green)
+At least one layer is sounding.
+
+SEQ
+The selected layer is in.
+
+ARP
+FREEZE is on.
+
+REC
+SMEAR's memory is recording.
+
+SAVE (dim)
+The scene has unsaved changes.
+
+INSTALL
+Getting it onto your FM-1
+
+1 · Connect
+Plug the FM-1 into your computer over USB and switch it on.
+
+2 · Install
+Open the
+web installer
+in Chrome or Edge and follow it. It can put M-VAVE's own firmware back too.
+
+3 · Or by hand
+Download the package from the
+releases
+and run
+python3 fm1_install.py monodrone-X.Y.fwsc
+(fm1-base's installer).
+
+4 · Play
+The FM-1 restarts into MONODRONE on scene 1, ZONE. Press PLAY.
+
+BACK TO STOCK
+
+Hold
+OCT−
+while you switch the FM-1 on, then install M-VAVE's own firmware (or any other) the same way.
+
+YOUR SCENES
+
+Saved scenes live on the FM-1 and survive updates: a newer MONODRONE reads an older one's scenes and moves them forward.
+
+MONODRONE is built on fm1-base and felucca-bsp.
+Source
+licensed MPL-2.0. M-VAVE and FM-1 are trademarks of their owners; MONODRONE is not affiliated with M-VAVE.
+
+MONODRONE · a drone instrument for the M-VAVE FM-1
+Home
+·
+Try it in the browser
+· PDF:
+screen
+/
+print
+·
+Bahasa Indonesia
+· © 2026 Michael

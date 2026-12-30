@@ -1,0 +1,206 @@
+Source: https://benwager.github.io/fm1-elements/cheatsheet.pdf
+Firmware: ELEMENTS (elements)
+Licence: GPL-3.0
+
+M-VAVE FM-1    /    PLAYER CHEAT SHEET
+ELEMENTS
+ELEMENTS
+12 instruments    /    8 layers    /    1 saved loop
+01
+Record a beat
+PRESETS
+Turn to THUNDER. Play a key.
+GLO
+Set tempo, key, scale and bars.
+REC
+Tap, count four clicks, then play.
+REC again
+End the take. The beat loops.
+PRESETS
+Pick EARTH. Tap REC to add bass.
+02
+Edit steps in SEQ
+White keys
+One step per key. HITS adds rolls.
+Tap a key
+Turn the step on or off.
+Hold 0.4 s
+Select an active step without edits.
+OCT – / +
+Move between bars.
+EDIT
+Undo on this layer. Tap to redo.
+03
+Mix the layers
+Hold SEL
+Keep holding for the mixer.
+Tap 1–8
+Mute or unmute a layer.
+Hold 1–8
+Hear just that layer until release.
+Tap 9–16
+Select a layer.
+Knobs 1–4
+Set level, pan, room and duck.
+04
+Shape the sound
+HOME
+Return to the instrument view.
+ALGORITHM
+Choose a variation of the sound.
+Tap FX
+Adjust effects for this layer.
+ARP
+Set mode, rate, range and gate.
+Hold ARP
+Latch the notes you play.
+HOLD FX
+Play the bottom row from left to right. Release to end the effect.
+01
+Roll
+02
+Chop
+03
+Crush
+04
+Dub
+05
+Lift
+06
+Loop 1
+07
+Loop 2
+08
+Reverse
+09
+Brake
+10
+Freeze
+11
+Ghost
+12
+Glass
+13
+Half
+14
+Orbit
+15
+Jet
+16
+Swell
+05
+Save or delete
+06
+Play in DUO
+Stop with PLAY. Release all keys and tap SAVE.
+Saving replaces the previous loop.
+Hold REC 0.9 s
+Delete the current layer.
+Keep holding to 2.6 s
+Delete all loop layers.
+Tap EDIT to undo a deletion.
+Save both loops first. Use the same version
+on both FM-1s. Start the host loop, then hold
+GLO on the second unit. Hold GLO again to
+leave. In DUO, SAVE writes to the host.
+ELEMENTS 1.0.3   /   1 OF 2
+OPEN THE PLAYER GUIDE  >
+
+M-VAVE FM-1    /    PLAYER CHEAT SHEET
+GO FURTHER
+GO FURTHER
+07
+Lock a step
+Hold step
+In SEQ, keep a white key down.
+ALGORITHM
+One click: HOME knobs. Two: FX.
+Knobs
+Lock its value for this step.
+Below min
+Clear the lock on that knob.
+EDIT
+Undo the edits. Tap to redo.
+08
+Record the FX pads
+PLAY
+Pick a recorded layer and start it.
+FX + REC
+Hold FX, tap REC. Keep holding.
+White keys
+Play the pads into the loop.
+Let go
+Release FX to finish.
+FX + EDIT
+Clear this layer's pads.
+09
+Shape the bass
+SEL
+Tap it on EARTH or FIRE.
+Knob 1
+PHASE sets when the wub opens.
+OFF / ON
+Open off the beat, or on it.
+RESET
+Each note restarts the wub.
+ALGORITHM
+PUNCH drives it. Zero is off.
+10
+Find nine more sounds
+ALGORITHM
+On HOME, turn past the first eight.
+FIRE
+Talkbox, Steel Growl, Hot Brass
+WIND
+Stab, Boing
+ICE
+Noel, Music Box
+SIGNAL
+Droid, Scratch
+PLAY IT OVER MIDI
+Use the MIDI IN jack or USB. Notes play your layer.
+GLO x 3
+Open SETUP from HOME.
+ALGORITHM
+OMNI, or channel 1 to 16.
+SAVE
+Stop first. Keeps the channel.
+36
+Kick
+37
+Rim
+38
+Snare
+39
+Clap
+42
+Hat
+45
+Tom
+46
+Open hat
+70
+Shaker
+MIDI note numbers for THUNDER. They follow the General MIDI drums.
+11
+Share a tempo
+GLO x 3
+SYNC is the last knob.
+AUTO
+Follow clock from the jack or USB.
+OFF
+Ignore clock. Notes still play.
+SEND
+Lead other gear over USB.
+12
+Record the mix
+USB
+Connect a data cable.
+Input
+Choose the FM-1 in your app.
+Format
+Stereo, 44.1 kHz.
+GLO x 3
+Check the USB status in SETUP.
+ELEMENTS 1.0.3   /   2 OF 2
+OPEN THE PLAYER GUIDE  >

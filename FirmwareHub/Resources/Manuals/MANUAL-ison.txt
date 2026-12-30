@@ -1,0 +1,785 @@
+Source: https://akashic-trance-machines.github.io/Ison/manual/
+Firmware: Ison (ison)
+Licence: MPL-2.0
+
+Manual · Ison
+
+Skip to content
+
+ISON
+DRONE
+
+Play
+
+Get it
+
+Manual
+
+Install on FM-1
+
+Source
+
+◐
+
+Manual
+
+Start
+
+The screen
+
+Swarm A and Choir B
+
+Vowel
+
+Breathing
+
+Space
+
+LFOs and the matrix
+
+Key and chords
+
+The sequencer
+
+Input and its reverb
+
+Presets
+
+Settings
+
+The plugins
+
+In the browser
+
+The FM-1
+
+The app and the FM-1 together
+
+Technical details
+
+Credits and sources
+
+Manual
+
+Ison is one synth in four places: an app for the Mac, a plugin for your DAW (AU, VST3, CLAP),
+
+a page in your browser
+(phones too), and firmware for the M-VAVE FM-1. All of them run the
+same engine, so a sound is the same everywhere.
+
+Start
+
+Open Ison. It starts on
+Monks in a Cave
+.
+
+Press
+Space
+or
+ON
+to start or stop the drone. The drone fades in and out; it never clicks.
+
+Set
+KEY
+and
+SCALE
+(bottom right) to the instrument you play over.
+
+Turn knobs: drag up or right. Hold
+⇧
+for fine steps; double-click a knob to reset it.
+
+Every change of a chord, octave, key, wave or preset moves over the
+GLIDE
+time (3 s at
+first): each oscillator hands its old note to a fading "ghost" and comes in with the new one, at its own moment.
+There is never a gap.
+
+The screen
+
+The top bar holds four tabs (
+VOICES
+,
+MATRIX
+,
+SEQUENCER
+,
+INPUT
+), the preset, the
+FM-1
+
+badge and the Mac's own sound switch, the theme, Settings,
+ON
+, the volume and the meter.
+
+VOICES shows four modules:
+Swarm A
+,
+Choir
+B
+, Vowel and Space. Each module has a display above (what you hear) and a deck of knobs below. The
+LFOs and the key and chords stay at the bottom on every tab. The sun and moon switch between the dark theme
+(warm grey) and the light one (desert).
+
+The VOICES tab.
+
+The VOICES tab.
+
+Swarm A and Choir B
+
+Both voices play the same chord tones with the same kind of oscillators. A is a continuous swarm; B is a
+choir: its oscillators are singers, sung through the vowel filter, and they breathe.
+
+Control
+What it does
+
+Wave
+The wavetable: Classic, Organ, Vox, Reed, Glass. A new wave crossfades in singer by singer.
+
+OCT
+The voice's octave, −2 to +2.
+
+CHORD
+Unison, octave, fifth, fifth + 8va, triad, sus2, sus4, sixth, seventh, 7sus4, add9,
+ninth, quartal: up to five tones, built on the key's scale.
+
+SEQ
+The voice follows the sequencer's chords; off, it holds the key's root.
+
+POSITION
+Where in the wavetable each oscillator reads: from soft to bright.
+
+SWARM / CHOIR
+How many oscillators each chord tone gets, faded in one by one (up to
+
+Voices per note
+in Settings).
+
+DETUNE
+How far the oscillators spread around the pitch.
+
+FLUTTER
+Each oscillator's own slow vibrato and drift.
+
+SPREAD
+Spreads the chord tones and layers over octaves.
+
+LPF · RES
+A 24 dB low-pass filter and its resonance.
+
+CHORUS
+A slow stereo chorus.
+
+DRIVE · VOL
+Saturation, and the voice's level.
+
+STEREO
+Gives every oscillator its own place left to right, drifting slowly (Space shows them as dots).
+
+BREATHE
+Choir B only: how deeply the singers breathe. See
+Breathing
+.
+
+Vowel
+
+Choir B sings through banks of five formant filters, one bank for the singers on the left and one for the
+right. The display shows the vowel's spectrum.
+
+Control
+What it does
+
+ON
+The vowel filter in or out (it fades over the glide time).
+
+VOWEL 1 · VOWEL 2
+A, E, I, O, U, EU, UU, AW (as in "law") and M (a hum). A new vowel moves
+there over the glide time.
+
+MIX
+Between vowel 1 and vowel 2: the knob to move by hand or with an LFO.
+
+RES
+How sharp the formants are, from breathy to nasal.
+
+SIZE
+The size of the voice: up is bigger, its formants lower; 0 is neutral.
+
+LOWS
+Everything below this frequency skips the vowel filter, so the fundamental stays full.
+
+AIR
+A whisper of noise shaped by the vowel.
+
+Breathing
+
+Turn up
+BREATHE
+in Choir B and the singers start to breathe, each on its own: a phrase, a short release
+in which the note sags a little, a silent breath, and back in from just below the note. Each singer starts at
+its own place in its cycle and keeps its breath through chord changes. The BREATHE tab next to the LFOs shows
+every singer as a row: teal while it sounds, a red line while it breathes in, grey while that singer sits
+between notes. The rows change only when CHOIR or the chord type changes.
+
+Control
+What it does
+
+PHRASE
+How long a singer sings between breaths, on average: 3 to 30 s.
+
+VARIETY
+How much the singers' phrases differ.
+
+INHALE
+How long a breath takes: 0.3 to 4 s.
+
+AT ONCE
+The share of the singers that may breathe at the same moment, so the choir never caves in.
+
+Space
+
+Control
+What it does
+
+REVERB · DECAY
+An eight-line FDN reverb, and its decay time.
+
+SHIMMER
+On every pass round the reverb a share of the tail goes an octave up, so it climbs as it rings, up to
+two octaves; a high cut stops it there. The tail keeps its length.
+
+WIDTH
+Mid/side width of the whole sound: 0 mono, about 70 as STEREO places the voices, 100 wider.
+
+MOTION
+The speed of all the slow movement: flutter, drift and the stereo wander.
+
+GLIDE
+How long changes take: 0.05 to 12 s.
+
+LFOs and the matrix
+
+Three LFOs, each with a shape (
+sine
+,
+breath
+,
+shruti
+(the bellows of a shruti box),
+
+drift
+(one slow step a cycle to a new place: now and then it hardly moves),
+random
+(a top and a
+bottom every cycle, at random heights and times)), a
+RATE
+and a
+DEPTH
+. To route one:
+
+drag the dot on its tab onto a knob;
+
+or hold
+⌥
+and drag a knob (or switch on
+ASSIGN
+): the drag sets how far the selected LFO
+moves it;
+
+or right-click a knob.
+
+A knob an LFO moves gets a ring in that LFO's colour, and a dot that shows where it is now. The
+
+MATRIX
+tab lists every route with its LFO, its amount, its destination and its live output.
+
+Key and chords
+
+Control
+What it does
+
+KEY
+C to B. A MIDI note (or an FM-1 key) sets it too.
+
+SCALE
+Major, minor, Dorian, Phrygian, Lydian, Mixolydian, harmonic minor, Bhairav, Hijaz, Todi.
+
+JUST
+Just intonation: the chord tones tuned to pure ratios above the root instead of equal
+temperament. Beatless fifths and thirds, which suit a drone.
+
+GLIDE · BPM
+The glide time, and the sequencer's tempo.
+
+The sequencer
+
+The SEQUENCER tab walks the voices through chords of the key: up to eight steps, each a degree (I to VII)
+of the scale, pushed or pulled an octave. Patterns such as I–IV–V–vi set all the steps at once. Set the
+
+BPM
+, the beats per step and the length, and switch it on. Each voice follows it (its SEQ switch) or
+holds the root. Each chord fades in singer by singer over the glide time, and the breathing goes on through it.
+
+The SEQUENCER tab, on its second step.
+
+The SEQUENCER tab, on its second step.
+
+Input and its reverb
+
+Play a flute, sing or play any instrument into Ison, and it sounds over the drone through a reverb of
+its own. The
+INPUT
+tab holds it, in the Mac app and the plugins; in the browser it is the
+
+Input · Reverb
+page. The FM-1 has no audio input, so it has no input reverb. Its settings are kept apart
+from the drone's presets.
+
+Mac app
+: switch the input
+ON
+, pick the device (a USB microphone, an audio interface) and its
+input: 1, 2, or 1 + 2 in stereo. macOS asks once whether Ison may use the microphone.
+
+Plugins
+: Ison has a side-chain input. Send your flute's track to it (Logic: the side-chain menu at the
+top of the plugin window; Bitwig, Reaper: route the track to Ison's input).
+
+Browser
+: tap
+Mic
+; the browser asks for the microphone. Pick another input with
+Input
+.
+
+Use headphones, or keep the microphone away from the speakers: they would ring back into it.
+
+When the FM-1 plays the drone and the Mac is silent, the input and its reverb still play on the Mac.
+
+Control
+What it does
+
+GAIN
+The input's level, from off to +12 dB (the middle: as it comes). The meter shows it in
+teal, the reverb in violet.
+
+Model
+Room, Hall, Church, Plate, Shimmer, Shimmer 5th, Ethereal, Bloom, Swell, Reverse.
+
+TIME
+How long the tail lasts, over the model's range (a room up to 2.5 s, the shimmers up to 20 s).
+
+PRE-DELAY
+A pause before the reverb, up to half a second. In SWELL it is the swell: how slowly
+each new note fades in.
+
+COLOR
+Dark to bright; the middle is flat.
+
+MOD
+How much the tail moves and wavers.
+
+MIX
+0: only the input; the middle: the input and the reverb both whole; 100: only the reverb.
+
+The model's knob
+SIZE (Room, Hall, Church), LOW CUT (Plate), SHIMMER (how much of what you play
+is shifted), MOD RATE (Ethereal), BLOOM, SENSITIVITY (Swell: how loud a new note must be to swell again),
+LENGTH (Reverse).
+
+Shimmer mode
+Shimmer and Shimmer 5th only. OCTAVE: your notes an octave up in the tail, once:
+it does not climb. RISE: the tail goes up an octave on every pass, so it climbs as it rings; COLOR sets where
+the climb stops. UP + DOWN: an octave up and an octave down. Shimmer 5th adds a fifth over your notes in every
+mode, never a fifth on a fifth. The shifted voices sit a few cents apart left and right.
+
+REVERB ON
+The reverb on or off: off, the input plays as it is and the tail rings out.
+
+HOLD
+Holds the tail for ever and lets the input go of it: play over your own frozen chord.
+
+The INPUT tab, with the Shimmer model.
+
+The INPUT tab, with the Shimmer model.
+
+Presets
+
+The factory presets: Init, Monks in a Cave, Overtone Singer, Shruti Box, Glass Choir, Kaval D Hijaz and
+Flute G Minor. A new preset is not a jump: every setting moves to its new place over the glide time.
+
+The preset menu keeps your own:
+Save As…
+,
+Save
+and
+Delete
+. They live in
+
+~/Library/Application Support/Ison/presets.json
+, shared by the app and the plugins.
+
+Save in the FM-1
+puts the sound as it is now into one of the FM-1's eight user slots.
+
+Settings
+
+Settings (
+⌘,
+): the A4 reference (400 to 480 Hz), just intonation, the glide, the reverb's decay,
+the width, the lows bypass and air;
+Voices per note
+(1 to 24 oscillators per chord tone; the FM-1 plays 6);
+the FM-1 link and the Mac's sound while linked; installing firmware on the FM-1; and clearing all LFO routes.
+
+The plugins
+
+Ison is an instrument plugin in three formats:
+Audio Unit
+(Logic, GarageBand, MainStage),
+
+VST3
+(Ableton Live, Bitwig, Reaper, Cubase) and
+CLAP
+(Bitwig, Reaper). Its window is the app's
+whole face. Install them into
+~/Library/Audio/Plug-Ins/Components
+,
+…/VST3
+and
+
+…/CLAP
+.
+
+The Audio Unit comes a second way too, as an
+Audio Unit v3
+inside
+Ison.app
+: open the app once and
+macOS registers it; Logic, GarageBand and MainStage list it as
+Ison (AUv3)
+, beside the Audio Unit from
+
+Ison.component
+. It is the same synth with the same window, and a project or a preset saved with one
+keeps the same sound as with the other. The host runs it in a process of its own.
+
+Every engine parameter can be automated by the host, and the knobs follow the automation.
+
+A MIDI note sets the key (its pitch class), so a clip can change key on the beat.
+
+The host saves the whole sound with the project: values, LFO routes, the preset's name, the input reverb.
+
+The Audio Unit v3 has the app's factory presets in the host's preset menu, and the host's own presets.
+
+The FM-1 link is off in the plugin unless you switch it on in its Settings.
+
+In the browser
+
+Ison in the browser
+runs the same engine as WebAssembly, in the browser's audio thread.
+It works in Chrome, Edge, Firefox and Safari, on a computer and on a phone.
+
+On a phone the modules are pages: tap a tab or swipe left and right. A wide screen shows them all at once.
+
+Drag a knob up or right; double-tap to reset it; hold it to set how far each LFO moves it.
+
+Your sound and your own presets stay in this browser.
+Add to Home Screen
+makes it an app that works offline.
+
+On an iPhone, sound plays with the ring switch off too (iOS 17 and newer). The screen stays on while the
+drone plays (Settings).
+
+Fewer
+voices per note
+(Settings) is less work for an older phone.
+
+The FM-1
+
+Ison runs on the M-VAVE FM-1 with the same engine (six singers per chord tone) and a screen in the style of
+Shrub: the section and a meter on top, a row of pills, a picture of what you edit, and four knobs.
+Install it from
+the install page
+(Chrome or Edge) or from the Mac app (Settings →
+Install on the FM-1). Try it first
+in the browser
+.
+
+Every page of Ison on the FM-1, from the host simulator.
+
+Control
+What it does
+
+HOME
+Key, scale, preset and the notes both voices play. Knobs: chord A, chord B, vowel mix, reverb.
+
+EDIT
+Voice A; press again for voice B. SELECT steps through its pages: pitch, osc, filter; B also
+vowel and voice (vowel on/off, lows, size, breathe).
+
+ENV
+Straight to voice B's vowel page.
+
+LFO
+Five tabs: LFO 1, LFO 2, LFO 3, BREATHE and MATRIX. Press LFO again, or turn SELECT, to go
+along them. Hold LFO and turn any knob to set how far the LFO shown moves it. MATRIX: K1 the route, K2 its
+LFO, K3 where it goes, K4 how much.
+
+SEQ · REC
+The sequencer's steps (K1 step, K2 degree, K3 octave, K4 length); SEQ again for its
+tempo and which voices follow. REC starts and stops it.
+
+FX
+Chorus A and B, reverb, decay; again for STEREO A and B, shimmer and width.
+
+SEL · GLO
+Key, scale, A4 and just intonation · the global list (glide, motion, width, volume,
+size, breath, tuning, lows, layers, CPU).
+
+SAVE
+Eight user slots: SELECT or K1 the slot, K2 the cursor, K3 the letter, SAVE again to save.
+
+PLAY
+The drone on and off. Once it is silent, the sound is kept for the next power-on.
+
+ARP · OCT− / OCT+
+The vowel filter on and off · both voices an octave down or up.
+
+ALGORITHM
+The part's type: a voice's wave, an LFO's shape, the scale; on HOME, the key.
+
+PRESETS
+Browses factory and user presets; one loads when the knob rests.
+
+Keys · MASTER
+The key of the drone (lit keys: the chord; dim keys: the scale) · the volume.
+
+The FM-1 never writes its flash while the drone plays (writing mutes the audio for a moment): it
+saves on SAVE, or after PLAY has silenced the drone. A CPU guard lowers the number of singers when the load
+passes 88% and raises it again when there is room.
+
+The app and the FM-1 together
+
+Connect the FM-1, running Ison, with a USB cable. The
+FM-1
+badge in the app turns teal:
+
+the FM-1 takes the app's sound, moving there over the glide time;
+
+every knob, LFO route and preset you change in the app goes to the FM-1;
+
+KEY, SCALE and OCT turned on the FM-1 (its keys, SEL, OCT− / OCT+, a MIDI note) come back to the app;
+
+the speaker button next to the badge keeps the Mac silent while the FM-1 plays (the default);
+
+POWER stays each one's own.
+
+The link speaks SysEx over USB MIDI (
+F0 7D 44 53 …
+; see
+fm1/app.c
+and
+
+macos/FM1Link.swift
+in the source).
+
+Technical details
+
+Engine
+: one C core for every version, float only, no allocation while it plays. Five chord tones ×
+up to 24 (Mac) or 6 (FM-1) band-limited wavetable oscillators per voice, plus "ghosts" that carry old notes
+out while new ones come in.
+
+Wavetables
+: 8 frames × 8 band-limited levels each, rebuilt off the audio thread when a wave changes.
+
+Vowels
+: five zero-delay state-variable band-passes per bank, two banks (left and right singers).
+
+Space
+: per-oscillator panning with drift, a stereo chorus per voice, an eight-line FDN reverb with
+a two-window octave-up shifter in its loop, mid/side width and a limiter.
+
+FM-1
+: 44,117.647 Hz in blocks of 256 frames on the JieLi AC791N; the engine takes 248 KB of RAM.
+
+Mac
+: macOS 14 or newer, Apple Silicon and Intel. The plugins are a CLAP, with VST3 and AUv2
+wrappers (clap-wrapper), and an Audio Unit v3 of their own (an app extension in Ison.app,
+aumu Isn3
+AkTM
+).
+
+Credits and sources
+
+Ison is by Akashic Trance Machines, free and open source under the
+Mozilla Public License 2.0
+.
+
+Who
+Role
+What
+
+Toon Nelissen
+Creator, ideas
+
+The idea and the design of the two-voice drone synth, what it should do and how it should sound
+
+Claude Code
+Coder
+
+Anthropic's coding agent: wrote the code, from Toon's design and directions
+
+Code Ison is built with
+
+Code
+By
+What it does in Ison
+
+fm1-base
+Charles Vestal and
+others
+
+The FM-1 platform, the installer (in the Mac app too), the simulator and the browser emulator (MPL-2.0)
+
+felucca-bsp
+, Felucca
+Leo Kuroshita, Hügelton Instruments
+
+The FM-1's board support (MPL-2.0)
+
+CLAP
+,
+clap-wrapper
+free-audio
+
+The plugin format and its VST3 and AU wrappers (MIT)
+
+VST3 SDK
+Steinberg
+
+VST3 (MIT)
+
+AudioUnitSDK
+Apple
+
+Audio Units (Apache-2.0)
+
+Barlow
+Jeremy Tribby
+
+The typeface of the FM-1's screen and this site (SIL OFL)
+
+Formulas and numbers in Ison's own code
+
+Ison's engine is written from scratch in C, with these published formulas and tables in it.
+
+Source
+By
+Where it is in Ison
+
+Formant values
+The Csound manual
+
+The vowels A, E, I, O and U: the bass voice's five formants, their levels and bandwidths
+
+Linear trapezoidal SVF
+Andrew Simper, Cytomic
+
+The filter behind the vowels and the low-passes
+
+Effect Design, part 1
+Jon Dattorro, 1997
+
+The four diffuser lengths in front of both reverbs (4.77, 3.6, 12.73 and 9.31 ms)
+
+Feedback delay networks
+Jean-Marc Jot and Antoine Chaigne, 1991; in Julius O. Smith's book
+
+Both reverbs: eight delay lines mixed into each other, each with its own decay
+
+Allpass diffusers
+Manfred Schroeder, 1960s; in Julius O. Smith's book
+
+The diffusers of both reverbs, and the input reverb's Bloom
+
+Xorshift
+George Marsaglia, 2003
+
+The random numbers behind drift, flutter, breathing and the random LFOs
+
+Ideas and knowledge
+
+What was read, watched or played with, and what Ison learned from it. No code from these is in Ison.
+
+Source
+By
+What it gave
+
+Vowel synthesis blew my mind
+Andrew Huang
+
+The part on recreating monks: the sound Ison was looking for
+
+Vowel Blender
+UB DSP
+
+The plugin in that video: moving between two vowels
+
+Serum 2
+Xfer Records
+
+The Mac app's layout: tabs, dark displays over lighter knobs, LFOs dragged onto a knob
+
+Shrub
+Xfer Records
+
+The style of the FM-1's screen: pills, a picture, four knobs
+
+X-SPACE
+IK Multimedia
+
+The input reverb: what it should feel like, and models such as Shimmer, Bloom and Swell
+
+How the Eno/Lanois shimmer is made
+Sean Costello, Valhalla DSP
+
+A shimmer that climbs needs a high cut inside its loop; random grains sound less metallic
+
+BigSky MX manual
+Strymon
+
+A shimmer that shifts once, beside one that climbs: the modes OCTAVE and RISE
+
+H9 algorithm guide
+Eventide
+
+Two octaves a few cents apart instead of one sharp one
+
+Clouds Parasites
+(Oliverb)
+Matthias Puech, after Émilie Gillet's Clouds
+
+Read as an example: a pitch shifter inside the reverb's own delay lines
+
+Shimmer Reverberation with Nonlinear Feedback Delay Networks
+G. Dal Santo, X. Pi, K. Prawda, S. Schlecht, V. Välimäki, DAFx 2026
+
+A shifter on each line, and windows that keep the energy level
+
+Niagara Drift
+Evan Yerburgh
+
+The example for this site
+
+M-VAVE and FM-1 are trademarks of their owners. Ison is not made or endorsed by M-VAVE. You install firmware
+at your own risk; the installer can put M-VAVE's own firmware back.
+
+Ison · MPL-2.0 ·
+Source on GitHub
+
+·
+Questions and bugs
+
+· Created by Toon Nelissen, coded by Claude Code

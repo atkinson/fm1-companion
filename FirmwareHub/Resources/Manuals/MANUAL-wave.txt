@@ -1,0 +1,122 @@
+Source: https://kiframe.github.io/wave-fm1/manual/
+Firmware: WAVE (wave)
+Licence: GPL-3.0
+
+WAVE · manual
+
+WAVE
+
+A wavetable groovebox for the M-VAVE FM-1 · by Kiframe
+
+ESPAÑOL
+ENGLISH
+▶ PLAY IT
+GITHUB
+
+Español
+
+Cuatro pistas: un bajo, un pad, un lead y una batería. Cada sonido tiene su imagen, que se mueve con lo que tocás.
+
+ALGORITHM
+Elige la pista: bajo, pad, lead o batería.
+
+PRESETS
+Cambia el sonido de esa pista. En la batería, el kit.
+
+SELECT
+El tempo (BPM).
+
+PLAY
+Arranca y para.
+
+HOME
+Alterna entre la imagen del sonido y su onda con las cuatro perillas (POS, WARP, CUT, MOVE). También sale de cualquier página.
+
+SEQ
+Las dieciséis teclas blancas son los pasos. Una tecla escribe un paso; la misma tecla otra vez lo borra. Perillas: nota, largo, fuerza, repeticiones. En la batería, las tres primeras teclas negras eligen bombo, snare o hi-hat.
+
+ARP
+Arpegiador: modo, velocidad, octavas, largo. Con un modo puesto las teclas quedan sonando; para callarlo, llevá el modo a cero.
+
+SCL
+Tónica, escala, acorde de una tecla y transporte.
+
+LFO
+Velocidad, cantidad, forma y destino.
+
+EDIT
+Tabla de ondas, saturación, ancho e imagen.
+
+FX
+Los efectos de la pista, una página cada uno: eco, reverb, chorus, phaser, saturador, drum boost y ring mod. Tocá otra vez para el siguiente.
+
+ENV
+La envolvente; otra vez, el filtro.
+
+GLO
+LIVE. Teclas blancas 1–4 silencian, 5–8 solo, 9–12 repiten el compás mientras las apretás. Perillas: filtro, resonancia, eco, crush.
+
+SAVE
+Dieciséis lugares en las teclas blancas. SAVE otra vez alterna entre guardar y abrir. Primero pará con PLAY.
+
+REC
+Graba lo que tocás; aparece «REC» en naranja. Mantenido: borra la pista. EDIT + OCT− deshace.
+
+Mantener HOME abre el menú heredado de SLOOP (luces, MIDI, USB).
+
+English
+
+Four tracks: a bass, a pad, a lead and drums. Each sound has its own picture, moving with what you play. The words on the screen are in Spanish.
+
+ALGORITHM
+Picks the track: bass, pad, lead or drums.
+
+PRESETS
+The sound of that track. On the drums, the kit.
+
+SELECT
+The tempo (BPM).
+
+PLAY
+Start and stop.
+
+HOME
+Switches between the sound's picture and its wave with the four knobs (POS, WARP, CUT, MOVE). Also leaves any page.
+
+SEQ
+The sixteen white keys are the steps. A key writes a step; the same key again clears it. Knobs: note (NOTA), length (LARGO), level (FUERZA), repeats (REPITE). On the drums the first three black keys pick kick, snare or hat.
+
+ARP
+Arpeggiator: mode, rate, octaves, gate. With a mode set the keys stay on; to silence it, turn the mode to zero.
+
+SCL
+Root, scale, one-key chord and transpose.
+
+LFO
+Rate, amount, shape and destination.
+
+EDIT
+Wavetable, drive, width and picture.
+
+FX
+The track's effects, a page each: echo, reverb, chorus, phaser, saturator, drum boost and ring mod. Tap again for the next.
+
+ENV
+The envelope; again, the filter.
+
+GLO
+LIVE. White keys 1–4 mute, 5–8 solo, 9–12 repeat the beat while held. Knobs: filter, resonance, echo, crush.
+
+SAVE
+Sixteen places on the white keys. SAVE again switches between saving (GUARDAR) and opening (ABRIR). Stop with PLAY first.
+
+REC
+Records what you play; «REC» shows in orange. Held: clears the track. EDIT + OCT− undoes.
+
+Holding HOME opens the menu inherited from SLOOP (lights, MIDI, USB).
+
+WAVE is a fork of
+SLOOP
+by isod89, based on
+Felucca
+. GPL-3.0. The page under «Play it» is WAVE's web twin, not the firmware itself running.

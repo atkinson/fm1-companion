@@ -1,0 +1,274 @@
+Source: https://choppah.app/manual/
+Firmware: CHOPPAH (choppah)
+Licence: MPL-2.0
+
+CHOPPAH 2.1 manual · M-VAVE FM-1, step by step
+
+CHOPPAH
+Pack hub
+
+Library
+Packs
+Browse and install community packs
+Store
+Free and premium packs from creators
+My library
+Your samples, uploads and audio work
+Workshop
+Pack builder
+Any track to breaks: tempo, loops, drums split off, an overlay
+MCP
+Connect AI assistants to your packs and samples
+Developer Corner
+SDK docs, native app guides and AI coding instructions
+Device
+Install
+Install CHOPPAH on a supported device
+Emulator
+Play and test without connecting hardware
+CHUNKER 1
+The handheld with four breaks at once, in the browser
+My Devices
+Manage devices connected to CHOPPAH Hub
+Snapshots
+Back up and restore supported device state
+Manual
+Device guide; the current edition covers the FM-1 profile
+Tutorials
+Videos: chopping, the effects, packs
+Videos
+Short films and tracks made on CHOPPAH
+Resources
+Latest news, community forks and device ports
+
+Sign in
+
+Skip to content
+
+Contents
+Overview
+Search
+
+Start here
+Overview
+Play along
+Which control?
+I want to
+Page by page
+Five things that are always true
+First five minutes
+Play along
+Write a beat
+Chop it like jungle
+Two breaks and a bass
+Dub throws
+Record a session
+Play it live
+Page by page
+HOME
+The pads
+ARP
+EDIT
+SEQ
+REC
+FX
+LFO: MIXER
+ENV: TEMPO
+GLO
+Around it
+Packs
+MIDI and clock
+Install and save
+Look it up
+Fix a problem
+Every knob
+Every combination
+Words
+
+Manual
+/ Start here
+CHOPPAH 2.1 manual
+Everything CHOPPAH does, in numbered steps. Each step has a picture of the screen, a picture of where the control is, and what you should see or hear.
+
+Tip
+New here? Start with
+Your first five minutes
+. You don't need an FM-1 at hand: press
+Play along
+on any procedure and the real firmware opens in your browser, with sound.
+
+Play along
+Seven lessons on the real firmware, in your browser. It shows you which control to use, and notices when you've done it.
+Your first five minutes
+Play, chop, roll, change the break, save.
+8 steps
+Write a beat
+Place each hit yourself on the timeline.
+10 steps
+How to chop breaks for jungle
+Snare rushes, rolls, a tape stop and a break switch.
+7 steps
+Two breaks and a bass
+A full drum and bass loop from scratch.
+9 steps
+Dub throws
+Echo one snare, then filter only the echoes.
+9 steps
+Record a session
+A take, a second layer on top, and into your DAW.
+14 steps
+Play it live
+A layout for a set, and no surprises.
+9 steps
+
+What does this one do?
+Press a control to read about it.
+
+I want to …
+HOME
+Loop a slice
+Put a key back to normal
+Give one slice its own effect
+Put two breaks in one loop
+Play both breaks at the same time
+Let the bass play along
+Let the break rearrange itself
+Loop a part of a pack's break
+The pads
+Roll, and make it rise
+Reverse it, chop it up
+Glitch a bar
+Play a slice as a melody
+Slow it down, or stretch it
+Stretch it like an old Akai
+Stop the tape, or scratch it
+Roll the dice
+Sweep a filter, throw an echo
+ARP
+Hold an effect over everything
+Latch an effect, so it stays on
+Put another effect on a key
+Play a pack's loops and shots
+EDIT
+Play the bass
+Make it wobble
+Make room for the kick
+SEQ
+Ride all the way down
+Zoom smoothly
+Change the track you look at
+Jump to another pattern
+Put patterns in an order
+Loop a part while you listen
+Clear something, and take it back
+Make a pattern twice as long
+Copy a bar to the next
+Change one hit
+Change the bass's notes
+Put a pack's sounds on the timeline
+Ride your session
+REC
+Record a take
+Choose how it records
+Add to what's there
+Redo just one bar
+Tighten the timing
+Switch the patterns off
+Empty a pattern
+FX
+Add an effect
+Switch one off, or move it
+Compare two versions
+Send only the echoes through a filter
+Let a knob move by itself
+DUB: choose an echo, then freeze it
+MB COMP: press the lows, middle and highs apart
+BAND GATE: chop only the hats
+LFO: MIXER
+Set the levels
+Send a sound through other effects
+Add swing
+ENV: TEMPO
+Set the tempo from any page
+Tap the tempo
+Switch on a click
+GLO
+Change the pitch
+Pitch it like a record
+Choose where your keys land
+Change the colours
+Reset everything
+Packs
+Put a pack on the FM-1
+Make your own
+MIDI and clock
+Follow another machine's clock
+Follow the clock, ignore the notes
+Let others follow CHOPPAH
+Plug a USB MIDI device into the FM-1
+Install and save
+Install CHOPPAH
+Save everything
+Back up the whole FM-1
+
+Page by page
+Each button on the FM-1 opens a page. These are those pages, with every task and every setting on them.
+HOME: play the break
+Slices, loops, two breaks at once.
+The black keys: eleven pads
+Rolls, reverse, tape stop, scratch, dub.
+ARP: effects, loops and shots
+Effects you can latch, a pack's loops and shots.
+EDIT: the bass
+Six bass sounds, on the white keys.
+SEQ: the timeline
+128 bars, down to a single hit.
+REC: record what you play
+Takes, layers, and fixing one bar.
+FX: the effects
+Thirteen effects, in any order.
+LFO: the mixer
+Levels, which effects each sound gets, swing.
+ENV: the tempo
+Turn it, tap it, or switch on a click.
+GLO: settings and pitch
+Pitch, where keys land, MIDI, reset.
+
+Five things that are always true
+
+A button is a page.
+Press it and the page opens. Press it again for that page's next part.
+SELECT
+is the menu.
+It walks through everything there is to pick on a page.
+K1
+to
+K4
+, marked KNOB1 to KNOB4, do what the bottom of the screen says.
+The names sit right above the knobs. Grey means off.
+White keys play slices. Black keys play effects.
+Hold one, and the four knobs change to its settings until you let go.
+Hold
+SEL
+when you're lost.
+The screen lists what you can do with it on this page.
+
+Next
+Your first five minutes
+
+CHOPPAH · packs and tools for compatible devices ·
+Follow on Instagram
+·
+Source (MPL-2.0)
+·
+Controls
+·
+Hub terms
+·
+Creator FAQ
+·
+Known issues
+·
+Pricing
+·
+Privacy

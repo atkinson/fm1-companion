@@ -35,6 +35,9 @@ final class ManualCache {
     }
 
     func cachedText(for firmware: Firmware) -> String? {
+        if let bundled = bundledText(for: firmware) {
+            return bundled
+        }
         guard let url = fileURL(for: firmware),
               let text = try? String(contentsOf: url, encoding: .utf8),
               !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
@@ -98,6 +101,20 @@ final class ManualCache {
         )
         let digest = FirmwarePackage.sha256Hex(Data("\(firmware.id)|\(manualURL.absoluteString)".utf8))
         return directory.appendingPathComponent("\(safeID)-\(digest.prefix(16)).txt")
+    }
+
+    private func bundledText(for firmware: Firmware) -> String? {
+        let safeID = firmware.id.replacingOccurrences(
+            of: "[^A-Za-z0-9._-]",
+            with: "-",
+            options: .regularExpression
+        )
+        guard let url = Bundle.main.url(forResource: "MANUAL-\(safeID)", withExtension: "txt"),
+              let text = try? String(contentsOf: url, encoding: .utf8),
+              !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+            return nil
+        }
+        return text
     }
 
     nonisolated static func readableURL(_ url: URL) -> URL {

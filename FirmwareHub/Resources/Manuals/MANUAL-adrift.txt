@@ -1,0 +1,620 @@
+Source: https://romainguy.github.io/adrift/#controls
+Firmware: Adrift (adrift)
+Licence: MPL-2.0
+
+Adrift — 16-Voice BBD Resonator Synthesizer for M-VAVE FM-1
+
+Skip to main content
+
+ADRIFT
+
+for M-VAVE FM-1
+
+Play
+
+Install
+
+How It Sounds
+
+Controls & Screens
+
+Screen Reader
+
+24 Presets
+
+MIDI Guide
+
+Flash to FM-1
+
+GitHub
+
+Acoustic Strings, Singing BBD Pipes & Lush Stereo Pads on Your M-VAVE FM-1.
+
+Adrift
+transforms the pocket-sized M-VAVE FM-1 into a 16-voice, 6-part Bucket-Brigade Resonator synthesizer, capable of plucked guitars, bowed cellos, buzzing sitars, granular clouds, hands-free drones, and massive unison leads. Play the real firmware below, or install it straight from your browser.
+
+Install on My FM-1
+
+Explore 24 Presets
+
+P01 Acoustic Guitar · Editing G1 · Standby — click any key to play
+
+Keyboard & Touch Guide
+
+Start Synth Audio
+
+Panic (All Notes Off)
+
+Screen Reader
+
+Where Am I?
+
+Slower
+
+Faster
+
+Show
+Z
+–
+M
+Key Labels
+
+MIDI Keyboard Input
+
+MIDI Keyboard: Auto
+
+Scan MIDI
+
+User Presets (U1–U24):
+
+0/24 saved in browser
+
+— Press
+SAVE
+on the panel to store your own patches automatically.
+
+Export Backup (.bin)
+
+Import Backup
+
+Clear All
+
+One-Click USB Update
+
+Flash Adrift Straight from Your Browser
+
+No command line, drivers, or desktop updater software needed. Plug your M-VAVE FM-1 in via USB, click flash, and start making music in under half a minute. And if you ever want the original M-VAVE FM synth back, you can restore it right here too.
+
+Before You Click Flash
+
+1
+
+Use a USB data cable & switch your FM-1 ON
+
+Connect the FM-1 directly to your computer’s USB port (normal playing mode — no button combos required) and make sure it has battery charge.
+
+2
+
+Open in Chrome, Edge, Brave, or Opera
+
+When prompted by your browser, allow
+MIDI & System Exclusive (SysEx)
+access so this page can talk to your synth. Close any DAW that may be locking MIDI ports.
+
+3
+
+Click “Connect & Flash Adrift” and keep it plugged in
+
+Your FM-1 will briefly switch into update mode, write only the blocks that changed, and automatically restart into Adrift.
+
+Checking WebMIDI support…
+
+Target FM-1 MIDI Port
+
+Auto-detect M-VAVE FM-1 (Recommended)
+
+Inspect Connected FM-1
+
+Connect & Flash Adrift
+
+Download adrift.fwsc
+
+Latest Firmware Package · adrift.fwsc
+
+Ready to connect to your M-VAVE FM-1.
+
+Restore Official M-VAVE Factory Firmware (or Flash Custom .fwsc)
+
+Adrift is completely reversible. To return to the factory M-VAVE FM synth, select your official
+FM-1.fwsc
+(V15) update file below and click
+Flash Selected File
+.
+
+Flash Selected File
+
+Troubleshooting & Interrupted Updates
+
+“FM-1 not found”?
+Double-check that your USB cable carries data (many charging cables only connect power wires) and quit Ableton Live, Logic, or MIDI utilities on Windows that take exclusive control of USB-MIDI ports.
+
+Cable unplugged mid-update?
+Don’t worry — your FM-1 stays safely inside its update loader. Simply plug the USB cable back in and click
+Connect & Flash Adrift
+again; it picks up right where it stopped.
+
+Inside the Sound
+
+Not Another FM Synth — A Living Acoustic & Analog Resonator
+
+Inspired by Bucket-Brigade Delay physical modeling, every single voice in Adrift works like a real acoustic instrument: an expressive
+Spark
+excites a tuned
+Resonating Body
+, sculpted by looping envelopes, modulation, and lush studio effects.
+
+STAGE 1 · EXCITER
+
+The Spark
+
+Pluck, bow, or blow into the voice. Morph seamlessly from pure Sine through Triangle, Saw, and Variable-Width Pulse, mix in crusty vintage Sample & Hold noise for breathy chiff, or dial in a sharp acoustic Pluck transient.
+
+Morphing Wave
+
+S&H Noise Chiff
+
+Pluck Burst
+
+Analog Drift
+
+STAGE 2 · 1024-STAGE BBD
+
+The Resonating Body
+
+Each voice feeds a key-tracked Bucket-Brigade Delay line that vibrates at the exact pitch you play. Dampen high frequencies like nylon strings, invert polarity for hollow clarinet & marimba pipes, add metallic sitar buzz with Dispersion, or push Feedback into singing self-oscillation.
+
+Tuned String / Pipe
+
+12 dB Resonant LPF
+
+Self-Oscillation
+
+All-Pass Dispersion
+
+STAGE 3 · MOTION & SPACE
+
+Movement & Stereo FX
+
+Stagger chord strums or create granular clouds with looping
+ENV 1
+, lock infinite ambient pads with
+ENV 2 Drone Hold
+, animate 23 targets with
+3 LFOs
+and ratcheting Arpeggiators, then run through Stereo Chorus, Ping-Pong Delay, Shimmer Reverb, and Bus Glue.
+
+Looping Envelopes
+
+Hands-Free Drones
+
+3 LFOs + Arp
+
+Shimmer Reverb
+
+16 Voices Shared Across 6 Color-Coded Instruments (G1–G6)
+
+Adrift gives you
+16 voices
+that you can divide freely across
+6 independent Voice Groups
+. Stack multiple groups on MIDI Channel 1 to build rich multi-layered instruments (like guitar + fifth harmonic + octave shimmer), or put each group on its own MIDI channel to sequence a whole band from one pocket synth.
+
+G1 · Gold
+Default Ch 1
+
+G2 · Emerald
+Default Ch 2
+
+G3 · Cyan
+Default Ch 3
+
+G4 · Coral
+Default Ch 4
+
+G5 · Magenta
+Default Ch 5
+
+G6 · Violet
+Default Ch 6
+
+POLY (Round-Robin)
+
+Play chords where each new note rings out naturally through its own independent BBD resonator.
+
+UNI (Stacked Unison)
+
+Trigger all of a group's voices together on every key with analog detune and wide left-right stereo spread.
+
+SUPER (Oscillator Stack)
+
+Drive up to 16 detuned oscillators into a shared stereo resonator pair.
+
+How to Play & Tweak
+
+Every Knob, Button & Screen Explained
+
+Because the M-VAVE FM-1 has fixed labels printed on its case, select any control below to see what it opens in Adrift, preview the real hardware screens, and learn what
+Knobs 1–4
+do on each page.
+
+Eyes-Free Hardware Accessibility
+
+Built-In Screen Reader & Tactile Key Combos
+
+Adrift includes an on-device
+speech synthesizer
+so blind and low-vision musicians can play, shape patches from scratch, browse presets and scales, and name user patches completely eyes-free — with no external app or computer needed.
+
+Try Screen Reader in Browser Emulator
+
+Finding the keys by touch:
+Along the raised upper row, the FM-1’s 11 black keys form tactile groups of
+3 – 2 – 3 – 2 – 1
+from left to right.
+Black Key 11
+(
+F#5
+) sits all by itself at the far right — hold it down with your right hand and tap
+Black Key 6
+,
+7
+,
+4
+, or
+5
+with your left.
+
+M-VAVE FM-1 Hardware Screen Reader Key Combinations (Hold Black Key 11 + Press)
+
+Key Combo
+
+How to Find by Touch
+
+What It Does
+
+Black Key 11
++
+Black Key 6
+
+(F#5 + F#4)
+
+Lone rightmost black key +
+1st key in middle group of 3
+
+Toggle Screen Reader On / Off
+— announces
+“Screen reader on”
+followed by your current screen, or
+“Screen reader off”
+.
+
+Black Key 11
++
+Black Key 7
+
+(F#5 + G#4)
+
+Lone rightmost black key +
+middle key in middle group of 3
+
+Where Am I? (
+WHERE
+)
+— immediately reads out your current screen or modal, active Voice Group (
+G1
+–
+G6
+), voice count, preset name, and all 4 parameter names and values.
+
+Black Key 11
++
+Black Key 4
+
+(F#5 + C#4)
+
+Lone rightmost black key +
+1st key in first group of 2
+
+Decrease Speech Speed
+— steps down toward
+Speed 1
+(slowest; default is
+Speed 3
+).
+
+Black Key 11
++
+Black Key 5
+
+(F#5 + D#4)
+
+Lone rightmost black key +
+2nd key in first group of 2
+
+Increase Speech Speed
+— steps up toward
+Speed 5
+(fastest) for brisk navigation once you know the pages.
+
+Headphone & Line-Out Only
+
+Synthesized speech goes
+strictly to the 3.5 mm headphone / line-out jack
+and is never sent to USB audio out — so you can record clean synth audio over USB into your DAW or phone while hearing spoken guidance in your headphones, with smooth
+−6 dB
+synth ducking while Adrift speaks.
+
+Plain English, Zero Stutter
+
+Compact screen labels expand into natural words and musical units (
+“cutoff 1 point 2 kilohertz”
+,
+“dotted eighth”
+). Knob turns wait
+~120 ms
+to settle (
+~200 ms
+for page flips) so fast sweeps never stutter, while warnings are always heard in full.
+
+Unimpeded Two-Handed Play
+
+When speech is off, only
+Black Key 11 + Black Key 6
+listens for the toggle chord so chords using
+F#5
+play normally. Triggering any combo automatically silences
+F#5
+, and you can keep holding
+Black Key 11
+while tapping speed or
+WHERE
+repeatedly.
+
+Ready-to-Play Sounds
+
+24 Multi-Layered Factory Presets (+ 24 User Slots)
+
+Click
+Play in Emulator
+on any patch below to load it directly into the live FM-1 at the top of the page. On hardware, turn
+PRESETS
+to audition patches non-destructively and press
+OCT+
+to load.
+
+All 24
+
+Plucked & Winds
+
+Pads & Clouds
+
+Keys, Organ & Mallets
+
+Bass, Unison & Drums
+
+Search presets
+
+Studio & Live Setup
+
+Play with External Keyboards, Sequencers & DAWs
+
+Adrift responds simultaneously to USB-C MIDI and the 3.5 mm TRS MIDI IN jack, complete with velocity, pitch bend, mod wheel, sustain pedal, aftertouch, and tight tempo sync.
+
+6-Channel Multi-Timbral Sequencing
+
+In the
+SEQ (Groups)
+screen, assign Groups
+G1
+–
+G6
+to any MIDI channels
+1
+–
+16
+. Drive a Super Bass on Ch 1, plucked chords on Ch 2, a ratcheting arp on Ch 3, and modal drums on Ch 4 — all from one sequencer.
+
+Automatic MIDI Clock Sync
+
+Send standard MIDI Clock from your DAW, Digitakt, or KeyStep and Adrift locks on automatically (30–300 BPM). Both the per-group Arpeggiators and the Master Ping-Pong Delay snap cleanly to musical subdivisions.
+
+Preset & Bank Recall
+
+Switch full 6-group performances remotely from your controller or DAW: send
+CC 0 = 0
++ Program Change
+0–23
+for Factory Presets
+P1–P24
+, or
+CC 0 = 1
++ Program Change
+0–23
+for your saved User Presets
+U1–U24
+.
+
+Complete MIDI CC Parameter Chart (Searchable)
+
+Filter MIDI CC controls
+
+CC #
+
+Section
+
+Musical Parameter
+
+Range / Behavior
+
+Adrift
+— Custom Synthesizer Firmware for the M-VAVE FM-1 · Released under MPL-2.0.
+
+Source & Releases on GitHub
+
+Playing the Browser Emulator
+
+Close
+
+You can play Adrift with your mouse, multi-touch screen, external USB-MIDI keyboard, or your computer’s QWERTY keyboard:
+
+Z
+–
+M
+&
+S
+D
+G
+H
+J
+
+Play chromatic piano notes in the main octave (C4–B4).
+
+Q
+
+W
+
+E
+
+R
+
+T
+
+Y
+
+U
+
+I
+
+Play upper-octave white keys (C5–C6).
+
+[
+and
+]
+
+OCT -
+/
+OCT +
+(shift keyboard octave, or Cancel / Confirm inside Presets, Scales & Save menus).
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Open sound-shaping screens:
+EXC
+,
+ENV1
+,
+BBD
+,
+ENV2
+, and
+MOD
+(press again to flip subpages).
+
+6
+·
+9
+·
+0
+·
+F
+
+Open
+HOME
+visualizers (
+6
+),
+ARP
+(
+9
+),
+GROUPS
+(
+0
+), or Master
+FX
+(
+F
+).
+
+7
+·
+-
+/
+=
+·
+;
+/
+'
+
+Cycle Voice Group
+G1–G6
+(
+7
+), browse Presets (
+-
+/
+=
+), or browse Scales (
+;
+/
+'
+).
+
+8
+(or
+⌘S
+/
+Ctrl+S
+)
+
+Open
+SAVE PRESET
+— type your patch name directly on your keyboard and press
+Enter
+to save!
+
+F1
+·
+F2
+·
+F3
+/
+F4
+
+Built-in Screen Reader: toggle speech (
+F1
+), read full current screen (
+F2
+), or adjust speech speed down/up (
+F3
+/
+F4
+). On touch screens, hold
+Black Key 11
++
+6 / 7 / 4 / 5
+just like hardware.
+
+Knobs & Badges
+
+Drag any knob vertically (hold
+Shift
+for fine tune), scroll your mouse wheel over a knob, or click badges right on the screen.

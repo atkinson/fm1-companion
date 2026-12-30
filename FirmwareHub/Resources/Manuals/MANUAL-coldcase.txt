@@ -1,0 +1,168 @@
+Source: https://saulofilho.github.io/cold-case-fm1/emu/cheatsheet.html
+Firmware: COLD CASE (coldcase)
+Licence: GPL-3.0
+
+COLD CASE cheat sheet
+
+COLD CASE
+cheat sheet
+
+Lo-fi noir for the FM-1. The whole story: the
+manual
+.
+
+The first night
+
+An empty FM-1 is set up for you: 76 BPM, swung, C minor, the NOIR chord plan; track 1 UPRIGHT, 2 NOIR KEYS,
+3 MUTED HORN, DRUMS the BRUSHES kit, all on GEN. Press
+PLAY
+.
+
+The scenes
+
+HOME
+on HOME
+opens the scene · HOME or any page closes it
+
+SELECT
+CASE (all six, eight bars each) · OFFICE · ALLEY · CAR · CLUB · INTERROGATION · CEMETERY · then the meters
+
+KNOB 1
+RAIN
+0–100 %: rain, crackle, worn tape; STORM from ~82 %: lightning and thunder
+
+KNOB 2
+RED INK
+: which track lights the red object (SEL, DRUMS, BASS, PIANO, HORN)
+
+hold keys
+the night closes in: fog from the floor, thicker rain, the city louder; more keys, faster; MIDI aftertouch too
+
+Getting around
+
+ALGORITHM
+the track: 1, 2, 3, DRUM
+
+PRESETS
+the track's sounds (NOIR KEYS, SMOKE KEYS, BRIGHT TINE, LAMP KEYS · UPRIGHT, DARK UPRIGHT, WALKER, THUMB UPRIGHT · MUTED HORN, LATE HORN, OPEN HORN, CUP MUTE …)
+
+SEQ
+→ GEN
+GEN on/off · DRIFT (how much the part varies) · DENS · RANGE
+
+SEQ
+→ HARMONY
+KEY · MODE · PROG:
+NOIR
+,
+CLICHE
+,
+NEAPOL
+,
+PASSING
+· BARS
+
+drum screen →
+SEQ
+×2
+DRUM GEN · MODE
+BRUSH
+: a swung brush groove
+
+EDIT
++
+OCT−
+undo (also after GEN) · EDIT + OCT+ redo
+
+The case files
+
+Hold
+HOME
+: the MENU opens on CASE.
+KNOB 1
+picks one of six nights,
+OCT+
+twice opens it in its
+scene; PLAY. 1 THE 3 AM CLIENT · 2 NO NAME ON THE DOOR · 3 A LONG NIGHT ON 5TH · 4 THE LAST SET · 5 NOBODY TALKS ·
+6 THE RAIN KEEPS IT.
+
+STAKEOUT
+
+Play with GEN on and touch nothing for eight bars: the scene comes up, the parts keep walking, every sixteen bars
+the night turns to the next noir plan, and no loop plays twice the same. Any touch or STOP gives it back.
+
+THE CHASE
+
+PLAY, the CAR scene,
+KNOB 4
+right. The road bends on every chord change (up right, down left); the blinker
+shows the way in the beat before. Steer on the change:
+F3
+left,
+G5
+right (here
+Z
+and
+
+O
+), or KNOB 3. TIGHT within 100 ms, OK within 200. Too far back: LOST HIM. Still on him after 32 bars:
+GOT HIM, a case closed. KNOB 4 left ends it.
+
+The effect pads: hold FX + a key
+
+White
+Black
+
+F3 G3 A3 B3
+LOOP 4 · 8 · 16 · 32
+F♯3 G♯3 A♯3
+KILL LOW · MID · HIGH
+
+C4 D4
+STUTTER · REVERSE
+C♯4 D♯4
+REWIND · OCT UP
+
+E4 F4
+STOP (tape stop) · HALF
+F♯4
+FLANGER
+
+G4 A4 B4
+LOW · HIGH · PHONE
+G♯4
+SIREN
+: held in front while the key is down
+
+C5 D5 E5
+CRUSH · ALIAS · GATE
+A♯4 C♯5
+FREEZE · LOOP 8T
+
+F5 G5
+ECHO · WOBBLE
+D♯5 F♯5
+THUNDER
+: a strike close by · FADE OUT
+
+This emulator
+
+The computer keyboard:
+Z
+…
+/
+and
+S
+…
+'
+the lower keys,
+Q
+…
+O
+
+the upper ones, the number row the buttons,
+[
+
+]
+OCT, the arrows SELECT and ALGORITHM.
+Double-click (or Shift-click) a button to hold it.

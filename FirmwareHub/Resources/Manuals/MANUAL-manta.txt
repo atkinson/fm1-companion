@@ -1,0 +1,321 @@
+Source: https://delirioux.github.io/manta/cheatsheet/
+Firmware: Manta (manta)
+Licence: GPL-3.0
+
+Manta cheat sheet
+
+Manta
+
+FM-1 · 1.3.2
+
+A Latin band on the clave. Lead it with hits and a mambo, and take the solo yourself.
+
+The basics
+
+▶
+Start · stop
+– with the intro (ARC on)
+
+▶
+hold
+Playing: the song
+fades out
+over 8 seconds, then stops
+
+SELECT
+The
+tempo
+·
+MASTER
+: the volume
+
+PRESETS
+Another
+style
+, on the next bar line
+
+ALGO
+ALGORITHM
+: another
+song
+in the same style, on the next bar
+– new chords, riff, melody and sounds
+
+1–4
+The four cards on the screen, on every page
+
+HOME
+SCOPES
+› PLAY › PIANO › BASS › HORNS › PERC, round
+– from any other page: SCOPES
+
+Lead the band
+
+●
+Band hit
+: everyone together on the next bar
+– a new figure each tap
+
+●
+hold
+Descarga
+: the percussion alone until you let go
+– then a timbal roll and the band back
+
+SEQ
+Mambo
+: the horns into their riff from the next bar · again: out
+
+KEYS
+The solo trumpet
+, as you press them
+– the scale half lit, the chord lit
+
+OCT−
+OCT+
+The keys’ octave
+
+SCOPES and PLAY: the knobs
+
+1
+HEAT
+: soft strokes, the quinto’s calls, accents, dynamics
+
+2
+CLAVE
+: 3-2 or 2-3
+
+3
+SOLO
+: OFF · PHRASE
+(the band’s trumpet)
+· KEYS
+(only you)
+
+4
+HITS
+by themselves: OFF, every 4, 8 or 16 bars of the montuno
+
+The twelve styles
+
+CALIENTE
+SALSA · MAMBO · MERENGUE · CUMBIA · SAMBA · GUARACHA
+
+NOCHE
+SON · CHA-CHA · BOLERO · BOSSA · TANGO · DANZON
+
+Each instrument
+
+HOME
+› › ›
+PIANO · BASS
+: SOUND · PATTERN · BRIGHT · LEVEL
+–
+HORNS
+: MUTE for PATTERN
+
+KEYS
+On its page they
+play that instrument
+
+– the band’s part makes way, and two bars on; HORNS: the solo trumpet; PERC: a drum a key
+
+EDIT
+Write its notes
+with the keys
+– playing: where the bar is; stopped: at STEP, then on by LEN
+
+3 4
+In EDIT:
+ERASE
+
+(right: clears and goes on; left: goes back and clears)
+·
+USE
+
+(MINE, or the STYLE’s)
+
+EDIT
+× 2
+Saved
+, and it plays
+– any other page: not saved
+
+Sound
+
+FX
+SOUND
+: PIANO · BASS · HORNS
+(eight each)
+· PERC
+(a style’s set)
+
+LFO
+SOLO
+: INSTR · MUTE
+(OPEN, CONE, CUP, HARMON, WAH, AUTO)
+· PHRASE
+(GEN; TRAD and MIX are still to come)
+· BELL
+
+LFO
+× 2
+PAN 3D
+, on headphones: MODE
+(OFF, FIXED, ORBIT, STEP)
+· ANGLE · HEIGHT · DIST
+
+PERC
+HOME to it:
+CONGAS
+
+(TUMBAO, MARCHA, BOLERO)
+·
+BONGO
+
+(MARTIL, BELL)
+·
+TIMBAL
+
+(SHELL, BELL)
+·
+EXTRA
+
+(GUIRO, SHAKER, CABASA, WASH) – AUTO: the style’s own
+
+GLO
+MIX
+: PIANO · BASS · HORNS · PERC
+
+GLO
+× 2
+SPACE
+: ROOM · PLATE · WARMTH · WIDTH
+
+The music
+
+SCL
+KEY
+: KEY · SCALE
+(MIN, MAJ, DOR, HARM)
+· CHORDS · BARS
+a chord
+
+ARP
+GROOVE
+: SWING · PIANO · BASS
+(patterns 1 to 4)
+· FILLS
+
+ENV
+ARC
+: ARC
+(ON: then the next song; LOOP: the same again)
+· VERSO · MON
+(bars)
+· MAMBO
+
+ENV
+× 2
+HARMONY
+: VAMP
+(the montuno on two or three chords)
+· MOD
+(LIFT: the mambo a tone up; ROUND: each round a fourth up)
+
+The song: PLAY’s bottom line
+
+IN
+INTRO
+
+– the groove, no horns
+
+TE
+TEMA
+
+– the solo’s theme
+
+VE
+VERSO
+
+– a solo where a singer would sing
+
+CO
+CORTE
+
+– one bar: the band stops, the soloist alone
+
+FR
+FRASE
+
+– a short improvised trumpet phrase
+
+PI
+PIANO
+
+– its montuno solo, the horns rest
+
+MO
+MONTUNO
+
+– the horns’ coro and the solo, four bars each
+
+MB
+MAMBO
+
+– the horns’ riff
+
+MN
+MOÑA
+
+– the riff with the solo over it, the hottest part
+
+FI
+CIERRE
+
+– the band’s hits, then round again from TE
+
+DIM
+MB and MN with MAMBO off · ARC off: only MO lit (MB while SEQ’s mambo plays)
+
+Keep and connect
+
+SAVE
+SETS
+, eight: KNOB 1 picks ·
+LOAD
+and
+STORE
+: turned right ·
+CLEAR
+: turned right three times
+
+HOME
+hold
+MENU
+: COLOR · LOOK ·
+SNAP
+
+(the keys onto the scale)
+·
+GLUE
+
+(the mix's compressor) – and the CPU load
+
+MIDI CH
+Piano
+1
+· bass
+2
+· horns
+3
+· percussion
+10
+
+– beside a guitar on 1, the upright piano on
+4
+
+SAVING
+By itself, while stopped
+
+× 2: press the button again for its second page. Every detail: the manual in the repository.

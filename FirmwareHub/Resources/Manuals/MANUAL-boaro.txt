@@ -1,0 +1,365 @@
+Source: https://www.hazeanderson.com/boaro/boaro-manual.html
+Firmware: BoarO (boaro)
+Licence: MPL-2.0
+
+BoarO User Manual
+
+BoarO
+
+Install
+
+User Manual
+
+Downloads
+
+M-VAVE FM-1 community firmware
+
+BoarO User Manual
+
+BoarO v1.1.1 · firmware splash version 1.1.1
+
+Quick start
+
+Controls
+
+Product UI
+
+Presets
+
+MIDI
+
+Effects
+
+Pages and easter eggs
+
+Recovery
+
+Quick start
+
+Connect headphones, an amplifier, or a mixer to the FM-1.
+
+Turn up the FM-1 MASTER control to a comfortable level.
+
+Choose a sound with the PRESET encoder.
+
+Play the keybed. OCT- selects the low range; OCT+ selects the high range.
+
+Press SEL to move through the three Product UI screens.
+
+BoarO is a monophonic, low-register instrument inspired by classic
+Taurus-style bass synthesizers. It is intentionally focused: two
+oscillators, a shared resonant filter, envelope control, glide, and a
+small set of performance-oriented presets.
+
+Before installing or updating
+
+Use stable power and a USB data cable.
+
+Close other MIDI applications before using a browser installer.
+
+Never interrupt an active firmware write.
+
+Use the official BoarO installation page for package checks and recovery guidance.
+
+For installation instructions, package verification, compatibility
+notes, and recovery guidance, see the
+
+BoarO installation page
+.
+
+FM-1 controls
+
+Control names below refer to the labels on the FM-1. Encoder response
+is accelerated during quick turns and remains fine-grained during slow
+turns.
+
+Always available
+
+Control
+Action
+
+MASTER
+Analog output volume. This is not stored as a BoarO parameter.
+
+PRESET encoder
+Cycle Variable, Toro, Tuba, and Bass. The new sound takes effect immediately; the selected state is saved quietly after performance settles.
+
+SEL
+Cycle the three Product UI screens. In Developer UI it switches diagnostic pages. It does not cycle effects.
+
+OCT- / OCT+
+Select the LOW or HIGH performance range. This pair remains available on the MIDI, FX, Credits, and Pong pages.
+
+PLAY/STOP, long press
+During normal performance, activate Panic mode: release all active notes and clear stuck-note state. PLAY/STOP remains the panic/transport control on short-press pages; HOME exits MIDI and FX, while short PLAY/STOP exits Credits and Pong.
+
+Performance buttons
+
+Button
+Action
+
+HOME
+Toggle Glide.
+
+SAVE
+Toggle the extended Decay behavior.
+
+REC, long press
+Restore the Bouncy Bass-derived settings to Variable. The global Big Filter is preserved.
+
+LFO, long press
+Enter the Pong easter egg. LFO remains lit, PRESET moves the left Foot paddle, and PLAY/STOP glows red and exits Pong.
+
+ARP
+Toggle the arpeggiator. Hold notes, then press ARP to sequence them.
+
+GLO, short press
+Open the MIDI Management page. GLO remains lit; HOME exits.
+
+FX
+Open and cycle the Effects pages. FX remains lit; SELECT bypasses or enables the selected effect, HOME exits, and the page indicator shows 1/2 or 2/2.
+
+EDIT, long press
+Open the Credits page. EDIT remains lit; PLAY/STOP exits.
+
+Product UI screens
+
+Press SEL to cycle through Performance, Volume, and VCF. The screen
+header identifies the current page as 1/3, 2/3, or 3/3.
+
+Performance · 1/3
+
+FM-1 control
+BoarO parameter
+
+K1
+Tune
+
+K2
+Beat
+
+K3
+Glide amount
+
+K4
+Big Filter
+
+The screen shows the active preset, a live waveform view, the glide
+control, performance buttons, and the pedal-style note display. The
+Big Volume control is the FM-1 MASTER control.
+
+Volume · 2/3
+
+FM-1 control
+BoarO parameter
+
+SELECT
+B-Mix-A
+
+K1
+B FREQ
+
+K2
+Attack Volume
+
+K3
+Sustain Volume
+
+K4
+Decay Volume
+
+B-Mix-A blends oscillator B and oscillator A. The live envelope graph
+shows the current volume envelope while a note is played.
+
+VCF · 3/3
+
+FM-1 control
+BoarO parameter
+
+SELECT
+Cutoff
+
+K1
+Emphasis
+
+K2
+Contour Attack
+
+K3
+Contour Decay
+
+K4
+Contour Amount
+
+ALGORITHM
+Big Filter / VCF macro
+
+The VCF graph responds to the filter controls. ALGORITHM adjusts the
+same global Big Filter shown on Performance; it is not a second filter.
+
+Presets and sound modes
+
+Turn the PRESET encoder to cycle through the modes. The selected mode
+is saved when the encoder settles, so it returns after power-up.
+
+Variable
+
+The editable working sound. All synthesis controls can be adjusted.
+
+Toro
+
+A fixed Taurus-inspired reference voicing. Tune, Beat, Glide, Decay, Big Filter, and performance range remain available.
+
+Tuba
+
+An A-only voicing with a darker filter character.
+
+Bass
+
+A full, low-register voicing using both oscillators.
+
+Variable edits are retained when the Variable mode is saved. Preset
+changes update the sound immediately and mark the settings dirty; the
+save is deferred until the encoder has settled and the performance is
+quiet, avoiding an audible interruption while playing. Turning the
+unit off immediately after an edit can still discard that unsaved
+change. Big Filter, Glide, Decay, and the performance octave are live
+performance state rather than stored preset parameters.
+
+Low-register range
+
+The FM-1 keybed covers MIDI notes 17–43. BoarO presents that as a
+bass-pedal-style range. OCT- selects the lower performance range;
+OCT+ selects the range one octave higher, effectively MIDI notes
+29–55.
+
+External MIDI is deliberately clamped to MIDI notes 17–72. This keeps
+the instrument in its intended register while extending its upper
+boundary to C5, matching the Toro reference. The clamp is independent
+of the current OCT- or OCT+ selection.
+
+MIDI management
+
+Press GLO briefly during normal operation to open the MIDI management
+page. SELECT sets tempo from 40–240 BPM, K1 selects the receiving MIDI
+channel from 1 through 16, K2 selects the internal or MIDI clock, K3
+selects the rate division, and K4 selects the pattern: up, down,
+ping-pong, or random. The selected channel is saved and restored after
+power-up.
+
+When MIDI clock is selected, incoming MIDI clock pulses set the
+arpeggiator timing, and MIDI Start, Continue, and Stop messages control
+its transport. With the internal clock selected, the arpeggiator uses
+its own tempo and rate settings.
+
+GLO remains lit while the MIDI page is open but does not exit it. HOME
+is the page exit control. Press HOME to leave the page. Press ARP during
+normal operation or while MIDI management is open to toggle the arpeggiator;
+it sequences the currently held keybed or MIDI notes using the current
+patch. If an external controller leaves a note stuck, long-press
+PLAY/STOP to activate Panic mode.
+
+MIDI note-on and note-off messages are accepted only in the BoarO
+range. Standard All Notes Off and All Sound Off controller messages
+are also handled, and the physical panic gesture is available when a
+controller misbehaves.
+
+Effects
+
+Press FX during normal operation to open the post-filter Effects page.
+The FX button remains lit; press FX again to cycle between the available
+effects. The page indicator shows 1/2 or 2/2, HOME exits, and OCT- and
+OCT+ remain available while the page is open.
+
+SELECT is a two-state bypass switch for the selected effect. Both
+effects start OFF after boot, so no effect is added to the sound until
+you enable it. Germanium Overdrive and Bass Balls are the calibrated
+Foundation Library implementations used by the current BoarO build;
+their shared DSP behavior is maintained in that Library.
+
+Effect
+Controls
+
+GERM OD
+K1 Gain, K2 Bias, K3 Volts. K4 is unused.
+
+BASS BALLS
+K1 Response, K2 Dist. K3 and K4 are unused.
+
+Effects are applied after BoarO's oscillator mix and shared filter.
+The unused control positions are intentionally left blank rather than
+being reassigned.
+
+Display and status
+
+The splash screen shows the BoarO version and generated build identifier.
+
+The Product UI has live waveform, envelope, and filter graphics.
+
+Pedal-board keys indicate the active pitch class and sounding octave.
+
+Panel LEDs show the current selection and active controls.
+
+The splash version is the public product version. The generated build
+identifier is a development trace identifier used to confirm exactly
+which firmware package is installed.
+
+Credits page and easter eggs
+
+Long-press EDIT during normal operation to open the credits page.
+EDIT remains lit while the page is active. The red PLAY/STOP
+indicator is the exit control; press PLAY/STOP to return to
+Performance. The page shows the BoarO version, package identity,
+development credits, platform credits, and license information.
+
+Long-press GLO to toggle the optional Foot of Geddy Lee easter egg.
+When enabled, the supplied footprint appears over the active pedal key
+on the Performance screen. It does not change the sound.
+
+Long-press LFO to enter Pong. The Foot of Geddy Lee appears as mirrored
+left and right paddles, PRESET moves the left paddle, and paddle hits
+play random notes from MIDI 29–43 (F1–G2 under standard note naming)
+using the current patch. The LFO
+button stays lit during the game, while PLAY/STOP glows red as the
+exit indicator. Press PLAY/STOP briefly to return to the Performance
+screen.
+
+Developer UI
+
+Developer UI is intended for diagnostics and tuning, not ordinary
+performance. Hold EDIT while powering on to enter it. The screen shows
+internal control values, envelope state, filter telemetry, output
+levels, MIDI state, and the generated build identifier.
+
+Press SEL to switch diagnostic pages. Press OCT- or OCT+ to cycle the
+diagnostic preset modes. Reboot normally without holding EDIT to return
+to the Product UI. The Developer UI is not required for normal use.
+
+Recovery and support
+
+If an update is interrupted or the FM-1 does not boot, keep the unit
+connected and follow the recovery instructions on the BoarO
+installation page. Do not repeatedly disconnect power or start new
+writes while an update is in progress.
+
+The official FM-1 firmware remains available as the return path if you
+decide to restore the original instrument behavior.
+
+Installation details and the browser installer are available on the
+
+BoarO installation page
+.
+
+Credits and notices
+
+BoarO by Haze Anderson, with development assistance by OpenAI Codex.
+
+BoarO is built on the open FM-1 platform foundation
+
+fm1-base
+by
+Charles Vestal and contributors. M-VAVE and FM-1 are trademarks of
+their respective owners. BoarO is an independent community project and
+is not affiliated with or endorsed by M-VAVE.
+
+BoarO v1.1.1 · Haze Anderson

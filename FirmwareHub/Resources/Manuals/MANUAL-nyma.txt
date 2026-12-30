@@ -1,0 +1,359 @@
+Source: https://tentacletunes.github.io/nyma/docs/cheatsheet.html
+Firmware: NYMA (nyma)
+Licence: GPL-3.0
+
+NYMA cheat sheet
+
+CHEAT SHEET
+NYMA · four-voice drone synthesizer for the M-VAVE FM-1
+
+version 2.3
+github.com/Tentacletunes/nyma
+by Tentacle
+
+Buttons and knobs
+
+PLAY
+the drone on / off (fades; breathes while stopped)
+
+HOME
+drone pages · TEXTURE · MUSIC BOX · AUTO PAD · MIX · MASTER TAPE (held: MUSIC BOX)
+
+FX
+REVERB · DELAY · DRIVE · FX CHAIN · GRAINS
+
+LFO
+LFO 1 · 2 · 3
+
+ENV
+DRONE SWELL
+
+EDIT
+SETUP · AUTO
+
+K1–K4
+the page's four values (shown full screen)
+
+ALGORITHM
+voice pages: all four · PITCH:
+CHORD
+· REVERB:
+SHIMMER
+· TEXTURE: octave · MUSIC BOX: its level · PAD: pad level
+
+SELECT knob
+every page in turn
+
+PRESETS
+moods, BLANK, then user presets (they morph in)
+
+SAVE
+K1 picks USER 1–10 · SAVE stores (sound + idea) · other cancels
+
+SEL ARP SEQ
+scenes A B C: tap recalls · hold 1 s stores (a bar fills)
+
+OCT− OCT+
+transpose a semitone · both: 0
+
+REC
+tap: play your idea (keys = instrument) · tap: into the music box · hold 2 s: erase
+
+REC + K1–K4
+mute (left) / unmute (right) a voice
+
+GLO
+tap: CLEAN (the mood alone) · hold 1 s: AUTO
+
+MASTER
+output level
+
+A button that glows has a job; lit = on.
+OCT− + OCT+
+held at power-on: update mode ·
+SAVE
+at power-on: erase the memory (SAVE again to confirm) ·
+REC
+at power-on: boot log.
+
+Keys: granular layers
+
+Hold a key (or tap with LATCH): its layer of the drone fades in; let go: it fades out. Double tap: it stays on (tap: off). On TEXTURE: the texture's blooms, one pattern a key. F3 → G5:
+
+octave down
+sub drone
+deep wash
+fourth down
+freeze
+reverse
+micro chorus
+stutter
+swarm
+cloud
+fifth
+fifth + octave
+shimmer
+reverse octave
+major
+minor
+sus
+minor 7
+ninth
+tritone
+octaves
+high shimmer
+dust
+glitch
+scatter
+bells
+sparkle
+
+Pages
+
+K1
+K2
+K3
+K4
+
+LEVEL
+voice 1 · 2 · 3 · 4 (ALGORITHM: all four; the drone's fader on MIX)
+
+TONE
+low-pass per voice, 40 Hz – 16 kHz
+
+PITCH
+free, C1 – C7; slow = 3 cents a click, fast = semitones · ALGORITHM: CHORD
+
+WAVE
+sine · triangle · saw · square · pulse · narrow · fold
+
+SUB
+a sine an octave below each voice
+
+DETUNE
+a second detuned oscillator per voice (≤ 25 cents)
+
+CROSS FM
+2 → 1
+3 → 2
+4 → 3
+1 → 4
+
+NOISE
+type
+motion
+tone
+level
+
+TEXTURE
+chimes … birds
+density
+tone
+level · ALGO octave
+
+MUSIC BOX
+instrument
+fit
+variation (to random)
+chance
+
+AUTO PAD
+off / 1–3
+swell
+tone
+chance
+
+MIX
+drone
+noise
+texture
+box (+ pad) · FX held: sends
+
+MASTER TAPE
+rec level
+wobble
+age
+wear (0: off)
+
+REVERB
+size · FREEZE
+mod
+tone
+mix
+
+DELAY
+time
+feedback
+mod
+mix
+
+DRIVE
+type
+drive
+tone
+mix
+
+FX CHAIN
+order
+1st mix
+2nd mix
+3rd mix
+
+GRAINS
+HOLD / LATCH
+fade in
+fade out
+level
+
+LFO 1–3
+rate
+depth
+wave
+target
+
+DRONE SWELL
+time
+depth
+fade in
+fade out
+
+SETUP
+morph time
+tuning
+clock sync
+CC out
+
+AUTO
+on / off
+time (min)
+key FX
+chords
+
+Noise:
+white, pink, brown, wind, crackle, digital.
+Drive:
+soft, hard, fold, fuzz, crush, decimate.
+
+LFO waves:
+sine, triangle, saw up/down, square, steps, drift.
+LFO targets:
+pitch / level / tone of all or one voice,
+cross FM, noise level, noise tone, reverb mix, delay time, delay mix, drive.
+Tuning:
+free, semitones, just.
+
+Chords:
+preset, octaves, fifths, power, major, minor, sus2, sus4, add9, maj7, min7, min9, quartal, lydian,
+harmonic, phrygian, whole tone, augmented, diminished, tritone, beating, microtonal, cluster, dissonant, alien. Voice 1 is the root.
+
+AUTO
+, the endless player (EDIT → AUTO, or GLO held 1 s): a random preset every AUTO TIME (±20 %), gliding in;
+now and then a key layer (KEY FX); random chords if CHORDS is on. It starts the drone, pauses while PLAY is off and stays on over a power-off.
+The
+loop sign
+in the middle of the screen shows it is on.
+
+THE MUSIC BOX
+: REC, play a few notes (any), REC. NYMA fits your idea to the drone and plays it on, endlessly, from a hand-cranked music box:
+FIT corrects it, VARIATION makes each pass different (and the crank uneven: tempo, never pitch), CHANCE leaves silences; an auto pad follows the melody. Each mood: 3 instruments, 3 pads. Optional: MASTER TAPE records everything on a cassette.
+
+Presets
+
+Arctic Spring
+Deep Ocean
+Desert Heat
+Northern Lights
+Iron Foundry
+Monastery
+Rain Forest
+Fog Harbor
+Cosmic Dust
+Broken Radio
+
+Glacier
+Sunrise
+Haunted House
+Volcano
+Moonlight
+Storm
+Temple Bells
+Submarine
+Dream Machine
+Void
+Blank: a start from zero
+
+Then USER 1–10. The sound as you left it comes back after a power-off.
+
+MIDI (USB and TRS, any channel)
+
+Notes 53–79
+the key layers
+
+Program change
+the PRESETS list
+
+START · STOP
+drone on (LFOs restart) · off
+
+CC 16–19
+the page's K1–K4
+
+20–31
+level · tone · pitch 1–4
+
+102–105 · 40–47
+wave · sub · detune 1–4
+
+110–113
+cross FM 1–4
+
+106–109
+noise type, level, tone, motion
+
+85–88 · 90
+reverb size, tone, mod, mix · shimmer
+
+75–78
+delay time, feedback, mod, mix
+
+70–73 · 89
+drive type, drive, tone, mix · chain order
+
+52–63
+LFO 1–3: rate, depth, wave, target
+
+48–51
+swell time, depth, fade in, out
+
+14 · 80–83 · 9 12 13 15
+transpose · mutes · grains level, in, out, latch
+
+91–98 · 36–39
+music box, auto pad · mix: drone, box, pad, texture
+
+33–35 · 79 · 3
+texture type, density, tone · octave · grains
+
+65–68
+FX send: drone, noise, texture, box
+
+115–118
+master tape
+
+114 · 119
+REC tap · erase the music box
+
+120, 123
+all off
+
+CC OUT
+(SETUP) sends the same CCs when you turn a knob.
+USB audio
+: the FM-1 is an audio input (44.1 / 48 kHz).
+Clock sync
+: LFO rates and delay time as note divisions.
+
+NYMA 2.3 · GPL-3.0 · by Tentacle ·
+tentacletunes.com
+Play it in your browser:
+tentacletunes.github.io/nyma/emu

@@ -1,0 +1,759 @@
+Source: https://flierelier.github.io/aether-fm1/
+Firmware: AETHER-FM1 (aether)
+Licence: Not stated
+
+AETHER-FM1 — Complete User Manual & Ambient Guide
+
+▶ Play AETHER-FM1 in Browser
+
+⚡ Flash in Chrome (USB-C)
+
+📄 Download PDF Manual (EN)
+
+📦 GitHub Releases (.fwsc)
+
+💻 Source Code (GPL-3.0)
+
+Dedicated Hardware Firmware • v1.0 • 8 Eno Presets + Zen Random
+
+AETHER-FM1
+
+Tactile 2D Acoustic Physics & Frippertronics Ambient Synthesizer for the M-VAVE FM-1
+
+Hardware:
+M-VAVE FM-1 (JieLi AC791N / pi32v2)
+
+Audio:
+44.118 kHz • 100% 32-bit Fixed-Point SRAM DSP
+
+Free Heap:
+~150 KiB (>3× SDK minimum)
+
+Effects:
+Stereo Chorus • Ping-Pong Delay • Frippertronics • Shimmer
+
+01
+Philosophy & Sound Ecosystem
+
+AETHER-FM1
+transforms your M-VAVE FM-1 into a dedicated, non-linear pocket ambient instrument inspired by
+Brian Eno
+(
+Music for Airports
+,
+Discreet Music
+,
+Apollo
+,
+The Plateaux of Mirror
+,
+On Land
+,
+Thursday Afternoon
+) and
+Robert Fripp
+(
+Frippertronics
+,
+Evening Star
+). There is no timeline and no step grid: sound emerges organically from a living
+2D gravity ecosystem
+where silent firefly particles drift across space, softly brushing virtual strings and passing through granular clouds — leaving generous pockets of true silence and distant fading reverb memories.
+
+Drone Planet (P1–P3)
+
+Warm dual-oscillator + sub-oscillator gravity well with breathing filter tides.
+Manually playable
+(hold a key or tap
+SEL
+) with a time limit and slow ~7.5 s fade-out.
+
+Particle (up to 6)
+
+Silent drifting light firefly following orbital gravity paths. Gently excites resonator strings and granular clouds while keeping empty space peacefully quiet.
+
+Granular Nebula (N1–N2)
+
+Movable, scalable cloud field. When a particle drifts through it, linearly interpolated overlapping ambient pad grains bloom softly in stereo.
+
+Resonator Line (R1–R4)
+
+Movable & tiltable virtual string/bar. Colliding particles make the line visibly vibrate and trigger soft-attack FM harp, celesta, or singing-bowl tones.
+
+Signal Flow & Overload-Proof Architecture
+
+Pure 32-bit fixed-point DSP in internal SRAM — zero floating-point, zero divisions, and zero heap allocations in the audio IRQ.
+
+Why Left and Right Tape Loops Have Different Lengths (2.97 s vs. 4.64 s):
+
+Inspired by Brian Eno's dual reel-to-reel setups, the left and right tape loops use an asynchronous
+1 : 1.56 ratio
+. Recorded notes drift continuously out of phase with each other, generating evolving harmonic textures for minutes without ever sounding like a mechanical loop — and dissolving cleanly into pure silence when left to fade.
+
+02
+Hardware Control Map — M-VAVE FM-1 Faceplate
+
+Every knob and button maps 1-to-1 to the physical M-VAVE FM-1 layout. The left-side encoders are
+always active
+on every page, while the four right-side encoders (
+KNOB 1–4
+) adapt per page with live color-coded labels at the bottom of the 240×240 color TFT screen.
+
+M-VAVE FM-1 physical faceplate layout in AETHER-FM1.
+
+Left-Side Controls (Always Active on Every Page)
+
+Control
+Function
+Description
+
+MASTER
+Master Volume
+Analog potentiometer with ±6 ADC hysteresis and per-sample smoothing (zero zipper noise).
+
+SELECT
+Select Object
+Cycles through all active objects:
+P1–P3
+(Planets),
+N1–N2
+(Nebulas),
+R1–R4
+(Resonators). Highlighted in white on screen.
+
+PRESETS
+Load Preset
+Instantly loads any of the
+8 Brian Eno / Fripp ambient worlds
+with click-free fade-in.
+
+ALGORITHM
+Harmonic Scale
+Live-switches between the 6 scales (
+LYD
+,
+DOR
+,
+PEN
+,
+HIR
+,
+JST
+,
+MIC
+).
+
+OCT −
+/
+OCT ＋
+Octave Shift
+Shifts the 27-key keyboard from
+-2
+to
++2
+octaves (LED lights when shifted).
+
+Right-Side 12 Panel Buttons & LED Indicators
+
+Button
+Short Press
+Hold / Combination
+LED Status
+
+HOME
+Open 2D Space Page
+HOME
++
+SAVE
+= Save Flash ·
+HOME
++
+ARP
+= Zen Random
+On on HOME
+
+FX
+FX1
+(Shimmer/Tape) →
+FX2
+(Chorus/Ping-Pong)
+3rd press returns to HOME
+On on FX1 & FX2
+
+LFO
+Open Frippertronics Tape Reels
+2nd press returns to HOME
+On on LFO or 0.5× / REV
+
+ENV
+Open Voice & Timed Drone Settings
+2nd press returns to HOME
+On on ENV
+
+EDIT
+Live 2D Object Editor
+EDIT
++
+SEL
+= Mute/Unmute object
+On on EDIT
+
+GLO
+CPU / SRAM / Overload Guard
+2nd press returns to HOME
+On on GLO
+
+SEL
+Manual Timed Drone Swell
+(HOME/FX/LFO/ENV)
+On
+EDIT
+: next object ·
+EDIT
++
+SEL
+: Mute
+On while Drone holds
+
+PLAY
+Run /
+STILLNESS
+Pause fades drones & motion into distant reverb memory; keys stay playable!
+On while physics runs
+
+REC
+Frippertronics Overdub / Hold
+Off =
+LOOP HOLD
+(endless playback, no overdub)
+On during Overdub
+
+ARP
+Kinetic Pulse
+(gentle push)
+Hold 0.5 s
+or
+HOME
++
+ARP
+=
+Zen Random!
+Blinks on Pulse / Zen
+
+SEQ
+Shimmer FREEZE
+on/off
+Freezes reverb tail into an infinite ambient pad
+On while Frozen
+
+SAVE
+Tape Wipe
+(progressive clear)
+HOME
++
+SAVE
+= Persist full state to Flash
+Flashes after Flash Save
+
+03
+The 7 Screen Pages & Live KNOB 1–4 Reference
+
+Four color-coded tiles at the bottom of the 240×240 screen always display the live names, values, and bar meters of
+KNOB 1
+–
+KNOB 4
+. The Top HUD shows active page, scale, chord degree, live drone countdown (
+D:08
+) or selected object, tape/freeze flags (
+REC/HLD
+,
+.5
+,
+RV
+,
+FZ
+,
+RUN/PAU
+), and output peak meter.
+
+Page
+KNOB 1 (Amber)
+KNOB 2 (Cyan)
+KNOB 3 (Green)
+KNOB 4 (Rose)
+
+HOME
+2D Space
+
+GRAV
+(0–100%)
+World gravity around all planets.
+
+TIME
+(8–100%)
+Physics simulation speed.
+
+CHRD
+(I–VI)
+Live harmonic chord transpose.
+
+FRIC
+(0–100%)
+Air drag / particle damping.
+
+FX1
+Shimmer & Tape
+
+SHIM
+(0–100%)
+Master Shimmer Reverb mix.
+
+SDEC
+(12–97%)
+4-line FDN reverb decay tail.
+
+TMIX
+(0–100%)
+Frippertronics tape level.
+
+TDEC
+(16–95%)
+Tape feedback (sound-on-sound).
+
+FX2
+Chorus & Ping-Pong
+
+CHOR
+(0–100%)
+Quadrature Stereo Chorus width.
+
+PMIX
+(0–100%)
+Warm 16-bit Ping-Pong Delay mix.
+
+PTIM
+(118–716 ms)
+Delay time per side (L → R → L).
+
+PFDB
+(0–85%)
+Smooth analog ping-pong feedback.
+
+LFO
+Tape Reels
+
+LOOP
+(25–100%)
+Asynchronous loop length scale.
+
+HALF
+(1.0× / 0.5×)
+Right = half speed (−1 oct, 2× length).
+
+REV
+(OFF / ON)
+Right = reverse tape playback.
+
+FRZ
+(OFF / HOLD)
+Right = infinite Shimmer Freeze.
+
+ENV
+Voice & Drones
+
+VOIC
+(4 voices)
+FELT / FRIP / HARP / CHOR.
+
+DRON
+(0–100%)
+Combined Drone Planet level.
+
+DTIM
+(4–24 s)
+Max drone hold before ~7.5 s fade-out.
+
+CUTF
+(0–100%)
+Combined Drone lowpass warmth.
+
+GLO
+System / CPU
+
+SCAL
+(6 scales)
+Harmonic Quantizer scale.
+
+PRST
+(8 + ZEN)
+Load preset (shows ZEN RND).
+
+SHAM
+(0–100%)
++1 octave shimmer sheen amount.
+
+ECOS
+(0–100%)
+Ecosystem bleed into tape loops.
+
+Live 2D Object Editing (
+EDIT
+)
+
+Press
+EDIT
+to remain on the
+live 2D physics canvas
+while moving and sculpting objects. Choose any object with
+SELECT
+or
+SEL
+(
+P1–P3
+,
+N1–N2
+,
+R1–R4
+). Hold
+EDIT
++ tap
+SEL
+to mute/unmute the selected object.
+
+Selected Object
+KNOB 1
+KNOB 2
+KNOB 3
+KNOB 4
+
+Planet (P1–P3)
+POSX
+(Stereo Pan)
+POSY
+(Scale Pitch)
+MASS
+(Gravity Pull)
+CUTF
+(Filter Cutoff)
+
+Nebula (N1–N2)
+POSX
+(Stereo Pan)
+POSY
+(Grain Pitch)
+SIZE
+(18–64 px Radius)
+DENS
+(1–16 Grain Rate)
+
+Resonator (R1–R4)
+POSX
+(Shift X)
+POSY
+(Shift Pitch Y)
+TILT
+(Rotate Angle)
+HARM
+(16 Harp → 44 Bell)
+
+04
+The 8 Brian Eno Presets, Zen Random, Scales & Voices
+
+Preset (LCD)
+Scale & Voice
+Tape & Shimmer
+Sonic Character & Inspiration
+
+1. Evening Star
+1/8 EVENING
+C Lydian
+Eno Felt
+1.0× Fwd • 88%
+Warm Shimmer
+Fripp & Eno (1975)
+— Warm dual planets (5th/octave), choir nebula, harp & bell strings, smooth Frippertronics.
+
+2. Music for Airports
+2/8 AIRPORTS
+C Lydian
+Eno Felt
+0.5× (9.3 s!)
+• 91%
+Airy Shimmer
+Ambient 1 (1978)
+— Sparse 1/1 & 2/1 stillness: dual choir nebulas (root + 5th), slow harp strings, half-speed tape clouds.
+
+3. Discreet Music
+3/8 DISCREET
+D Dorian
+Warm Choir
+High Eco-Send
+• 92%
+Soft Analog Hall
+Discreet Music (1975)
+— Self-generating tape system: soft analog nebula & gentle strings continuously feed the stereo reels.
+
+4. Apollo: Ascent
+4/8 APOLLO
+C Lydian
+Fripp Sustain
+1.0× •
+Max Shimmer
+Lanois/Eno Halo
+Apollo (1983 — An Ending)
+— Expansive orbital shimmer with silky ebow sustain, dual nebulas, and crystalline lines.
+
+5. Plateaux of Mirror
+5/8 PLATEAUX
+D Dorian
+Eno Felt
+1.0× • 84%
+Mirror Shimmer
+Ambient 2 w/ Harold Budd (1980)
+— Silver, poetic glass nebula and three glistening harp/chime strings.
+
+6. On Land
+6/8 ON LAND
+A Min Pent
+Warm Choir
+0.5× + Reverse
+Dark Marsh Hall
+Ambient 4: On Land (1982)
+— Deep, serene nocturnal landscape with sub-octave nebulas and shadowy reverse tape.
+
+7. Hirajoshi Shrine
+7/8 HIRAJOSHI
+F# Hirajoshi
+Glass Harp
+1.0× • 88%
+Temple Chimes
+Kankyō Ongaku / Japanese Ambient
+— Peaceful shrine bell cage surrounding a central gravity well.
+
+8. Thursday / Drift
+8/8 THURSDAY
+Just Intonation
+Fripp Sustain
+Reverse Tape
+• 91%
+Pure Ratios
+Thursday Afternoon (1985)
+— Beat-free just intonation harmonies, overlapping nebulas, and reverse echoes.
+
+Zen Meditative Randomizer (Hold
+ARP
+0.5 s or press
+HOME
++
+ARP
+):
+
+Generates an endless variety of guaranteed peaceful, non-harsh ambient worlds: strictly selects from the 5 serene scales (
+LYD/DOR/PEN/HIR/JST
+), consonant intervals (root/5th/octave), warm lowpass cutoffs, gentle FM, slow floating fireflies, slow-swelling pads (3 s attack / 10.5 s tail), Stereo Chorus, and Ping-Pong Delay. Love a generated world? Press
+HOME
++
+SAVE
+to store its exact seed permanently in Flash!
+
+6 Harmonic Scales (
+ALGORITHM
+)
+
+Code
+Scale
+Character
+
+LYD
+C Lydian
+Dreamy, bright, classic Eno (#4).
+
+DOR
+D Dorian
+Warm, bittersweet, cinematic.
+
+PEN
+A Min Pentatonic
+Effortlessly consonant for dense loops.
+
+HIR
+F# Hirajoshi
+Japanese, crystalline, meditative.
+
+JST
+Just Intonation
+Pure natural harmonic ratios.
+
+MIC
+Continuous
+Fretless microtonal glides.
+
+4 Soft-Attack Voices (
+ENV
+→
+K1
+)
+
+Code
+Voice
+Character
+
+FELT
+Eno Felt Piano
+Cushioned 55 ms felt attack, warm pure sine harmonics.
+
+FRIP
+Fripp Sustain
+0.72 s silky ebow swell with subtle ±3 cent breathing drift.
+
+HARP
+Glass Harp
+150 ms bowed wine-glass bloom, zero harsh pluck.
+
+CHOR
+Warm Choir
+1.8 s velvet pad swell + ~9.5 s ethereal fifth tail.
+
+05
+Performance Recipes, Stillness, MIDI & Troubleshooting
+
+1. Stillness & Distant Reverb Memory (Pure Eno Minimalism)
+
+STILLNESS
+
+Press
+PLAY
+to enter
+STILLNESS
+(
+PAU
+): fireflies freeze, drones slowly fade out over ~7.5 s, and the room falls completely silent except for a distant fading Shimmer Reverb memory.
+
+From pure silence, softly play a single note on the keyboard (or hold a key ≥ 0.25 s for a timed manual drone) and listen as Chorus, Ping-Pong Delay, and Shimmer carry it far into the distance and back into silence.
+
+2. Classic Frippertronics Sound-on-Sound & Half-Speed Reverse Cloud
+
+TAPE LOOPS
+
+Ensure
+REC
+LED is
+on
+. Play 3–5 slow notes on the keyboard and let them return across the 1 : 1.56 stereo reels.
+
+Tap
+REC
+to switch to
+LOOP HOLD
+(
+HLD
+) and solo freely on top without overdubbing.
+
+Open
+LFO
+and turn
+K2 HALF
+right (
+0.5×
+= 9.28 s, −1 octave) and
+K3 REV
+right (
+ON
+) for a massive reversed ambient cloud.
+
+3. Wide Stereo Dimension (Chorus + Ping-Pong + Shimmer Freeze)
+
+FX2
+
+Press
+FX
+twice to open
+FX2
+. Set
+K1 CHOR
+~55%,
+K2 PMIX
+~50%,
+K3 PTIM
+around 480 ms, and
+K4 PFDB
+~55%.
+
+Play a slow open fifth on the keyboard and press
+SEQ
+(
+Shimmer FREEZE
+) to lock an endless velvety halo underneath bouncing stereo echoes.
+
+Flash Persistence (
+HOME
++
+SAVE
+)
+
+Hold
+HOME
+and press
+SAVE
+(
+FLASH SAVED!
+) to store your active preset
+or
+exact Zen Random seed, scale, chord, voice, drone duration, physics, Chorus, Ping-Pong Delay, Shimmer & Frippertronics settings permanently across power cycles.
+
+Short tap on
+SAVE
+smoothly wipes only the tape reels without touching Flash.
+
+USB-MIDI, BLE-MIDI & USB-Audio
+
+MIDI Message
+AETHER-FM1 Action
+
+Note On
+(vel > 0)
+Play active soft Voice + launch firefly
+
+CC 1
+(Modwheel)
+Shimmer Reverb Mix (0–100%)
+
+CC 64
+(Sustain)
+≥ 64 = Shimmer FREEZE on, < 64 = off
+
+MMC Play / Stop
+Toggle Space Run / Stillness
+
+MMC Record
+Enable Frippertronics Tape Overdub
+
+Connect via USB-C to record noise-free 24-bit stereo audio directly into your DAW.
+
+Flashing, Recovery & Quick Diagnostics (
+GLO
+)
+
+Browser Flashing (Chrome / Edge via USB-C):
+Connect your FM-1 via USB-C (close DAWs/MIDI apps), open the
+AETHER-FM1 Web Flasher
+, go to
+Device Update
+→
+Connect Device
+→ check the backup confirmation box → click
+Start Update
+. To return to original M-VAVE factory firmware at any time, expand
+Recovery & Force Update
+and click
+Restore Stock V15
+.
+
+Press
+GLO
+on the FM-1 at any time to verify
+OVERRUNS = 0
+, live CPU load (~16–24%), active voices/grains, static SRAM footprint, and battery ADC. Built on the open-source
+M-VAVE
+fm1_open
+SDK (GPL-3.0 with FM1 SDK linking exception).

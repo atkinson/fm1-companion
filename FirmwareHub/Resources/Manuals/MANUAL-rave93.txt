@@ -1,0 +1,402 @@
+Source: https://rossfader93.github.io/rave93/rave93-user-manual.pdf
+Firmware: RAVE 93 (rave93)
+Licence: GPL-3.0
+
+ROSS FADER
+RAVE 93
+RAVE 93
+J U N G L E   T E C H N O L O G Y
+USER MANUAL
+V1.2.0 HYBRID / M-VAVE FM-1
+160
+PRESETS
+04
+VOICES
+128
+STEPS
+Hardware-tested public beta - 19 December 2026
+Identity FM-1_432. Developer-reported hardware and cross-firmware tests passed on the original flash
+variant. Newer flash is recognised in code but is not physically tested.
+FROM THE UNDERGROUND. FOR THE UNDERGROUND.
+
+ROSS FADER  //  RAVE 93
+01 / QUICK START
+Get playing
+02 / 08
+RAVE 93 combines sample-based pads and stabs with real-time analogue-style synthesis. The two
+engines share a four-voice pool, so long pads, live notes and sequence notes can compete for voices.
+Browser preview
+Open rossfader93.github.io/rave93/ in Chrome or Edge. Select Emulator, click Switch on and use the
+displayed instrument controls. The page also exposes MIDI in/out selectors; MIDI behaviour in this
+firmware has not been verified. Start with a low listening volume.
+Choose a sound
+HOME returns to the performance screen. Turn PRESETS to load the next or previous sound in the
+current crate. Press SEL (button) to cycle A through F; the local index is retained or wrapped to fit the
+new crate. OCT- / OCT+ shifts the keyboard from -2 to +1 octaves.
+ARP opens the Record Box. Turn PRESETS or the SELECT encoder to browse one sound at a time, or
+ALGORITHM to jump eight. Press SEL to change crates and REC to load the highlighted preset. The
+keyboard plays the currently loaded sound, not the highlighted preview.
+Six crates
+A / Atmospheres
+32 PCM pads
+B / Rave Stabs
+32 PCM stabs
+C / Motion Pads
+32 PCM pads
+D / Motion Stabs
+32 PCM stabs
+E / Analog Live
+16 four-oscillator chord patches
+F / Bass Live
+16 four-oscillator bass patches
+The 128 PCM presets are recipes using 20 original recordings (12 pad and 8 stab sources), not 128 unique recordings. E and F
+are generated in real time.
+V1.2.0 / HARDWARE-TESTED BETA
+ROSS FADER  //  RAVE 93
+02 / PERFORMANCE & EDITING
+Shape your sound
+03 / 08
+K1–K4 are the four parameter encoders. SELECT and ALGORITHM are separate encoders; SEL is a
+button. The encoders change function depending on the page.
+HOME / Performance
+K1 GLOW
+Cutoff, 0–100; lower for darker tones
+K2 BLOOM
+Attack, 0–100; higher for slower fades
+K3 TAIL
+Release, 0–100; higher for longer tails
+K4 DEPTH
+Delay send, 0–100
+ENV / Tone Lab
+K1 TUNE
+-12 to +12 semitones; applies to new notes
+K2 WIDTH
+0–125% stereo width
+K3 LEVEL
+0–100% level
+K4 PAN
+-100 to +100, left to right
+LFO / Acid Motion
+From HOME, LFO opens motion controls. Changes apply to newly triggered voices. From the sequencer,
+LFO opens Step FX instead.
+K1 RATE
+0.1–4 Hz (display value × 0.1 Hz)
+K2 PITCH DRIFT
+0–30 cents nominal
+K3 TREMOLO
+0–50
+K4 FILTER WAVE
+0–50
+Try it: Choose A01 DEEP ORBIT, hold a note, raise BLOOM and TAIL, then add DEPTH. In Acid
+Motion, add gentle drift; release and retrigger to hear the change. Smooth sustain crossfades vary the
+restart point but do not guarantee an entirely non-repeating texture.
+V1.2.0 / HARDWARE-TESTED BETA
+ROSS FADER  //  RAVE 93
+03 / LADDER & OSCILLATOR LABS
+Live analogue engine
+04 / 08
+Choose a patch in crate E or F. From HOME press FX to open Ladder Lab; press FX again for Oscillator
+Lab and a third time to return HOME. PCM presets show a prompt to select E/F instead.
+FX / Ladder Lab
+K1 RESONANCE
+0–100; emphasises the filter response
+K2 ENV SWEEP
+0–100; filter envelope amount
+K3 DECAY
+0–100; filter envelope decay
+K4 PULSE WIDTH
+10–80%; only affects pulse oscillators
+FX again / Oscillator Lab
+K1 DETUNE
+0–40 cents nominal
+K2 DRIVE
+0–100; soft saturation
+K3 FILTER SUSTAIN
+0–100
+K4 CHORD MODE
+FACT / MIN / MAJ / SUS / 5TH / UNI / M7
+The chord modes set intervals relative to a played note: FACT restores the preset intervals; MIN minor,
+MAJ major, SUS suspended fourth, 5TH stacked fifths/octaves, UNI unison, M7 minor seventh. Four
+oscillators share one filter per voice. This is an analogue-inspired digital engine, not a circuit-level
+emulation.
+Create a dark rave stab
+Load E01 HYPER MATRIX. Shorten BLOOM and TAIL on HOME. In Ladder Lab, raise resonance and
+envelope sweep, then reduce decay to taste. In Oscillator Lab, try MIN or FACT, modest detune and
+drive. Release and play each note again after adjusting lab controls.
+All eight lab settings apply to newly triggered voices. Save the tone if you want to keep the edits (page 6).
+V1.2.0 / HARDWARE-TESTED BETA
+ROSS FADER // RAVE 93
+04 / TWO-TRACK SEQUENCER
+Build an eight-bar pattern
+V1.2.0 / HARDWARE-TESTED BETA
+05 / 08
+Press SEQ to open the two-track grid. PLAY starts and stops transport; changing pages does not stop it.
+The default demo spans 128 sixteenth-note steps (8 bars). Track A uses A/C pads; track B uses B/D/E/F
+stabs and live synths.
+Four pages, one pattern
+1-32, 33-64, 65-96, 97-128. Aqua marks the editing page; a gold
+underline shows which page is playing. The white outline identifies the
+currently edited step.
+Length: GLO, then K4. Choose 16-128 in 16-step increments. Shortening does
+not erase hidden steps.
+SEL button
+Jump to first step of next page.
+SELECT encoder
+Move one step, wrapping at the chosen length.
+ALGORITHM / PRESETS
+Choose A or B / change selected track sound.
+K1 / K2
+Tempo 60-220 BPM / pitch MIDI 24-96 (enables step).
+K3 / K4
+Gate 1-32 steps / accent (left off, right on).
+Keyboard / REC / FX
+Enter note / toggle step / clear step.
+Step FX and live mix
+LFO: SELECT chooses step, SEL jumps page, ALGORITHM selects track. K1 chance 0-100% in 10%
+increments; K2 filter lock OFF or 0-100. REC toggles step. LFO or SEQ returns to grid.
+GLO: K1 swing 0-35; K2 and K3 mute tracks A and B (left mute/right unmute); K4 pattern length. GLO
+again opens the grid. HOME lets you perform over the running sequence.
+Both tracks share the length. Gate remains up to 32 steps. No live recording, chaining, independent track lengths
+or MIDI clock sync in this build.
+
+ROSS FADER // RAVE 93
+05 / PATTERN VAULT
+Save, recall & diagnose
+V1.2.0 / HARDWARE-TESTED BETA
+06 / 08
+Stop PLAY, release all keys and let the release and delay tails finish. Then press SAVE. The firmware
+requires silence before writing or recalling settings.
+SELECT
+Choose one of eight pattern slots (1-8).
+REC / FX
+Store current pattern / recall selected slot.
+ENV / LFO
+Store live tone / reset live tone to factory.
+HOME / SAVE
+Return to performance.
+A saved pattern contains both tracks, pattern length, tempo, swing, preset IDs and per-step data. Save
+tone edits separately using ENV. No automatic saving: recall your stored pattern after startup.
+WAIT FOR SILENCE: stop and let tails decay. EMPTY SLOT: nothing stored. SAVE FAILED:
+persistence unsuccessful.
+Updating from v1.1.2
+The new settings format migrates saved v1.1.2 patterns to their original 32-step length and retains tone
+edits where valid. Migration was verified in host tests; saved slot 8 persistence passed on hardware.
+Migration of old hardware data itself was not separately verified. Saving the new format prevents older
+firmware reading those settings; the firmware file is not a settings backup.
+EDIT / Audio Diagnostics
+K1 VOICE LIMIT
+1-4 voices, useful for isolation.
+K2 DELAY
+Left dry, right on.
+K3 HOME METER
+Left off, right on.
+K4 PAD LOOP
+Left classic, right smooth (new notes).
+FX TEST SOURCE
+Toggle normal engine / 440 Hz sine test.
+For crackling, stop playback, reduce the voice limit to one and disable delay. Compare sine and normal sound at
+low volume. HOME exits diagnostics. Restore normal settings afterwards.
+
+ROSS FADER  //  RAVE 93
+06 / COMPLETE PRESET CATALOGUE
+The record box
+07 / 08
+A / ATMOSPHERES
+01 DEEP ORBIT
+02 BLUE HORIZON
+03 GHOST STATION
+04 PACIFIC DAWN
+05 LIQUID SKY
+06 ANGEL DUST
+07 DEEP CURRENT
+08 POLAR LIGHT
+09 NIGHT FLIGHT
+10 VHS DREAM
+11 RAIN FOREST
+12 AFTERGLOW
+13 TIDAL CHOIR
+14 ABYSS GLASS
+15 RAIN HALO
+16 MOON CURRENT
+17 CORAL BLOOM
+18 PEARL DUSK
+19 VELVET REEF
+20 SILVER TIDE
+21 ANEMONE
+22 LOST ATOLL
+23 REEF STRINGS
+24 VIOLET MIST
+25 WARM LAGOON
+26 GLASS GARDEN
+27 DEEP LAGOON
+28 CLOUD REEF
+29 GHOST POLYP
+30 TAPE PETALS
+31 DAWN CHOIR
+32 NIGHT BLOOM
+B / RAVE STABS
+01 DARK PRESSURE
+02 HYPER CHORD
+03 LADDER BITE
+04 PARA DUB
+05 DARKSIDE SWEEP
+06 JUNCTION 94
+07 PULSE WARP
+08 SUB CIRCUIT
+09 REEF PRESSURE
+10 HYPER DUB
+11 LADDER SNAP
+12 PARA GHOST
+13 DARK TIDAL
+14 JUNCTION LOW
+15 PULSE GLASS
+16 SUB BLOOM
+17 ACID PETAL
+18 HYPER RUSH
+19 DUB POLYP
+20 SUNKEN RAVE
+21 CORAL BITE
+22 WAREHOUSE LOW
+23 PARA SUN
+24 PULSE DUB
+25 LADDER HAZE
+26 HYPER SHADOW
+27 SUB ANEMONE
+28 PRESSURE 94
+29 DARK BLOOM
+30 JUNCTION AIR
+31 PULSE TIDE
+32 PARA ABYSS
+C / MOTION PADS
+01 TIDAL VEIL
+02 PEARL MOTION
+03 ABYSS GLOW
+04 REEF ORBIT
+05 VIOLET TIDE
+06 SILK CURRENT
+07 NIGHT KELP
+08 MOON POLLEN
+09 SLOW CORAL
+10 OCEAN GLASS
+11 LUNAR CHOIR
+12 SUNKEN DAWN
+13 GHOST REEF
+14 PINK CURRENT
+15 SHIMMER BAY
+16 DEEP PETAL
+17 TIDAL DRIFT
+18 SOFT ATOLL
+19 WATER VEIL
+20 VELVET TIDE
+21 AMBER REEF
+22 FROST BLOOM
+23 BLUE POLYP
+24 SEA OF STARS
+25 MOTION DUSK
+26 SLOW MIRAGE
+27 CORAL HAZE
+28 DREAM KELP
+29 SILVER BLOOM
+30 PEARL WAVE
+31 DARK LAGOON
+32 REEF HALO
+D / MOTION STABS
+01 LADDER WAVE
+02 HYPER TIDE
+03 PARA PULSE
+04 DARK REEF
+05 FILTER BITE
+06 DUB CURRENT
+07 SUNKEN PULSE
+08 ACID REEF
+09 TIDAL CHORD
+10 MOOGISH DUB
+11 VIOLET STAB
+12 SUB CURRENT
+13 LADDER DRIFT
+14 HYPER SWEEP
+15 PARA BITE
+16 DARK PRESS
+17 PULSE REEF
+18 CHORD TIDE
+19 DUB BLOOM
+20 CORAL SNAP
+21 HYPER GLOW
+22 LADDER DUSK
+23 PARA WARP
+24 SUB PETAL
+25 DARK WAVE
+26 REEF CHORD
+27 PULSE DUSK
+28 DUB LAGOON
+29 TIDAL BITE
+30 HYPER MIST
+31 LADDER SURF
+32 PARA TIDE
+E / ANALOG LIVE
+01 HYPER MATRIX
+02 PINK LADDER
+03 ACID ORBIT
+04 PARA NINETY
+05 WAREHOUSE 93
+06 AQUA CHORD
+07 DARK MATTER
+08 PULSE RITUAL
+09 GLASS LADDER
+10 JUNGLE CIRCUIT
+11 RUSH HARMONY
+12 DUB SIGNAL
+13 STROBE CHORD
+14 PHASE STAB
+15 ORBITAL FIFTH
+16 RAVE ASCENT
+F / BASS LIVE
+01 REESE 93
+02 DEEP SUB
+03 ACID LINE
+04 PULSE BASS
+05 DARK REESE
+06 SUB PRESSURE
+07 TWIN SAW
+08 BASS ORBIT
+09 HOLLOW BASS
+10 WAREHOUSE SUB
+11 RIPPLE ACID
+12 PIRATE BASS
+13 VOLTAGE LOW
+14 DUB SUB
+15 PINK REESE
+16 AQUA BASS
+V1.2.0 / HARDWARE-TESTED BETA
+ROSS FADER // RAVE 93
+07 / INSTALLATION & RECOVERY
+Install & recover safely
+V1.2.0 / HARDWARE-TESTED BETA
+08 / 08
+Public beta: hardware tested on the original FM-1 flash variant 0x856014. Newer 0xB36014 is accepted in code
+but not physically tested. Firmware switching may erase saved projects. Save your work with an appropriate
+backup tool; keep a known-good firmware file. Browser installer is not a flash backup tool.
+Install via the browser
+Use Chrome/Edge, connect directly with a USB data cable, close other MIDI apps and press Check on the Install
+tab. Confirm the package is v1.2.0, install, wait for restart and verify FM-1_432. Never disconnect power or USB
+while writing. The 10 hardware feature checks and installation from V15 and Felucca passed (developer-reported).
+Restore official V15
+Download the exact M-VAVE V15 recovery file (FM-1_015.fwsc) from the manufacturer repository. The current
+general official download may serve V16 instead. In Rescue, select V15 and only proceed after the file check
+accepts it. Check for FM-1_015 after restart.
+If verification stops before writing: check that RAVE 93 still runs. A direct V15 return initially refused the
+boot-area check on our test unit. Install Felucca v1.8.5 as another firmware and verify FM-1_918, then restore V15.
+This route worked, and a later direct RAVE 93 to V15 restoration also succeeded. Do not bypass safety checks.
+If installation is interrupted
+If the device is already in update mode, resume only with the exact intended verified package. If it will not boot,
+FOMA USB RESCUE is entered by holding OCT- during power-on. See the Rescue tab. Deliberate power-loss
+testing was not performed; if even USB rescue is unavailable consult FM-1-transporter / boot-ROM recovery
+documentation.
+Firmware verification
+rave93-1.2.0.fwsc | FM-1_432
+SHA-256 of the developer-tested release candidate:
+7734576BAFC6CD8EAFB03CA4B71F9CDBF36F3385FD88220A2552B528D737341F
+By Ross Fader, AI-assisted development with ChatGPT, built on FOMA, Felucca (Leo Kuroshita / Hügelton Instruments),
+SLOOP and Dinghy. GPL-3.0-only; upstream notices retained. No warranty. Independent project, not made or endorsed by
+M-VAVE.
+Source / releases | Emulator / installer | Ross Fader Music | Buy music

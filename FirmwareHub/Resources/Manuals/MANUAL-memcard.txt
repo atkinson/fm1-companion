@@ -1,0 +1,159 @@
+Source: https://alb-bis.github.io/MemCard/cheatsheet.html
+Firmware: MemCard (memcard)
+Licence: GPL-3.0
+
+MemCard: cheat sheet
+
+MEMCARD
+
+Cheat sheet for the M-VAVE FM-1 firmware. Dreamy PS1-style pads and light breaks, atmospheric and soft.
+
+Start
+
+PLAY
+Start and stop.
+
+HOME
+Cycles BREAK (at power-on), PAD & KEYS, BASS.
+
+K1-K4
+Break level, pad level, space, BPM.
+
+PRESETS
+BREAK: the break (a menu; while playing it comes in with a fill at the next bar line). PAD & KEYS: a pad or a Key voice.
+
+ALGORITHM
+Break variations: 0 is as recorded, higher takes more pieces from farther away and plays some backwards.
+
+SAVE
+Keeps steps, tracker, bass line, loop, voice, ARP and mix over power-off.
+
+GLO
+A four-page guide, then the CPU figures. GLO turns the page, HOME leaves.
+
+BREAK
+
+White keys
+16 slices. Hold one: K1 length, K2 pitch, K3 mode (loop, ping-pong, reverse, one shot), K4 decay.
+
+Black keys
+Effects and voices, one-shots, one per key. A second press stops the sound.
+
+Fills
+SELECT asks for one of five one-bar fills, played from the next bar on the same break.
+
+PAD & KEYS
+
+White keys
+Play the chord of the key's own note (Bb on the B key: D minor). With a Key voice: the single note.
+
+SELECT
+Chord type: m7 (the start), M7, m9, M9, 7, 9, sus2, sus4, add9, m11, 6, m, maj.
+
+OCT - / +
+Pad octave, -1 to +1.
+
+ARP, on a pad
+HOLD: a chord stays on after its key. Its own key, or ARP again, lets it go.
+
+ARP, on a Key
+Arpeggiator, up and down: once ARP 8, twice ARP 16, three times ARP 32, again off.
+
+Voices
+Pads: Cloud, Moss, Lagoon, Breeze, Ocean, Mist, Dune, Cascade, Moon, Meadow, Snow, River, Rain, Lumi. Keys: Felt, Aurora, Halo, Mirage, Lullaby, Grand.
+
+BASS
+
+PRESETS
+One of five lines of the break: STRAIGHT hits with the kick; DEEP, SYNCO, ROLL and BOUNCE follow the chord.
+
+K2
+Bass volume.
+
+White keys
+Its chords.
+
+Key lights
+The notes the bass plays.
+
+REC
+
+Press
+Counts one bar in on the gems, then records what you play into a 2-bar loop. Again: stop.
+
+SEL + REC
+Undoes the last take. Once more: empties the loop.
+
+Layers
+A recorded chord keeps the pad it was played with. Recording over it with another pad adds a layer.
+
+SEQ
+
+SEQ
+Pad steps. SEQ again starts and stops the sequence (off by default; PLAY stops it).
+
+In SEQ
+Black keys 1-4 pick a step, white keys put a chord in it, SELECT sets its type, REC clears it. HOME leaves.
+
+SEL alone: tracker
+
+Rows
+Two bars in 32 rows, played again at every step. SELECT picks the row.
+
+K1
+Writes the break's slice (S0..SF).
+
+K2
+Bass note, in semitones from the chord's root.
+
+K3
+Pad chord, in degrees from the step's chord.
+
+K4
+Tempo.
+
+REC
+Clears the row. SEL or HOME leaves.
+
+ENV, LFO, EDIT
+
+ENV
+The pad's shape: K1 attack, K2 release, K3 tone, K4 pump (how much it ducks under the break). 50 is as the preset.
+
+LFO
+The pad's movement: K1 wobble, K2 tremolo, K3 rate, K4 sweep (0 is off).
+
+EDIT
+EQ. SELECT picks BREAK, PAD, BASS, FX or ALL. K1 low, K2 mid, K3 high. 50 is flat.
+
+SEL + K1-K4
+DJ filter of the break, DJ filter of the pads (middle off, left low-pass, right high-pass), colour, motion.
+
+FX
+
+Keys
+26 effects and CLEAR. A tap latches, a hold is momentary.
+
+SELECT
+BREAK, PAD, BASS, FX (the black keys' sounds) or ALL.
+
+K1-K4
+Chorus, reverb, delay and drive amounts.
+
+Order
+Chorus, flanger, phaser, drive, crush, reverb, delay, lowpass, hipass, gate 8, gate 16, pump, tremolo, autopan, vibrato, wah, sweep, freeze, cymbal, radio, roll 8, roll 16, reverse, tape stop, gate 3, mute.
+
+Good to know
+
+Breaks
+The break changes only the sound of the break. Chord steps, tracker, bass line, tempo and space stay yours across breaks.
+
+Tempo
+Changing it never changes the pitch of the break.
+
+Your breaks
+6 slots of up to 3.3 s, loaded over USB with the page in web/ (Chrome or Edge, with playback stopped).
+
+MemCard by alb:bis, built on fm1-base.
+
+github.com/alb-bis/memcard

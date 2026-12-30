@@ -1,0 +1,229 @@
+Source: https://cindulasai.github.io/fm1-composer/cheat.html
+Firmware: COMPOSER (composer)
+Licence: GPL-3.0
+
+COMPOSER cheat sheet
+
+COMPOSER
+for the M-VAVE FM-1 — cheat sheet
+
+On the FM-1,
+hold HOME
+on any screen for the same list, for that screen. First song: press SAVE, then PLAY.
+
+NEW SONG
+SAVE in LIBRARY. Compose a song.
+PLAY
+Compose it
+SELECT
+Style
+OCT - / +
+Key and mood
+SEQ
+Loop song evolve
+GLO
+Surprise me
+KNOB3
+Length
+KNOB2
+Tempo
+KNOB1
+How many parts
+KNOB4
+Pick a part
+PRESETS
+Its sound type
+ALGORITHM
+The sound
+REC
+Play your idea
+HOME
+Back
+PLAYER
+A song playing. Change it, play along, add parts.
+PLAY
+Play / stop
++ NEW PART
+Select, then a key
+ARP
+Play the keys
+SAVE
+Save, hold: a copy
+ENV
+Compose again (a song composed here)
+GLO
+New take of part (outside recording)
+HOLD SEQ
+Evolve on / off
+SEQ
+Loop the section
+SELECT
+Pick a part
+TAP SEL
+Mute / unmute part
+PRESETS
+Sound type
+ALGORITHM
+The sound
+WHITE KEYS
+Mute a part
+SEL + WHITE
+Solo a part
+BLACK KEYS
+Fill break build
+KNOB2
+Tempo
+KNOB3
+Voice
+KNOB4
+Glide, evolve mood
+FX 5 TIMES
+Morph the song
+REC
+Record
+GLO
+Rec: add / replace (recording or count-in)
+EDIT
+Edit notes
+LFO
+Steps
+FX
+Mix
+OCT - / +
+Section page
+SEL + OCT-
+Drop a part
+KNOB1
+Pick a part
+HOME
+Library
+PLAYER with KEYS on
+ARP turns the keys into an instrument.
+KEYS
+Play notes
+ARP
+Keys off
+ENV
+Chord, follow
+KNOB3
+Scale
+KNOB4
+Root
+OCT - / +
+Octave
+PLAY
+Play / stop
+REC
+Record
+PRESETS
+Type; in rec: grid
+SELECT
+Pick a part
+ALGORITHM
+The sound
+SAVE
+Save this song
+TAP SEL
+Mute / unmute part
+GLO
+New take of part (outside recording)
+GLO
+Rec: add / replace (recording or count-in)
+KNOB2
+Tempo
+HOME
+Library
+LIBRARY
+Your songs.
+SELECT
+Pick a song
+PLAY
+Open and play
+SAVE
+New song
+ALGORITHM
+Page up / down
+ARP
+Add to the set
+SEQ
+Play the set
+GLO
+Clear the set
+FX
+Delete the song
+REC
+MIDI out on / off
+FX: MIX, EFFECTS, FILTER, ADSR, SONG
+FX in PLAYER. FX again turns the page.
+KEYS
+Hear the part
+KNOB1-4
+Set this page
+FX
+Next page
+SELECT
+Next channel
+ADSR PAGE
+Shape each note
+TAP SEL
+Mute / unmute part
+PRESETS
+Groove (song)
+SAVE
+Save this song
+HOME
+Back
+EDIT
+EDIT in PLAYER. Notes on a grid.
+KEYS
+Add / drop a note
+SELECT
+Move the cursor
+KNOB1
+Grid
+KNOB2
+Note length
+KNOB3
+Velocity
+OCT - / +
+Octave
+FX
+Undo
+HOLD EDIT
+Shift, transpose
+PRESETS
+Sound
+PLAY
+Play / stop
+SAVE
+Save this song
+HOME
+Back
+STEPS
+LFO in PLAYER. A step sequencer.
+KEYS
+Add / drop a note
+SELECT
+Pick a step
+KNOB1
+Pick a part
+KNOB2
+Note length
+KNOB3
+Velocity
+KNOB4
+Loop length
+ALGORITHM
+Swing
+ENV
+Slide
+FX
+Undo
+SEQ
+Loop the section
+OCT - / +
+Octave
+PRESETS
+Sound
+HOME
+Back

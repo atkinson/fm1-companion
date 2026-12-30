@@ -1,0 +1,6 @@
+Source: https://thebigbeat.app/bb-bob/manual.html
+Firmware: BB-BOB (bbbob)
+Licence: GPL-3.0
+
+BB-BOB guide
+The BB-BOB guide

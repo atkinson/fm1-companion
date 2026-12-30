@@ -1,0 +1,211 @@
+Source: https://flexor-r.github.io/loaf-breaker/start/
+Firmware: LOAF BREAKER (loafbreaker)
+Licence: MPL-2.0
+
+LOAF BREAKER · Start in 5 minutes
+
+VST
+Firmware
+Sounds
+Tools
+Manual
+Install
+Start in 5 minutes
+The manual
+Control map
+What moved
+
+Start in 5 minutes
+Your first five minutes
+
+LOAF BREAKER is on your FM-1?
+Eight things, in this order, and you can play it.
+Turn anything you like: GLO,
+RESET puts each thing back as it came, one kick or the whole FM-1.
+
+Press PLAY
+
+The break plays, alone: a new FM-1 has twenty kicks, six breaks and eight drops ready, and no pattern written. The patterns
+are yours to make, in four steps from here.
+
+SELECT
+is the tempo. PLAY again stops.
+
+Another break
+
+HOME
+, then
+ALGORITHM
+: the header says which break is next, and it comes in at the end of the loop,
+without a gap.
+OCT−
+and
+OCT+
+pitch it.
+
+Six are in the FM-1. Your own go in from
+the site's BREAKS page
+, one cable, no
+software.
+
+Hold a slice and bend it
+
+The 16 white keys are the break's 16 slices. Tap one to play it;
+hold one and it loops
+, and while you hold
+it
+K1
+is its LENGTH,
+K2
+its PITCH,
+K3
+its MODE,
+K4
+its DECAY.
+
+Then a black key on top. The first three, R8 R16 R32, roll it. The black keys are effects, for as long as you hold
+them, and K1–K4 are the settings of the one under your finger.
+
+Your first pattern
+
+SEQ
+, while it plays: the kick's row is in hand. Turn
+K1 HITS
+up to 4 and there is a kick on each beat.
+The white keys are its 16 steps: press one, a kick more, or one less.
+
+SELECT
+goes to the snare's own page, the hat's, the clap's, the break's. On PATTERN, where they are all together,
+
+ALGORITHM
+walks the rows up to
+P
+, on top, where
+K1
+is the
+pattern's own kick and
+K2
+its own break. It brings them in with it each time it plays.
+
+Another kick, a dirtier one
+
+EDIT
+opens the kick you hear, drawn large, and
+PRESETS
+goes through your twenty. Then
+
+ALGORITHM
+, one click, to
+MAKE
+:
+K2 DIRT
+puts another dirt on it,
+K1 BASE
+another body under
+it, and
+K4
+throws the dice.
+
+From any page:
+SEL held + PRESETS
+is the next kick. Want some of its settings at hand everywhere?
+ARP › KNOBS
+
+gives
+SEL held + K1 K2 K3 K4
+the four you choose.
+
+Drop it
+
+HOME
+, then
+SEL held + ENV
+: the drums roll, a filter climbs, and it drops at the end of
+the loop. On
+SEQ
+,
+PRESETS
+goes to P2, empty: write another rhythm there and the drop lands on it.
+
+Turn PRESETS while it builds
+to land on another one.
+
+It works from any page. Eight drops are ready:
+ENV
+shows the one in hand, and there PRESETS picks another.
+
+Two patterns in a chain
+
+ENV
+again is
+CHAIN
+: patterns one after the other.
+K2
+is the step and
+K3
+its pattern: P1, P1,
+P1, P2. Four steps or eight, and it plays.
+K4 THEN
+is what comes after the last one.
+
+To hear it, turn
+PRESETS
+to the left, past P1: the chains are there.
+
+SAVE
+
+SAVE
+keeps everything: the kicks, the patterns, the chains, the drops, every setting. Its light says there is
+something to keep.
+
+A new FM-1 also saves by itself, twenty seconds after you stop (GLO, SETUP, K3 AUTO SAVE).
+
+Three things to remember
+
+SELECT, ALGORITHM, PRESETS.
+On HOME they are the tempo, the break and the pattern. Elsewhere SELECT walks the tabs on top of the screen, ALGORITHM what is under them, PRESETS picks
+a ready one, or the pattern.
+
+SEL.
+Tap it alone and the screen says what SEL does where you are. Hold it for the second job of a button or a
+knob; press it twice and it stays, both hands free.
+
+The top line.
+As a page opens it says what the page is for. A new FM-1 offers its tutorial at the first start;
+GLO, SETUP, K4 TUTORIAL starts it again, SEL + GLO leaves it.
+
+Only here for the break?
+
+Press
+KIL
+, the last black key: the kick is off, the break goes on; pressed again, the kick is back. To hear the break as
+it was recorded:
+HOME
+,
+BRK SEQ
+, PRESETS to the left to THE BREAK. Then chop it on the white keys: the screen shows what each one holds.
+
+And if chopping a break is all you want from your FM-1, get
+
+CHOPPAH
+, by Laurens Profittlich. LOAF BREAKER is built on it. It does
+that one thing, on the same FM-1, and it is free.
+
+You had LOAF BREAKER before?
+
+Your kicks, your patterns and your settings are where you left them, and so are your keys. The pages have moved:
+
+What moved
+finds the old one by its name.
+
+Read the manual
+The control map
+Try it in your browser
+
+LOAF BREAKER by FLEXOR · built on CHOPPAH
+
+Manual
+Install
+VST
+
+Source

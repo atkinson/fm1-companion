@@ -1,0 +1,481 @@
+Source: https://github.com/2benten3/stampf#readme
+Firmware: STAMPF (stampf)
+Licence: GPL-3.0
+
+GitHub - 2benten3/stampf · GitHub
+
+Skip to content
+
+Navigation Menu
+Sign in
+Products
+Platform
+GitHub
+Repository hosting, code review, and collaboration
+Copilot
+AI coding agent for tasks, projects, and automated work
+Build & Ship
+Actions
+CI/CD and automation
+Code Quality
+Quality analysis, fixes, and enforcement
+Codespaces
+Cloud development environments
+Secure
+Code Security
+Vulnerability detection and remediation
+Secret Protection
+Secret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+Changelog
+Your source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Small and medium teams
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced Security
+Enterprise-grade code security
+Copilot for business
+Enterprise-grade AI features
+Premium Support
+Enterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub Universe
+The event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search
+/
+Sign in
+Sign up
+Appearance settings
+
+You signed in with another tab or window.
+Reload
+to refresh your session.
+
+You signed out in another tab or window.
+Reload
+to refresh your session.
+
+You switched accounts on another tab or window.
+Reload
+to refresh your session.
+
+Dismiss alert
+
+2benten3
+stampf
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+More
+items
+
+stampf
+Public
+Notifications
+You must be signed in to change notification settings
+Fork
+0
+(
+0
+)
+Star
+2
+(
+2
+)
+You must be signed in to star a repository
+About
+No description, website, or topics provided.
+Resources
+Readme
+GPL-3.0 license
+Activity
+Stars
+2
+stars
+Watchers
+0
+watching
+Forks
+0
+forks
+Report repository
+main
+Branches
+Tags
+Go to file
+Code
+Open more actions menu
+Latest commit
+
+History
+14 Commits
+14 Commits
+Folders and files
+Name
+Name
+Last commit message
+Last commit date
+.github/
+workflows
+.github/
+workflows
+
+docs
+docs
+
+modules/
+stampf
+modules/
+stampf
+
+sim
+sim
+
+tests
+tests
+
+tools
+tools
+
+.gitignore
+.gitignore
+
+LICENSE
+LICENSE
+
+README.md
+README.md
+
+fmhub.json
+fmhub.json
+
+View all files
+Repository files navigation
+README
+GPL-3.0 license
+More
+items
+STAMPF
+
+A groovebox for the
+M-VAVE FM-1
+, made for tekno and tribe.
+
+Ten tracks, a 16-step sequencer and patterns up to 8 bars long, so a loop can actually go somewhere. Every sound is
+synthesized on the FM-1 itself, no samples: four kicks from a long 808 boom to the overdriven 909 of hardcore, acid
+lines with slide and accent, reese and hoover basses, and drones, rumble and choir voices for the dark, slow stuff.
+
+The best part is the PERF key. Hold it and the selected track retriggers, from 1/4 down to 1/64, or the whole mix goes
+through distortion, a bitcrusher, a filter sweep, a dub echo or a reverb wash. Let go and everything snaps back.
+
+10 tracks, 16 steps, 1 to 8 bars, 16 patterns
+
+32 engines (list below)
+
+Per step: note, velocity, chance, ratchet, slide
+
+Per track: EQ, filter, LFO, pan, drive, delay and reverb send, arpeggiator
+
+PERF key: retrigger (7 speeds, triplets included), distort, crush, high-pass, low-pass, dub, wash
+
+Mute and solo, DJ filter, MIDI in and out with clock sync
+
+SPEAKER mode for the built-in speaker
+
+A CPU guard: if the chip ever runs short, the quietest sound fades for a moment instead of the music stopping
+
+Try it in the browser first: download
+stampf-simulator.html
+from the
+
+release
+and open it.
+
+Built on
+fm1-dock
+by Joakim Eriksson.
+
+Install
+
+As a module
+(keeps fm1-dock and its other synths):
+
+Download
+stampf.dock
+.
+
+Connect the FM-1 by USB and open Chrome.
+
+Once only: go to
+fm1-dock install
+, click
+Connect over USB
+, then
+Install fm1-dock
+.
+
+Go to the
+fm1-dock console
+, click
+Connect
+, then under
+Deploy a module
+click
+Choose .dock…
+and pick
+stampf.dock
+.
+
+STAMPF starts by itself. Press
+PLAY
+.
+
+As its own firmware:
+flash
+stampf-X.Y.fwsc
+from the
+release
+
+with the
+fm1-dock installer
+.
+
+Your first beat
+
+Turn
+PRESETS
+to P02. It's empty.
+
+Black key 1
+is the kick. Press white keys 1, 5, 9 and 13.
+
+Black key 3
+is the hat. Press white keys 3, 7, 11 and 15.
+
+Black key 6
+is the acid. Set a few steps, then hold a step and turn knob 1 for its note, knob 4 for slide.
+
+Turn
+ALGORITHM
+to give a track another engine, for example a DRONE on track 8.
+
+GLO
+, knob 3: set the bars to 4.
+OCT − / +
+moves between the bars.
+
+Hold
+PERF
+(black key 11) for a retrigger. While you hold it, knob 2 sets the speed and knob 1 picks another effect.
+
+Press
+SAVE
+twice, or it's gone when you switch off.
+
+Controls
+
+Control
+
+Does
+
+White keys
+
+Steps 1–16. Hold a step + knobs: note, velocity, chance, ratchet / slide
+
+Black keys 1–10
+
+Select track
+
+Black key 11 (PERF)
+
+Hold: retrigger or a momentary effect (distort, crush, high-pass, low-pass, dub, wash). While held, knobs 1–4 = mode, rate, amount, track/all
+
+OCT − / +
+
+Previous / next bar
+
+SELECT
+
+Track
+
+PRESETS
+
+Pattern
+
+ALGORITHM
+
+Engine of the track
+
+KNOB 1–4
+
+Sound
+
+EDIT
+
+More pages: level/drive/delay/reverb · EQ (low, mid, mid freq, high) · filter (LP/HP/BP), cutoff, reso, pan
+
+LFO
+
+LFO of the track (targets: knobs 1–4, pitch, level, cutoff, pan)
+
+FX
+
+Filter, delay, reverb, master
+
+GLO
+
+Tempo, swing, bars, sync, MIDI
+
+SCL
+
+Once: mute, twice: solo (white keys 1–10)
+
+ARP
+
+Keyboard; press again for the arpeggiator
+
+ENV
+
+Tools: clear, copy, random, double, tap tempo
+
+SAVE
+
+Press twice to save
+
+Engines
+
+32 engines, in the order ALGORITHM steps through them:
+
+Kicks: KICK, KICK808, KICK909, 909 DIST (the overdriven 909 kick of gabber and hardcore)
+
+Snares: SNARE, CLAP, RIM
+
+Hats: HAT, SHAKER, CYMBAL
+
+Percussion: TOM, TABLA, PERC, COWBELL
+
+Bass: SUB, ACID, ACID SQ, REESE, FM BASS
+
+Synths: STAB, HOOVER, MALLET, BLEEP, ZAP
+
+Noise and atmosphere: NOISE, WIND, DRONE, RUMBLE, VOX, METAL, IMPACT, BITS
+
+The FM-1's own speaker
+
+GLO → EDIT → SPEAKER ON, when you play on the built-in speaker: below ~220 Hz it cannot play and only rattles, so that
+part is taken out and comes back as its overtones (after Hortator's BASS+), and the rest plays louder, up to full scale,
+through a gentle limiter. OFF for headphones and line out (the default).
+
+GLO → EDIT also shows the CPU peak. Saved sets from v1 still load.
+
+Back to the factory firmware
+
+Use
+M-VAVE's updater
+. If the FM-1 doesn't start, hold
+OCT −
+while switching it on.
+
+License
+
+GPL-3.0, like fm1-dock. Not affiliated with M-VAVE or Korg.
+
+About
+No description, website, or topics provided.
+Resources
+Readme
+GPL-3.0 license
+Activity
+Stars
+2
+stars
+Watchers
+0
+watching
+Forks
+0
+forks
+Report repository
+Releases
+Packages
+Contributors
+Languages
+
+Footer
+
+© 2026 GitHub, Inc.
+
+Footer navigation
+
+Terms
+
+Privacy
+
+Security
+
+Status
+
+Community
+
+Docs
+
+Contact
+
+Manage cookies
+
+Do not share my personal information
+
+You can’t perform that action at this time.

@@ -1,0 +1,154 @@
+Source: https://mikepodolak.github.io/IDMachine/cheat/IDMachine_PULSE_cheatsheet.pdf
+Firmware: IDMachine PULSE (idmachinepulse)
+Licence: Not stated
+
+IDMachine_PULSE Cheatsheet for the M-VAVE FM-1. An IDM groovebox: eight tracks, each a ring. 0.37 ·  1/2
+Encoders, the same everywhere
+SELECT Turns the page
+ALGO Picks the track (T1–T8)
+PRESET Picks its sound. With SEL : a family at a time
+K1 – K4 Whatever the page shows
+Buttons
+HOME The whole machine
+SEQ The track's pattern
+EDIT The track's sound. SEL  here solos the track
+ENV Envelope, filter, EQ, pan
+LFO Two LFOs per track, then GEN
+ARP Straight to GEN
+FX Sends, delay, reverb, PUNCH
+GLO Songs, MIDI, audio, CPU, user sounds, help
+PLAY Start, stop
+REC Records PUNCH (in song mode, over the song)
+SAVE Keeps everything. With SEL : the sound, as a user
+sound
+OCT- OCT+ Undo, redo the last edit
+Patterns
+Hold HOME  + key That pattern next (A1–D4), at the bar's end
+SEL + HOME  + key Copies this pattern there
+Top right A1 playing; A1>B2: B2 next
+Kept per pattern
+Everything on a track, except its level, mute and solo: those are the
+same in every pattern.
+Every page, and its K1 ·  K2 ·  K3 ·  K4
+HOME Orbits DENSITY ·  GROOVE ·  MUTATE ·  FILTER The whole song. Keys play the track
+Clock TEMPO ·  SWING ·  TUNE ·  VOLUME
+Mixer FOUR TRACKS' LEVELS Keys mute, SEL +key solos. Meters live
+Chance DEPTH ·  WHAT ·  WHO ·  DRIFT A key rolls, SEL  undoes
+Song CURSOR ·  PATTERN ·  REPEATS ·  LENGTH See page 2
+SEQ Pattern STEPS ·  FILL ·  ROTATE ·  WARP White keys are the steps
+Motion SPEED ·  TURN ·  CHANCE ·  SNAP Speed from 1/4 to 4 turns a bar
+EDIT Sound THE ENGINE'S FOUR KNOBS FM DRUM: 3 more pages, 16 in all
+Trig PITCH ·  VOLUME ·  CHANCE ·  RATCHET A key sets the pitch
+Time CONDITION ·  OFFSET ·  TRIGGER ·  RAMP TRIGGER: CUT T1–T8 chokes a track
+FX DLY SND ·  REV SND ·  PAN ·  BITS
+ENV Amp ATTACK ·  HOLD ·  DECAY ·  ENV>FILT Decay off: the sound's own
+Filter TYPE ·  CUTOFF ·  RESO ·  DRIVE Off, LP, HP, BP
+EQ LOW ·  MID ·  HIGH ·  MID FREQ ±12 dB; all at 0 is off
+Pan PAN ·  WIDTH
+LFO LFO 1, 2 SHAPE ·  RATE ·  DEPTH ·  DEST SEL : free, retrig, once
+GEN LOCK ·  LENGTH ·  DEST ·  RANGE See page 2
+FX Send DELAY ·  REVERB ·  BITS ·  RATE The track's sends and crush
+Delay TIME ·  FEEDBACK ·  TONE ·  SPREAD
+Reverb SIZE ·  DECAY ·  DAMP ·  DLY>REV
+Punch SWEEP ·  RESO ·  CRUSH ·  THROW FB See page 2
+GLO Songs K2 ROLLS A NAME ·  K3 K4 SPELL Keys 1–3: load, save, clear
+MIDI CLOCK ·  NOTE IN ·  NOTE OUT ·  PUNCH IN Clock off, out or in
+CPU — Each track's cost, worst moment held
+User K1 SLOT ·  K3 K4 SPELL Keys 1–3: load, keep, clear
+mikepodolak.github.io/IDMachine Help is on the instrument too: GLO, then SELECT past the last page.
+IDMachine_PULSE Steps, songs, GEN, CHOP and PUNCH. 0.37 ·  2/2
+Steps (in SEQ)
+Key Toggles a step
+Hold key + PRESET Locks that step to another
+sound (turn back to clear)
+Hold key + EDIT Edits that step alone: its own
+Sound, Trig, Time and FX
+…then SEL Clears its knobs; again, its
+sound lock. SEL + EDIT
+wipes it
+Hold key + key Copies the step there
+SEL  + key Pastes the step held last
+Ring, dot A ringed step plays another
+sound; a dot has its own
+settings
+Sounds
+104 presets 13 families of 8, from three engines:
+classic voices, FM DRUM, NOISE2.
+Every one editable
+User 32 slots between GRAINS and
+KICKS. SEL + SAVE  keeps a sound;
+name it in GLO User
+LFO destinations
+The sound's knobs (FM DRUM: all 16), pitch, volume,
+chance, cutoff, reso, drive, attack, decay, ENV>F, the
+EQ, warp, the ring's steps, fill and speed, pan, width,
+the sends, bits, rate, GEN's lock and range. Rate: 16
+bars to 1/32, or Hz.
+Songs (HOME, last page)
+Key Writes that pattern at the cursor
+SEL  + key Inserts it at the cursor
+K1 · K2 Cursor, pattern
+K3 · K4 Repeats, length (up to 32 entries)
+SEL +K4 Right copies, left cuts
+SEL Song mode on, off
+PLAY Runs the chain, looped; from the
+cursor on this page
+GEN (LFO, page 3, or ARP)
+LOCK 127 loops what it wrote; 0 is new each
+time; between, it slips
+LENGTH The register, 2–16 steps
+DEST Hits, order (GEN picks the step), pitch,
+sound, volume, or a sound knob
+RANGE How far it reaches
+SEL  + key Prints what GEN plays to that pattern
+CHOP (GEN page, playing)
+Hold 1 key Jumps the beat there, plays on from it
+Hold 2+ Loops between the outer two
+Let go Back in time, as if nothing happened
+PUNCH (FX, page 4)
+Hold the white keys.
+1/8
+repeat
+1/16
+repeat
+1/32
+repeat
+1/64
+repeat
+STOP
+tape stop
+LP
+sweep
+HP
+sweep
+CRUSH
+bits
+THROW
+into the delay
+WASH
+into the reverb
+REVRS
+last 1/8 back
+GATE
+1/16 gate
+OCT DN
+half speed
+OCT UP
+double speed
+WOBBL
+LP each 1/8
+ROLL
+1/8 to 1/64
+Several at once They stack
+REC Records them into the pattern's lane; in
+song mode, over the whole song
+MIDI PUNCH IN (GLO MIDI) plays them from
+pads
+MIDI and USB
+Clock Out, or in from another box
+Notes In plays the tracks; out sends each track's hits
+USB audio The FM-1's output, straight into a computer
+Backup Patterns, songs, settings and user sounds, from
+the browser:
+mikepodolak.github.io/IDMachine/pulse/backup/
+Free and open source · github.com/mikepodolak/IDMachine CPU spikes? GLO, CPU shows which track and setting.

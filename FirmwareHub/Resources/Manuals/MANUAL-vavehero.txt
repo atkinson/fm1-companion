@@ -1,0 +1,259 @@
+Source: https://joakimskurk.github.io/fm1vavehero/cheat.html
+Firmware: VaveHero (vavehero)
+Licence: GPL-3.0
+
+VaveHero cheat sheet
+
+Cheat sheet
+VaveHero on the M-VAVE FM-1: the keys, the buttons, the scoring.
+
+Home
+·
+Install
+·
+My songs
+·
+How to play
+·
+Play it in the browser
+
+The keys
+
+The eight lanes
+are the white keys C4 to C5, left to right.
+
+SPREAD
+(GLO): every other white key, F3 to F5, for big fingers.
+
+The key LEDs
+show the lanes' keys and light up the notes coming next.
+KNOB 1
+on the
+song list moves the eight keys up to 4 white keys left or right (KEYS). On EASY any octave of the right note counts;
+from MED on the octave must be right too, so press OCT− or OCT+ when the song changes octave.
+
+Buttons and knobs
+
+Title screen
+
+PLAY
+The song list.
+
+FX
+A demo: the game plays itself. PLAY or HOME ends it.
+
+Results
+
+PLAY
+The same song again.
+
+HOME
+The song list.
+
+FREE SOLO
+
+Any key
+Where the highway lights up, every key is yours: play what you like. Nothing is judged.
+
+Your own songs
+
+Swap
+Any song for your own MIDI file, the built-in ones too: leave the FM-1 on its song list, open
+
+joakimskurk.github.io/fm1vavehero
+in Chrome or Edge and press Connect.
+
+Change
+Take songs out, put them back, move them up and down. Room for 18 of your own.
+
+Song list
+
+SELECT
+Pick a song, each at its own level. Yours are violet; the last is MIDI MODE.
+
+PLAY
+Start. A bar of hi-hat counts you in.
+
+KNOB 1
+KEYS: move the lanes' keys, up to 4 white keys either way.
+
+KNOB 2
+TONE: your sound. SONG, SYN LEAD, BELL EP, BRASS, GLASS, FUZZ.
+
+KNOB 3
+SPEED, 50 to 100 %. Below 100 % is PRACTICE: the result is not kept.
+
+KNOB 4
+MIX: you and the band.
+
+ALGORITHM
+GRIT: how dirty the sound is.
+
+GLO
+SPREAD on or off.
+
+SEQ
+AUTO: the song plays itself (not kept).
+
+HOME
+Back to the title screen.
+
+In a song
+
+White keys
+Play the notes as they reach the line. The buttons on the line light up as you press.
+
+OCT− OCT+
+When the song changes octave.
+
+FX
+OP BOOST, when all six OPs are lit.
+
+PLAY
+Pause, and on again.
+
+HOME
+Quit the song.
+
+KNOB 2
+TONE.
+
+KNOB 3
+NOTE SPEED: 0.75×, 1×, 1.25× or 1.5×.
+
+KNOB 4
+MIX.
+
+GLO
+SPREAD on or off, in the middle of a song too.
+
+MIDI MODE
+
+MIDI
+The FM-1 as a sound module for your DAW: a part on each channel. The keys play channel 1 and send it out.
+
+OCT− OCT+
+The keys' octave.
+
+HOME
+Back to the song list.
+
+Scoring
+
+PERFECT
+within 35 ms · 100
+
+GREAT
+within 70 ms · 70
+
+GOOD
+within 110 ms · 40
+
+MISS
+not played in time
+
+Combo
+
+×2 ×3 ×4
+Points times 2 from a combo of 10, 3 from 20, 4 from 30.
+
+Miss
+A miss or a wrong key ends the combo.
+
+Holds
+Keep a long note down to its end: up to 50 more.
+
+OCT
+An octave change on time (within 220 ms): 50, and the combo goes on.
+
+OP BOOST
+
+OPs
+Play a marked phrase without a miss: two of the six OPs light up.
+
+FX
+All six lit: press FX for 16 beats of double points.
+
+Grade
+
+Accuracy
+PERFECT and OCT count 100 %, GREAT 70 %, GOOD 40 %.
+
+Best
+Kept for each song, at 100 % speed and without AUTO.
+
+S
+97 %
+A
+90 %
+B
+80 %
+C
+70 %
+D
+below
+
+In the browser
+
+A
+
+S
+
+D
+
+F
+
+G
+
+H
+
+J
+
+K
+The eight lanes. A MIDI keyboard works too, in Chrome and Edge.
+
+Z
+
+X
+OCT− and OCT+.
+
+Space
+FX.
+
+Enter
+
+Esc
+PLAY and HOME.
+
+↑
+
+↓
+
+←
+
+→
+SELECT, and KNOB 1 (KEYS).
+
+1
+–
+6
+KNOB 2, 3 and 4, down and up.
+
+Q
+
+W
+
+M
+GLO (SPREAD), SEQ (AUTO), MIDI MODE.
+
+VaveHero is free firmware under the GPL-3.0, not made by M-VAVE.
+
+Install it
+·
+Play it in the browser
+·
+
+GitHub
+·
+
+The Firmware Hub

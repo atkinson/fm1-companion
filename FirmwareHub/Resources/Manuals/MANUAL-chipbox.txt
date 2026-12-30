@@ -1,0 +1,178 @@
+Source: https://ihavenocluewhatimdoing.com/chipbox/cheatsheet/
+Firmware: Chipbox (chipbox)
+Licence: GPL-3.0
+
+Cheat sheet · Chipbox
+
+Chipbox
+CHEAT SHEET
+
+v1.7.0-signatureshowcase
+
+Install
+Play online
+Tutorials
+Manual
+Projects
+Cheat sheet
+Download
+Source
+
+RACK
+CHIP
+SONG
+STEP
+FX
+
+HOME
+Next view. Hold: projects
+Next view. Hold: projects
+Next view. Hold: projects
+Done (back to the RACK)
+Leave
+SEQ
+Step entry for this channel
+Step entry for this channel
+·
+Done
+·
+REC
+Record. Again: stop
+Record. Again: stop
+·
+·
+·
+PLAY
+Play on from this page. Hold: loop the page
+Loop the page
+Play the song
+Loop the page
+Play, stop
+EDIT
+Tap: change console (notes and drums: asks). Hold: remove channel
+·
+Tap: open page. Hold: copy page
+Clear the block (drums: clear the picked drum on this page)
+·
+ARP
+Note tails on / off
+·
+·
+·
+·
+LFO
+Undo
+Undo
+Undo
+Undo
+Undo
+FX
+Punch-in pads
+Punch-in pads
+Punch-in pads
+·
+Back
+GLO
+Manual
+Manual
+Manual
+Manual
+Manual
+GLO + HOME
+Menu
+Menu
+Menu
+Menu
+Menu
+SAVE
+Save
+Save
+Save
+Save
+·
+OCT-
+Octave down. No: in windows
+Octave down
+Remove slot
+Octave down
+·
+OCT+
+Octave up. On +: add channel. Yes: in windows
+Octave up
+New slot, new page
+Octave up
+·
+SELECT
+Tape dial
+Tape dial. On the DRAW page: move along the wave
+Move along the song
+Move the cursor (drums: turn the screens of a long page)
+Tape dial, while TAPE is held
+PRESETS
+Channel
+Channel
+Page of the slot
+Channel
+·
+ALGORITHM
+Flip page
+Knob page (FM chips: of the channel or the picked operator)
+·
+Flip page
+·
+KNOB 1
+Tempo
+Sound
+Tempo
+This page's own tempo
+·
+KNOB 2-4
+KNOB 2: level. KNOB 3: slide the steps. KNOB 4: sidechain
+Sound
+·
+KNOB 2: note length (hold a key, or on the note under the cursor). KNOB 3: the page's meter. KNOB 4: its length in bars
+·
+KEYS
+Play. Stopped: write a note at the playhead
+Play
+Play
+Set the block, move on (drums: black keys pick the drum, white keys are the 16 steps)
+Pads (white keys)
+ENV
+·
+·
+·
+Drums: hold while placing a hit for an accent
+·
+SEL
+Hold: copy the channel (patch only, or patch and notes). In the project list: copy the project
+FM chips: pick the channel or an operator for the knobs
+·
+Glide this page's tempo into the next page's: straight, ease in, ease out, off (a curve by the tempo)
+·
+
+FX pads
+TAPE
+R16
+LPF
+HPF
+ECHO
+VERB
+CRUSH
+GATE
+R8
+R32
+DECI
+DIVE
+WOB
+SOLO
+KILL
+LATCH
+
+Tips
+REC, then SELECT left once: half speed, easier to play in
+EDIT while recording wipes the notes the line passes
+TAPE pad: the song pauses, SELECT is the tape dial
+LATCH pad: with it on, a tap holds a pad and the next tap lets it go
+Drums: add them under any console. SEQ opens the 11 lanes: a black key picks the drum, the white keys place it on the 16 steps, the same hit again takes it away, ENV held makes it an accent
+Hold SEL on a channel to copy it, or on a project in the project list

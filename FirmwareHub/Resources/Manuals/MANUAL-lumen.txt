@@ -1,0 +1,3498 @@
+Source: https://tronciraffaele-ops.github.io/stazione-fm1/guide/lumen-en.pdf
+Firmware: LUMEN (lumen)
+Licence: MPL-2.0
+
+Complete guide to the FM-1 with
+LUMEN
+The M-VAVE FM-1 synth with LUMEN 1.0.2, that is NOCTIS-BT (from Styves
+Goupil's FRASIL family) with extra sounds and features: every key, every page,
+every knob, explained step by step
+firmware version: 1.0.2 · guide written on 2026-12-01
+
+FM-1 with LUMEN 1.0.2 — complete guide
+2
+Contents
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+How to read this guide
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+What's new in LUMEN
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+At power-up
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+The LEAD volume from the play page
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 6
+New sounds
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 6
+Presets and kits by family, and the roller
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+The arpeggiator on the LEAD too
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+Minimalist modes in all the arpeggiators
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+EVOLVE and CHAOS on AURA, BASS and LEAD too
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+1. What it is and how it's built
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+The panel
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+The play screen (HOME)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+2. Your first 10 minutes
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+1. Switch on and listen
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+2. Change the sound
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+3. Change key
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+4. Add drums and bass
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 14
+5. Stop and restart
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 14
+6. Save
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 15
+3. The buttons, one by one
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 15
+The page buttons
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 16
+Transport: PLAY and REC
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 16
+The left knobs
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 17
+Other gestures
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+4. The HOME pages
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+KEYS: how the keys play the chosen track
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+MIXER
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+CLOUD SEND
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 19
+TRACKS LINK
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+5. The tracks and their pages
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+The DRONE
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+AURA (GLINT)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 25
+The BASS
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 26
+The LEAD
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 28
+The MIDI track
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 29
+6. Harmony: scales, chords, voicing
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 29
+The 15 scales
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+The 15 chords: "in-scale" and "fixed" ones
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+VOICING: how open the chord is
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+7. Arpeggiators and sequencers
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+Turning them on: ARP or SEQ
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+The arpeggiator
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+SEQ and ARP together (AURA, since 3.9)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+The sequencer
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+Recording: REC
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 35
+8. The LEAD sequencer
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 37
+9. Recording mode: OVERDUB or FROM ZERO
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 38
+10. Chord inversions
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 39
+11. The drums (DRUM)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 39
+Choosing the drums
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 39
+The DRUM page (SEQ)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 40
+The 14 kits
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 40
+The 12 voices
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 41
+DRUM WRITE: writing the steps by hand (SEQ again)
+
+FM-1 with LUMEN 1.0.2 — complete guide
+3
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 41
+DRUM EVOLVE: drums that breathe (ARP)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 41
+DRUM TUNE: tuning the voices (ENV)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+DRUM MUTE: taking voices out and putting them back live (EDIT)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 42
+Recording the drums
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 43
+Stopping the drums
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 43
+The factory patterns
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 44
+12. LFOs, effects, mixer and master
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 44
+The LFOs: sound that moves by itself
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 45
+Why the volume rises and falls
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 46
+FX: the effects
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 48
+Master: EQ, compressor, routing (in GLO)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 49
+13. Scenes, saving and chains
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 49
+What a scene is and what a preset is
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 49
+Saving
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 50
+Loading
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 50
+The scene chain (SCENE CHAIN)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 51
+Backup
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 52
+14. MIDI, Bluetooth, computer and Cardputer
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 52
+The MIDI ports
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 52
+GLO › MIDI and MIDI II
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 53
+Bluetooth (GLO › BLUETOOTH)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 53
+Playing the FM-1 from outside: computer, sequencer, Cardputer
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 57
+15. The screen and the lights
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 57
+GLO › DISPLAY: STYLE, ZOOM, VIEW
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 58
+GLO › SCREEN
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 58
+GLO › KEY LIGHTS: the key lights
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 59
+The other GLO pages
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 60
+The button and key lights
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 61
+16. Practical recipes
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 61
+An ambient drone in 5 minutes
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 61
+A techno line with bass and drums
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 62
+Recording an AURA sequence
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 62
+A piece that plays itself (SCENE CHAIN)
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 63
+17. Common problems
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 64
+18. Glossary
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 66
+Appendix: every page in one table
+
+FM-1 with LUMEN 1.0.2 — complete guide
+4
+How to read this guide
+This guide explains the FM-1 running the LUMEN 1.0.2 firmware, that is NOCTIS-BT 3.9.1 plus everything
+in the chapter "What's new in LUMEN", right below. Everything else works as in NOCTIS-BT. It is written
+for people who play, not for people who program: it starts with the first ten minutes, then goes key by key
+and page by page, with musical examples (drone, ambient, techno), and at the end there are ready-made
+recipes, common problems and a glossary.
+Words in CAPITALS are the ones that appear on the screen or are printed on the panel (they are the
+firmware's own names, so we keep them exactly as you see them). Next to them there is always a plain
+explanation.
+The knobs. At the top right there are four numbered knobs: in this guide they are called K1, K2, K3, K4.
+On the screen every parameter carries the number of the knob that turns it (a small circle or a little number
+1-4). On the left there are three bigger knobs: A (SELECT), B (PRESETS) and C (ALGORITHM); on the
+screen they have an orange circle with the letter.
+The screenshots in this guide are real: they come from the FM-1 simulator, which runs the same code as
+the synth. Almost all of them are in the NIGHT style (GLO › DISPLAY › STYLE, chapter 15), a few in the
+CLASSIC style for comparison. The numbers you see may differ from yours: they depend on the scene
+that is loaded.
+A note on numbers. Almost all parameters go from 0 to 100 on the screen (internally from 0 to 127).
+Some levels, like those in the MIXER, go from 0 to 127 and have 100 as the "normal level".
+A note on the version. NOCTIS-BT is a personal copy of NOCTIS (which in turn comes from Styves Goupil's
+FRASIL) with the addition of Bluetooth MIDI, drums that can be controlled from the Cardputer, and the display
+styles. Version 3.7 adds the LEAD sequencer (chapter 8), the choice of recording mode OVERDUB / FROM
+ZERO (chapter 9), chord inversions (chapter 10) and, in the NIGHT style, the strip of steps on the SEQ pages
+and all four knobs always in view.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+5
+What's new in LUMEN
+The name. The first versions of this firmware (3.50 to 3.58) were called SCINTILLA. It is now called LUMEN
+and starts again from 1.0, because another firmware for the FM-1 called Scintilla already exists. Scenes,
+sounds and controls are the same.
+LUMEN is NOCTIS-BT with lighter drums, new sounds and a few extra controls, designed for drone,
+ambient, glitch, repetitive minimalism, computer music, emotional house and psychedelic pop. Pages,
+sequencers, scenes and the Cardputer are those of NOCTIS: scenes made with NOCTIS load and sound
+the same. You install it and switch to it from your phone with the FM-1 Station
+(tronciraffaele-ops.github.io/stazione-fm1), which copies your scenes first.
+At power-up
+At power-up (and when you go back to the logo screen) the LUMEN opening plays: in the dark a warm
+light lights up and spreads; out of the light comes the word LUMEN, from the center toward the sides,
+while the light fades; above the word a flickering little flame lights up; a thin line is drawn under LUMEN
+and separates it from N O C T I S, the name of the studio. It lasts about three seconds and is the same in
+every style. With ANIMATIONS set to LOW you see the final picture right away.
+The light
+LUMEN comes out of the light
+The flame, the line, NOCTIS
+On the logo screen (the last page of HOME), at the bottom, where NOCTIS has the equalizer, there is a
+row of little flames that breathe slowly and grow when you play.
+The LEAD volume from the play page
+On the NOCTIS page (HOME) K1 is the drums, K2 the DRONE, K3 AURA, K4 the BASS. Hold OCT+ and
+turn K4: it is the LEAD volume. Let go of OCT+ and K4 goes back to the BASS (the octave does not
+change).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+6
+OCT+ held and K4: the LEAD volume
+New sounds
+
+BASS, MODEL: ACID (sawtooth through a screaming 4-pole filter), ACID SQ (the same on a square
+wave), FUZZ (detuned, distorted sawtooth and square).
+
+LEAD, PRESET: ACID, ACID SQ, FUZZ; and for minimalism MIN ORGAN, SQR PULSE, REED
+LOOP, PULSE ECHO.
+
+AURA, PRESET: ACID, ACID SQ, FUZZ; MIN BELL, ORGAN PING, MIN MARIMBA, KALIMBA
+LOOP.
+
+DRONE, PRESETS: ACID, ACID SQ, FUZZ; BORDONE, BORDONE 5, BORDONE 8 (a held organ,
+with the fifth or the octave; "bordone" is Italian for drone).
+
+DRUM, KIT: ACID (a harder 909), FUZZ (a dirtier INDUST), LEGNI (woods: soft kick, claves, wood
+blocks, marimba, shaker, little bell, hand claps), TRIBALE (tribal: big drum, djembe, tom, shaker, talking
+drum, agogo, stick).
+
+DRUM, PATTERN: 8 new ones, minimalist and tribal: PULSAZIONE (pulse), MOD 3+3+2, TRIBALE
+12/8, TREDICI (thirteen), ADDITIVO (additive), MANI (hands), TAMBURI (drums), 5 CONTRO 3 (5
+against 3).
+The drums use a third less processor for the same sound.
+Presets and kits by family, and the roller
+When you turn the preset (B, or K1 on the I pages) or the kit, sounds come grouped by family: DRONE in
+AMBIENT, DRONE, GLASS, TEXTURE, COMPUTER, ACID, MUTANT, HOUSE; AURA in KEYS, BELLS,
+MALLETS, MINIMAL, LEAD, COMPUTER, MUTANT, ACID; LEAD in WARM, SOFT, MINIMAL, ACID,
+COMPUTER, MUTANT, HOUSE (CUSTOM at the end); kits in MACHINES, ACID, COMPUTER, HOUSE,
+MUTANT, ACOUSTIC.
+Presets, kits and patterns move one per click of the knob, even if you turn it fast: this way you never skip
+one.
+With the roller on (GLO › DISPLAY, K4 ROLLER set to ON: it starts off), while you turn a choice made of
+names (presets, kits, patterns, modes and RATE of the arpeggios, scales, chords, EQ, LFO shapes) the
+screen shows the roller: the choice big in the middle, its neighbors above and below, the family at the top,
+the position at the bottom. The value changes right away; when you stop, after a couple of seconds, the
+page comes back.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+7
+The preset roller, with the family
+The kit
+The pattern
+The roller is switched on and off from GLO › DISPLAY, K4 ROLLER (ON, OFF); it starts OFF. When it is
+off, choices look as in NOCTIS, with the name big at the top; the order by family stays.
+GLO › DISPLAY with ROLLER on K4
+The LFO TARGET is chosen in two steps, even with ROLLER set to OFF: OCT− and OCT+ change
+section (DRONE, CHOIR, PARTIALS, BREATH, AURA, AURA II, BASS, GLOBAL, LOFI TAPE, LEAD,
+LEAD ENV, LEAD DELAY, LFO), the knob scrolls through the destinations of that section. At the top is the
+section, at the sides the one before and the one after; in the middle the destination in big letters, without
+the abbreviations (FILTER instead of CH FILTER); at the bottom the number, for example "3 / 6". You
+need SEL to confirm (FX goes back to what it was): this way, while you scroll, the LFO does not jump to
+every destination.
+CHOIR, its first destination
+AURA, after three OCT+
+
+FM-1 with LUMEN 1.0.2 — complete guide
+8
+The arpeggiator on the LEAD too
+ARP with the LEAD selected opens LEAD ARP: K1 ARP (ON, OFF), K2 MODE, K3 RATE, K4 RANGE;
+LEAD ARP II: K1 CHANCE, K2 LATCH. It is saved with the scene. In MONO the notes are tied together
+with the LEAD's GLIDE: perfect for acid lines. With HOME › KEYS (LEAD selected) set to HARMONY ON
+and NOTES CHORD, a single key arpeggiates the whole chord, even in MONO.
+LEAD ARP
+MODE PULSO
+LEAD ARP II
+Minimalist modes in all the arpeggiators
+After UP, DOWN, UPDOWN, RANDOM, DRIFT (AURA, BASS, LEAD, MIDI) there are:
+MODE
+What it does
+MODULI (modules)
+a cell of 4-6 notes repeated 4-7 times, then one note changes; every now and then the
+cell grows or shrinks
+SFASATO (out of phase)
+every fourth round it skips the first note: the figure slides against the beat
+ADDITIVO (additive)
+1, then 1 2, then 1 2 3 … up to all of them, then back down
+PULSO (pulse)
+the low note beating, the others coming in
+ONDA (wave)
+goes up and down, with a breath
+3 SU 4 (3 over 4)
+groups of three over a bar in four
+CINQUE (five)
+a cell of five
+CASCATA (cascade)
+falls in pairs
+DOPPIO (double)
+the low note repeated, one jump up
+The figures have accents and rests: the first step is stronger, the others softer.
+EVOLVE and CHAOS on AURA, BASS and LEAD too
+As in the drums. ARP, the last page of every track (AURA EVOLVE, BASS EVOLVE, LEAD EVOLVE):
+K1 EVOLVE, K2 CHAOS, each OFF, LOW, MID, HIGH. They apply to both the sequence and the
+arpeggio.
+
+EVOLVE: on every round, every now and then two notes swap, one takes the place of another or
+moves to a neighbor in the scale (even with a single note). In the sequence the change stays: if you
+save, you save the evolved version.
+
+CHAOS: every now and then a rest plays one of the notes; in the arpeggio a step jumps elsewhere.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+9
+AURA EVOLVE
+BASS EVOLVE
+LEAD EVOLVE
+
+FM-1 with LUMEN 1.0.2 — complete guide
+10
+1. What it is and how it's built
+The FM-1 with NOCTIS-BT is an instrument for drones, ambient, glitch and electronic rhythms. Inside
+there are six tracks, each one an instrument of its own, all playing together:
+Track
+Color
+What it plays
+How you play it
+DRUM
+red /
+magenta
+a 12-voice drum kit, fully synthesized (no
+samples), 14 kits, 92 patterns + a random
+one, 32-step sequencer
+the first 12 keys play the 12 voices; a hard hit
+is an accent
+DRONE
+white
+the drone: every lit note is a voice made of
+three layers (CHOIR, PARTIALS, BREATH)
+inside a big reverb; up to 8 voices
+one tap lights the note (or the chord) and
+leaves it on; pressing the key makes the voice
+swell
+AURA
+green / light
+blue
+clear FM bells, 4 voices, with a ping-pong
+echo; with SUSTAIN raised they become solo
+voices
+plays while you hold the key, then rings again;
+at first it goes through the arpeggiator
+BASS
+orange
+a deep bass, one note at a time, held like a
+drone
+one tap holds the note; another key slides
+onto it
+LEAD
+yellow / pink
+a warm voice for melodies (two oscillators,
+filter, its own echo)
+plays only while you hold the key
+MIDI
+purple
+it makes no sound: it sends the keys to a
+computer or another synth
+like a MIDI keyboard
+AURA and GLINT are the same thing. In the original FRASIL firmware the second track is called GLINT;
+NOCTIS renamed it AURA. On the screen you find AURA almost everywhere, but in a few places GLINT has
+stayed (for example GLINT CH on the MIDI page, the LFO targets "GL …", the title GLINT LIVE during
+recording). It is always the same track.
+You choose tracks with the A (SELECT) knob: all the way to the left is DRUM, then DRONE, AURA,
+BASS, LEAD and, all the way to the right, MIDI. The bar at the top takes the color of the chosen track (in
+the NIGHT style the lettering becomes colored) and the EDIT, ENV, ARP, SEQ and REC buttons act on
+that track. The other tracks keep playing.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+11
+The panel
+Control
+Where
+What it does
+A (SELECT, on screen TRACK)
+big knob on the left, top
+chooses the track: DRUM, DRONE, AURA, BASS,
+LEAD, MIDI
+B (PRESETS)
+knob on the left, middle
+the preset of the chosen track (on the DRUM: the
+PATTERN; on the BASS: the MODEL; on MIDI: the
+CHANNEL)
+C (ALGORITHM)
+knob on the left, bottom
+the track's "light": TIMBRE of the drone, BRIGHT of
+AURA, FILTER of the bass and LEAD; on the
+DRUM the KIT; on MIDI the RETURN
+K1 K2 K3 K4
+the four knobs at the top
+right
+the four parameters of the open page
+MASTER
+the overall volume
+FX SEL ENV LFO EDIT GLO HOME
+SAVE ARP SEQ
+the row of buttons
+open the pages (chapter 3)
+PLAY REC
+transport and recording
+OCT− OCT+
+the octave of the keys; held down they act as a
+"shift key" for many shortcuts
+27 keys
+the keyboard
+play the chosen track; with pressure (pressing
+harder on a key that is already down) they swell or
+open the sound
+How the buttons work. A button does its job when you release it. If instead you hold it down (about 0.4
+seconds; PLAY 0.6 s, REC 0.8 s) it does something else. Pressing the same button again takes you to the
+next page of the same group. The dots under the title tell you which page of the group you are on. Holding
+a button and turning A scrolls through its pages forward and back.
+The bottom line. At the bottom of every page there is a thin line with the word CPU: it is how hard the
+processor is working. Gray is fine, yellow from 85%, red from 92%: if it turns red and you hear crackling,
+lighten the load (chapter 17).
+The play screen (HOME)
+At power-up the NOCTIS screen appears for a few seconds, then the play page (HOME). In the NIGHT
+style it shows, from the top:
+
+the name of the scene (NEW SCENE at the start) and the chosen track;
+
+the key (for example A MINOR), the BPM and, in the CLASSIC style, the scene number (S01-S16; S17
+means NEW SCENE; CHN if the scene chain is on);
+
+five rows, one per track: DRUM (kit, pattern, and the row of steps scrolling by), DRONE, AURA, BASS,
+LEAD, each with its level as a percentage (78 means normal level, 100 on the MIXER) and a little bar
+that moves when the track plays;
+
+at the bottom the three left knobs: A TRACK, B PRESET, C TIMBRE (or whatever C turns for the
+chosen track).
+On the play page K1 is the drum level, K2 the DRONE level, K3 the AURA level, K4 the BASS level;
+OCT+ held and K4 is the LEAD level (LUMEN).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+12
+HOME, NIGHT style, just switched on
+HOME with the drums on (TECHNO 909)
+HOME, CLASSIC style
+
+FM-1 with LUMEN 1.0.2 — complete guide
+13
+2. Your first 10 minutes
+Goal: switch on, play a drone chord, change the sound, add drums and bass, save.
+1. Switch on and listen
+1
+Switch on the FM-1 and raise MASTER to halfway.
+2
+Wait for the play page to appear. At the top it says NEW SCENE: it is the starting sound, a calm drone
+in A minor at 90 BPM. From 3.9 it starts with the LFOs off: bass and AURA stay still, only the drone
+breathes on its own.
+3
+The chosen track is the DRONE. Tap any white key: a chord lights up and stays on by itself (LATCH).
+The sound rises slowly (the attack is long, about 3.6 seconds).
+4
+Tap another key: the new chord takes the place of the old one. Tap the same key again: the chord
+fades out slowly.
+5
+Hold a key down and press hard: the voice swells and opens. Let go: it stays on.
+2. Change the sound
+1
+Turn B (PRESETS): the name of the drone preset appears big at the top (MIST, CATHEDRAL,
+GLACIER…). Stop: you hear it after a moment.
+2
+Turn C (ALGORITHM): the TIMBRE, that is how bright the drone is.
+3
+Press FX: the GENERATIVE FX page. Turn K3 (BLUR) to melt the drone into the reverb, K2
+(SPARKLE) to let little bells fall by themselves onto the notes of the drone.
+4
+Hold FX: FREEZE, the reverb freezes and stays suspended. Hold it again to unfreeze.
+3. Change key
+1
+Press SEL: the HARMONY page.
+2
+K1 ROOT chooses the base note (C, D, E…), K2 SCALE the scale, K3 CHORD the type of chord, K4
+VOICING how open it is.
+3
+From here every key always plays something that belongs to the scale: you can't play a wrong note.
+4. Add drums and bass
+1
+Turn A (SELECT) all the way to the left: the DRUM track.
+2
+Press SEQ: the DRUM page. Turn K1 to the right: DRUM ON, the drums start.
+3
+Turn B: choose the pattern (for example AMB PULSE for ambient, TECHNO 909 for techno). Turn C:
+choose the kit (GLITCH, TR-808, TR-909…).
+4
+Turn A three clicks to the right: the BASS track. Tap a low key: the bass holds that note under the
+drone.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+14
+5. Stop and restart
+
+Hold PLAY for half a second: RELEASE ALL, drone, bass, arpeggios and sequences go quiet (not the
+drums: see chapter 11).
+
+Hold PLAY again (with everything stopped): RESTORE, what you had switched off comes back.
+
+OCT− held + PLAY: CUT, instant silence, even the reverb tails.
+
+To stop the drums: OCT+ held + PLAY with the DRUM track selected, or K1 of the DRUM page set to
+OFF.
+6. Save
+1
+Hold SAVE and press REC: the scene goes into its slot (the first free one if you start from NEW
+SCENE).
+2
+NAME IT appears: you can type a name (chapter 13) or just press SAVE to confirm.
+3
+To load it again: hold SAVE and press one of the 16 white keys (the first white key on the left is
+scene 1).
+Warning: in this version the drums (kit, pattern, mutes, on/off) are not saved in the scene. Scenes remember
+everything else. To keep a drum pattern, use the Cardputer recording (chapter 14).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+15
+3. The buttons, one by one
+The page buttons
+Button
+Tap
+Held
+Held, together with…
+FX
+GENERATIVE FX; again: CLOUD,
+CLOUD III, MASTER FILTER,
+LOFI TAPE, PUMP, CLOUD II,
+LOFI TAPE II (only with MEDIA
+on), PUMP II
+FREEZE on / off
+A turned: its pages
+SEL
+HARMONY
+held alone and released: NOTES
+switches from SINGLE NOTE to
+CHORD and back
+a key: a single note even if the
+track plays chords · K1-K4 turned:
+the AMOUNT of the LFO on that
+parameter
+ENV
+the track's envelope: DRUM TUNE,
+DRONE SHAPE, AURA ADSR,
+BASS ADSR, LEAD ADSR then
+LEAD FILTER
+SWELL: all the drone voices swell
+as long as you hold
+A turned: its pages
+LFO
+LFO 1; again: its targets, LFO 2,
+the targets, LFO 3, the targets
+K1-K4 turned: that parameter goes
+to LFO 1, then 2, then 3, then none
+EDIT
+the track's sound (DRUM MUTE on
+the DRUM; 9 pages on the
+DRONE; 3 on AURA and BASS; 4
+on the LEAD; MIDI OUT on MIDI)
+the key map: the three leftmost
+black keys (F#, G#, A#) jump to the
+groups of pages
+with OCT− held: COMPARE (hear
+the scene as it was saved)
+GLO
+GLOBAL; again: KEY LIGHTS,
+NOCTIS SETUP, MIDI, MIDI II,
+BLUETOOTH, DISPLAY,
+ROUTING, MASTER EQ,
+MASTER EQ II, MASTERING,
+SCREEN, RECORD
+C turned: CUTOFF of the MASTER
+FILTER · an external knob moved:
+MIDI learn
+HOME
+the play page; again: KEYS,
+MIXER, CLOUD SEND, TRACKS
+LINK, the logo
+the on-screen help (A turns its
+pages; HOME closes it)
+A turned: its pages
+SAVE
+LOAD or SAVE; again: straight to
+WHAT and INTO
+a white key: loads that scene ·
+REC: saves the scene right away
+ARP
+the track's arpeggiator (DRUM
+EVOLVE on the DRUM; on the
+DRONE and the LEAD "NOT
+AVAILABLE": the LEAD has its
+own SEQ though)
+LATCH of the arpeggio on / off
+A turned: its pages
+SEQ
+the track's sequencer (DRUM and
+DRUM WRITE on the DRUM), then
+SCENE CHAIN
+STACK on / off (see KEYS)
+A turned: its pages
+
+FM-1 with LUMEN 1.0.2 — complete guide
+16
+Transport: PLAY and REC
+Gesture
+What happens
+Tap PLAY
+stops all the sequencers and puts the arpeggios on standby; tapped
+again it restarts them together from the first step. If nothing is playing, it
+restarts the scene (drone, AURA, bass)
+Tap PLAY twice quickly
+RELEASE ALL (same as holding it)
+Hold PLAY (0.6 s)
+RELEASE ALL: drone, bass, AURA, arpeggios and sequences go quiet.
+If you let go before 0.6 s nothing happens (the bar at the top counts)
+Hold PLAY with everything stopped
+RESTORE: what RELEASE ALL had switched off comes back
+OCT− held + PLAY
+CUT: instant silence, even the reverb, the echoes and the tape
+OCT+ held + PLAY
+stops only the chosen track (on the DRUM: "DRUM STOPPED")
+REC
+records into the sequencer of the chosen track: one tap LIVE, two STEP,
+three OFF (chapter 7)
+Hold REC (0.8 s)
+metronome off or back on
+OCT− held + REC
+on the SEQ pages: CLEAR, empties the track's sequence (UNDO TAKE
+brings it back)
+SAVE held + REC
+STORE: saves the scene right away
+OCT+ held + REC
+Bluetooth: searches for, connects or disconnects a device (chapter 14)
+The left knobs
+Gesture
+What happens
+Turn A (SELECT)
+changes track. If you are on an EDIT, ENV, ARP or SEQ page, the page follows
+the new track
+OCT− held + turn A
+changes the track of the keys but the page stays the one you see (for example
+playing the drone while looking at the bass page)
+A button held + turn A
+scrolls through the pages of that button
+Turn B (PRESETS)
+the track's preset: the name appears big at the top, you hear it as soon as you stop
+Turn C (ALGORITHM)
+the track's light (TIMBRE, BRIGHT, FILTER) or the drum KIT
+GLO held + turn C
+CUTOFF of the MASTER FILTER, from any page; if the filter was off it switches on
+(LOW PASS)
+
+FM-1 with LUMEN 1.0.2 — complete guide
+17
+Other gestures
+Gesture
+What happens
+OCT− / OCT+
+octave of the keys, from −3 to +2 (at power-up −1: the keys go from F2 to
+G4)
+OCT− and OCT+ together
+ANCHOR: "takes a photo" of the sound (purple frame). Change whatever
+you like; then both together again: the sound goes back to the photo in 8
+seconds (MORPH). Held for a moment: it goes back instantly (BACK)
+SEL held + a key
+a single note on top of what is playing, even if the track plays chords
+SEL held alone, then released
+NOTES of the chosen track switches from SINGLE NOTE to CHORD (and
+back)
+LFO held + turn K1-K4
+the parameter under that knob goes to an LFO (chapter 12)
+SEL held + turn K1-K4
+how much the LFO moves that parameter (AMOUNT)
+OCT− held + K1 on an ENV page
+the shape of the attack: CURVE or LINE (straight)
+OCT− held + K1-K3 on the MIXER
+the PAN (right/left) of DRONE, BASS, AURA
+Hold HOME
+the on-screen help
+The help (HOME held): every button with
+what it does
+ANCHOR SET: the purple frame
+The return to the ANCHOR (MORPH)
+The OCT− trick. A held OCT− does not change the octave if you use it together with another control: the FM-1
+understands it was a "hand" and puts the octave back as it was.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+18
+4. The HOME pages
+HOME is the same for every track. Tapping it several times: play page → KEYS → MIXER → CLOUD
+SEND → TRACKS LINK → logo → back to the play page.
+KEYS: how the keys play the chosen track
+Every track has its own four choices. They are FM-1 settings, not scene settings: they stay when you
+switch off, and loading a scene does not change them.
+Knob
+Name
+Values
+What it means
+K1
+HARMONY
+OFF, ON
+ON: the keys follow the HARMONY scale (a key outside the scale plays
+the scale note just below). OFF: every key plays its own note, chromatic
+K2
+NOTES
+SINGLE NOTE,
+CHORD
+SINGLE NOTE: one note per key. CHORD: every key plays the
+HARMONY chord. Turning it to CHORD also switches HARMONY on
+K3
+LATCH
+OFF, ON
+ON: a tap lights the note and leaves it on until you tap it again. OFF: it
+plays only while you hold the key. To switch it off you have to turn twice
+within 2 seconds (LATCH TURN AGAIN appears), because switching it off
+releases the held notes
+K4
+STACK
+OFF, ON
+ON: a new note or chord is added to the one that is on. OFF: it replaces
+it. You can also change it by holding SEQ
+Starting values (and after NEW SCENE):
+Track
+HARMONY
+NOTES
+LATCH
+STACK
+DRONE
+ON
+CHORD
+ON
+OFF
+AURA
+ON
+SINGLE NOTE
+(not there)
+OFF
+BASS
+ON
+SINGLE NOTE
+ON
+OFF
+LEAD
+OFF
+SINGLE NOTE
+(not there)
+(not there)
+MIDI
+OFF
+SINGLE NOTE
+(not there)
+(not there)
+When a choice does not apply to that track it appears grayed out, with the reason below: on AURA with the
+sequencer on "(NOT ON SEQ)", on the BASS "(ARP ONLY)" (the bass plays chords only through the
+arpeggio), on the LEAD in MONO "(POLY ONLY)". When the chosen track plays chords, CHORD ·
+appears at the top right in front of the track name.
+Example. Want an AURA melody over the drone? AURA with NOTES on SINGLE NOTE. Want the drone to
+play a "stacked" chord that grows? DRONE with STACK ON: every key you tap is added (up to 8 voices).
+MIXER
+One slider per track: K1 DRONE, K2 BASS, K3 AURA, K4 LEAD, from 0 to 127, where 100 is the
+normal level. Next to every slider there is the live meter. Hold OCT− and turn K1-K3: the PAN (from L50
+on the left to R50 on the right, C in the center) of DRONE, BASS and AURA. The LEAD has no pan. The
+reverb level and pan are in FX › CLOUD III. The drum level is K1 of the play page or LEVEL on the DRUM
+page.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+19
+CLOUD SEND
+How much each track sends into the reverb (the CLOUD): K1 DRONE, K2 AURA (written GLINT), K3
+BASS, K4 LEAD. They are the same SPACE controls you find in the track pages, gathered in one place.
+TRACKS LINK
+Tracks that follow the drone or the bass, staying in the scale.
+
+K1 FOLLOW: who is followed, DRONE or BASS.
+
+K2-K4: the other tracks (BASS or DRONE, GLINT that is AURA, MIDI), each NO LINK or LINKED.
+A LINKED track moves by as many scale degrees as the followed note moves. Example in C minor,
+following the bass: the drone is LINKED, the bass goes from C to F (three degrees up) and a C chord on
+the drone becomes F-Ab-C. The LEAD never moves. TRACKS LINK is also an FM-1 setting, not a scene
+setting.
+KEYS of the DRONE
+MIXER
+CLOUD SEND
+TRACKS LINK
+The logo (last page of HOME), with the
+little flames
+HOME while drone and AURA play
+
+FM-1 with LUMEN 1.0.2 — complete guide
+20
+5. The tracks and their pages
+For each track: how you play it, then the pages for EDIT (the sound), ENV (the envelope), ARP and SEQ.
+The pages are listed in the order they open when you press the button repeatedly. For arpeggiators and
+sequencers see also chapter 7; for drums see chapter 11.
+The DRONE
+How you play it. One tap turns on the note or chord and holds it (LATCH). Another key takes its place
+(with STACK ON it is added instead). The same key turns it off. Pressing hard on a held key makes the
+voice swell and open up (how much is set by PRESSURE). Up to 8 voices. Each voice plays three layers:
+
+CHOIR: three slightly detuned sawtooth waves, filtered. Warm, wide, vocal.
+
+PARTIALS: 8 harmonics that each move on their own. Bright or dark, all the way to bell-like sounds.
+
+BREATH: a puff of air passing through three resonators tuned to the note, from air to glass.
+The sound moves on its own: MOTION is a slow, random drift, TIDE a slow wave in the timbre that lasts
+for minutes. The notes, on the other hand, never change on their own.
+B picks the drone preset: CUSTOM (your own sound), then 50 presets: the 36 from FRASIL (MIST,
+CATHEDRAL, GLACIER, ABYSS, AURORA, EMBER, TIDE, DUST, WIND, ORGAN, HOLLOW, VOWEL,
+SHIMMER, CHANTER, ENSEMBLE, BELLS, NOCTURNE, HAZE, PULSE, RIME, DEEP, SPECTRAL,
+RUST, STILL, VELVET, CHROME, SWARM, FOGHORN, SOLAR, CAVE, GLASS HARP, MONK,
+STATIC, LULLABY, STORM, PRISM) and the 14 from NOCTIS (PULSE SINE, PULSE SUB, PULSE
+PHASE, GLITCH DATA, RAW SAW, NOISE WALL, IRON CLANG, ACID STATIC, RUST CHOIR,
+MUTANT HUM, FLARE PAD, FLARE VOX, MUTANT LAB, RUNAWAY PAD), then your own. If you turn
+any sound parameter, the preset becomes CUSTOM, starting from where it was. C turns the TIMBRE.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+21
+EDIT on the DRONE (9 pages)
+Page
+K1
+K2
+K3
+K4
+DRONE
+TONE
+PRESET
+TIMBRE: brightness of all
+three layers
+SPACE: how much goes
+into the reverb
+BODY: 100 = full; turned
+down it thins the drone
+without changing your other
+settings
+DRONE
+MOTION
+MOTION: how much it drifts
+RATE: speed of the drift,
+from 20 s to 0.5 s
+TIDE: how strong the timbre
+wave is
+PERIOD: length of the
+wave, from 5 minutes to 10
+s
+CHOIR
+CHOIR: level of the choir
+DETUNE: detuning, 0-40
+cents
+FILTER: how closed the
+filter is (it follows the note)
+WARMTH: warmth (light
+saturation)
+PARTIALS
+PARTIALS: level
+TILT: from bright to dark
+ODD: odd harmonics (more
+"hollow", clarinet-like)
+STRETCH: stretches the
+harmonics toward bell tones
+BREATH
+BREATH: level of the breath
+RESONANCE: from air (low)
+to glass (high)
+COLOR: harmonic, odd, bell
+SPREAD: stereo width of
+the voices
+CHOIR II
+SHAPE: SAW at the start,
+SQUARE in the middle,
+then ever narrower pulses
+INTERVAL: the middle wave
+UNISON, −12, +7, +12
+RESONANCE: filter peak
+(vocal in the middle, whistle
+at the top)
+TYPE: filter LOW
+(low-pass), BAND (nasal),
+HIGH (thin)
+CHOIR III
+SOFT: rounds the wave (at
+50 % a square becomes a
+triangle, at 100 % almost a
+sine)
+–
+–
+–
+PARTIALS
+II
+EVOLVE: the harmonics
+wander more and faster
+BEAT: each harmonic
+pulses at its own rate
+(shimmering texture)
+FORMANT: where the
+"vowel" sits, from H1 to H8
+PEAK: how narrow the
+vowel is (at maximum only
+one harmonic sounds, like
+overtone singing)
+BREATH II
+GRAIN: from a continuous
+breath to sparse grains (ice,
+rain on glass)
+PITCH: the resonators −12,
+UNISON, +12, +19, +24
+TONE: the noise darker or
+brighter
+AIR: the noise on its own,
+next to the resonators
+Shortcut: hold EDIT: the leftmost keys F#, G#, A# jump to the CHOIR, PARTIALS and BREATH groups
+(pressing the same key again goes to page II and III of the group).
+Tip for ambient: BODY at 50-70 % leaves room for the other tracks; MOTION 40-60 and TIDE 20-40 keep the
+drone alive without you touching anything; SHAPE, RESONANCE, TYPE, BEAT and AIR put more load on the
+processor.
+DRONE TONE
+DRONE MOTION
+CHOIR
+
+FM-1 with LUMEN 1.0.2 — complete guide
+22
+PARTIALS
+BREATH
+CHOIR II
+CHOIR III
+PARTIALS II
+BREATH II
+ENV on the DRONE: DRONE SHAPE
+K1
+K2
+K3
+K4
+ATTACK: how long it takes to
+rise, from 5 ms to 30 s (with
+OCT− held: the shape, CURVE
+or LINE)
+RELEASE: how long it takes to
+fade out, from 50 ms to 60 s
+PRESSURE: how
+much finger pressure
+counts
+VELOCITY: how much the
+force of your touch counts
+Holding ENV triggers the SWELL: all the drone's voices swell together (1.5 s to rise and 1.5 s to fall when
+you let go), whichever track is selected.
+ARP and SEQ on the DRONE
+The drone has no arpeggiator: ARP shows "NOT AVAILABLE FOR DRONE". It does have a chord
+sequencer (DRONE SEQ): each step is a chord (up to 8 notes), a rest or a tie.
+Page
+K1
+K2
+K3
+K4
+DRONE
+SEQ
+SEQUENCE: OFF,
+ON
+SEQ LENGTH: 1-32 steps (4
+at the start)
+RATE: length of each step,
+from 1/16 to 16 BARS (1 BAR
+at the start)
+GATE: how long the chord
+lasts within the step (100 = all
+of it)
+DRONE
+SEQ II (with
+ON)
+STEP: the step you
+are looking at
+NOTES: REST (rest), how
+many notes there are, TIE (tied
+to the previous one)
+LENGTH: how many steps the
+chord lasts
+STACK: the same as in KEYS,
+within easy reach
+DRONE
+SEQ III (with
+ON)
+CHANCE:
+probability that the
+step plays
+TRANSPOSE: −14 / +14 scale
+degrees
+UNDO TAKE: turned twice it
+undoes the last recording
+–
+With 4 steps of 1 BAR the sequence makes a four-bar loop: perfect for a slow chord progression.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+23
+DRONE SHAPE
+DRONE ARP: not available
+DRONE SEQ on
+DRONE SEQ II with four chords recorded
+DRONE SEQ III
+DRONE SEQ off
+AURA (GLINT)
+How you play it. Each note is an FM bell in the scale, one or more octaves higher (OCTAVE). It sounds
+while you hold the key, then rings on by itself. At the start it goes through the arpeggiator (ARP ON with
+LATCH): hold a chord and the arpeggio keeps going after you take your hands off. Pressing the key
+makes the note louder and longer; moving your pressed finger gives you vibrato.
+B picks the preset: ICE, BELL, BLIP, GLASS, CHIME, DROP, FROST, CELESTA, SINE, KALIMBA,
+MARIMBA, MUSIC BOX, VIBES, HARP, PIPE, BOWED, WARM LEAD, BRASS, SQUARE, SUB LEAD,
+STRINGS, REED, PIANO, and the ones from NOCTIS: PULSE PING, PULSE ULTRA, GLITCH CLK,
+PULSE CODE, CLANG FM, SHARD GRIT, RUST BELL, MUTANT MLT, CIRCUIT BND, FLARE KEYS,
+FLARE PLK, MUTANT BMB, MUTANT GLS (36 in all), then your own. C turns BRIGHT.
+EDIT on AURA
+Page
+K1
+K2
+K3
+K4
+AURA I
+PRESET
+LEVEL: volume
+BRIGHT: brightness (FM index)
+RATIO: the FM ratio, from ×0.5
+to ×13.6 (×1 full like a saw, ×2
+hollow like a square, high values
+metallic)
+AURA
+II
+OCTAVE: from +0 to +3 octaves
+above the keys
+PING: how sharp
+the initial hit is
+VIBRATO: vibrato with your
+pressed finger (OFF, up to 25
+cents)
+AUTO VIB: automatic vibrato on
+every note (up to 50 cents)
+AURA
+DELAY
+TIME: echo time, from 1/32 to
+1/2 (also triplets T and dotted D),
+always ping-pong
+FEEDBACK: how
+many repeats
+MIX: how loud the echoes are
+SPACE: how much of AURA
+goes into the reverb
+
+FM-1 with LUMEN 1.0.2 — complete guide
+24
+ENV on AURA: AURA ADSR
+K1
+K2
+K3
+K4
+ATTACK: from 2 ms to 1.5
+s
+DECAY: from 80 ms to 6
+s
+SUSTAIN: 0-100 %, the held level
+RELEASE: from 20 ms to 6
+s
+With SUSTAIN at 0 AURA is a bell that dies away even if you hold the key. Raising SUSTAIN turns it into
+a held voice (a lead): the WARM LEAD, BRASS and STRINGS presets use it.
+ARP and SEQ on AURA
+Page
+K1
+K2
+K3
+K4
+AURA ARP
+ARP: OFF, ON
+MODE: UP (rising), DOWN
+(falling), UPDOWN, RANDOM
+(random), DRIFT (random but
+nearby), and LUMEN's minimalist
+modes (MODULI, SFASATO,
+ADDITIVO, PULSO, ONDA, 3 SU
+4, CINQUE, CASCATA, DOPPIO)
+RATE: 1/1, 1/2, 1/2T, 1/4, 1/4T,
+1/8, 1/8T, 1/16, 1/16T, 1/32
+RANGE: 1-3
+octaves
+AURA ARP II
+(with ARP ON)
+CHANCE: probability
+that each step plays
+LATCH: the arpeggio keeps going
+after you take your hands off
+PER STEP: 1-4 arpeggio notes for
+each step of the sequence (since
+3.9, counts when SEQ and ARP
+are on together)
+–
+AURA SEQ
+SEQUENCE: OFF,
+ON
+SEQ LENGTH: 1-32 steps
+RATE (same as the arpeggio)
+GATE: how long
+each note lasts
+AURA SEQ II
+(with ON)
+STEP
+NOTE: REST, a note, TIE
+LENGTH: how many steps the
+note lasts
+ACCENT: OFF,
+ON
+AURA SEQ III
+(with ON)
+CHANCE
+TRANSPOSE: −14 / +14 degrees
+UNDO TAKE
+–
+On AURA, since 3.9, ARP and SEQ can be turned on together: the recorded sequence plays through the
+arpeggiator (chapter 7, "SEQ and ARP together"). From KEYS, turning on one of the two turns on only that
+one. On the other tracks they still exclude each other: turning one on turns the other off (at the top "SEQ
+ON · ARP OFF" appears for a moment).
+AURA I
+AURA II
+AURA DELAY
+
+FM-1 with LUMEN 1.0.2 — complete guide
+25
+AURA ADSR
+AURA ARP
+AURA ARP II
+AURA SEQ just turned on: at the top
+"SEQ ON · ARP OFF"
+AURA SEQ II with a recorded melody
+AURA SEQ III
+The BASS
+How you play it. One tap holds the note (OCTAVE octaves below the key); another key glides onto it
+(GLIDE); the same key turns it off. One note at a time. Pressing the key makes the bass louder and opens
+the filter. It stays on even if you pick another track.
+B picks the MODEL (the waveform): SINE (pure), TRIANGLE (soft), SQUARE (hollow, woody), SAW
+(bright, buzzing), REESE (two saws slowly beating, drum and bass style), SUB (a sine plus its octave
+below), ORGAN (three organ registers), FM (round, growly). Then your own presets. C turns the FILTER.
+Page
+K1
+K2
+K3
+K4
+BASS I
+MODEL
+LEVEL
+FILTER: from 40 Hz to 5 kHz
+RESONANCE: filter
+peak
+BASS II
+OCTAVE: −2,
+−1, 0
+GLIDE: slide between notes, OFF - 2
+s
+PULSE: repeats the note in time:
+OFF, 1/8 BEAT … 4 BEATS
+SPACE: how much
+goes into the reverb
+BASS TONE
+DRIVE: push
+into saturation
+WEIGHT: adds an octave below (you
+can hear it even on the little speaker)
+PUNCH: a hit at the start of each
+note
+BITE: bite that cuts
+through the drones
+BASS ADSR
+(ENV)
+ATTACK: 5 ms
+- 5 s
+DECAY: 10 ms - 10 s
+SUSTAIN: 0-100 % (at 100 the
+DECAY is inaudible)
+RELEASE: 30 ms - 15
+s
+BASS ARP
+ARP: OFF, ON
+MODE
+RATE: 1/16 … 16 BARS
+RANGE
+BASS ARP II
+(ARP ON)
+CHANCE
+LATCH
+–
+–
+BASS SEQ
+SEQUENCE:
+OFF, ON
+SEQ LENGTH: 1-32
+RATE: 1/16, 1/8, 1/4, 1/2, 1 BAR
+… 16 BARS
+GATE
+BASS SEQ II
+(with ON)
+STEP
+NOTE: CUT (stops the bass), a note,
+HOLD (keeps going)
+LENGTH
+ACCENT
+
+FM-1 with LUMEN 1.0.2 — complete guide
+26
+Page
+K1
+K2
+K3
+K4
+BASS SEQ III
+(with ON)
+CHANCE
+TRANSPOSE
+UNDO TAKE
+–
+PULSE is the secret to hypnotic techno without programming anything: hold a bass note, set PULSE to 1/4
+BEAT or 1/2 BEAT, and lower SUSTAIN and RELEASE in BASS ADSR: the bass "pumps" in time. With a long
+RELEASE it becomes a soft wave on every beat.
+A sine this low is barely audible from the FM-1's speaker: raise DRIVE or WEIGHT, or use a richer MODEL. On
+headphones, SINE with DRIVE at 0 is a clean sub.
+BASS I
+BASS II
+BASS TONE
+BASS ADSR
+BASS SEQ off
+BASS SEQ II
+The LEAD
+How you play it. It sounds only while you hold the key. In MONO one note at a time: a key pressed while
+another is down glides to it (GLIDE) without retriggering. In POLY each key has its own voice and you can
+play chords. A harder touch opens the filter more; pressing the key makes it louder and brighter.
+B picks the preset (40, in families: see "What's new in LUMEN"): MOSS, WARM JACKET, VELVET,
+MOTH, HUSH, NEBULA, DRIFTWOOD, HALO, COPPER, HONEY, WICKER, UMBER, DAYBREAK,
+MAHOGANY, PRISM, COMET, RAIN, FLINT, FURNACE, THORN, PULSE SINE, PULSE SUB, PULSE
+CUT, GLITCH ECHO, RAW SAW, NOISE LEAD, FM RAZOR, MUTANT SIRN, ACID BITE, FLARE VOX,
+FLARE BRS, MUTANT WSL, MUTANT SAW, ACID, ACID SQ, FUZZ, MIN ORGAN, SQR PULSE, REED
+LOOP, PULSE ECHO, then CUSTOM and your own. C turns the FILTER.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+27
+Page
+K1
+K2
+K3
+K4
+LEAD I
+PRESET
+WAVE: SAW, SQUARE (in the
+middle), PULSE ever narrower,
+WHISTLE (a whistle with a little
+breath)
+FILTER: 60 Hz -
+12 kHz
+RESONANCE
+LEAD II
+GLIDE: OFF - 2
+s
+FILTER ENV: how much the
+envelope opens the filter (up to 5
+octaves)
+VIBRATO
+OCTAVE: −2 / +2
+LEAD III
+MODE: MONO,
+POLY
+DETUNE: the second oscillator up to
+25 cents above (beating, chorus)
+BREATH: breath
+before the filter
+DRIVE: soft saturation
+LEAD DELAY
+TIME: 1/32 -
+1/2, ping-pong
+FEEDBACK
+MIX
+SPACE: how much goes into the
+reverb
+LEAD ADSR
+(ENV)
+ATTACK
+DECAY
+SUSTAIN
+RELEASE
+LEAD FILTER
+(ENV again)
+F.ATTACK
+F.DECAY
+F.SUSTAIN
+F.RELEASE: the filter envelope (you
+hear it as much as FILTER ENV)
+In LUMEN the LEAD has the arpeggiator (LEAD ARP, LEAD ARP II, LEAD EVOLVE: see "What's new in
+LUMEN") and since 3.7 it has its own sequencer with 32 steps and REC records it too: all in chapter 8.
+The LEAD does not "pump" with PUMP and does not go through the MASTER FILTER and the LOFI: it
+plays on top of everything. Its level is K4 on the MIXER.
+LEAD I
+LEAD II
+LEAD III
+LEAD DELAY
+LEAD ADSR
+LEAD FILTER
+
+FM-1 with LUMEN 1.0.2 — complete guide
+28
+The MIDI track
+Turn A all the way to the right: the bar turns purple and the keys play nothing on the FM-1: they send
+MIDI notes to the computer (over USB) and also over Bluetooth (to the Cardputer). Whatever is already
+playing keeps going: start a drone, switch to MIDI and play a computer instrument on top. On MIDI, B
+changes the CHANNEL and C the RETURN (the volume of the computer's audio coming back into the
+FM-1 over USB). OCT− and OCT+ have their own octave here.
+Page
+K1
+K2
+K3
+K4
+MIDI OUT
+(EDIT)
+CHANNEL: 1-16
+OCTAVE: −3 /
++2
+VELOCITY: SOFT, NORMAL,
+HARD, FIXED (always 100)
+PRESSURE: OFF, CHANNEL,
+POLY (how key pressure is sent)
+MIDI ARP
+(ARP)
+ARP: OFF, ON
+MODE
+RATE
+RANGE
+MIDI ARP II
+CHANCE
+LATCH
+GATE: 5-100 % or LEGATO
+SWING: OFF, 51-75 %
+MIDI ARP III
+VELOCITY: AS PLAYED
+or a fixed value 1-127
+–
+–
+–
+MIDI SEQ, II, III
+(SEQ)
+like the AURA ones:
+SEQUENCE · STEP ·
+CHANCE
+SEQ LENGTH ·
+NOTE ·
+TRANSPOSE
+RATE · LENGTH · UNDO
+TAKE
+GATE · ACCENT
+ENV on MIDI says "NOT AVAILABLE FOR MIDI". KEYS on MIDI has only HARMONY and NOTES (you
+can send chords in the scale to the computer).
+MIDI OUT
+MIDI ARP
+LEAD ARP: not available
+LEAD SEQ (3.7)
+
+FM-1 with LUMEN 1.0.2 — complete guide
+29
+6. Harmony: scales, chords, voicing
+Press SEL: the HARMONY page. You set the key once and from then on every key plays something that
+belongs to it. It applies to all the tracks that have HARMONY ON in KEYS.
+K1
+K2
+K3
+K4
+ROOT: the base note, from
+C to B
+SCALE: the scale
+(15)
+CHORD: the type of
+chord (15)
+VOICING: CLOSE, OPEN, WIDE, INV 1,
+INV 2, DROP
+Note names are shown as letters: C, D, E, F, G, A, B (in solfège DO, RE, MI, FA, SOL, LA, SI); # means
+sharp, b means flat.
+HARMONY (NIGHT)
+HARMONY (CLASSIC)
+The 15 scales
+With a scale set, a key outside the scale plays the scale note just below it: you can play with your eyes
+closed.
+SCALE
+What it is
+Character, use
+CHROMATIC
+all 12 notes
+no filter: every key its own note
+MAJOR
+major
+bright, open
+MINOR
+natural minor
+melancholic; NEW SCENE starts in A minor
+DORIAN
+Dorian
+minor but with a bright sixth: ambient, hypnotic techno
+PHRYGIAN
+Phrygian
+dark minor, with a flat second: tension, the East, dark techno
+LYDIAN
+Lydian
+dreamy major (the raised fourth): soundtracks, floating
+MIXOLYDIAN
+Mixolydian
+major with a flat seventh: blues, rock, open
+LOCRIAN
+Locrian
+unstable, the darkest
+HARMONIC
+harmonic minor
+minor with a raised seventh: dramatic, "Arabic"
+MELODIC
+melodic minor
+soft minor, jazzy
+PENTA MAJ
+major pentatonic
+5 notes, no "wrong" notes: folk, bright ambient
+PENTA MIN
+minor pentatonic
+5 notes: blues, techno, always right
+JAPANESE
+Japanese in-sen
+5 notes, suspended and dark
+BLUES
+blues
+minor pentatonic with the "blue note"
+WHOLE
+TONE
+whole tone (all whole steps)
+dreamy, centerless, for dreams or film
+
+FM-1 with LUMEN 1.0.2 — complete guide
+30
+The 15 chords: "in-scale" and "fixed" ones
+Chords come in two families, and the difference matters.
+In-scale chords (SINGLE, FIFTH, TRIAD, SEVENTH, SUS2, SUS4, ADD9, QUARTAL) are built from the
+notes of the scale. So as you change keys the chord changes color by itself and always stays in the key:
+in A minor with TRIAD, A plays A minor, C plays C major, B plays B diminished. These are the ones that
+make every key sound "right".
+Fixed chords (MAJ, MIN, MAJ7, MIN7, DOM7, AUG, DIM) have always the same shape on every key:
+with MIN every key plays a minor chord, even where the scale would call for a major. Useful for "parallel"
+progressions (house, cinematic ambient), but some notes fall outside the scale. The starting note is still a
+note of the scale (a key outside the scale drops to the note below).
+CHORD
+Family
+Notes (above the key's note)
+Example on the A key, in A minor
+SINGLE
+in-scale
+just the note
+A
+FIFTH
+in-scale
+note + fifth of the scale
+A E (on B: B F, diminished fifth)
+TRIAD
+in-scale
+1st 3rd 5th of the scale
+A C E (A minor)
+SEVENTH
+in-scale
+1st 3rd 5th 7th of the scale
+A C E G (Am7)
+SUS2
+in-scale
+1st 2nd 5th
+A B E
+SUS4
+in-scale
+1st 4th 5th
+A D E
+ADD9
+in-scale
+1st 3rd 5th 9th
+A C E B
+QUARTAL
+in-scale
+three notes a fourth apart in the scale
+A D G
+MAJ
+fixed
+major (0, 4, 7 semitones)
+A C# E
+MIN
+fixed
+minor (0, 3, 7)
+A C E
+MAJ7
+fixed
+major seventh (0, 4, 7, 11)
+A C# E G#
+MIN7
+fixed
+minor seventh (0, 3, 7, 10)
+A C E G
+DOM7
+fixed
+dominant seventh (0, 4, 7, 10)
+A C# E G
+AUG
+fixed
+augmented (0, 4, 8)
+A C# F
+DIM
+fixed
+diminished (0, 3, 6)
+A C Eb
+A chord has at most 4 notes. With the drone and STACK ON you can still layer several chords (up to 8
+voices).
+VOICING: how open the chord is
+Example: D minor, TRIAD, D key.
+
+CLOSE: D3 F3 A3, all within an octave.
+
+OPEN: D3 A3 F4, the second note goes up an octave. More air: great for drones.
+
+WIDE: D2 F3 A3, the root drops an octave. A bass under the chord.
+
+INV 1, INV 2, DROP (since 3.7): the inversions, in chapter 10.
+Color recipe. For a "floating" ambient: SCALE LYDIAN or DORIAN, CHORD SUS2 or ADD9, VOICING OPEN.
+For a dark drone: PHRYGIAN, FIFTH, WIDE. For techno: PENTA MIN or DORIAN, SINGLE on the bass,
+TRIAD on the drone.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+31
+7. Arpeggiators and sequencers
+Turning them on: ARP or SEQ
+ARP and SEQ always open on their switch (K1). If it is OFF the page shows only that. Turn it ON and the
+other pages appear and the other one turns off: a track plays the keys through the arpeggio or from the
+sequence. The exception is AURA (since 3.9), where the two can be on together: see "SEQ and ARP
+together" below. With both OFF the keys play the track as KEYS says. Each scene remembers which of
+the two is on.
+Track
+Arpeggiator
+Sequencer
+DRUM
+– (DRUM EVOLVE in its place)
+its own, with 32 steps (chapter 11)
+DRONE
+no
+yes, of chords
+AURA
+yes
+yes, 32 steps
+BASS
+yes
+yes, 32 steps
+LEAD
+no
+yes, 32 steps (since 3.7, chapter 8)
+MIDI
+yes
+yes
+The arpeggiator
+It plays the notes of the held keys one at a time, in time (RATE), across several octaves (RANGE), in the
+order set by MODE. CHANCE decides whether each step plays (below 100: sparser, more "human"). It
+follows the MIDI clock if one arrives, otherwise the TEMPO in GLO › GLOBAL.
+
+LATCH (hold ARP, or K2 on ARP II): the arpeggio keeps going after you take your hands off, even if
+you pick another track. A new hand replaces the chord (with STACK ON it is added).
+
+ARP SNAP (GLO › GLOBAL, K4): when you change chord, the new one starts on the next beat (1/4 at
+the start) from the lowest note, so the arpeggio stays in time. OFF: it starts on the next step.
+
+PLAY tapped puts the arpeggio on hold (the notes stay); tapped again it restarts from the beginning.
+SEQ and ARP together (AURA, since 3.9)
+On AURA the sequence can pass through the arpeggiator. Each note of the sequence becomes a chord
+(the one from HARMONY: CHORD and VOICING, inversions included) and the arpeggiator plays it with its
+own MODE, RANGE and CHANCE. So you record just a few keys, one note per chord, and hear an
+arpeggio that changes chord following the sequence.
+How to turn it on.
+
+With the sequence already on: AURA ARP, K1 to ON. At the top "SEQ ON · ARP ON" appears.
+
+With the arpeggio already on: AURA SEQ, K1 to ON. Both turn on.
+
+Turning one of the two off leaves the other on, by itself.
+
+Each scene remembers whether they are on together and the PER STEP setting (save it as usual).
+How it sounds.
+
+Each note of the sequence restarts the arpeggio from the beginning with the new chord.
+
+A TIE makes the arpeggio continue on the same chord; a REST silences it.
+
+PER STEP (AURA ARP II, K3): how many arpeggio notes for each step of the sequence, from 1 to 4.
+With 2 the arpeggio runs at double the sequence, with 4 at four times. The RATE stays that of the
+
+FM-1 with LUMEN 1.0.2 — complete guide
+32
+sequence (SEQ, K3): for example RATE 1/4 and PER STEP 4 gives one chord per quarter note and
+the arpeggio in sixteenths.
+
+CHANCE applies to the arpeggio's notes, not to the sequence's steps. GATE does not count.
+
+The keys' arpeggio (ARP on its own, with LATCH) is set aside: when you turn SEQ off it comes back.
+Recording with the arpeggio on. REC works as usual (LIVE or STEP, OVERDUB or FROM ZERO). In
+LIVE, while the sequence plays, the key you press is heard right away in the arpeggio and written into the
+step. To get long arpeggios on one chord, lengthen the note in STEP (LENGTH on SEQ II): the extra steps
+become TIEs.
+AURA ARP with the sequence on: "SEQ
+ON · ARP ON"
+AURA ARP II: PER STEP
+Tip. The chord is decided by the HARMONY page (CHORD and VOICING). If AURA's HARMONY in KEYS is
+OFF, the arpeggio uses the single note and moves only between the octaves of RANGE.
+The sequencer
+Up to 32 steps that play around in an endless loop. All the sequencers (DRONE, AURA, BASS, LEAD,
+MIDI) start and stop together with PLAY, each with its own RATE but on the same beat.
+
+STEP (K1 of SEQ II) picks the step that the other knobs show and change: the NOTE (all the way left
+REST or CUT, all the way right TIE or HOLD), the LENGTH (how many steps it lasts) and the ACCENT
+(louder).
+
+GATE (SEQ, K4): how long each note sounds within the step (staccato or legato).
+
+CHANCE (SEQ III): probability that a step plays.
+
+TRANSPOSE (SEQ III): shifts the whole sequence by −14 / +14 scale degrees.
+Transposing while you play. With the sequence playing, recording off and a page other than SEQ
+open, a key transposes the sequence: it moves it from its first note to the key's note, staying in the scale.
+It is the quickest way to make a chord progression from a single bass sequence. On the SEQ pages,
+instead, the keys play normally (to try out a line before recording it).
+Recording: REC
+REC records into the sequence of the selected track, from any page: it turns on the track's sequence
+(turns off its ARP), opens SEQ II and starts in LIVE. REC again: STEP. A third time: OFF.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+33
+1
+The count-in (COUNT-IN). If nothing is playing (no sequence or arpeggio running), REC on LIVE
+counts one bar: the title says COUNT-IN and the beat number (COUNT-IN · 2), REC flashes on the
+four beats, then all the sequences that are on start with the recording. A note played in the last half beat
+of the count-in goes into the first step.
+2
+LIVE. Play while it loops: each note goes into the step closest to the playing position, on top of what
+was there (overdub). On SEQ II the knobs become SEQ LENGTH, RATE, UNDO TAKE and REC
+MODE (on the drone, STACK instead of REC MODE). The title says for example GLINT LIVE or
+DRONE LIVE.
+3
+STEP. Step by step: a key writes its note into the STEP step, one step long. STEP stays put: you move
+it yourself with K1. A hard hit writes an accent. K2 changes the note, K3 the length, K4 the accent. The
+metronome is silent.
+4
+OFF. Done. Recording also ends if you leave the SEQ and ARP pages or stop with PLAY.
+While you record, A (SELECT) does not change track: RECORDING appears at the top.
+Command
+What it does
+OCT− held + REC (on the SEQ pages)
+CLEAR: empties the sequence (SEQUENCE CLEARED). At the top
+right on the SEQ pages there is always the reminder CLEAR [OCT−] +
+[REC]
+UNDO TAKE turned twice
+the sequence as it was before the last recording or the last CLEAR;
+again: back to the one after
+Hold REC (0.8 s)
+metronome off or back on
+Recording from scratch. By default LIVE records on top of what is there (OVERDUB). To start again from an
+empty sequence set REC MODE to FROM ZERO (chapter 9), or do CLEAR (OCT− + REC) before REC.
+The metronome (GLO › RECORD, K1, or NOCTIS SETUP): REC ticks while you record in LIVE and
+during the count-in; ALWAYS always; OFF never. The higher-pitched click marks the start of the loop.
+COUNT-IN (K2): OFF (starts right away) or 1 BAR.
+COUNT-IN · 2: the count before
+recording the drone
+DRONE LIVE: four chords recorded
+The drone in STEP
+
+FM-1 with LUMEN 1.0.2 — complete guide
+34
+GLINT LIVE: AURA's melody while
+recording
+AURA in STEP ("RECORD STEP")
+AURA SEQ off
+
+FM-1 with LUMEN 1.0.2 — complete guide
+35
+8. The LEAD sequencer
+Since 3.7 the LEAD also has a 32-step sequencer, built like the ones on AURA and MIDI: one note per
+step, with rests (REST), ties (TIE) and accents. It plays the LEAD whichever track you have selected,
+starts and stops with PLAY along with the others, and is saved with the scene. There is no arpeggiator,
+though (ARP stays "NOT AVAILABLE FOR LEAD").
+Select the LEAD with A (SELECT), then press SEQ: there are three pages.
+Page
+K1
+K2
+K3
+K4
+LEAD
+SEQ
+SEQUENCE: ON /
+OFF
+SEQ LENGTH: 1-32 steps
+RATE: the length of the step (1/8
+by default)
+GATE: how long the note
+sounds within the step
+LEAD
+SEQ II
+STEP: the step to
+look at
+NOTE: the step's note (all the way
+left REST, all the way right TIE)
+LENGTH: how many steps it lasts
+ACCENT: louder
+LEAD
+SEQ III
+CHANCE: probability
+that the step plays
+TRANSPOSE: shifts everything by
+scale degrees
+UNDO TAKE: turned twice it goes
+back to before the last take
+REC MODE: OVERDUB
+or FROM ZERO (chapter
+9)
+With SEQUENCE OFF the first page shows only the switch and the other two disappear, as on the other
+tracks.
+LEAD SEQ off
+LEAD SEQ on
+LEAD SEQ III
+Recording the LEAD.
+1
+Select the LEAD and press REC: the sequence turns on, LEAD SEQ II opens and it starts right away
+in LIVE (no count-in, on the next step).
+2
+Play: each note goes into the step closest to the one that is playing, as long as you hold the key. In the
+strip at the top you see the notes as lines, with the playing step lit.
+3
+REC again: STEP. Each key writes its note into the STEP step, LENGTH long, and STEP moves
+forward by itself. K2 NOTE, K3 LENGTH, K4 ACCENT fix the step.
+4
+REC a third time: OFF. The sequence keeps playing.
+Notes come in from the FM-1's keys and also from a keyboard or the Cardputer, if they play on the LEAD's
+channel (LEAD CH, GLO › MIDI, K4). A hard hit (velocity 100 or more) writes an accent. LEAD chords
+(KEYS on CHORD, POLY only) sound, but only the first note goes into the sequence.
+Command
+What it does
+OCT− held + REC on the LEAD SEQ pages
+CLEAR: empties the LEAD's sequence (LEAD SEQUENCE
+CLEARED)
+UNDO TAKE (LEAD SEQ III, K3, two clicks)
+goes back to how it was before the last take or the last CLEAR
+PLAY
+stops the LEAD, or restarts it from the beginning, along with the
+other sequences
+
+FM-1 with LUMEN 1.0.2 — complete guide
+36
+Command
+What it does
+Hold PLAY / OCT− + PLAY (CUT)
+stops everything, the LEAD's sequence included
+LEAD LIVE: four notes recorded
+LEAD in STEP
+Idea. Record a bass line on the BASS and a four-note riff on the LEAD with different RATEs (1/8 for the bass,
+1/4 for the LEAD): they play together on the same beat. Then with TRANSPOSE (LEAD SEQ III) you shift the
+riff by a few degrees without rewriting it.
+Good to know. In MONO the LEAD plays only one voice: if you play a key while the sequence is running, you
+hear the key and the sequence picks up again on the next step. In POLY they overlap.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+37
+9. Recording mode: OVERDUB or FROM ZERO
+REC MODE decides what happens to the notes already written when you start a LIVE take:
+
+OVERDUB (the default, as before): the take is added. The old notes stay, the new ones go on top in
+the steps where you play.
+
+FROM ZERO: as soon as you press REC the track's sequence is emptied and you record onto a clean
+sequence. The old notes are not lost: UNDO TAKE (two clicks) brings them back.
+It applies to DRONE, AURA, BASS, LEAD and MIDI (not to the drums, which have CLR ROW / CLR ALL
+in DRUM WRITE). It is a setting of the FM-1, not of the scene: it stays even when powered off.
+Where you change it (it is the same control, found in several places to keep it at hand):
+
+GLO › NOCTIS SETUP, K4;
+
+GLO › RECORD, K4;
+
+K4 on every SEQ III page (AURA, BASS, DRONE, LEAD, MIDI);
+
+K4 on the LIVE page while you record (AURA, BASS, LEAD, MIDI), so you can decide on the fly.
+REC MODE in NOCTIS SETUP
+How to use it.
+
+To build in layers: OVERDUB. First take the kick of the loop, second take the notes on top, and so on.
+
+To redo a part: FROM ZERO, REC and play. If you don't like the new one, UNDO TAKE (two clicks)
+and the old one comes back.
+
+With FROM ZERO and REC pressed while stopped (with the count-in), the sequence is emptied right
+away and recording starts after the count-in bar.
+Note. FROM ZERO empties only at the start of the take (from OFF to LIVE). Going from LIVE to STEP does
+not empty again. The title confirms it for a moment: RECORD FROM ZERO (or LEAD FROM ZERO).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+38
+10. Chord inversions
+An inversion is the same chord with a different note at the bottom: the notes are the same, only the order
+of the octaves changes. It helps you move from one chord to another without jumps, or gives a different
+color (lighter, darker). On the FM-1 it is chosen by VOICING (SEL › HARMONY, K4), which since 3.7 has
+six values.
+Example: C minor (CHORD MIN), C key. The basic notes are C, Eb, G.
+VOICING
+What it does
+Notes (from the bottom)
+CLOSE
+all tight, from the root
+C Eb G
+OPEN
+the second note goes up an octave
+C G Eb
+WIDE
+the root drops an octave
+C (below) Eb G
+INV 1 (first inversion)
+the root goes up an octave: the third is at the bottom
+Eb G C
+INV 2 (second inversion)
+root and third go up: the fifth is at the bottom
+G C Eb
+DROP
+the highest note drops an octave, below the others
+G (below) C Eb
+With four-note chords (SEVENTH, MAJ7, MIN7, DOM7, ADD9) INV 1 and INV 2 move the first two notes
+and DROP brings the fourth down. With FIFTH (two notes) INV 1 and DROP put the fifth underneath.
+SINGLE doesn't change.
+VOICING applies to everything that uses HARMONY: the drones, AURA and LEAD with KEYS on
+CHORD, MIDI, and the CHORD PADS too.
+VOICING INV 1
+VOICING DROP
+Why "MIN always plays the same notes". CHORDs are split into two families (chapter 6). The fixed
+ones (MAJ, MIN, MAJ7, MIN7, DOM7, AUG, DIM) always make the same shape: MIN is a minor chord on
+any key, even where the scale would call for a major. The in-scale ones (TRIAD, SEVENTH, SUS2…)
+change from key to key and stay in the key: in C minor, TRIAD makes C minor on C, Eb major on Eb, F
+minor on F. If you want a chord progression that "changes color" by itself, use TRIAD or SEVENTH; if you
+want the same chord moving around, use MIN.
+Recipes. A soft drone progression: CHORD TRIAD, VOICING INV 1 or INV 2 and play nearby chords: the
+voices move very little. A dark pad: MIN7 with DROP. A bass under the chord: WIDE.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+39
+11. The drums (DRUM)
+The drum machine is the big addition in NOCTIS. It is procedural: no recorded samples, every hit is
+calculated on the spot (in the code it is called "Ikeda", after the "clicks and sine waves" sound of the first
+kit). It has 12 voices, 14 kits, 92 ready-made patterns plus a random one, and a 32-step sequencer in
+sixteenth notes.
+Choosing the drums
+Turn A all the way to the left: the DRUM track (red). From here:
+Button
+Page
+What it's for
+SEQ
+DRUM, then DRUM WRITE, then
+SCENE CHAIN
+switch on, kit, pattern, level; write the steps by hand
+EDIT
+DRUM MUTE
+take voices out and put them back in live
+ENV
+DRUM TUNE
+pitch and length of each voice
+ARP
+DRUM EVOLVE
+reverb, probability, chaos, evolution
+B (PRESETS)
+the PATTERN
+C (ALGORITHM)
+the KIT
+the 12 lowest
+keys
+play the 12 voices (a hard hit = accent)
+The DRUM page (SEQ)
+K1
+K2
+K3
+K4
+DRUM: OFF,
+ON
+KIT: the 14 kits
+PATTERN: the 92 patterns, then GEN RANDOM
+LEVEL: the drum volume
+
+GEN RANDOM: turn PATTERN past the last one and the drums invent a new pattern; every extra click
+to the right invents another one ("NEW RANDOM").
+
+Choosing a pattern on the FM-1 does not change the TEMPO: it stays whatever is set in GLO ›
+GLOBAL. Only a pattern sent from the Cardputer brings its own BPM.
+
+16-step patterns are repeated twice (32 steps). Some have odd lengths (12, 14, 15 steps: for example
+POLIRITMO (polyrhythm), CLICK 3/4, PURE 5/4, PURE 7/8): they run "against" the bar and create
+polyrhythms with the other tracks.
+
+Each step is one sixteenth note of the TEMPO (or of the incoming MIDI clock).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+40
+DRUM off: kit GLITCH, pattern DUB
+CALMO
+DRUM on, pattern TECHNO 909
+Kit TR-909
+The 14 kits
+No.
+KIT
+Character
+0
+GLITCH
+fixed sub, dry clicks, test sine waves, digital noises: the "clicks and sine waves" sound
+1
+TR-808
+round, long analog kick, snare, clap, cowbell, metallic hi-hats
+2
+TR-909
+tight techno kick, bright snare, hi-hat and ride
+3
+INDUST
+saturated kick, FM metals, laser zaps, dirty noise, dark gong
+4
+PULSE
+minimal: long and short sine subs, sharp clicks, high tones (the voices have different
+names)
+5
+CR-78
+vintage drum machine, soft and silky
+6
+DUB
+very deep sound-system sub, resonant rim, spring effect
+7
+8-BIT
+video game sounds: triangle, pulses, noise
+8
+MUTANT
+organic, restless percussion
+9
+FLARE
+warm club kit, house style: velvety kick, clap, conga, soft hi-hats
+10
+ACID
+(LUMEN) the 909 timing, but with a saturated kick, brighter snare and clap, noisier hi-hats
+11
+FUZZ
+(LUMEN) the INDUST timing, everything rough: heavily saturated kick, square-wave
+zaps, 1-bit hi-hats
+12
+LEGNI (woods)
+(LUMEN) soft kick, claves, woodblocks, marimba, shaker, small bell, hands
+13
+TRIBALE (tribal)
+(LUMEN) big drum, djembe, low tom, shaker, talking drum, agogo, stick
+The 12 voices
+Key (from the left)
+Voice
+Key
+Voice
+Key
+Voice
+1
+KICK
+5
+PERC1
+9
+M.TOM (mid tom)
+2
+SNARE
+6
+C.HAT (closed hi-hat)
+10
+H.TOM (high tom)
+3
+L.TOM (low tom)
+7
+O.HAT (open hi-hat)
+11
+CRASH
+4
+CLAP
+8
+RIDE
+12
+PERC2
+On the PULSE kit the voices are called SUB L, SUB S, CLICK, CUT4K, SIN1K, SIN10, TICK, PING, SUB
+2, SUB 3, CUT14, PULSE. The "key" here is the key number counted from the left, white and black
+together (the first 12 keys, at the starting octave from F2 to E3); the next 12 keys repeat the same voices.
+The factory patterns use the first 8 voices; voices 9-12 are free for you to play and record.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+41
+DRUM WRITE: writing the steps by hand (SEQ again)
+K1
+K2
+K3
+K4
+VOICE: the voice (you hear it as you
+choose it)
+STEP: the
+step, 1-32
+HIT: OFF, HIT,
+ACCENT
+CLEAR / RND: left once clears the voice's row
+(CLEARED ROW), left again clears everything
+(CLEARED ALL); right generates a random
+pattern (RANDOMIZED)
+In the NIGHT style, instead of the scale you see the row of 32 steps for the chosen voice: the hits are the lit
+bars.
+DRUM WRITE: the kick row
+DRUM EVOLVE
+DRUM TUNE
+DRUM EVOLVE: drums that breathe (ARP)
+K1
+K2
+K3
+K4
+REVERB: how much of the
+drums goes into the reverb
+(CLOUD)
+PROB: chance that a normal
+hit plays (accents always
+play)
+CAOS (chaos):
+random hits in the
+empty steps
+EVOLVI (evolve): on every
+pass of the pattern, the chance
+that a random step changes
+(added or removed)
+
+PROB at 100% plays everything; at 80% the drums "drop" a few hits, which feels more human. Accents
+stay.
+
+CAOS adds ghost hits: at 10% a few ghost notes, at 50% and above a nervous glitch. Every factory
+pattern sets its own CAOS when you choose it.
+
+EVOLVI really changes the pattern, one step at a time: after a few minutes the groove is different from
+the one you started with. Set it to 0 if you want a pattern that stays put.
+DRUM TUNE: tuning the voices (ENV)
+K1
+K2
+K3
+K4
+VOICE: the voice (also by
+touching its key)
+TUNE: −12 / +12
+semitones
+DECAY: length,
+25-200%
+RESET: left for the chosen voice, right for all
+(L:1 R:ALL)
+Example: the TR-808 KICK with TUNE −3 and DECAY 160% becomes a long, deep trap kick; C.HAT with
+DECAY 50% is a very short hi-hat.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+42
+DRUM MUTE: taking voices out and putting them back live (EDIT)
+A grid with the 12 voices: ON (lit) or MUTE (muted); the one that is hitting lights up.
+
+White keys 1-12 (counting only the white keys from the left): switch each voice on and off.
+
+K1 VOICES: how many voices are on, in order: 1 = kick only, 12 = all. Turning it builds up or strips
+down the groove with a single knob.
+
+K2 VOICE chooses a voice, K3 STATE switches it on (right) or off (left).
+
+Black keys 1-8 (from the left): recall 8 mute groups. Hold REC and press a black key to save the
+current combination there.
+Black key
+Group ready at power-on
+1
+kick only
+2
+kick and snare
+3
+kick and hi-hat
+4
+everything except the kick (break)
+5
+only the high parts (hi-hat, ride, crash)
+6
+toms and percussion
+7
+the first six voices
+8
+all 12
+DRUM MUTE (NIGHT)
+DRUM MUTE (CLASSIC)
+DRUM (CLASSIC)
+Recording the drums
+With the DRUM track selected (or on a drum page):
+
+REC once: LIVE OVERDUB. The drums switch on and run; every hit you play is written into the step
+that is playing, on top of what is already there. A hard hit (velocity above 95) = accent.
+
+REC twice: STEP WRITE. DRUM WRITE opens; each key writes the hit into the current step and
+moves on by one step.
+
+REC three times: OFF.
+To start again from an empty pattern: DRUM WRITE, K4 twice to the left (CLEARED ALL).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+43
+Stopping the drums
+
+K1 on the DRUM page set to OFF;
+
+OCT+ held + PLAY with the DRUM track selected (DRUM STOPPED).
+PLAY, RELEASE ALL and MIDI Stop do not stop the drums: this is on purpose, so they keep going while
+you work on everything else. The step count doesn't restart with PLAY either.
+The factory patterns
+1 DUB CALMO
+2 DATA IPNOT.
+3 DATA SCURO
+4 DATA ENERG.
+5 AMB CALMO
+6 AMB IPNOT.
+7 AMB SCURO
+8 IND SCURO
+9 IND ENERG.
+10 TRIP HOP
+11 POLIRITMO
+12 TEST PAT 1
+13 TEST PAT 2
+14 CLICK 3/4
+15 DATI RUIDO
+16 IMPULSO SUB
+17 ALTI RADI
+18 CASCATA
+19 OTTAVI BUCHI
+20 ACCELERANDO
+21 PIOGGIA CLK
+22 SINUS INSEG.
+23 DIALOGO
+24 QUASI VUOTO
+25 PURE SUBCLK
+26 PURE MATRIX
+27 PURE 5/4
+28 PURE 7/8
+29 TECHNO 909
+30 ACID 909
+31 MINIMAL 4/4
+32 ELECTRO 808
+33 BOOM BAP
+34 TRAP 808
+35 MIAMI 808
+36 BERLIN DUB
+37 DUB STEPPER
+38 BREAKBEAT
+39 JUNGLE
+40 IDM FRACTURE
+41 CR78 BOSSA
+42 CR78 ROBOT
+43 CR78 WALTZ
+44 IND STOMP
+45 EBM DRIVE
+46 8BIT ARCADE
+47 8BIT BOSS
+48 AMB PULSE
+49 SUB DRIFT
+50 WIDE VOID
+51 NULL PULSE
+52 SLOW RADAR
+53 DEEP BREATH
+54 SPARSE CLK
+55 ZERO SPACE
+56 HORIZON 32
+57 MONO SUB
+58 MICRO DUST
+59 PHASE DRIFT
+60 NIGHT CODE
+61 SILENT GRID
+62 ICE SIGNAL
+63 LONG WAVE
+64 ABYSS CLK
+65 MUTANT OPEN
+66 RUNAWAY
+67 TEST CHAMBER
+68 MARROW DUB
+69 MUTANT CHASE
+70 MUTANT LAB
+71 MUTANT SWARM
+72 LOST PAGES
+73 WIRE PULSE
+74 SEALED BAG
+75 FLARE LAND
+76 FLARE IRON
+77 FLARE SKY
+78 FLARE
+CROWN
+79 FLARE GAZE
+80 FLARE YOUTH
+81 CUMBIA CLAS
+82 CUMBIA
+REBAJ
+83 CUMBIA DIGIT
+84 CHICHA PSYCH
+85 PULSAZIONE (pulsation)
+86 MOD 3+3+2
+87 TRIBALE 12/8
+88 TREDICI (thirteen)
+89 ADDITIVO (additive)
+90 MANI (hands)
+91 TAMBURI (drums)
+92 5 CONTRO 3 (5 against 3)
+For ambient try AMB CALMO, AMB PULSE, SUB DRIFT, WIDE VOID, DEEP BREATH, LONG WAVE (sparse,
+almost just a breath). For techno: TECHNO 909, MINIMAL 4/4, BERLIN DUB, EBM DRIVE. For glitch: DATA
+IPNOT., PURE MATRIX, IDM FRACTURE. For minimalism and drums (LUMEN, best with the LEGNI and
+TRIBALE kits): PULSAZIONE, MOD 3+3+2, TREDICI, ADDITIVO, MANI, TRIBALE 12/8, TAMBURI, 5
+CONTRO 3.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+44
+12. LFOs, effects, mixer and master
+The LFOs: sound that moves by itself
+Three LFOs, that is, three "invisible hands" that slowly turn the knobs for you. Press LFO: LFO 1, then its
+targets (TARGETS), LFO 2, its targets, LFO 3, its targets.
+Page
+K1
+K2
+K3
+K4
+LFO 1, 2, 3
+SHAPE: SINE, TRIANGLE,
+SAW (rises), RAMP (falls),
+SQUARE, RANDOM (random
+value, held), DRIFT (random
+value, reached smoothly)
+RATE: free, from one cycle
+every 200 s up to 10 Hz;
+beyond that, synced to tempo
+from 16 BARS to 1/16
+DEPTH: how
+much it moves (0
+= off)
+POLARITY: BIPOLAR (around
+the value), UP (only above),
+DOWN (only below)
+LFO
+TARGETS
+TARGET 1
+TARGET 2
+TARGET 3
+TARGET 4 (each one OFF or
+one of the 89 parameters)
+Targets are chosen in two steps (LUMEN): OCT− / OCT+ choose the section, the knob chooses the
+destination inside the section; SEL confirms, FX goes back to the previous one.
+The two handiest shortcuts:
+1
+Hold LFO + turn K1-K4 on any page: the parameter under that knob is assigned to LFO 1 (one more
+click: LFO 2, LFO 3, none). At the top you see, for example, "DRONE LVL > LFO 1". If the LFO had
+DEPTH 0, it goes up to 25%.
+2
+Hold SEL + turn K1-K4: the AMOUNT, that is, how much that LFO moves that parameter, from ×0.00
+to ×5.00 (×1.00 is normal).
+LFO 1
+LFO 1 TARGETS
+LFO held + K2: "DRONE LVL > LFO 1"
+What you can move (89 targets): the drone (TIMBRE, SPACE, MOTION, WARMTH, CHOIR, PARTIALS,
+BREATH, BODY, and those of the three layers: CH …, PA …, BR …), AURA (AU LEVEL, AU BRIGHT,
+AU PING, AU SPACE, AU CHANCE, SEQ LEN, AU ATTACK … AU RELEASE), the bass (BS FILTER,
+BS RESO, BS DRIVE, BS ATTACK … BS RELEASE), the mixer levels and pans, SPARKLE, BLUR,
+SINK, the MASTER FILTER (MS CUTOFF, MS RESO), the LOFI (LOFI SAT, WOBBLE, SPEED, LOFI
+TONE, LOFI NOISE, DROPOUT), the whole LEAD (LD …) and even the other LFOs (LFO1 RATE, LFO1
+DEPTH …: one LFO that speeds up or widens another).
+Ambient example: LFO 1 SINE, RATE 40 s, DEPTH 30, on TIMBRE and BR GRAIN: the drone slowly
+brightens and turns grainy. Techno example: LFO 2 TRIANGLE, RATE 2 BARS, on BS FILTER: the bass
+opens and closes in time (a "wobble").
+
+FM-1 with LUMEN 1.0.2 — complete guide
+45
+SEL held + K2: the LFO AMOUNT
+Why the volume rises and falls
+On the FM-1 quite a few things move the volume by themselves. When you hear a swell, check in this
+order.
+What
+Where you see it
+Effect
+To keep the sound steady
+LFO with a level or tone
+TARGET (BASS LVL, BS
+FILTER, BS DRIVE, DRONE
+LVL, AURA LVL, AU
+BRIGHT, DROPOUT…)
+LFO › LFO 1/2/3
+TARGETS; on HOME
+"LFO 1 2 3 RUNNING"
+a slow, regular wave
+(seconds long)
+set that TARGET to OFF, or
+DEPTH to 0
+PUMP
+FX › PUMP (RATE not
+OFF)
+the volume drops on every
+beat and comes back up: the
+"sidechain" effect
+RATE to OFF, or the track to
+0% (K2 DRONE, K3 BASS,
+K4 AURA)
+CLOUD PUMP
+GLO › ROUTING
+the cloud (reverb) follows the
+drone's PUMP, including the
+part of the bass that goes
+into it
+OFF, or the bass SPACE
+(BASS II, K4) to 0
+Compressor
+GLO › MASTERING
+(RATIO not OFF)
+when the drums or a loud
+chord come in, the rest ducks
+down
+RATIO to OFF, or a higher
+THRESHOLD
+Processor at its limit
+GLO › GLOBAL, CPU
+row above 82%
+the FM-1 quietly removes
+drone voices and partials so
+it doesn't crackle, then gives
+them back when it drops
+below 75%: the drone thins
+out and comes back
+fewer voices, SHIMMER at 0,
+less CHOIR II/BEAT/AIR
+LOFI TAPE II, DROPOUT
+FX › LOFI TAPE II, K4
+every now and then the level
+suddenly dips
+DROPOUT to 0
+The drone itself
+DRONE: MOTION,
+BREATH, CHOIR
+the drone is alive and moves:
+it's meant to
+lower MOTION
+Bass: still or moving. On its own, the bass is still: with SUSTAIN at 100% (BASS ADSR, K3) a held note
+always stays at the same level. It only moves if something moves it:
+
+LFO on BASS LVL, BS FILTER, BS RESO, BS DRIVE, BS DECAY/SUSTAIN or BASS PAN: slow
+movement. For a "living" bass leave it in (a slow LFO on BS FILTER, low DEPTH, is the classic
+breathing); for a steady bass remove those TARGETS.
+
+PUMP (FX › PUMP, K3 BASS): the bass "pumps" in time.
+
+PULSE (BASS II, K3): the note re-triggered in time; OFF for a continuous note.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+46
+
+DECAY and SUSTAIN (BASS ADSR): below 100% the note fades after the attack.
+
+PUNCH (BASS TONE, K3): every note starts louder and more open for 50 ms.
+
+ACCENT in the sequence and the force with which you press the keys: louder or softer notes.
+Older versions started with three LFOs switched on (one on the bass filter, about every 16 seconds): that was
+the "bass going up and down". Scenes saved back then still have them: check LFO › TARGETS.
+FX: the effects
+Page
+K1
+K2
+K3
+K4
+GENERATIVE
+FX
+SWELL: swells all the drone
+voices and holds them there
+SPARKLE: little bells on
+their own over the drone
+notes (from a few a minute
+to six a second)
+BLUR: melts the drone
+into the reverb
+SINK: a low-pass on
+everything, it "sinks" the
+sound
+CLOUD (the
+reverb)
+SIZE: how big
+DECAY: tail, from 0.4 s to
+60 s
+TONE: how long the
+highs last in the tail
+FREEZE: OFF, ON
+CLOUD III
+SHIMMER: a tail that rises
+in pitch ("angelic" effect)
+INTERVAL: how far it rises:
++12, +7, +5, +19, −12
+BRIGHT: brightness of
+the shimmer
+LEVEL: reverb volume (100
+is normal; with OCT− held:
+PAN)
+MASTER
+FILTER
+TYPE: OFF, LOW PASS,
+HIGH PASS
+CUTOFF: 20 Hz - 20 kHz
+RESONANCE
+TRACKS: which tracks
+(ALL, DRONE, GLINT,
+BASS, or two of them; never
+the LEAD)
+LOFI TAPE
+MEDIA: OFF, TAPE, VINYL
+(record), AM (radio),
+PHONE (telephone)
+SATURATION
+WOBBLE: speed
+wavering, fades
+TRACKS
+PUMP
+RATE: OFF, 4 BARS, 2
+BARS, 1 BAR, 1/2, 1/4, 1/8
+DRONE: how much it ducks
+BASS
+AURA
+CLOUD II
+DIFFUSION
+MODULATION
+PRE-DELAY: 0-200 ms
+WIDTH: stereo width of the
+tail
+LOFI TAPE II
+(only with
+MEDIA on)
+SPEED: tape speed ×0.25 -
+×2.00 (also changes pitch
+and tempo)
+TONE: dark or bright
+NOISE: hiss, crackle,
+static
+DROPOUT: gaps in the
+tape
+PUMP II
+RELEASE: how long it takes
+to come back up
+ATTACK: how fast it drops
+(1-300 ms)
+OFFSET: where it falls
+in the beat (50% =
+off-beat)
+–
+
+FREEZE (hold FX, or K4 on CLOUD): the reverb holds on to what's inside it, forever. Whatever you
+play afterwards sounds "dry" on top.
+
+PUMP makes the tracks "breathe" in time, like a kick sidechain, but with no kick. For techno: RATE 1/4,
+DRONE 80, BASS 50.
+
+Hold GLO + turn C: the MASTER FILTER CUTOFF from any page (the classic DJ filter).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+47
+GENERATIVE FX
+CLOUD
+CLOUD III
+MASTER FILTER
+LOFI TAPE
+PUMP
+CLOUD II
+PUMP II
+GENERATIVE FX (CLASSIC)
+
+FM-1 with LUMEN 1.0.2 — complete guide
+48
+Master: EQ, compressor, routing (in GLO)
+Page
+K1
+K2
+K3
+K4
+MASTER EQ
+PRESET: OFF, CUSTOM, FLAT,
+WARM, AIR, MUD CUT, BOX
+CUT, LOUD, SMALL SPEAKER
+LOW: −12 /
++12 dB
+MID
+HIGH
+MASTER EQ
+II
+LOW FREQ: 30-600 Hz
+MID FREQ:
+80 Hz - 12
+kHz
+Q: width of the MID, 0.4-8
+HIGH FREQ: 1.5-16 kHz
+MASTERING
+(compressor)
+THRESHOLD: −40 / 0 dB
+RATIO:
+OFF, 1.5:1
+… 20:1
+RELEASE: 30 ms - 1.5 s
+GAIN: 0 / +18 dB
+ROUTING
+FILTER: POST CLOUD (after the
+reverb) or PRE CLOUD
+LOFI: POST
+or PRE
+CLOUD
+CLOUD PUMP: ON, OFF (the
+reverb pumps with the drone)
+SPK/JACK: ON, OFF (OFF
+silences the speaker and
+headphones; USB audio carries
+on)
+EQ presets: WARM (+2.5 dB below 150 Hz, −2 dB above 7 kHz), AIR (+3 dB above 10 kHz), MUD CUT
+(−3.5 dB at 300 Hz), BOX CUT (−3 dB at 600 Hz), LOUD (lows and highs up, mids down a little), SMALL
+SPEAKER (−6 dB below 120 Hz, +2 dB of presence: for the FM-1's speaker).
+MASTER EQ
+MASTER EQ II
+MASTERING
+
+FM-1 with LUMEN 1.0.2 — complete guide
+49
+13. Scenes, saving and chains
+What a scene is and what a preset is
+
+A scene is the whole sound along with what's playing: the tracks and their parameters, the held chords
+(up to 8), the arpeggio notes, the bass note, the sequences, the effects, the LFOs, the TEMPO and the
+name. There are 16 slots: 1-7 hold the factory scenes (NORTH RIVER, LUMIERE NOCTURNE,
+RESILIENCE, LONG NIGHT, OPEN WATER, WHITEOUT, THAW), 8-16 are free. NEW SCENE is a
+clean starting point.
+
+A preset is the sound of a single track (a drone, an AURA sound, a bass, a LEAD). You can save 16
+per track; they appear after the factory ones.
+What does NOT go into the scene: the drums (on/off, kit, pattern, level, reverb, PROB, CAOS, EVOLVI,
+mutes, tunings), the scene chain (SCENE CHAIN), KEYS, TRACKS LINK, the key lights (KEY LIGHTS) and
+the screen style. When you load a scene, the drums stay as they are.
+Saving
+What you want to do
+How
+Save the scene right away
+Hold SAVE + REC, then SAVE (or SEL) to confirm the name; FX leaves the name
+as it was
+Save choosing where
+SAVE (LOAD/SAVE page, K1 on SAVE), SEL: K1 WHAT (SCENE, DRONE
+PRESET, GLINT PRESET, BASS PRESET, LEAD PRESET), K2 INTO (slot 01-16,
+or NEW for a preset), SEL, type the name, SAVE
+Typing the name
+OCT or K1 move the cursor, K2 inserts a space, K3 picks a digit (then - and .), K4 a
+letter. Scene: up to 32 characters; preset: 16
+Going back
+FX (one step back); SEL goes forward
+When the header turns red (WHAT and INTO), something is about to be written. A lit SAVE button means
+the sound has changed compared with the saved scene (the SCENES page says CHANGED, the play
+page has a dot next to the name).
+SAVE: LOAD or SAVE
+WHAT and INTO (red header)
+NAME IT: typing the name
+
+FM-1 with LUMEN 1.0.2 — complete guide
+50
+Loading
+What you want to do
+How
+Load on the fly
+Hold SAVE + a white key: the 16 white keys are the 16 scenes (the first on
+the left is 1). While you hold SAVE the white keys light up: bright for the current
+one, dim for the filled slots
+Load from the list
+SAVE, K1 on LOAD, SEL: the SCENES page. K1 (or A) chooses, PLAY loads
+Smooth transition
+SCENES, K2 MORPH: CUT (immediately) or 1 S, 2 S, 4 S, 8 S, 15 S, 30 S, 60
+S, 2:00. The sound glides towards the new scene; the choices (preset, scale,
+chords…) switch halfway. It goes back to CUT every time you power on
+Sound only
+SCENES, K3 LOAD: SND+NOTES (sound and notes: everything restarts) or
+SND ONLY (the sound changes, what's playing carries on)
+Start from scratch
+SCENES, K1 above scene 01: NEW SCENE (also resets KEYS to the starting
+values)
+Compare with the saved version
+Hold OCT− + EDIT: as long as you hold EDIT you hear the scene as it was
+saved (COMPARE · AS SAVED)
+From MIDI
+Program Change 0-15 on the drone channel = scenes 1-16
+SCENES: the list
+The scene chain (SCENE CHAIN)
+After the track's sequencer pages, SEQ opens SCENE CHAIN (it exists for every track, DRUM too). The
+FM-1 moves to the next scene by itself every so many bars: a whole piece that plays itself, and you play
+on top of it.
+K1
+K2
+K3
+K4
+CHAIN: OFF, 1-2, 1-4, 1-8, ALL 16
+(which scenes, looping)
+BARS: how many bars between
+changes (1, 2, 4, 8; 2 at the start)
+TEMPO
+MORPH: how the new scene
+comes in (same as SCENES)
+With CHAIN on, the play page shows CHN at the top right. The chain uses the slots starting from 1: the
+factory scenes sit in 1-7, so for a chain of your own save your scenes in slots 1, 2, 3… (overwriting the
+factory ones).
+Example piece: scene 1 intro (drone only), scene 2 AURA comes in as an arpeggio, scene 3 the bass comes
+in with PULSE, scene 4 everything with BLUR turned up. CHAIN 1-4, BARS 8, MORPH 8 S. On top you play
+the drums with DRUM MUTE (which the chain doesn't touch).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+51
+SCENE CHAIN
+Backup
+Before changing firmware always make a copy of your scenes and presets on the Mac. From the folder
+~/Downloads/ANDROID MUSIC/fm1-workspace/noctis-bt, with the FM-1 connected via USB:
+../frasil-ikeda/.venv/bin/python base/tools/fm1_backup.py backup ../backup/scene-DATA.noctis
+--port Felucca --magic FRBK
+To put them back: ../frasil-ikeda/.venv/bin/python base/tools/fm1_backup.py restore
+../backup/scene-DATA.noctis --port Felucca with the FM-1 stopped (hold PLAY to release everything),
+then answer SEL to the RESTORE FROM USB? question on the screen (FX = no). If you prefer, ask
+Claude to do it: it knows the paths. The drums are not stored in scenes: record the patterns you want to
+keep with the Cardputer first.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+52
+14. MIDI, Bluetooth, computer and Cardputer
+The MIDI ports
+The FM-1 receives and sends MIDI in three ways: USB (a computer or phone sees it as a MIDI and audio
+device), TRS (the 3.5 mm MIDI jack), Bluetooth MIDI.
+GLO › MIDI and MIDI II
+Page
+K1
+K2
+K3
+K4
+MIDI
+DRONE CH
+GLINT CH (AURA's channel)
+BASS CH
+LEAD CH (each one OFF, 1-16, OMNI)
+MIDI
+II
+CLOCK OUT: OFF, ON
+(sends the clock)
+TRANSPORT: FOLLOW (follows Start,
+Stop, Continue) or TEMPO ONLY
+NOTES
+OUT: OFF,
+ON
+CLOCK: AUTO (follows an incoming
+clock) or INTERNAL (ignores it)
+At first: DRONE on channel 1, AURA on 2, BASS on 3, LEAD OFF. The drums always listen on channel
+10, notes 36-47 (voices 1-12; velocity above 95 = accent).
+
+NOTES OUT sends out the notes the FM-1 plays by itself: AURA's arpeggio and sequence on channel
+14, SPARKLE on 15, the bass arpeggio and sequence on 16. Handy for recording them in a program
+on your computer.
+
+CLOCK: with AUTO, if a clock arrives, it sets the tempo (GLOBAL then shows TEMPO (EXT)). Start
+restarts the sequences from the beginning, Stop halts them (the drone and held notes keep going).
+
+MIDI learn: turn the parameter you want to control on the FM-1, then hold GLO and move the knob
+on your controller (CC on the drone's channel). The FM-1 remembers 8 of them (the oldest one is
+replaced), even when switched off. LEAD parameters can't be assigned.
+MIDI
+MIDI II
+BLUETOOTH
+
+FM-1 with LUMEN 1.0.2 — complete guide
+53
+The CCs on the drone's channel
+CC
+Parameter
+CC
+Parameter
+1
+MOTION
+74
+TIMBRE
+11
+SWELL
+91
+SPACE
+12
+BODY
+13
+drone PRESET
+14, 15,
+16
+SPARKLE, BLUR, SINK
+17, 18,
+19
+DRONE, AURA, BASS levels
+70, 71,
+72
+CHOIR, PARTIALS, BREATH
+73, 75
+ATTACK, RELEASE
+76, 77
+reverb SIZE, DECAY
+78, 79
+SHIMMER, WARMTH
+80
+FREEZE (64 and above = on)
+64
+sustain
+120
+everything silent, sequences stopped (any channel)
+123
+releases the notes of that channel's track
+Bluetooth (GLO › BLUETOOTH)
+With NOCTIS-BT, the FM-1 speaks Bluetooth MIDI in two ways:
+1
+It lets itself be found: a phone, a computer or the Cardputer connects to the FM-1 (which shows up
+with a name like "FM-1 C402"). This is the normal way with the Cardputer: the Cardputer is the one that
+searches for the FM-1.
+2
+It does the searching: from the GLO › BLUETOOTH page the FM-1 connects directly to a Bluetooth
+MIDI device (a keyboard, for example), no Cardputer needed.
+On the BLUETOOTH page:
+1
+Open it: the FM-1 searches and shows the list of MIDI devices it finds (at the top "MIDI devices" or
+"Looking for MIDI devices").
+2
+K1 (or C) picks the device.
+3
+SAVE connects (at the top "Connecting:", then "Connected:" with the name). SAVE again disconnects.
+4
+Leave the page as soon as you are done: while it is open the FM-1 keeps searching, and the
+Cardputer or phone may not be able to find it.
+Shortcut from any page: hold OCT+ + REC to start searching ("BT CERCO…"); holding OCT+ and turning
+C picks a device (its name appears at the top); OCT+ and REC again connects, or disconnects if it was
+connected.
+One connection at a time. The FM-1 keeps only one Bluetooth MIDI connection. If it has hooked up to a
+keyboard, the Cardputer can't connect (and vice versa).
+Playing the FM-1 from outside: computer, sequencer, Cardputer
+The FM-1 doesn't need the Cardputer: anything that sends MIDI can play and control it. A computer with
+a program (Ableton Live, Logic, Reaper, GarageBand, Bitwig…), a hardware sequencer (Keystep,
+Beatstep, a groovebox), a phone app or the Cardputer: to the FM-1 they are all the same.
+How to connect it
+Connection
+How
+Notes
+USB
+USB cable to the computer or phone
+the FM-1 shows up as a MIDI device; it's the
+simplest way and has no delay
+
+FM-1 with LUMEN 1.0.2 — complete guide
+54
+Connection
+How
+Notes
+Bluetooth
+MIDI
+on a Mac: Audio MIDI Setup › MIDI window ›
+Bluetooth, and connect "FM-1 …"; on iPad/iPhone
+from the app you use
+only one Bluetooth connection at a time
+MIDI IN TRS
+the 3.5 mm jack, for hardware sequencers with a
+MIDI output
+you need the right type of TRS-DIN adapter (check
+which one the FM-1 uses in the M-VAVE manual)
+Who plays what (channels)
+Track
+Default channel
+Where to change it
+DRONE
+1
+GLO › MIDI, K1
+AURA
+2
+GLO › MIDI, K2 (GLINT CH)
+BASS
+3
+GLO › MIDI, K3
+LEAD
+OFF: you need to turn it on
+GLO › MIDI, K4 (LEAD CH), for example 4
+DRUM
+10, notes 36-47 (one voice per note), always
+–
+Example with a program on your computer (DAW).
+1
+Connect the FM-1 with the USB cable.
+2
+In the program, create a MIDI track for each FM-1 instrument and send each one to the FM-1 on its
+channel: drone 1, AURA 2, bass 3, LEAD 4 (first set LEAD CH to 4), drums 10.
+3
+Write or record notes in the program: the FM-1 plays them.
+4
+Tempo: turn on MIDI clock sending to the FM-1 in the program. With CLOCK on AUTO (GLO › MIDI II)
+the FM-1 follows the program's tempo: its sequencers, drums and arpeggios all play in time, and with
+TRANSPORT on FOLLOW they start and stop with the program's Play and Stop.
+5
+Knobs: with MIDI learn (hold GLO and move the knob) or with the CCs in the table above, the program
+can move the sounds (automation).
+6
+To record in the computer what the FM-1 invents on its own (arpeggios, sequences): GLO › MIDI II
+› NOTES OUT on ON.
+Audio. The USB cable carries MIDI; to record the FM-1's sound in the computer, the safe way is the
+headphone/line output into your audio interface (in NOCTIS-BT part of the USB audio was removed to make
+room for Bluetooth).
+With a hardware sequencer it's the same: each sequencer track on one channel (1, 2, 3, the LEAD's
+channel, 10 for the drums) and the sequencer's clock going into the FM-1.
+Recording into the FM-1 from outside. Notes arriving over MIDI also go into the FM-1's sequencers
+when you record: for example REC on the LEAD and play from your keyboard on the LEAD's channel
+(chapter 8). That way any keyboard becomes the "hand" and the FM-1 holds the sequences.
+Loading a drum pattern from outside. Patterns travel as simple CCs on channel 16 (see the table "The
+pattern protocol" below): any program or sequencer that can send CCs can load a pattern into the drums,
+change kit, and turn them on or off. This is what the Cardputer does.
+The "brain" Cardputer and the SMK-25 keyboard
+The Cardputer with the CERVELLO firmware is one of the ways to control the FM-1, made for playing
+without a computer: it keeps a library of drum patterns and sends them to the FM-1, records the pattern the
+FM-1 is playing, passes to the FM-1 whatever the SMK-25 keyboard plays, and works as a web page for
+your phone. Everything is explained in the Manuale Cardputer CERVELLO.pdf (manuale folder).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+55
+From
+To
+What passes
+SMK-25
+Cardputer
+notes, knobs, pads, PLAY/STOP/REC keys and forward/back
+Cardputer
+FM-1
+the keyboard's notes and knobs, the library's patterns, kit, play/stop
+FM-1
+Cardputer
+the pattern it is playing (when you ask with "record") and the notes of the MIDI track
+
+What to switch on first: the FM-1 (not on the BLUETOOTH page), then the SMK-25, then the
+Cardputer: within a few seconds the FM-1 and the keyboard show as connected.
+
+Sending a pattern from the Cardputer: the drums turn on, the pattern replaces the one in memory and
+the FM-1's TEMPO takes the pattern's BPM.
+
+Recording a pattern from the FM-1 to the Cardputer (r key): this is the way to keep a drum part,
+because scenes don't save it.
+
+The SMK-25: the keys send on channel 1 (they play the DRONE: for another track set that channel to 1
+and the DRONE to OFF in GLO › MIDI); the pads on channel 10 play the drums; the knobs have a fixed
+layout (below).
+
+PLAY/STOP on the Cardputer or the SMK-25 stop the FM-1's sequencers but not the drums.
+The SMK-25 knobs (from 3.8)
+The SMK-25's 16 knobs (8 on page A, 8 on page B) control the FM-1 with a fixed layout, without MIDI
+learn. This applies to what arrives over Bluetooth (SMK-25 through the Cardputer); over USB, that is from
+a computer, those CCs stay free for MIDI learn.
+Knob
+Page A
+Page B: the chosen instrument
+1
+SELECT: the track along the travel (fully left DRUM,
+then DRONE, AURA, BASS, LEAD, fully right MIDI)
+DRUM: LEVEL · DRONE: TIMBRE · AURA: LEVEL ·
+BASS: LEVEL · LEAD: WAVE
+2
+PRESET (like knob B)
+KIT · MOTION · BRIGHT · FILTER · FILTER (CUT)
+3
+ALGO (like knob C)
+PATTERN · CHOIR · RATIO · RESONANCE ·
+RESONANCE
+4
+VOLUME of the chosen instrument (its level in the
+MIXER; on the DRUM its LEVEL)
+REVERB · PARTIALS · PING · DRIVE · FILTER ENV
+5
+K1 of the open page
+PROB · BREATH · VIBRATO · GLIDE · DRIVE
+6
+K2 of the open page
+CAOS · SPACE · DELAY MIX · PUNCH · DELAY MIX
+7
+K3 of the open page
+EVOLVE · BODY · DELAY FB · DECAY · GLIDE
+8
+K4 of the open page
+RAFFICA · RELEASE · RELEASE · SPACE ·
+RELEASE
+
+Page A, knobs 5-8: they follow the page on your screen, so they change with the instrument and with
+the page (EDIT, ENV, SEQ…). The value jumps to where the knob is.
+
+Page B with an FX page open (or with the MIDI track chosen): the 8 knobs become the effects:
+SWELL, SPARKLE, CLOUD SIZE, CLOUD DECAY, SHIMMER, FILTER (cutoff), FILTER
+RESONANCE, TAPE SATURATION.
+
+Each knob you turn shows its parameter large on the screen for a moment.
+The pattern protocol (for the curious)
+Channel 16, Control Change, no SysEx (so it also works over Bluetooth). Each voice is a 64-bit number:
+32 steps of 2 bits each (0 nothing, 1 hit, 2 accent), split into 10 pieces of 7 bits.
+CC
+Value
+Meaning
+102
+1-32
+start of a pattern; the value is the number of steps
+
+FM-1 with LUMEN 1.0.2 — complete guide
+56
+CC
+Value
+Meaning
+103, 104
+0-127
+BPM (BPM = CC103 + 128 × CC104)
+105
+0-11
+the voice whose steps follow
+106-115
+0-127
+the 10 pieces of the voice, lowest first
+116
+1
+apply: copies the pattern, sets steps and tempo (if between 40 and 240), turns the drums on
+116
+2
+asks the FM-1 for the pattern it is playing (the FM-1 sends it back, closed by 116 = 3)
+117
+0-9
+kit
+118
+0, 1
+drums off, on
+
+FM-1 with LUMEN 1.0.2 — complete guide
+57
+15. The screen and the lights
+GLO › DISPLAY: STYLE, ZOOM, VIEW
+K1
+K2
+K3
+STYLE: CLASSIC, NIGHT,
+CARBON
+ZOOM: ON,
+OFF
+VIEW: PARAM, PAGE (only matters in the NIGHT style)
+Your choices are kept even when switched off.
+STYLE
+What it looks like
+CLASSIC
+the original look: colored header and four parameters with sliders; when you aren't turning anything,
+a box at the top with the page name ("TURN K1-K4 TO EDIT")
+NIGHT
+dark colors (red, steel blue, ivory, ochre); the parameter you just turned appears large with an LED
+scale; below, in a 2×2 grid, all four knobs with name, number and value (the large one is lit in its
+color). On the SEQ pages the step strip is at the top, as in CLASSIC. HOME becomes a dashboard
+with one row per track. This is the style used in this guide
+CARBON
+the classic layout, but with the dark style's colors
+
+ZOOM ON: when you turn the left knobs (A, B, C) or a knob on the play page, a large box with name
+and value appears for a moment (for example the preset name). OFF: no box.
+
+VIEW (NIGHT): PARAM always shows the large parameter; PAGE shows the page name large and
+the four parameters as four 2×2 tiles; when you turn a knob it switches to the large parameter for a
+couple of seconds, then goes back.
+Some pages have a look all of their own even in NIGHT: HOME, MIXER, SCENES, SAVE, BLUETOOTH
+and DRUM MUTE.
+DISPLAY
+VIEW PAGE: the four parameters
+VIEW PAGE while turning K2
+
+FM-1 with LUMEN 1.0.2 — complete guide
+58
+ZOOM: B turned, the preset shown large
+CLASSIC with ZOOM: TIMBRE turned
+CARBON: the HOME
+CLASSIC: DRONE TONE
+NIGHT: DRONE TONE
+CARBON: AURA I
+GLO › SCREEN
+K1
+K2
+K3
+K4
+ANIMATIONS: NORMAL, LOW
+(LOW stops the decorative
+animations: useful if the screen
+slows down)
+SCREENSAVER:
+ON, OFF
+IDLE TIME: how many minutes
+without touching anything
+before the screensaver starts
+(1-60, 10 at first)
+HEADER: INVERT (colored
+bar) or DARK (dark bar,
+colored text)
+The screensaver doesn't stop the sound; any control wakes it up, and that first touch doesn't change
+anything.
+GLO › KEY LIGHTS: the key lights
+K1
+K2
+K3
+K4
+MODE: TRACK,
+HARMONY,
+DRN+BS
+SCALE LVL: light of the
+scale keys
+NOTE LVL: light of the notes that
+are playing
+DRUM LVL: light of the keys with
+the DRUM chosen
+
+TRACK (ACTIVE TRACK): the scale and notes of the chosen track, as in FRASIL.
+
+HARMONY (GLOBAL HARMONY): the scale plus the root notes of the drone, the bass and AURA (the
+lowest note of the arpeggio or the note of the sequence): you see the harmony at a glance.
+
+DRN+BS (ROOT GUIDE): the scale plus the root note of the drone and the bass.
+
+Levels go OFF, LOW, MID, MAX (at first SCALE LOW, NOTE MAX, DRUM MAX).
+
+FM-1 with LUMEN 1.0.2 — complete guide
+59
+The other GLO pages
+Page
+K1
+K2
+K3
+K4
+GLOBAL
+TEMPO: 30-240
+BPM
+LOW CUT: bass
+cut, 20-500 Hz
+TUNE: ±50 cents
+ARP SNAP: OFF, 1/16, 1/8,
+1/4, 1/2, 1 BAR
+NOCTIS
+SETUP
+METRONOME:
+OFF, REC,
+ALWAYS
+COUNT-IN: OFF, 1
+BAR
+TEMPO
+–
+RECORD
+METRONOME
+COUNT-IN
+TUNE A4: the reference A, 415-466 Hz (it
+catches at 432 and 440)
+–
+NOCTIS SETUP gathers in a single page the things you use most when recording (metronome, count-in,
+tempo): they are the same ones as in RECORD and GLOBAL.
+GLOBAL
+KEY LIGHTS
+NOCTIS SETUP
+ROUTING
+SCREEN
+RECORD
+
+FM-1 with LUMEN 1.0.2 — complete guide
+60
+The button and key lights
+Light
+Meaning
+keys brightly lit
+the notes being held or playing; on the DRUM, the voices that are hitting
+keys dimly lit
+the notes of the scale; on the DRUM, the 12 voice keys
+white keys with SAVE held
+the scenes: bright is the current one, dim are the filled slots
+keys with EDIT held
+the lowest F#, G#, A#: the page groups
+page button lit
+the page on the screen
+SAVE lit
+the sound has changed from the scene
+PLAY lit
+sequences or arpeggios running
+REC
+lit in STEP, flashing in LIVE and during the count-in
+OCT− and OCT+
+pulse in time
+ARP or SEQ flashing
+the step of the arpeggio or sequence of the chosen track
+FX lit
+an FX page is open or FREEZE is on
+
+FM-1 with LUMEN 1.0.2 — complete guide
+61
+16. Practical recipes
+An ambient drone in 5 minutes
+1
+Start clean: SAVE, K1 on LOAD, SEL, K1 on NEW SCENE, PLAY.
+2
+Key: SEL. ROOT on D, SCALE DORIAN, CHORD ADD9, VOICING OPEN.
+3
+Sound: turn B to GLACIER (or NOCTURNE, or CATHEDRAL). ENV: ATTACK toward 8 s, RELEASE
+toward 20 s.
+4
+Play: touch D, then after a while F, then A. Each chord fades into the next. With STACK ON (hold SEQ)
+you can layer them.
+5
+Space: FX › CLOUD, DECAY toward 20 s; FX › CLOUD III, SHIMMER 30 with INTERVAL +12.
+6
+Movement: on the DRONE TONE page hold LFO and turn K2 (TIMBRE goes to LFO 1). Then LFO:
+RATE toward 40 s, DEPTH 30.
+7
+Sparkles: FX, K2 SPARKLE at 20; K3 BLUR at 40.
+8
+A little bell: turn A to AURA, preset GLASS or CHIME. Touch two or three notes together: the arpeggio
+starts and stays on (LATCH). ARP II, CHANCE at 60: sparser.
+9
+Light drums (optional): DRUM, SEQ, ON, pattern AMB PULSE or DEEP BREATH, kit PULSE or
+GLITCH, LEVEL low. ARP (DRUM EVOLVE): REVERB 60.
+10
+Ending: hold FX (FREEZE) and leave the tail hanging; hold PLAY to switch off the notes: the frozen
+reverb stays.
+11
+Save: hold SAVE + REC, type "ALBA", SAVE.
+A techno line with bass and drums
+1
+Tempo: GLO, K1 TEMPO 128 BPM.
+2
+Key: SEL, ROOT A, SCALE PHRYGIAN (dark) or DORIAN.
+3
+Drums: A fully left (DRUM), SEQ, K1 ON. B on TECHNO 909, C on TR-909. ARP (DRUM EVOLVE):
+PROB 95, CAOS 5, EVOLVI 0 (steady groove).
+4
+Bass: A on BASS. B: MODEL SAW or REESE. EDIT (BASS I): FILTER low, RESONANCE halfway.
+EDIT again (BASS II): OCTAVE −1. EDIT again (BASS TONE): DRIVE 40, BITE 30.
+5
+Bass sequence: SEQ, K1 ON, SEQ LENGTH 16, RATE 1/16. Then REC: after the count-in play a line
+of sixteenth notes on the note A, with a few higher notes. REC twice (STEP) to fix things, REC to finish.
+Or, without a sequence: hold a note and set PULSE to 1/4 BEAT.
+6
+Pump: FX to PUMP: RATE 1/4, DRONE 80, BASS 40. A dark drone underneath (preset DEEP or
+RUST, a FIFTH chord) becomes a breathing pad.
+7
+DJ filter: hold GLO and turn C: the MASTER FILTER closes and reopens over everything.
+8
+The break: A on DRUM, EDIT (DRUM MUTE): black key 4 (kick out), then black key 8 (everything back
+in) on the downbeat.
+9
+Transposing the bass: go back to a page that isn't SEQ, with the sequence playing: touch another key
+and the line moves there, in time.
+10
+Save (SAVE + REC). Remember: the drums aren't stored in the scene; note down the kit and pattern or
+record them with the Cardputer.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+62
+Recording an AURA sequence
+1
+A on AURA. SEQ: K1 ON (the arpeggio turns off), SEQ LENGTH 16, RATE 1/8.
+2
+If something was already there: hold OCT− + REC (CLEAR).
+3
+GLO › NOCTIS SETUP: METRONOME REC, COUNT-IN 1 BAR.
+4
+REC: COUNT-IN · 1, 2, 3, 4, then you record. Play the melody: each note lands in its place.
+5
+Don't like it? UNDO TAKE (SEQ III, K3, two clicks) and try again.
+6
+REC a second time: STEP. With K1 go to the step you want to fix, K2 changes the note, K3 the length,
+K4 the accent.
+7
+REC a third time: OFF. PLAY stops and restarts the sequence from the beginning.
+8
+On SEQ III, CHANCE at 70: the melody "breathes" by skipping a few notes. TRANSPOSE moves it
+within the scale.
+A piece that plays itself (SCENE CHAIN)
+1
+Prepare four scenes and save them in slots 1, 2, 3, 4 (intro, build-up, full, closing).
+2
+SEQ (after the sequencer pages) to SCENE CHAIN: CHAIN 1-4, BARS 8, MORPH 8 S.
+3
+The drums stay out of the chain: you control them with DRUM MUTE and K1 VOICES, which builds
+and takes apart the groove with a single knob.
+
+FM-1 with LUMEN 1.0.2 — complete guide
+63
+17. Common problems
+Problem
+Likely cause
+Solution
+No sound
+volume, track or output
+raise MASTER; look at the color at the
+top (which track is sounding); GLO ›
+ROUTING › SPK/JACK must be ON;
+touch a key (the drone only starts with
+a touch); check the MIXER
+The buttons open another track's
+pages
+EDIT, ENV, ARP, SEQ and REC
+follow the track chosen with A
+turn A to the right track (watch the
+color)
+ARP says NOT AVAILABLE
+DRONE and LEAD have no
+arpeggiator
+choose AURA or BASS, or use the
+drone's SEQ
+ARP or SEQ only show ON/OFF
+they are off
+turn K1 to ON: the other pages appear
+Everything suddenly goes silent
+RELEASE ALL (PLAY held or touched
+twice) or CUT
+hold PLAY (RESTORE) or touch it
+when everything is stopped
+The drums don't stop with PLAY or
+with Stop
+it's intended: the drums run on their
+own
+K1 on the DRUM page to OFF, or
+OCT+ and PLAY with the DRUM
+chosen
+When loading a scene the drums don't
+change
+the drums aren't part of scenes
+normal: use the patterns recorded on
+the Cardputer
+The pattern didn't take the BPM from
+the table
+patterns chosen on the FM-1 don't
+change the TEMPO
+set the TEMPO in GLO › GLOBAL
+(only patterns from the Cardputer
+carry their BPM)
+The TEMPO changed by itself
+a pattern sent from the Cardputer
+carries its BPM, or a MIDI clock is
+arriving
+set the TEMPO again; with an external
+clock GLOBAL shows TEMPO (EXT)
+The bass, AURA or the drone play
+other notes
+TRACKS LINK is moving them
+HOME › TRACKS LINK: set NO LINK
+LATCH won't turn off
+it has to be turned twice
+turn KEYS K3 two clicks within 2
+seconds
+A (SELECT) doesn't change track
+you are recording (RECORDING)
+press REC until recording is OFF, or
+leave the SEQ pages
+OCT− + REC doesn't clear
+it only works on the SEQ pages
+open the track's SEQ and try again
+An external knob moves the wrong
+parameter
+it was assigned with MIDI learn
+redo the MIDI learn on the right
+parameter
+The Cardputer can't find the FM-1
+the GLO › BLUETOOTH page is open,
+or the FM-1 is already connected to
+another device
+leave that page; disconnect the other
+device (SAVE on the BLUETOOTH
+page); switch the FM-1 off and on
+again
+The SMK-25 keyboard plays the drone
+and not the track you want
+it sends on channel 1, the DRONE's
+in GLO › MIDI set the track's channel
+to 1 and the DRONE to OFF
+The volume rises and falls by itself
+an LFO, the PUMP, the compressor or
+the processor at its limit
+chapter 12, "Why the volume rises and
+falls"
+Crackling, voices disappearing
+processor at its limit (CPU row yellow
+or red)
+fewer voices, SHIMMER at 0, less
+CHOIR II/BEAT/AIR; ANIMATIONS
+LOW in GLO › SCREEN
+The screen doesn't look like the one in
+this guide
+different style
+GLO › DISPLAY, K1 STYLE on
+NIGHT
+The FM-1 won't switch on after an
+update
+interrupted installation
+hold OCT− while switching it on: it
+waits for an update over USB, and you
+reinstall
+
+FM-1 with LUMEN 1.0.2 — complete guide
+64
+18. Glossary
+Word
+What it means
+Accent (ACCENT)
+a louder, brighter note or hit
+ADSR
+the four phases of a sound: ATTACK (rise), DECAY (fall), SUSTAIN (held level),
+RELEASE (tail when you let go)
+ANCHOR
+the "snapshot" of the sound (OCT− + OCT+) that you can come back to
+Aftertouch (pressure)
+pressing harder on a key that is already down
+Arpeggiator (ARP)
+plays the notes of a chord one at a time, in time
+BAR
+a measure (4 beats)
+BPM
+beats per minute, the tempo
+Cent (CT)
+one hundredth of a semitone
+CHANCE
+the probability that a note or step plays
+CLOUD
+the FM-1's big reverb
+COUNT-IN
+the bar of counting before recording
+CUT
+instant silence (OCT− + PLAY); in the bass sequencer, a step that stops the note
+Diatonic
+"in the scale": built from the notes of the scale
+Drone
+a held sound that stays on for a long time
+FREEZE
+the frozen reverb
+GATE
+how long a note lasts within its step
+GLIDE
+the slide from one note to another
+GLINT
+the old name for AURA
+HOLD / TIE
+in the sequencer: the note carries on into the next step
+LATCH
+the note stays on after you lift your finger
+LFO
+a slow oscillator that moves a parameter by itself
+LIVE / STEP
+recording by playing in time / writing one step at a time
+MIDI clock
+the timing signal one device sends to another so they stay together
+MORPH
+a gradual change from one sound to another
+NEW SCENE
+the starting sound, clean
+Overdub
+recording on top of what is already there
+PAN
+the position between left and right
+Pattern
+the drums' rhythmic design
+Preset
+a saved sound for a track
+PUMP / sidechain
+the volume that ducks and comes back in time
+RATE
+speed (of an arpeggio, a sequence, an LFO)
+RELEASE ALL / RESTORE
+switch everything off / bring back what was on
+Scene
+the whole sound with what is playing, saved in one of the 16 slots
+SEQ LENGTH
+how many steps the sequence has
+Sequencer (SEQ)
+a series of steps that play in a loop
+SHIMMER
+a reverb tail that rises in pitch
+STACK
+new notes are added instead of replacing the old ones
+SWELL
+the drone's voices swelling
+TRANSPOSE
+moving a sequence up or down in the scale
+Velocity
+how hard you hit the key
+
+FM-1 with LUMEN 1.0.2 — complete guide
+65
+Word
+What it means
+VOICING
+how the notes of a chord are spread out (close, open, wide)
+
+FM-1 with LUMEN 1.0.2 — complete guide
+66
+Appendix: every page in one table
+The order in which they open, button by button (what you see when you press the same button several
+times).
+Button
+Track
+Pages, in order
+HOME
+all
+play page, KEYS, MIXER, CLOUD SEND, TRACKS LINK, logo
+SEL
+all
+HARMONY
+FX
+all
+GENERATIVE FX, CLOUD, CLOUD III, MASTER FILTER, LOFI TAPE,
+PUMP, CLOUD II, LOFI TAPE II (with MEDIA on), PUMP II
+LFO
+all
+LFO 1, LFO 1 TARGETS, LFO 2, LFO 2 TARGETS, LFO 3, LFO 3
+TARGETS
+GLO
+all
+GLOBAL, KEY LIGHTS, NOCTIS SETUP, MIDI, MIDI II, BLUETOOTH,
+DISPLAY, ROUTING, MASTER EQ, MASTER EQ II, MASTERING,
+SCREEN, RECORD
+SAVE
+all
+LOAD / SAVE, then SCENES (LOAD) or WHAT and INTO, NAME IT
+(SAVE)
+EDIT
+DRUM
+DRUM MUTE
+EDIT
+DRONE
+DRONE TONE, DRONE MOTION, CHOIR, PARTIALS, BREATH, CHOIR
+II, CHOIR III, PARTIALS II, BREATH II
+EDIT
+AURA
+AURA I, AURA II, AURA DELAY
+EDIT
+BASS
+BASS I, BASS II, BASS TONE
+EDIT
+LEAD
+LEAD I, LEAD II, LEAD III, LEAD DELAY
+EDIT
+MIDI
+MIDI OUT
+ENV
+DRUM / DRONE / AURA /
+BASS
+DRUM TUNE / DRONE SHAPE / AURA ADSR / BASS ADSR
+ENV
+LEAD / MIDI
+LEAD ADSR, LEAD FILTER / MIDI ENV (not available)
+ARP
+DRUM
+DRUM EVOLVE
+ARP
+DRONE / LEAD
+not available
+ARP
+AURA / BASS
+ARP, ARP II (with ARP ON)
+ARP
+MIDI
+MIDI ARP, MIDI ARP II, MIDI ARP III
+SEQ
+DRUM
+DRUM, DRUM WRITE, SCENE CHAIN
+SEQ
+DRONE / AURA / BASS / MIDI
+SEQ, SEQ II and SEQ III (with SEQUENCE ON), SCENE CHAIN
+SEQ
+LEAD
+LEAD SEQ, LEAD SEQ II, LEAD SEQ III, SCENE CHAIN

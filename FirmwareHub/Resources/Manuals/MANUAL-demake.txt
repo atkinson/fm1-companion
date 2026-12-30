@@ -1,0 +1,715 @@
+Source: https://inigohernandez.github.io/demake-synth/manual.html
+Firmware: Demake (demake)
+Licence: GPL-3.0
+
+Demake manual
+
+Play
+Emulator
+
+Manual
+How it works
+
+Install
+Over USB
+
+Source
+GitHub
+
+Support on Ko‑fi
+
+Play it
+
+Contents
+
+Getting started
+
+Introduction
+
+Installing
+
+The instrument
+
+The panel
+
+The pages
+
+Playing
+
+Keys and sounds
+
+The rolls
+
+Chords
+
+Scenes and songs
+
+Saving
+
+Sound
+
+The sounds
+
+Filter, envelope, LFO
+
+Effects
+
+Reference
+
+MIDI
+
+Credits and licence
+
+Introduction
+
+Demake turns the M‑VAVE FM‑1 into an ambient lofi machine: three synths on 64 recordings, a roll each, a chord machine, lofi effects and long reverbs.
+
+Home: the three synths, a scene for the sound.
+
+Synths
+Three, each its own roll, length and effects
+
+Sounds
+64 recordings, built in
+
+Voices
+12, shared; half on the second core
+
+Progressions
+16, and four of your own
+
+Version
+The newest, on the install page
+
+In the browser: Power on, then the panel, or these keys.
+
+Z to /, S to '
+The lower keys, F3 to A4
+
+Q to O
+The upper keys, B4 to G5
+
+1 to =
+The twelve buttons, FX to REC
+
+[ ]
+OCT− and OCT+
+
+Arrows
+Up and down SELECT, left and right ALGORITHM
+
+A knob
+Drag it up or down, or scroll over it
+
+Shift click
+Holds a button down
+
+In the home page's screens, once it plays, the screen is live: a page pressed opens it, a value scrolled turns its knob.
+
+Installing
+
+From the installer page, over USB, in Chrome or Edge on a computer.
+
+1
+Plug the FM‑1 in with a cable that carries data and switch it on.
+
+2
+Open Install, at the top, and press Connect; allow MIDI.
+
+3
+Press Install and wait about a minute, until it says done.
+
+4
+A dark screen: hold OCT− while switching on, then install again.
+
+The same page takes the FM‑1 back to M‑VAVE's own V15.
+
+The panel
+
+Each button opens its page; again, its next row. K1 to K4 turn the values over them, ALGORITHM the one at the foot.
+
+FX
+Effects: reverb, delay, motion, sends
+
+SEL
+Filter
+
+ENV
+Amp: the envelope and the level
+
+LFO
+LFO: a slow wave on the pitch, cutoff, level, pan or start
+
+EDIT
+Sound: the recording; again, its layer; again, the voice
+
+GLO
+Global: the colour, the Space, the media over the mix; the setup
+
+HOME
+Home: levels and tempo, sends to the Space, pans; the scene
+
+ARP
+Chord: the progression; the keys play chords
+
+SEQ
+Roll: this synth's own sequence
+
+SAVE
+Projects and sounds; again, saved
+
+PLAY, REC
+Play the rolls and chords; record the keys as played
+
+OCT− OCT+
+The octave as you let go; with a note held, delete or copy
+
+SELECT
+The synth, on every page
+
+PRESETS
+The page's rows; on Home, the synth's sound
+
+ALGORITHM
+The foot's value: on FX and GLO the row's type; on Home the rows
+
+K1 to K4
+The four values on top
+
+MASTER
+The volume
+
+Tap, again
+A page button opens its page; again, its next row
+
+PRESETS, ALGO
+PRESETS the row, ALGORITHM its type; on Home ALGORITHM the row
+
+Hold, then act
+A held key or chord: the knobs change it, OCT− deletes, OCT+ copies
+
+Lists go round
+Past the last, the first; numbers stop at their ends
+
+The pages
+
+The same layout on each: the title and its row, four values, a card, the foot.
+
+Roll: a synth's notes and length.
+
+Chord: the progression, the chord now.
+
+Sound: the recording and its loop.
+
+Filter: the response, its cutoff.
+
+Amp: the envelope, its points.
+
+FX: four rows, a synth each.
+
+Home has three rows, ALGORITHM round them; PRESETS stays the sound there.
+
+Level
+Each synth's level; K4 the tempo
+
+Space
+Each synth's send to the Space; K4 its return
+
+Pan
+Each synth's place; K4 the mix's width
+
+Keys and sounds
+
+The keys play the synth SELECT picks; on Home, PRESETS steps through its sounds.
+
+SELECT
+Synth 1, 2 or 3, on every page
+
+PRESETS
+On Home: the next recording, then your saved sounds
+
+OCT− OCT+
+Two octaves down or up, as you let go
+
+Both held
+The landscape, full screen; a knob, a page or both again: back
+
+On Chord
+Each key plays a chord instead
+
+Keys: All
+Chords on every page, each synth its own (Chord, Keys row); on the roll they are written
+
+The rolls
+
+Each synth has its own roll and length, so the three loop against each other.
+
+The pad's 32 steps; the cursor lit.
+
+A key
+Stopped, REC lit: writes at the cursor, then moves it on; REC off, it only plays
+
+Its length
+The last one you gave a held note (K3)
+
+Held + K1
+Moves the note; K2 its pitch, K3 its length
+
+Held + K4
+Nudge: later or earlier, in ms after its step
+
+Held + ALGO
+Its velocity
+
+Held + OCT−
+Deletes it; OCT+ copies it after itself
+
+K1 K2
+The cursor, the view
+
+K3, Follow
+How it follows the chords; Free: as written
+
+K4
+This synth's length, 1 to 256 steps
+
+A click
+A step to 16, a beat to 64, then a bar
+
+PLAY
+Plays all three; the keys play along
+
+REC, then PLAY
+Ready: the first key starts it, recording
+
+Recorded
+As played: each note's timing, a strum's spacing
+
+SEQ + OCT−
+Twice: clears this synth's roll
+
+HOME + OCT−
+Twice: clears all three
+
+Keys: All
+A key writes its chord at the cursor; the foot names the chord there
+
+SEQ again
+The Vary row, each synth's own (SELECT: the synth)
+
+Mutate
+How often a note plays another of the scale, Range steps up or down
+
+Chance
+How often a note plays at all
+
+Evolve
+On: what Mutate moves is written in, the roll changes as it plays; Off: as written
+
+On what
+What it plays: its roll, the chords, or its arp's notes
+
+SEQ a third time
+The Arp row, each synth's own
+
+What it plays
+What reaches the synth: keys, its roll, its chords, MIDI
+
+Up, Down
+Hill: up and down; Valley: down and up
+
+Bounce
+Up and down, its ends twice
+
+Fold, Unfold
+The outside in; the middle out
+
+Dice, Walk
+At random; a step up or down at random
+
+Played, Chord
+As you played them; all at once
+
+Thumb, Pinky
+The lowest, or the highest, between each
+
+Rate, Octave
+1/32 to 1/4 of the tempo; one to four octaves
+
+Gate
+How long each note holds, to legato
+
+ALGORITHM, Hold
+On: the notes stay when let go, till a new chord
+
+A note above or below the seven rows in view leaves a mark at the roll's edge; one you write, the view goes to.
+
+A roll written to is heard: a synth that played the chords plays its roll from then (the roll's K3, Follow, or SEQ + ALGORITHM puts it back). A roll cleared is silent, the chords it played too.
+
+Chords
+
+A key is a chord on Chord: the song key's chord built on it. PLAY runs the progression; four of your own after the presets.
+
+First snow in A Aeolian.
+
+A key
+Its chord: A gives Am7, F gives Fmaj7
+
+ALGORITHM
+The progression: 16 presets, then User 1 to 4
+
+Voice row
+Voicing, inversion (Auto moves least), spread, strum (each synth its own)
+
+Key row
+Key, mode, chord length, rhythm
+
+Keys row
+Chord or All, each synth its own; the type: sevenths, triads, ninths, add9, sus2, sus4, 6/9, power
+
+SEQ + ALGO
+How this synth follows (the roll's K3 too): chords, key, chord, root, free, or another synth's harmony
+
+SEQ + K2
+The harmony's interval: an octave below to an octave above
+
+The first song: the pad plays the chords, the piano follows the key, the third synth the root. The card's grey line names the synth that plays them. In harmony with another synth, a synth leaves its roll and plays each note the other plays, moved on the scale; keys played on the lead are harmonized too.
+
+Your own: on Chord, User 1 to 4, stopped, REC armed.
+
+1
+On Chord, turn ALGORITHM to User 1, or start from a preset.
+
+2
+Stopped, press REC: the foot says the keys write chords.
+
+3
+Each key writes its chord at the cursor and moves it on.
+
+4
+Hold one: K1 moves it, K2 its quality, K3 its bars, K4 its bass.
+
+5
+ARP held: K1 the cursor; OCT+ prints it into the synth's roll.
+
+Scenes and songs
+
+Each synth has eight patterns. A scene picks one for each synth; a song strings scenes, up to 128 steps of 1 to 8 bars. HOME + SEQ opens the Song page.
+
+HOME held: the sixteen scenes, the one playing lit.
+
+HOME + white key
+Scene 1 to 16; playing, it waits for the bar
+
+An empty scene
+Starts as a copy of the one playing, its patterns shared
+
+HOME + OCT+, a key
+Copies the scene there; over one in use, the key twice
+
+HOME + black key
+Mutes synth 1, 2 or 3 in the scene, and back
+
+HOME + OCT−
+Twice: clears the scene's three rolls
+
+Scene: each synth's pattern and notes.
+
+Steps: the song, the cursor's ring.
+
+Scene, K1 K2 K3
+Each synth's pattern; playing, at the bar
+
+Scene, K4
+The scene's progression
+
+Scene, a white key
+The selected synth's pattern 1 to 8
+
+Scene, OCT+ OCT−
+Copies the pattern into a new one; twice, clears it
+
+Steps, a white key
+Stopped, writes a step of that scene and moves on
+
+Steps, K1 K2 K3 K4
+The step, its scene, its bars (1 to 8), the end
+
+Steps, OCT− OCT+
+Deletes the step; copies it after itself
+
+HOME + PLAY
+Scene mode or song mode, on any page
+
+PLAY
+In song mode, the song; on the Song page, from the cursor
+
+The end
+Loop, stop, fade out, or fade in and out
+
+REC, PLAY
+On the Song page: records it live, switch scenes with HOME held
+
+A scene picked
+While the song plays: leaves the song for it
+
+Saving
+
+Fourteen projects and thirty-two sounds, kept in the machine. The newest project opens at start.
+
+Projects: the one open, saved and named.
+
+SAVE
+Projects, the cursor on the one open
+
+ALGORITHM
+Projects or Sounds
+
+K1 or SELECT
+A project; the list moves past its ends
+
+SAVE again
+Into an empty slot, or over the one open
+
+A new name
+Made up as it is first saved: two words
+
+K2, K3
+Its name, a word each; kept as they rest
+
+PLAY twice
+Opens it; on an empty slot, a new project
+
+A new project
+No notes, no effects, the sounds at init
+
+OCT− twice
+Deletes it
+
+Sounds: the three tracks.
+
+K1 or SELECT
+A track
+
+K2, Sound
+A recording for it
+
+K3, User
+A sound you kept, whole; before the first, none
+
+SAVE
+Keeps it as a new one; one picked: twice, over it
+
+OCT− twice
+One picked: deletes it; none: init, dry
+
+EDIT + SAVE
+The same, from any page
+
+EDIT + OCT−
+Init, from any page
+
+A project is everything that plays: the sounds, the effects, the key and chords, the tempo and the rolls. Save while stopped. In the emulator, saves stay in this browser.
+
+The sounds
+
+Sixty-four recordings, built in: nothing to load. Home shows a landscape for the kind of sound.
+
+Sound
+Which recording (K1), or PRESETS on Home
+
+Start
+Where it starts: past its attack, for a soft one
+
+Loop
+Full, once through, or Set: the region you choose
+
+Tune
+In semitones; ALGORITHM fine, in cents
+
+Layer
+EDIT again: a second recording under it
+
+Voice
+EDIT again: glide, velocity, track, grit
+
+Loop row
+EDIT again: where the loop starts and how long; turned, it sets the loop
+
+Scenes
+Thirteen: peaks and pines, a beach, a harbour, rooms at night
+
+Names
+A plant of each sound's landscape, in Latin
+
+Filter, envelope, LFO
+
+Every voice has a filter and an envelope; every synth an LFO. ALGORITHM picks the filter type.
+
+Types
+LP24, LP12, HP, BP, notch, peak, vowel, off
+
+Filter knobs
+Cutoff, resonance, envelope, drive
+
+Drive
+Into the filter: thicker, its resonance rounded
+
+Vowel
+The cutoff glides through u, o, a, e, i
+
+Amp knobs
+Attack, decay, sustain, release; ALGORITHM the level
+
+Rate
+0.05 to 20 Hz
+
+Depth
+Off, to nearly four octaves on the cutoff
+
+Shape
+Sine, triangle, ramp, square, random
+
+Fade
+From nothing to its depth, from a phrase's first note
+
+Sync row
+LFO again: free, or 4 bars to 1/16 on the tempo; restarted by a phrase's first note, or free
+
+Effects
+
+Four rows a synth on FX: its own reverb, delay and motion, and its sends. Then on GLO the colour, the Space and the media all three share. PRESETS the row, ALGORITHM its type.
+
+Each row names its effect.
+
+Reverb
+The synth's own: room, plate, spring or hall; Amount, Tone, Size and the type's own knob
+
+Delay
+Delay or ping-pong on the tempo, a tape echo, or grains
+
+Motion
+Chorus, vibrato, drift, ensemble, phaser, flanger, tremolo (on the tempo)
+
+Sends
+Space, its send to the Space on GLO; its pan and width
+
+Each effect names its own four knobs: crush shows bits, tone, rate and jitter. A synth's delay is lofi, at 11 kHz; a long time at a slow tempo plays at half, still in time.
+
+Off
+The first of each: none of it, nothing returned
+
+Room
+Short and close; Diffuse from a few echoes to smooth
+
+Plate
+Bright and dense; Mod sets its slow sway
+
+Spring
+A tank's chirp, thin and wiry; Drip, how much
+
+Hall
+A small hall, wide and long, to 16 s; Mod sets its slow sway
+
+Tape echo
+A synth's: darkening repeats to 0.69 s, bent as Time turns, a slow wow
+
+Grains
+A synth's: a cloud of what it played; Size, Density, Texture
+
+Colour
+On GLO, the whole mix: saturate, crush, lossy (a codec's smear), noise, warm, distort
+
+Media
+The whole mix through tape, cassette, VHS, vinyl, radio or a dictaphone
+
+The Space, on GLO: one huge reverb all three send to (their Sends, or Home's Space row), its tail to minutes. Return, Tone, Size, Mod.
+
+Hall
+Long and wide, to 21 s
+
+Space
+Wider still, to two minutes
+
+Haze
+Deep, slow and dark
+
+Bloom
+Swells up behind a new sound
+
+Lofi
+Grainy: 11 kHz, 8 bits, a deep wow
+
+Shimmer
+An octave up rising through it; Shine, how much
+
+Reverse
+The sound backwards into it; Length, how long
+
+Freeze
+Holds what is in it, to five minutes; Hold, how much
+
+MIDI
+
+Over USB on the FM-1, in on its TRS jack too; in the emulator, the computer's MIDI ports.
+
+GLO, the Setup row
+MIDI in, MIDI out and Clock; its last knob the theme
+
+In: Synth
+Notes play the synth selected, as the keys do
+
+In: Ch 1-3
+Channel 1, 2, 3 plays synth 1, 2, 3; the others the synth selected
+
+Keys: All
+On a synth at All, each note in plays its key's chord, at its velocity
+
+Out: Notes
+Every note each synth plays, on its channel 1 to 3
+
+Out: Clock, All
+The clock, 24 a beat, with start and stop; All adds the notes
+
+Clock: Ext
+An outside clock plays, steps and stops the sequences, its tempo taken
+
+Synths in harmony with another follow its MIDI notes too.
+
+Credits and licence
+
+GPL-3.0, as its platform. The recordings are the author's own.
+
+Platform
+The open FM‑1 platform: Felucca, CS‑1, Dinghy, SLOOP, FM‑106
+
+Installer
+Felucca's update code, Leo Kuroshita
+
+Type
+Geist (SIL OFL 1.1); Kiloy as renders only
+
+Marks
+M‑VAVE and FM‑1 are their owners'; not made by M‑VAVE
+
+Coming: undo (GLO and OCT−), short loops, more effect types.
+
+By Sequencist
+
+GitHub ↗
+
+Bandcamp ↗
+
+YouTube ↗
+
+Instagram ↗
+
+SoundCloud ↗
+
+Demake
+An ambient lofi machine
+
+Support on Ko‑fi ↗
+2026
+
+GPL-3.0. M‑VAVE and FM‑1 are their owners' marks; Demake is not made or endorsed by M‑VAVE.

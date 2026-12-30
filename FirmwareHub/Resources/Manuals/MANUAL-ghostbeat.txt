@@ -1,0 +1,273 @@
+Source: https://owimahn.de/ghost-beat/#gb-keys
+Firmware: Ghost Beat (ghostbeat)
+Licence: MIT
+
+Ghost Beat – Owi Mahn
+
+/" title="owi mahn" rel="home">owi mahn
+
+contemporary
+
+← Alle FM-1-Projekte
+
+Ghost
+Beat
+
+Ghost Beat is a firmware for the M-VAVE FM-1 synthesizer: a step sequencer in which every step has its own chance. 64 instruments for minimal and experimental music, each with its own grid and its own length. Install it right here, from your browser.
+
+Install
+All screens
+First beat
+All controls
+Back to the original
+Downloads and licences
+
+Install
+
+You need an M-VAVE FM-1 (not the SMK-37), a USB cable that carries data, and a computer with Chrome or Edge.
+
+Back up your work first.
+Presets, projects and samples of the firmware you have now can be lost when you install. Save them with that firmware’s own backup.
+
+Charge the FM-1. If it runs a stock firmware older than V15, bring it to V15 or newer with
+M-VAVE’s updater
+first.
+
+Switch the FM-1 on, connect it straight to the computer, and close other programs that use MIDI.
+
+Press “Install Ghost Beat” and allow the browser to use MIDI devices.
+
+Ghost Beat v0.03
+, early test version
+
+Install Ghost Beat
+
+Don’t unplug the cable or switch the FM-1 off until it says “Done” here. This can take a few minutes.
+
+Progress
+
+The installer needs JavaScript.
+
+Does your computer call the FM-1 something else?
+
+Some computers show it under another device’s name. If it is in this list, press “Try” next to it.
+
+Ghost Beat is an early test version and can have bugs. You install it at your own risk, without any warranty. It has nothing to do with M-VAVE. Its patterns are kept where
+OM-1
+and
+OM-2
+store nothing.
+
+If something gets stuck
+
+The installation stops:
+unplug the cable, plug it in again and press “Install Ghost Beat” once more. The FM-1 waits in its update mode until then.
+
+Nothing works any more:
+hold REC while you switch it on and open
+The Firmware Hub’s rescue page
+.
+
+All screens, and how to get there
+
+HOME always brings you back to the steps. On SOUND, ENVELOPE, LFO, FX, TIME, GHOST and GLOBAL, turning SELECT leads on to the next settings screen.
+
+Start
+switch it on
+The name and the version. Any key skips it.
+Steps
+HOME
+The eight instruments of a group, one bar wide. How full a step is shows its chance; the frame is the step in hand.
+One instrument
+SEQ
+All its steps large: note, chance, velocity. The keys play notes here, REC records them.
+Time
+ARP
+Grid, number of steps, evenly spread hits, and shift. The circle is the loop.
+Ghost
+ARP twice
+Chance for all steps at once, soft ghost hits in between, stray notes and loose timing.
+Sound
+SEL
+Tune, color, shape and dirt of the instrument.
+Envelope
+ENV
+How a sound fades in and out.
+LFO
+LFO
+A field of Perlin noise. The eight instruments of a group are eight layers in it; SPREAD sets how far apart they move.
+Echo and space
+FX
+Echo, space, panorama and level of the instrument.
+Global
+GLO
+Tempo, swing, filter, and how much the kick pumps the rest.
+Room
+GLO, then SELECT one step on
+Echo time, feedback, size of the space, fine tuning.
+Scale
+GLO, then SELECT two steps on
+Root note, scale, key velocity, volume limit.
+System and MIDI
+GLO, then SELECT three steps on
+MIDI channel, bend, mod wheel, brightness. The load figures in this picture are samples.
+Mix
+hold SEQ
+All 64 instruments with mute, solo and level.
+Edit
+hold EDIT
+Copy, paste, clear, undo, random, reverse, human, double, on the white keys 1 to 8.
+Patterns
+hold HOME
+Eight patterns on the white keys 1 to 8. While it plays, the next one waits for the bar.
+
+First beat
+
+Press PLAY: demo pattern 1 runs. Hold HOME for the eight patterns; there are demos on 1 to 4: straight, triplets, quintuplets, uneven lengths.
+
+Choose an empty pattern with the white keys 5 to 8 and press HOME.
+
+The white keys are the steps 1 to 16. A new step comes with a 90 percent chance. Press again to remove it.
+
+Hold a step’s key and turn KNOB 1 to 4: note, velocity, chance, repeats.
+
+PRESETS picks the group, ALGORITHM the instrument. The first eight black keys do that too.
+
+Press ARP for the grid and the length of this instrument.
+
+Triplets and quintuplets
+
+Every instrument runs on its own grid. For one full bar set STEPS to 12 at 1/8T, 16 at 1/16, 20 at 1/16Q (quintuplets) or 24 at 1/16T. Any other length drifts against the rest.
+
+Saving and resetting
+
+SAVE keeps the pattern at once; it also saves by itself as soon as it is quiet. Hold SAVE to reset: the instrument first, its group after a good two seconds.
+After four seconds everything is as new:
+the demos are back on 1 to 4, patterns 5 to 8 are empty, and your own patterns are gone.
+
+All controls
+
+White keys
+Steps 1 to 16 on HOME, TIME and GHOST; notes everywhere else and while recording
+
+Black keys
+On those screens: 1 to 8 instrument, 9 mute, 10 solo, 11 held: every step plays for certain
+
+PRESETS, ALGORITHM
+Group, instrument
+
+SELECT
+Moves along the steps; on a settings screen, the next screen
+
+KNOB 1 to 4
+The four values at the bottom of the screen. On an empty step they change all steps of the instrument (ALL)
+
+HOME
+Steps; hold: patterns
+
+SEQ
+One instrument large; hold: mix
+
+ARP
+Grid and length; again: ghost
+
+SEL, ENV, LFO, FX, GLO
+Sound, envelope, Perlin noise, echo and space, global
+
+EDIT
+Sets or removes the step; hold: copy, paste, undo and more
+
+PLAY
+Start and stop
+
+REC
+Record what you play; hold 1.6 seconds: clear the instrument; 3.2 seconds: clear the pattern
+
+SAVE
+Save; hold: reset
+
+OCT − and OCT +
+Steps 1 to 16 and 17 to 32, or the octave; both together: frames per second and load
+
+Back to the original
+
+You can put M-VAVE’s firmware back at any time. Ghost Beat’s patterns and settings can be lost when you do.
+
+Download M-VAVE’s file:
+FM-1.fwsc
+
+Choose the file you downloaded:
+
+Connect the FM-1 over USB and press the button. The progress shows in the installer above.
+
+Install the original firmware
+
+Downloads and licences
+
+Firmware Ghost Beat v0.03
+(ZIP with the .fwsc file, 0.3 MB)
+
+Source code Ghost Beat v0.03
+(ZIP, 0.1 MB)
+
+The source code is also on
+GitHub
+.
+
+Ghost Beat by Owi Mahn (MIT). Underneath work
+fm1-base
+by Charles Vestal and
+felucca-bsp
+by Leo Kuroshita, Hügelton Instruments (both MPL-2.0). The screen’s start-up values come from
+h1
+by Jake Handy (MIT). The installer on this page is made from fm1-base’s (MPL-2.0); its source is in the ZIP above, folder web/site. M-VAVE and FM-1 are trademarks of their owners.
+
+Before you install
+
+Installing can delete what is stored on the FM-1.
+
+I have backed up my work, or I don’t need any of it.
+
+While it is being written, the FM-1 shows UPDATING or stays dark. Don’t unplug the cable or switch it off until it says “Done” here.
+
+Cancel
+Install
+
+Ghost Beat
+
+Written by
+adminowi
+.
+Posted on
+27. Dezember 2026
+.
+
+FM-1
+Vita
+Impressum
+Datenschutz
+The Theremin Files
+Data Art
+Monsters and Lemons
+éclat+
+Contact
+
+owi mahn
+
+0176-63220291
+
+email@owimahn.de
+
+All content is © owi mahn
+
+|
+
+WordPress 7.1.5
+
+|
+
+Sandbox
+
+|
+
+Neutica

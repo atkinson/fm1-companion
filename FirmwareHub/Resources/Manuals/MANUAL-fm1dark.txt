@@ -1,0 +1,85 @@
+Source: https://cindulasai.github.io/fm1-dark/#effects
+Firmware: FM1 Dark (fm1dark)
+Licence: GPL-3.0
+
+FM1 Dark · Generative music emulator
+
+Source & guide
+Try the effects
+Download firmware
+
+FM1 Dark · v1.1.2
+
+Generative music
+for dark ambient
+
+Press Play to generate evolving drones, haunted melodies, and industrial rhythms. Tap a key to invite an in-scale reply, then shape the music as it unfolds. Leave it playing and it travels in movements of 20 to 40 minutes: it emerges from the dark, opens in terraces, rises to a summit, dissolves and rests, and then the next movement begins.
+
+Open the full emulator ↗
+First time? Start here
+
+No install or FM-1 needed. The panel below runs the actual firmware package in Joakim Eriksson’s emulator at a selected 160 MHz. Click Start in the panel to enable audio.
+
+1. Start a scene
+Click the emulator’s
+Start
+, then press
+PLAY
+on the FM-1. Begin at a comfortable volume and let the layers settle.
+
+2. Invite a reply
+Tap a panel key and release it. The notes fit the scene’s scale. Leave a few seconds of space to hear its answer.
+
+3. Find another side
+PRESETS
+chooses one of 74 scenes.
+ALGORITHM
+changes the drone voice across 64 positions per scene: 32 voicings, then 32 analog drone engines.
+SELECT
+adds Tension. That gives you 4,736 scene-and-algorithm combinations.
+
+Hear what the controls change
+Choose one scene and keep it playing while you compare. Drag or scroll a knob. HOME returns to the four main controls.
+
+Activity & Grit
+Lower Activity to make room between automatic notes; raise it for more events. Move Grit from low to high to hear the texture become driven and rougher.
+
+Distance & Drift
+Turn Distance down for a closer sound, then up for darker, more spacious returns. Raise Drift and give the tone and stereo movement time to develop.
+
+Shape each drone
+Try preset
+57, Abyssal Lung
+. Tap
+EDIT
+until you see Drone layers. Choose a layer with K1, then change its level, tone and motion. Tap EDIT again to shape its beat and room.
+
+Keep a phrase while the sound changes
+Hold
+SEL
+for Live Tools. Tap SEL to move between mute and solo, motif hold, reply controls, and A/B comparison.
+
+Open FX
+Press
+FX
+for Echo, Cloud, Room and Feedback. Change one at a time. Press FX again for the guide; HOME returns to the main controls.
+
+Saving and compatibility
+PLAY stops the arrangement and lets effects fade. SAVE keeps scene settings and patterns in this browser. Drone Layer edits and A/B versions stay in the current session. Factory-reset and clear-save actions erase the browser’s saved state.
+1.1 brings the Journey to the first production release, 1.0, and 1.1.1 makes it about twice as light to run here: the firmware now rests between tasks, and the emulator skips that time. FM1 Dark has been installed and played on an FM-1 since 0.15. Every release passes the full host checks, a CPU stress of all 64 ALGORITHM positions on both flash chips and 30-minute soaks of the real firmware in the FM-1 emulator. Back up your device’s data before installing any firmware.
+
+Built on AISLING, with adapted Niagara Drift DSP and LIRA-8 source study.
+Guide, credits and bug reports
+·
+Corresponding firmware source
+·
+Version & checksums
+Firmware:
+GPL-3.0-only
+. Emulator:
+fm1-emu
+by Joakim Eriksson,
+MIT
+; pinned build details in
+BUILD.txt
+.

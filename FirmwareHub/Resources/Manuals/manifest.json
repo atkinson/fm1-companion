@@ -1,0 +1,2705 @@
+{
+  "generated": "2026-12-30T11:50:46+00:00",
+  "source": "Maker guide URLs from The Firmware Hub catalogue",
+  "manuals": [
+    {
+      "firmwareID": "67",
+      "file": "MANUAL-67.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://sfrey.github.io/6snowflake7/cheatsheet.html",
+      "format": "html",
+      "sha256": "501924f50fd2a1b796b1513198b7f85df5a50a3e9136f767c3e0bbc489926962",
+      "bytes": 2047
+    },
+    {
+      "firmwareID": "abyss",
+      "file": "MANUAL-abyss.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://tentacletunes.github.io/abyss/docs/cheatsheet.html",
+      "format": "html",
+      "sha256": "23b5b59ed2f87fd091c0a5cfdcabc8bc64e5a526bdefddf8f36fffd9ac9cbc25",
+      "bytes": 5009
+    },
+    {
+      "firmwareID": "acousticguitar",
+      "file": "MANUAL-acousticguitar.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://saeen007.github.io/Acoustic-Guitar/cheatsheet.html",
+      "format": "html",
+      "sha256": "ecb4308f5605366e298cd32e336b90cb1fe9f84d4a1486a3f9638165d5c36b02",
+      "bytes": 2051
+    },
+    {
+      "firmwareID": "adrift",
+      "file": "MANUAL-adrift.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://romainguy.github.io/adrift/#controls",
+      "format": "html",
+      "sha256": "d028b63953133979950c11d724bce30a735785e7e7e67f4d2a1df86fab483cdc",
+      "bytes": 10931
+    },
+    {
+      "firmwareID": "aether",
+      "file": "MANUAL-aether.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://flierelier.github.io/aether-fm1/",
+      "format": "html",
+      "sha256": "b5d33ce5a63feffa2de669bb994f3f6755ccdd9a14336ff1d909887495ab0804",
+      "bytes": 12720
+    },
+    {
+      "firmwareID": "aftabthesun",
+      "file": "MANUAL-aftabthesun.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://saeen007.github.io/AFTAB/AFTAB-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "585c283e401736c1f3b163916372a569e1233fd7aaa15f049e1744f4fc8930e8",
+      "bytes": 2852
+    },
+    {
+      "firmwareID": "afterburner",
+      "file": "MANUAL-afterburner.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/kink80/afterburner-fm1/blob/main/docs/DEVICE.md",
+      "format": "text",
+      "sha256": "6078cf4dd8a05a285f35dbf6d84807cd71346de91960909d94964dacb5f28274",
+      "bytes": 48651
+    },
+    {
+      "firmwareID": "afterimages",
+      "file": "MANUAL-afterimages.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://thegrizard.github.io/After-Images/manual/",
+      "format": "html",
+      "sha256": "da00025a707d10364301607ce2cc78ee624004a601a4eedd08ba8dfdb27a4868",
+      "bytes": 27250
+    },
+    {
+      "firmwareID": "agtdeck",
+      "file": "MANUAL-agtdeck.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://kevinelliott.github.io/fm-1-agent-deck/cheatsheet.html",
+      "format": "html",
+      "sha256": "73759d94b69c3f712275718da9158e76f3e2162ef0dac82564423b313b3b635e",
+      "bytes": 3029
+    },
+    {
+      "firmwareID": "aisling",
+      "file": "MANUAL-aisling.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://stephencummins.github.io/fm1-aisling/cheat/",
+      "format": "html",
+      "sha256": "bbf048859bedaf871590817a1a5f3aa5ae55e31b2c68f7f70f88c25227d145af",
+      "bytes": 11456
+    },
+    {
+      "firmwareID": "alter",
+      "file": "MANUAL-alter.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://forban5929.github.io/Alter-FM1/editor/guide.html",
+      "format": "html",
+      "sha256": "5e7408b7aa69195208ef341b008c83ea04a1cccb34e92d9d8f365916e4e65db0",
+      "bytes": 3289
+    },
+    {
+      "firmwareID": "amass20",
+      "file": "MANUAL-amass20.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://raw.githubusercontent.com/krachmaninoff/amass-20/main/docs/AMASS-20-cheat-sheet.pdf",
+      "format": "pdf",
+      "sha256": "3e8dc23d691de8e6bf596aa66430cd8681af890058231428158ec863c19b6f6c",
+      "bytes": 9485
+    },
+    {
+      "firmwareID": "amperbeats",
+      "file": "MANUAL-amperbeats.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://zedehzedeh.github.io/AmperBeats/manual/AmperBeats-Manual-EN.pdf",
+      "format": "pdf",
+      "sha256": "31c68a41f574dafa04e40e49169e16472bc219f3b1a45337872ded946a89e188",
+      "bytes": 14484
+    },
+    {
+      "firmwareID": "andromeda",
+      "file": "MANUAL-andromeda.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/drophlex/ANDROMEDAFM1/blob/main/manual/ANDROMEDA-FM1-Manual-EN.pdf",
+      "format": "pdf",
+      "sha256": "a0df9307c35de6ceeb656522f7c8642fb169f469db8de936962706e9c4d12529",
+      "bytes": 18985
+    },
+    {
+      "firmwareID": "anemoa",
+      "file": "MANUAL-anemoa.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/HijolGit/Anemoia/blob/main/docs/GUIDE.md",
+      "format": "text",
+      "sha256": "b6fc217098b861dc7665761094ec401f6c6c95d389e9b3440439d64a89581299",
+      "bytes": 23595
+    },
+    {
+      "firmwareID": "anthem",
+      "file": "MANUAL-anthem.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://alextrzyna.github.io/fm1-anthem/manual/",
+      "format": "html",
+      "sha256": "3c3906325084dbeea5a2c34957a34ce2b6e86aa6adf724fdb319c7897e002894",
+      "bytes": 6968
+    },
+    {
+      "firmwareID": "arctic",
+      "file": "MANUAL-arctic.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://polarpatch.github.io/Arctic-scream-FM-1/cheatsheet.html",
+      "format": "html",
+      "sha256": "af67b9477e85889fe9118af74f96b14517692de492b13663715a532555a39aa4",
+      "bytes": 12105
+    },
+    {
+      "firmwareID": "arcturus",
+      "file": "MANUAL-arcturus.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/zeptosecond-dsp/Arcturus-S6/blob/main/docs/QUICKSTART.md",
+      "format": "text",
+      "sha256": "c362b928fe7b4638fd702abec6748f8b93909791a72de54ad6f7c5cb0693d43e",
+      "bytes": 7444
+    },
+    {
+      "firmwareID": "arpattack",
+      "file": "MANUAL-arpattack.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://raw.githubusercontent.com/TechRabble/ArpAttack/main/docs/guide/Arp-Attack-User-Guide.pdf",
+      "format": "pdf",
+      "sha256": "fab67cd442e789c96d840a07eac086131c10e6bad20f0b787ee4b97663172975",
+      "bytes": 70306
+    },
+    {
+      "firmwareID": "artihive",
+      "file": "MANUAL-artihive.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/KHAVld/ARTIHIVE/blob/ARTIHIVE/docs/artihive-2.0.7-manual-en.pdf",
+      "format": "pdf",
+      "sha256": "7542ed8aa18b55ed0d0d27c5a638167cb6148db2a01f72f87c0387946d215254",
+      "bytes": 14840
+    },
+    {
+      "firmwareID": "assid",
+      "file": "MANUAL-assid.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/altessproduction/ASS-ID_FM1/blob/main/README-DRUMS.md",
+      "format": "text",
+      "sha256": "a5fcfc9e200455227864d552de8f096604143cba64dfbeff93c182ed5af82741",
+      "bytes": 9211
+    },
+    {
+      "firmwareID": "astra",
+      "file": "MANUAL-astra.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/MichaelAPerry/ASTRA-FM-1/blob/main/docs/QUICKSTART.md",
+      "format": "text",
+      "sha256": "c2e3bfa3de2ae8d599d2425790995f775cd01d293a3cd4fcd126293a483459b4",
+      "bytes": 3154
+    },
+    {
+      "firmwareID": "atek303",
+      "file": "MANUAL-atek303.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://animatek.github.io/FM1-Animatek/atek303/cheatsheet/",
+      "format": "html",
+      "sha256": "950a422a51f555bb229e0e5fd0c83762043b4b22380686b6f14f5b7b4d494f97",
+      "bytes": 4004
+    },
+    {
+      "firmwareID": "atlatl",
+      "file": "MANUAL-atlatl.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/LIkst4/skiff-atlatl/blob/atlatl-dev/docs/PERFORMANCE.md",
+      "format": "text",
+      "sha256": "637512f212632e63d4029015badb962a14029f1d48c42bc184fc508ae10cc3b1",
+      "bytes": 10379
+    },
+    {
+      "firmwareID": "aurora",
+      "file": "MANUAL-aurora.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://andrewdamelio.github.io/aurora-fm1/docs/help.html",
+      "format": "html",
+      "sha256": "b5526f93c7adf088732e6ebc0ef4e82d69b9170521a6fa363be1cda911f60c60",
+      "bytes": 6372
+    },
+    {
+      "firmwareID": "autojamfm1",
+      "file": "MANUAL-autojamfm1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/nasonliu/AutoJam-FM1/blob/main/AUTOJAM.en.md",
+      "format": "text",
+      "sha256": "b8c58eb2854fe0cd7c0bd979fd46345ed17d607ca2a996c8f669ff6a345de93e",
+      "bytes": 11781
+    },
+    {
+      "firmwareID": "b3organ",
+      "file": "MANUAL-b3organ.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://r-jeb.github.io/setBfree-fm1/#controls",
+      "format": "html",
+      "sha256": "1051bcff38735c7feb5b104a41b7ba3d7158914a7b461ef6f88147e7897e71e5",
+      "bytes": 11109
+    },
+    {
+      "firmwareID": "balsasgroovebox",
+      "file": "MANUAL-balsasgroovebox.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://jordanaftermidnight.com/balsas/fm-1/cheatsheet.html",
+      "format": "html",
+      "sha256": "c54588b5c40e183ba2caf124a25d8578e2eb172c7f666a0e99d0864897620e37",
+      "bytes": 3016
+    },
+    {
+      "firmwareID": "basssomething2",
+      "file": "MANUAL-basssomething2.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://imijes.github.io/bass-something-2/manual/",
+      "format": "html",
+      "sha256": "1406f37fefe8f2caf7e3ef0f483a7963cb1fd1fae44cebbb69a06fa4bd031ba9",
+      "bytes": 120336
+    },
+    {
+      "firmwareID": "bb1",
+      "file": "MANUAL-bb1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://thebigbeat.app/fm1/guide/",
+      "format": "html",
+      "sha256": "2b372b3fc5ba3da90722b02f8671425befd34639cf3120ddaf5db5a8c37504b5",
+      "bytes": 69233
+    },
+    {
+      "firmwareID": "bbbob",
+      "file": "MANUAL-bbbob.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://thebigbeat.app/bb-bob/manual.html",
+      "format": "html",
+      "sha256": "0923cbcb377e77382ca152162ba5e7857fc9848fa4607b6e541f85d2d2a0ef21",
+      "bytes": 123
+    },
+    {
+      "firmwareID": "beach1981",
+      "file": "MANUAL-beach1981.txt",
+      "licence": "MIT",
+      "sourceURL": "https://github.com/attractify-logan/beach-1981/blob/main/manual/Beach-1981.pdf",
+      "format": "pdf",
+      "sha256": "b41c77be1d760cb6d7c926b1b6d7de6963f93e6ccb1760079ecb7abf84911ba2",
+      "bytes": 17004
+    },
+    {
+      "firmwareID": "beatboxed",
+      "file": "MANUAL-beatboxed.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://madmooneyham.github.io/BeatBoxed/cheatsheet/",
+      "format": "html",
+      "sha256": "c55a725270c22bdedeebdbe132fcd93c4a2fbc19233abe80b4ea298b73c842a4",
+      "bytes": 3499
+    },
+    {
+      "firmwareID": "bloom",
+      "file": "MANUAL-bloom.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://alextrzyna.github.io/fm1-bloom/manual/",
+      "format": "html",
+      "sha256": "ed3d5657152f2e5d89c0a4f7f48b210981933753446b4bcf4a068241eaa475b1",
+      "bytes": 25268
+    },
+    {
+      "firmwareID": "bluesbox",
+      "file": "MANUAL-bluesbox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://provostprovost.github.io/blues/",
+      "format": "html",
+      "sha256": "6f587d9f51eedc313fc78edf09a2fbc74f926c3146b83a5d8459b5e8155e6371",
+      "bytes": 2335
+    },
+    {
+      "firmwareID": "boaro",
+      "file": "MANUAL-boaro.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://www.hazeanderson.com/boaro/boaro-manual.html",
+      "format": "html",
+      "sha256": "fda36d952f3e52356266be2343fdbd1f705949480b3de78d5bae267d95e088a6",
+      "bytes": 10222
+    },
+    {
+      "firmwareID": "bocjuhn",
+      "file": "MANUAL-bocjuhn.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/IanP06/bocjuhn/blob/codex/living-rc6/docs/RC10.md",
+      "format": "text",
+      "sha256": "03e5b2ba5fad120affae07b9275cbc1f12d716cc69cd8a7a9b7baa00eecc180e",
+      "bytes": 4437
+    },
+    {
+      "firmwareID": "boopbox",
+      "file": "MANUAL-boopbox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/Josh-McFarlin/boopbox/blob/main/docs/boopbox-cheat-sheet.pdf",
+      "format": "pdf",
+      "sha256": "ac49dff31efb686501dc6a8dc4ff7af2dae44ca0ab20aa7769eabc3ea4e6668f",
+      "bytes": 5089
+    },
+    {
+      "firmwareID": "brussels",
+      "file": "MANUAL-brussels.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://brussels.piknikelektronik.com/notice/",
+      "format": "html",
+      "sha256": "3fe619de1f1c6d97596b15c8896875ac3df5ff4c374f98e6da091994bba5eb6e",
+      "bytes": 18526
+    },
+    {
+      "firmwareID": "bubba",
+      "file": "MANUAL-bubba.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://erbubar23.github.io/bubba-machine/en/docs/manual.html",
+      "format": "html",
+      "sha256": "4590db5a802fc2131f5cb1aefdb9e921f50cfccfeca88bfac453dd0a16ca7a82",
+      "bytes": 11027
+    },
+    {
+      "firmwareID": "camelgroove",
+      "file": "MANUAL-camelgroove.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://camel-groove.netlify.app/manual/en/",
+      "format": "html",
+      "sha256": "23fa39508c58f62165be1f991732a451fdbca6c6eaa364ab2a51461d5f857aa9",
+      "bytes": 71522
+    },
+    {
+      "firmwareID": "caravel",
+      "file": "MANUAL-caravel.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://bonszaimusic.github.io/caravel/tutorials/",
+      "format": "html",
+      "sha256": "ffc093a3aeb2ffd1ab8ca95934bf062eb8d6b58e8710297ac8d4cb9806b96d28",
+      "bytes": 234
+    },
+    {
+      "firmwareID": "carnac",
+      "file": "MANUAL-carnac.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://owenkirby.github.io/carnac-os/guide/",
+      "format": "html",
+      "sha256": "054411a8bb2026d87a2af082bccfb76d45d744f6bc1c804775bc4ac09037f21b",
+      "bytes": 7813
+    },
+    {
+      "firmwareID": "castletunia",
+      "file": "MANUAL-castletunia.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://provostprovost.github.io/castletunia/",
+      "format": "html",
+      "sha256": "6107a8812133079788847e7888d8bb04c7a1b7b478b2fb263e400a09cceba982",
+      "bytes": 2780
+    },
+    {
+      "firmwareID": "chimes",
+      "file": "MANUAL-chimes.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/adamcharleswilsonmusic-code/chimes/releases/download/v1.4.12-rc.1/chimes-quick-start.pdf",
+      "format": "pdf",
+      "sha256": "9badca2faf15e2da4bf467d7cd664f4ea5fe5432d82691a6a8422240929c67f8",
+      "bytes": 1647
+    },
+    {
+      "firmwareID": "chipbox",
+      "file": "MANUAL-chipbox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://ihavenocluewhatimdoing.com/chipbox/cheatsheet/",
+      "format": "html",
+      "sha256": "7486e8f72e8a7281eb02a8781def5f6fa437927b2383ead48e41cf07a3cd5ba2",
+      "bytes": 2812
+    },
+    {
+      "firmwareID": "chiptrack",
+      "file": "MANUAL-chiptrack.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://sereja-petrov.ru/chiptrack/?view=hub#guide",
+      "format": "html",
+      "sha256": "c20145a403abee3eef8a4ccd498d3b96a4f6780c55dfa2970a3b73d56799c4af",
+      "bytes": 2314
+    },
+    {
+      "firmwareID": "choppah",
+      "file": "MANUAL-choppah.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://choppah.app/manual/",
+      "format": "html",
+      "sha256": "ee9d2086ce5821bc952f607d3e43e03d78cb2f8ffc20044e630c48a8efb271f1",
+      "bytes": 5792
+    },
+    {
+      "firmwareID": "clairpiano",
+      "file": "MANUAL-clairpiano.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/tokumine/fm1-claire-piano/blob/main/app/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "45eb588f0ad665eea6f5cdc5cd295fe3734bc2a63f4baf483cdaae585da32a0e",
+      "bytes": 7074
+    },
+    {
+      "firmwareID": "clatter",
+      "file": "MANUAL-clatter.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/clickysteve/clatter-pocket/blob/main/docs/POCKET-CONTROLS.md",
+      "format": "text",
+      "sha256": "c1eeebd6d815d630e959bdada0f3ed293c70bc6d0b2a50e8460abbdde2b8abf3",
+      "bytes": 39663
+    },
+    {
+      "firmwareID": "clavioline",
+      "file": "MANUAL-clavioline.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mammothcheese.github.io/clavioline/",
+      "format": "html",
+      "sha256": "7d5208553a2a5bd68e9c78c198b17268f74db38b7bb68abd9fb443a867cf062c",
+      "bytes": 4003
+    },
+    {
+      "firmwareID": "coastline",
+      "file": "MANUAL-coastline.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://rogerkl.github.io/coastline/manual/",
+      "format": "html",
+      "sha256": "429d98ec35404fee9e36fc07388e8ecaadad4c12453b0fb805e8ecb90c6e1f00",
+      "bytes": 50661
+    },
+    {
+      "firmwareID": "coldcase",
+      "file": "MANUAL-coldcase.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://saulofilho.github.io/cold-case-fm1/emu/cheatsheet.html",
+      "format": "html",
+      "sha256": "2b620d051945d145ecf462bbfd5296537f882435428e350fd4f6ddd4953303af",
+      "bytes": 2914
+    },
+    {
+      "firmwareID": "compas",
+      "file": "MANUAL-compas.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/TexasRADIO/compas-firmware/blob/compas-v1.5/docs/EN-VIVO-15.md",
+      "format": "text",
+      "sha256": "35c337f5893d010558869eae6d1c317c20cf54ae032f92f2b8357a45d4bef068",
+      "bytes": 5558
+    },
+    {
+      "firmwareID": "composer",
+      "file": "MANUAL-composer.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://cindulasai.github.io/fm1-composer/cheat.html",
+      "format": "html",
+      "sha256": "4fe4c92af4bd592301efd1daf9b2180ef92d315374bd5c210672c3292939520f",
+      "bytes": 2564
+    },
+    {
+      "firmwareID": "conductor",
+      "file": "MANUAL-conductor.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mammothcheese.github.io/conductor/",
+      "format": "html",
+      "sha256": "7d8111d9cbc069011a106606b92fc8a31f67945bd0a449a9521b86eb29e4085a",
+      "bytes": 16536
+    },
+    {
+      "firmwareID": "cord",
+      "file": "MANUAL-cord.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/chasedeanda/cord-fm1#make-your-first-loop",
+      "format": "html",
+      "sha256": "e7ae8580319eff5186ad67fc9d76d51145332a4d5712a1aab888d9739f6bd88d",
+      "bytes": 34726
+    },
+    {
+      "firmwareID": "crescent",
+      "file": "MANUAL-crescent.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://dr-saff.github.io/crescent/manual/",
+      "format": "html",
+      "sha256": "086ce9aeac19e1f3a320808c59b3d5c6770df6fdcc33b458076fbd0a33133583",
+      "bytes": 30869
+    },
+    {
+      "firmwareID": "cudgel",
+      "file": "MANUAL-cudgel.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://github.com/voxmnemonic/CUdGEL/blob/main/docs/HOW-TO-PLAY.md",
+      "format": "text",
+      "sha256": "fbfedbaec3d0cbe66668ae6c59d2b2e0a97c0450a99218a615945203d1477d8f",
+      "bytes": 19704
+    },
+    {
+      "firmwareID": "cultbox",
+      "file": "MANUAL-cultbox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://cult-box.netlify.app/",
+      "format": "html",
+      "sha256": "efb64dc454f0fa3d8dfc799b7c4814006b2991e73611a88a86728b20e31d3790",
+      "bytes": 28246
+    },
+    {
+      "firmwareID": "cursedos",
+      "file": "MANUAL-cursedos.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/cursedsound-music/CS_FM1/blob/main/docs/GUIDE.md#cheat-sheet",
+      "format": "text",
+      "sha256": "ba14e2701a04042891508f1b885137ca5ecfc56db54c5349073dba7718c7dc38",
+      "bytes": 22692
+    },
+    {
+      "firmwareID": "darkfunkdurcalsynt",
+      "file": "MANUAL-darkfunkdurcalsynt.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/manual/DarkFunkDurcal-Manual-EN.pdf",
+      "format": "pdf",
+      "sha256": "7c161d71b940ea80f85a869b580d4b41bffd40058ecd7a50966085c00ecc4de3",
+      "bytes": 38160
+    },
+    {
+      "firmwareID": "daurade",
+      "file": "MANUAL-daurade.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/daurade/cheatsheet/",
+      "format": "html",
+      "sha256": "9025a4d213003e637dde62e7853187eee0bdc64d3f6f05867577dff90c5fdfaa",
+      "bytes": 2346
+    },
+    {
+      "firmwareID": "deepfield",
+      "file": "MANUAL-deepfield.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://deepfield.fog.baby/cheatsheet/",
+      "format": "html",
+      "sha256": "1416e33686be553bb4829de0306293ce38fd74d8f56b5ad08480234ef460c7f2",
+      "bytes": 13044
+    },
+    {
+      "firmwareID": "delrio",
+      "file": "MANUAL-delrio.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://jsopdebeeck.github.io/fm1-delrio/manual/",
+      "format": "html",
+      "sha256": "8a6d09212b9f6876ffeebb58063f469bdf25f9c70b54f45303de059209007745",
+      "bytes": 15235
+    },
+    {
+      "firmwareID": "demake",
+      "file": "MANUAL-demake.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://inigohernandez.github.io/demake-synth/manual.html",
+      "format": "html",
+      "sha256": "9c5c2715a613fe15ac3475086eea8d1af3a872a74cd6d247f751f271968c353c",
+      "bytes": 14261
+    },
+    {
+      "firmwareID": "deviant",
+      "file": "MANUAL-deviant.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/aastaneh/deviant/blob/main/app/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "f95d0513b424c631bde4a109ac4ec7cf28f576a863fea76315cebbda4a40e284",
+      "bytes": 17781
+    },
+    {
+      "firmwareID": "dfdacidengine",
+      "file": "MANUAL-dfdacidengine.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://drophlex.github.io/DFD-ACID-ENGINE/manual/DFD-ACID-ENGINE-FM1-Manual-EN.pdf",
+      "format": "pdf",
+      "sha256": "9fcca281c914349659b674e1075ab7ddb77b8b00ce650a3d55f4256f121e98d0",
+      "bytes": 9744
+    },
+    {
+      "firmwareID": "doublerainbow",
+      "file": "MANUAL-doublerainbow.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://joshbartlettband-web.github.io/Double-Rainbow/guide/",
+      "format": "html",
+      "sha256": "371ee6506a243c5701f4a024d93cb1f2fa206996239c75b17881ab39e130103c",
+      "bytes": 12269
+    },
+    {
+      "firmwareID": "dp3oyb",
+      "file": "MANUAL-dp3oyb.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/DP3OYB/DP3OYB#controls",
+      "format": "html",
+      "sha256": "8a397735f6bb5ff66dc3aecadc0ccb1df3236555a39524907323a82fe8f8f018",
+      "bytes": 12205
+    },
+    {
+      "firmwareID": "driftstate",
+      "file": "MANUAL-driftstate.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://signalstate-studio.github.io/drift-state-public/user-guide.pdf",
+      "format": "pdf",
+      "sha256": "858122ac587fdcdd8cdedd08b8b9dc5d32ca21b38aa4d5e52d6843a3144cb674",
+      "bytes": 13267
+    },
+    {
+      "firmwareID": "drne",
+      "file": "MANUAL-drne.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/MatejGyarfas/drone-fm1/blob/main/docs/DRONE-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "2d020d33751ea27f0fcb44005610282a718085fc616d295ff5e20cea893de08c",
+      "bytes": 3649
+    },
+    {
+      "firmwareID": "drumlab",
+      "file": "MANUAL-drumlab.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://ihavenocluewhatimdoing.com/drumlab/cheatsheet/",
+      "format": "html",
+      "sha256": "dd30e97ac0c154334a95976d39d2553184893094917ba65f531ec46aaebae41f",
+      "bytes": 1817
+    },
+    {
+      "firmwareID": "drumtonic",
+      "file": "MANUAL-drumtonic.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/fc79/drumtonic/blob/main/docs/DRUMTONIC.md",
+      "format": "text",
+      "sha256": "bf51e697773ec1667494a76dc4477d05c23a5c08ccfb47a3d3ca13f10b5e07ec",
+      "bytes": 31542
+    },
+    {
+      "firmwareID": "duell",
+      "file": "MANUAL-duell.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://oscillr.github.io/DUELL/cheatsheet/",
+      "format": "html",
+      "sha256": "1a944d1846176ee52d1edb9a79196d520467ec80f978c8561f95623198c8864f",
+      "bytes": 4062
+    },
+    {
+      "firmwareID": "dungeontracker",
+      "file": "MANUAL-dungeontracker.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/BourbonWX/Dungeon-Tracker/blob/main/Dungeon%20Tracker%201.5%20%E2%80%94%20Quick%20Start.pdf",
+      "format": "pdf",
+      "sha256": "a4b32e0270d1041c779abee81b226fbc4da82c691690d22439fbfd704d91fb2c",
+      "bytes": 18212
+    },
+    {
+      "firmwareID": "eartraining",
+      "file": "MANUAL-eartraining.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://saeen007.github.io/EAR-Training/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "fa8e9b80b968ab9231e179614df0af5fbb5cc8f4cd1863783155a90f90e5aa0f",
+      "bytes": 2212
+    },
+    {
+      "firmwareID": "elements",
+      "file": "MANUAL-elements.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://benwager.github.io/fm1-elements/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "f662498e6cbc02d56cafc35700a0f2941b4ddc0ad712d2ee19fc9efa867db473",
+      "bytes": 3234
+    },
+    {
+      "firmwareID": "elixir",
+      "file": "MANUAL-elixir.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://dmajka.github.io/elixir/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "73370990f600a24dff051735e57f793a6c7fd1bb7d31eeebe1969d41b2a45307",
+      "bytes": 23972
+    },
+    {
+      "firmwareID": "empty32",
+      "file": "MANUAL-empty32.txt",
+      "licence": "GPL-2.0",
+      "sourceURL": "https://stuff.8bitdev.org/empty32#controls",
+      "format": "html",
+      "sha256": "e015d3067bd1f02c2b4c4a3752732a85f18136c58857571faa9cdb69e0c48876",
+      "bytes": 11007
+    },
+    {
+      "firmwareID": "estela",
+      "file": "MANUAL-estela.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://carloslpf.github.io/estela/cheat/",
+      "format": "html",
+      "sha256": "d46de62c013492d70cd311f105cc3ce3d0afe2e25c6baa63f5640049bfe97c09",
+      "bytes": 2003
+    },
+    {
+      "firmwareID": "etch",
+      "file": "MANUAL-etch.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://sikkenworks.github.io/ETCH/CHEAT-SHEET.html",
+      "format": "html",
+      "sha256": "4246df562aab9fca5715bfe5b11da43f8f9cf2b6f906a7f5523d2f46ced78333",
+      "bytes": 12363
+    },
+    {
+      "firmwareID": "evenkeelfm1",
+      "file": "MANUAL-evenkeelfm1.txt",
+      "licence": "AGPL-3.0",
+      "sourceURL": "https://bestchickcorea.github.io/evenkeel-fm1/guide.html",
+      "format": "html",
+      "sha256": "b2c93a2744f0c208697d326aff8c81501e0fed617fd4b4ff69217750e40e11fe",
+      "bytes": 26498
+    },
+    {
+      "firmwareID": "fingerpaint",
+      "file": "MANUAL-fingerpaint.txt",
+      "licence": "MIT",
+      "sourceURL": "https://github.com/ewlusky/fingerpaint-fm1/blob/main/fm1/README.md",
+      "format": "text",
+      "sha256": "1d8e20a7fdae1e543a0296a5544dbfccb30e598b0468a4b8f20ab02738d439b0",
+      "bytes": 29422
+    },
+    {
+      "firmwareID": "floor",
+      "file": "MANUAL-floor.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://alextrzyna.github.io/fm1-floor/manual/",
+      "format": "html",
+      "sha256": "87179a613b5ef7beeef7a11c101afb3d9d66c68910a45c077ef905441e6e21a8",
+      "bytes": 7352
+    },
+    {
+      "firmwareID": "flurry",
+      "file": "MANUAL-flurry.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://substatica.github.io/flurry-fm1/manual/",
+      "format": "html",
+      "sha256": "6506d9bd1a84ca167af1a1d2cc70a68b4df4f5369a7ada44f7e1358659c03fa1",
+      "bytes": 22996
+    },
+    {
+      "firmwareID": "flyfish",
+      "file": "MANUAL-flyfish.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/flyfish/cheatsheet/",
+      "format": "html",
+      "sha256": "8fe47b3c415b9d2962ceb49cc4547012ebad529c52b5f03acf25e4a1f6528365",
+      "bytes": 2411
+    },
+    {
+      "firmwareID": "fm101",
+      "file": "MANUAL-fm101.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://bestchickcorea.github.io/fm-101/manual/",
+      "format": "html",
+      "sha256": "9b5a0ac470fa6cc6e215e93095b9c83af33aebf87ca587d792c49f2a968f6b3a",
+      "bytes": 15869
+    },
+    {
+      "firmwareID": "fm1again",
+      "file": "MANUAL-fm1again.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://polarpatch.github.io/FM-1-Again/cheatsheet.html",
+      "format": "html",
+      "sha256": "5dce34e424a1a5e429dd895d868da3924f3b83eee46b6be97a60663dde9adfdf",
+      "bytes": 2872
+    },
+    {
+      "firmwareID": "fm1chimeravocal",
+      "file": "MANUAL-fm1chimeravocal.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://shan-sherif.github.io/fm-1-chimera-vocal/manual/",
+      "format": "html",
+      "sha256": "add428a4a6e4856115866c0844672c552511c0d670c1010c2949b7f913e4c713",
+      "bytes": 30043
+    },
+    {
+      "firmwareID": "fm1dark",
+      "file": "MANUAL-fm1dark.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://cindulasai.github.io/fm1-dark/#effects",
+      "format": "html",
+      "sha256": "ebe42eff8108a240194b868ae58f3b3358f9032f5d7a142a3a5673e41c64490f",
+      "bytes": 3308
+    },
+    {
+      "firmwareID": "fm1dj3000",
+      "file": "MANUAL-fm1dj3000.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/Element83-music/fm1-dj3000/blob/main/docs/GUIDE.md",
+      "format": "text",
+      "sha256": "19c2c7deddc2176110f07cad35363a7dfc39e0ea66632e5319ec661e7677210e",
+      "bytes": 7743
+    },
+    {
+      "firmwareID": "fm1midimania",
+      "file": "MANUAL-fm1midimania.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/shan-sherif/fm-1-midi-mania#quick-start",
+      "format": "html",
+      "sha256": "da6eb122c5a2af3eb6c36999085a1e1ac2e19d276a4f841b9d3ec6eadd4a5d6e",
+      "bytes": 30923
+    },
+    {
+      "firmwareID": "fm1tonic",
+      "file": "MANUAL-fm1tonic.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://luigirossi-music.github.io/fm1-tonic/emu/#cheat",
+      "format": "html",
+      "sha256": "c13b1e7f50ed16a96b3d55a878b544ffcdfe6be580a75b6fcad2fc2cb6f320ad",
+      "bytes": 45992
+    },
+    {
+      "firmwareID": "fm1zx",
+      "file": "MANUAL-fm1zx.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/okulik/fm1-zx/blob/main/docs/controls.md",
+      "format": "text",
+      "sha256": "749a0cf553cd248994f56bc6fadab02ec9376abc03b6fd411566f01b82fad247",
+      "bytes": 12706
+    },
+    {
+      "firmwareID": "fm2000",
+      "file": "MANUAL-fm2000.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://fm2000.disorientator.workers.dev/help",
+      "format": "html",
+      "sha256": "9a5c791e43759386936e5f81cf860471eec154a316ec29174d05be19a38fb116",
+      "bytes": 18284
+    },
+    {
+      "firmwareID": "fmatari",
+      "file": "MANUAL-fmatari.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://saeen007.github.io/FM-ATARI/cheatsheet.html",
+      "format": "html",
+      "sha256": "7142882287abd58201932512a1654ef1daf620f027d856b74f8e7a1666a00077",
+      "bytes": 8461
+    },
+    {
+      "firmwareID": "fmfam",
+      "file": "MANUAL-fmfam.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://davidamomusic.github.io/fm-fam/fam/docs/FM-FAM-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "974a7aca27e82cfafbcc1c94184be17941bb1a3e8973d8ac713f5d8f27e1026e",
+      "bytes": 12304
+    },
+    {
+      "firmwareID": "fmkick",
+      "file": "MANUAL-fmkick.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://davidamomusic.github.io/fm-kick/kick/docs/FM-KICK-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "6a8fa1a2b2466a623277a712063fcebaa8e1b4ebdba3a0ffd022a545113e58a1",
+      "bytes": 6981
+    },
+    {
+      "firmwareID": "fmloop",
+      "file": "MANUAL-fmloop.txt",
+      "licence": "MIT",
+      "sourceURL": "https://github.com/ewlusky/fmloop-fm1/blob/main/fmloop/README.md",
+      "format": "text",
+      "sha256": "73a0e4636c4381fe815ee7d3e20996d937fce797b36c0edb753e4f6907c137c7",
+      "bytes": 125788
+    },
+    {
+      "firmwareID": "fmmo",
+      "file": "MANUAL-fmmo.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://tower0fsilence.github.io/FMM-O-/manual/",
+      "format": "html",
+      "sha256": "4c1b02f04b5798de09391d9e34906445957fb1f49c38838f79569b7d4470eed4",
+      "bytes": 7049
+    },
+    {
+      "firmwareID": "fmpc3000",
+      "file": "MANUAL-fmpc3000.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://jazzyrhythmer.github.io/fmpc3000/manual/",
+      "format": "html",
+      "sha256": "4cc8042fdc6d8276fa682a47ad41108d1f3453865e2fe21434aa9aa5f11dd9bd",
+      "bytes": 1030
+    },
+    {
+      "firmwareID": "fmtron",
+      "file": "MANUAL-fmtron.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://tower0fsilence.github.io/FMtron/webapp/cheatsheet.html",
+      "format": "html",
+      "sha256": "486e8568338f2c7e4f03b1639e4274b12e1a97592df8005a1a885a43e1da223d",
+      "bytes": 5746
+    },
+    {
+      "firmwareID": "fmy262",
+      "file": "MANUAL-fmy262.txt",
+      "licence": "GPL-2.0",
+      "sourceURL": "https://jpark-spec.github.io/fmy262/#help",
+      "format": "html",
+      "sha256": "545293d5921089308013e42d67698dcd4af8560e1d49d513e2b5f1d2dd6eec3d",
+      "bytes": 129
+    },
+    {
+      "firmwareID": "fntsmg1",
+      "file": "MANUAL-fntsmg1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://fantasmogenesis.art/fm1/guia",
+      "format": "html",
+      "sha256": "a68d4b6c624577977edad5535358f0bb66ae53a997ca063ed95a169223da4eca",
+      "bytes": 227
+    },
+    {
+      "firmwareID": "frasil",
+      "file": "MANUAL-frasil.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://frasilsynth.com/cheatsheet",
+      "format": "html",
+      "sha256": "61d0f11bb01c2673fc149a9448972f11323037b62fb1145cf76769ab360b2440",
+      "bytes": 7151
+    },
+    {
+      "firmwareID": "freitakt",
+      "file": "MANUAL-freitakt.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/StripedBear/freitakt/blob/main/docs/cheatsheet/FREITAKT_cheatsheet_EN.pdf",
+      "format": "pdf",
+      "sha256": "7327692c0a41bef0e8ff739110a39378ce482515d2da83298e5c72bd99a182af",
+      "bytes": 12080
+    },
+    {
+      "firmwareID": "frodhes",
+      "file": "MANUAL-frodhes.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/leonardoMirabal/frodhes/blob/main/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "10e6bf902e27017290eea808539cef3b7b3c6f8a7b8448a413cab5ba07a26b70",
+      "bytes": 122273
+    },
+    {
+      "firmwareID": "frost1",
+      "file": "MANUAL-frost1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/DoctorHobel/frost-1/blob/main/docs/FROST-1-Manual-EN.pdf",
+      "format": "pdf",
+      "sha256": "a69a8710ebfe2ac66a711b6bf625e78771048eade4c2a1c17aeaff56806bf45b",
+      "bytes": 44654
+    },
+    {
+      "firmwareID": "gabare",
+      "file": "MANUAL-gabare.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://jpa67.github.io/Gabare/aide.html",
+      "format": "html",
+      "sha256": "8023c689c1fd8cae61adf1d18714474e0376113abed0594f12c43e61ab56914a",
+      "bytes": 10612
+    },
+    {
+      "firmwareID": "gener8",
+      "file": "MANUAL-gener8.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://gcoulby.github.io/gener8-fm1/manual/",
+      "format": "html",
+      "sha256": "6821dbe6fd7a9b13db7b13959a0e2c9f6d4a60de2e13fd3907a581d2507939cf",
+      "bytes": 24392
+    },
+    {
+      "firmwareID": "geno1",
+      "file": "MANUAL-geno1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/cybrcafe/geno-1/blob/main/docs/CHEAT-SHEET.md",
+      "format": "text",
+      "sha256": "062616fd67e1c0ee7f13d2bc45707297958626a156ed3b24436b63ce066b3930",
+      "bytes": 3479
+    },
+    {
+      "firmwareID": "ghostbeat",
+      "file": "MANUAL-ghostbeat.txt",
+      "licence": "MIT",
+      "sourceURL": "https://owimahn.de/ghost-beat/#gb-keys",
+      "format": "html",
+      "sha256": "19d9a28d6761358220749d822bb4b8205ea9827b78f12cef69782dea425b3d1a",
+      "bytes": 7009
+    },
+    {
+      "firmwareID": "gio",
+      "file": "MANUAL-gio.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://guinanno1.github.io/fm1-gio/quickstart/",
+      "format": "html",
+      "sha256": "939a49eebd1c1fe86528f82f8a2d43863c062673ff9db518f5f6c6902b232b1f",
+      "bytes": 4718
+    },
+    {
+      "firmwareID": "gm1",
+      "file": "MANUAL-gm1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://bat51.github.io/gm-1/manual/",
+      "format": "html",
+      "sha256": "938f5ee48751de95b4c586f35bcfb0029ab340e6f5344659a3704c915ae518af",
+      "bytes": 8687
+    },
+    {
+      "firmwareID": "grimm",
+      "file": "MANUAL-grimm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://grimmbient.github.io/grimm/GRIMM-V3.0-manual.pdf",
+      "format": "pdf",
+      "sha256": "aa73fea63a712e7a1db01f7d74d5cd11f1a6fe65757089a2667cc961d3ce3647",
+      "bytes": 37796
+    },
+    {
+      "firmwareID": "guitchordi",
+      "file": "MANUAL-guitchordi.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://stoogs.github.io/guitchordi/manual/Guitchordi-Cheatsheet-A4.pdf",
+      "format": "pdf",
+      "sha256": "ffa24e5fb972f6144e0bca0aee955b3303d92d534c1410c5769e04d7c9666098",
+      "bytes": 2272
+    },
+    {
+      "firmwareID": "h1",
+      "file": "MANUAL-h1.txt",
+      "licence": "MIT",
+      "sourceURL": "https://jakehandy.com/h1#hotkeys",
+      "format": "html",
+      "sha256": "8fb2983496e602d9eb49ef7870c62b18ed128d21e859ce7f1e966b513b2fd009",
+      "bytes": 36570
+    },
+    {
+      "firmwareID": "hadal1",
+      "file": "MANUAL-hadal1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/sparky480v/hadal-1#readme",
+      "format": "html",
+      "sha256": "6a59b1a434e0ec83e2b4dd314ca44b7c4a170a1834eaf16f75f642faa1ee9435",
+      "bytes": 8729
+    },
+    {
+      "firmwareID": "hakke",
+      "file": "MANUAL-hakke.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/Lazersnake21/hakke/blob/main/docs/CHEATSHEET.md",
+      "format": "text",
+      "sha256": "e982847e407577c24794bcec6239082a8ede249a960964d1b496cb4d729ee345",
+      "bytes": 1897
+    },
+    {
+      "firmwareID": "halation",
+      "file": "MANUAL-halation.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/sog-maker/halation/raw/main/docs/cheatsheet/HALATION-Cheat-Sheet.pdf",
+      "format": "pdf",
+      "sha256": "e947451020b46367a8dfc9946b73d5be20bf302e578a13d6840bda6d87d73eb9",
+      "bytes": 2970
+    },
+    {
+      "firmwareID": "harmodin",
+      "file": "MANUAL-harmodin.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/rod001-cmd/Harmodin/blob/main/docs/guide-en.md",
+      "format": "text",
+      "sha256": "d898c11eec30c87bf4bdf4b751d3d309155cd35a37b85d7cf2dcfcea0d8c02e4",
+      "bytes": 10194
+    },
+    {
+      "firmwareID": "helios",
+      "file": "MANUAL-helios.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://starmojo.github.io/Helios/cheat/",
+      "format": "html",
+      "sha256": "4d52987afd59a30c35e0ccd40d65267e5e2fc666160c7a7be422ad829e2fe8aa",
+      "bytes": 8910
+    },
+    {
+      "firmwareID": "hexagon78",
+      "file": "MANUAL-hexagon78.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://flierelier.github.io/hexagon78-fm1-boc/manual.html",
+      "format": "html",
+      "sha256": "3583872ed50509aef60d3f7a9a02e938c52b316b2aeee94e5f830c6325aa03ba",
+      "bytes": 8246
+    },
+    {
+      "firmwareID": "hivegrindfm1",
+      "file": "MANUAL-hivegrindfm1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://bestchickcorea.github.io/hivegrind-fm1/manual/",
+      "format": "html",
+      "sha256": "319fcfa9ca66aaddd9d0666325b5b782233fe64033c2a1f33b17873390dca672",
+      "bytes": 28061
+    },
+    {
+      "firmwareID": "hungrytravis",
+      "file": "MANUAL-hungrytravis.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://raw.githubusercontent.com/adamcharleswilsonmusic-code/Hungry-Travis/main/Hungry-Travis-Quick-Start.pdf",
+      "format": "pdf",
+      "sha256": "82d8e7cdccafc49c87da1e67879c6b5cb1a1ff1ae210583d0128f0a80c5a7cf2",
+      "bytes": 2950
+    },
+    {
+      "firmwareID": "hv30390saciddreambox",
+      "file": "MANUAL-hv30390saciddreambox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/HanzVolt/HV-303/releases/download/v2.2.8-3030/TB303-3030-v2.2.8-Manual.pdf",
+      "format": "pdf",
+      "sha256": "ebef8da62844843a83ab658e9747de6d08d3be6556e1393057a55999dff1ee60",
+      "bytes": 98469
+    },
+    {
+      "firmwareID": "hyperspaceafterdark",
+      "file": "MANUAL-hyperspaceafterdark.txt",
+      "licence": "MIT",
+      "sourceURL": "https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK-Screen-Guide.pdf",
+      "format": "pdf",
+      "sha256": "a0d9a2a60beb195c697b777d375ffc4173a658c585d751f4f7cf3e93d7961b8c",
+      "bytes": 11224
+    },
+    {
+      "firmwareID": "idmachinepulse",
+      "file": "MANUAL-idmachinepulse.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://mikepodolak.github.io/IDMachine/cheat/IDMachine_PULSE_cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "4199730cda8005eee59b2404f4da53071320ebbdad5177c4e05da81f2e808694",
+      "bytes": 5209
+    },
+    {
+      "firmwareID": "infekt",
+      "file": "MANUAL-infekt.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://j0kerpack.github.io/InfeKt-FM1/downloads/InfeKt-FM1_Quickstart_EN.pdf",
+      "format": "pdf",
+      "sha256": "30e51d153973fa4300cbcb674a886ab14c57ff4690ff89259e7c6112f3a2ab0d",
+      "bytes": 10609
+    },
+    {
+      "firmwareID": "ison",
+      "file": "MANUAL-ison.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://akashic-trance-machines.github.io/Ison/manual/",
+      "format": "html",
+      "sha256": "07aa71ec9e584922c5a310ca393b5ba3d43081ee2a3dab8129646f577204646f",
+      "bytes": 18885
+    },
+    {
+      "firmwareID": "jalsa",
+      "file": "MANUAL-jalsa.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/budzah/jalsa/blob/main/docs/CHEATSHEET.pdf",
+      "format": "pdf",
+      "sha256": "d23703b65837489bfb16fec1b839c99b30006843316b54526b7133557fdace5a",
+      "bytes": 6135
+    },
+    {
+      "firmwareID": "jamesos",
+      "file": "MANUAL-jamesos.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://gjelly.com/JamesOS/manual#quick-start",
+      "format": "html",
+      "sha256": "8174230c0fa6c0c84943710792ad0adc141d4dcbdff8612b6760dc24006b6159",
+      "bytes": 65044
+    },
+    {
+      "firmwareID": "jamtrack",
+      "file": "MANUAL-jamtrack.txt",
+      "licence": "MIT",
+      "sourceURL": "https://philip-bos.github.io/jamtrack-fm1/#guide",
+      "format": "html",
+      "sha256": "2bb2fd2180ff6a1f02aef08b253bf6f421f5b16dd35515b80f6eb804ebb6b7a0",
+      "bytes": 22614
+    },
+    {
+      "firmwareID": "jazzy",
+      "file": "MANUAL-jazzy.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://jazzyrhythmer.github.io/jazzy/manual/#quick",
+      "format": "html",
+      "sha256": "97a2feeb68fe7215f74e97b83e6da2b9645da2927cea70aecf920b485f2a269b",
+      "bytes": 14837
+    },
+    {
+      "firmwareID": "jekyllhyde",
+      "file": "MANUAL-jekyllhyde.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://skylarksounddesign.github.io/jekyll-hyde/manual/JEKYLL-HYDE-Manual.pdf",
+      "format": "pdf",
+      "sha256": "065a5a17750bf8ae633a12dc2376f347321312233eea70f09d7c28745017799e",
+      "bytes": 25309
+    },
+    {
+      "firmwareID": "jp8103fp",
+      "file": "MANUAL-jp8103fp.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://vincenzzograpelli-cell.github.io/fm1-fingered-portamento/cheatsheet.html",
+      "format": "html",
+      "sha256": "2af07465b9ae95425aa708b10d061de4c4d665de4d66310b65c4005c187fb357",
+      "bytes": 11696
+    },
+    {
+      "firmwareID": "juicy",
+      "file": "MANUAL-juicy.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/DanielGilbert/Juicy#readme",
+      "format": "html",
+      "sha256": "6325c18d2d760249c47a552077a0d5695e36603d7d6a8d4b8afb060474c57a73",
+      "bytes": 35679
+    },
+    {
+      "firmwareID": "karma",
+      "file": "MANUAL-karma.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://eatyourgreensstudio-dotcom.github.io/karma-fm1/emu/cheatsheet.html",
+      "format": "html",
+      "sha256": "431819d505f348785cf3b6d2e51d85d7944469552a2317514835a436106da23d",
+      "bytes": 12043
+    },
+    {
+      "firmwareID": "kawa",
+      "file": "MANUAL-kawa.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://guizmoh.github.io/Kawa-Tracker-Fm1/docs/cheatsheet.html",
+      "format": "html",
+      "sha256": "5be43dad7e5d537330e48ed88b339665d314fd8ab4b1f48aa063ab9ecba3a672",
+      "bytes": 5421
+    },
+    {
+      "firmwareID": "kiframe",
+      "file": "MANUAL-kiframe.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://kiframe.github.io/kiframe-fm1/manual/",
+      "format": "html",
+      "sha256": "b5872790ca8646f9ba589061ca84a3ba693f344a6b38fc6472ec611545e392de",
+      "bytes": 5843
+    },
+    {
+      "firmwareID": "klpdarkvave",
+      "file": "MANUAL-klpdarkvave.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/Kaikani/klp-darkvave/blob/main/app/docs/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "e0b4caa320ec467f9260988e63f6fccd07b7f40682b1ef8cf4b9afd7fdf324d2",
+      "bytes": 2902
+    },
+    {
+      "firmwareID": "klpmusicbank",
+      "file": "MANUAL-klpmusicbank.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/Kaikani/klp-music-bank/blob/main/app/docs/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "3bf8eb670329e3e01d576854a2387715eb67d424564312d555e376016ebf60ae",
+      "bytes": 3400
+    },
+    {
+      "firmwareID": "kmen",
+      "file": "MANUAL-kmen.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/oliverstej-ux/kmen-fm1/blob/main/docs/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "46d93e7076810f5a9b3b29cf35ea056a33b942abaf98c833a46506c7cb3b88dd",
+      "bytes": 2288
+    },
+    {
+      "firmwareID": "kriechstrom",
+      "file": "MANUAL-kriechstrom.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://xforsa.github.io/kriechstrom/manual/en.html#cheat",
+      "format": "html",
+      "sha256": "d286bd3290951441e4f452e7f5ad9fd1a334c2b2ddb75107c71aa6ca5999e9d1",
+      "bytes": 29184
+    },
+    {
+      "firmwareID": "krisjangle",
+      "file": "MANUAL-krisjangle.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://doohinkus.github.io/kris-jangle/manual/",
+      "format": "html",
+      "sha256": "73d5ccf338690790f15ac7511d33b8b9333282a11bfa052e7c2f34daf0618a52",
+      "bytes": 18827
+    },
+    {
+      "firmwareID": "kwasub",
+      "file": "MANUAL-kwasub.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://guizmoh.github.io/K-WASUB_Firmware_for_FM1/cheatsheet.html",
+      "format": "html",
+      "sha256": "f3f2a7886071b1c8d00b9af031afa9c0e529b7c7e5a916b2c0b9afb0cfb5839b",
+      "bytes": 3640
+    },
+    {
+      "firmwareID": "lezvie",
+      "file": "MANUAL-lezvie.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/MaxMaximoff/lezvie#controls-and-modes",
+      "format": "html",
+      "sha256": "be35cd6a731fce0644a9994f1ed02aa31f2f72a6518fce7f0a28cfc071ccfb09",
+      "bytes": 24525
+    },
+    {
+      "firmwareID": "livenperf",
+      "file": "MANUAL-livenperf.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://livenperf.jimmhy.band/",
+      "format": "html",
+      "sha256": "e8638888a5f88edfe29416ee2952fd559ea0e514066ec0423e76b6e1c19f7ab0",
+      "bytes": 74950
+    },
+    {
+      "firmwareID": "loafbreaker",
+      "file": "MANUAL-loafbreaker.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://flexor-r.github.io/loaf-breaker/start/",
+      "format": "html",
+      "sha256": "5795bcbcc55aedb8b49c2859bd437157b204c5b7fb477728658c0461c06f89fc",
+      "bytes": 4391
+    },
+    {
+      "firmwareID": "lofm1",
+      "file": "MANUAL-lofm1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://lofm.stephen8n.com/#controls",
+      "format": "html",
+      "sha256": "dc74f05e9d9a9ad6bb99fb7d25d6d7a07e29190acb5fd4766ae1f9b84531a01b",
+      "bytes": 9268
+    },
+    {
+      "firmwareID": "loom",
+      "file": "MANUAL-loom.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://charlesvestal.github.io/fm1-loom/manual/#cheat-sheet",
+      "format": "html",
+      "sha256": "1510c0c31dc607171a11c6cc0e7e73b9e6fcfefa80d69fe70b9e716eb75e8410",
+      "bytes": 83610
+    },
+    {
+      "firmwareID": "loopheads",
+      "file": "MANUAL-loopheads.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/jaak-stjaaques/LOOPHEADS-public/blob/main/docs/OPERATOR-MANUAL.md",
+      "format": "text",
+      "sha256": "b390b52dc7dbfd28aff9abb165d6b48f70642f7343c6dbdfb9cd3408bf05f96c",
+      "bytes": 12092
+    },
+    {
+      "firmwareID": "lrry",
+      "file": "MANUAL-lrry.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://oscillr.github.io/LRRY/cheatsheet/",
+      "format": "html",
+      "sha256": "3d8cef254a62e0ca3004ba54c950d00ef2744877ec031fb5e825df9ea8a3872b",
+      "bytes": 3329
+    },
+    {
+      "firmwareID": "lumen",
+      "file": "MANUAL-lumen.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://tronciraffaele-ops.github.io/stazione-fm1/guide/lumen-en.pdf",
+      "format": "pdf",
+      "sha256": "03bc6d03f0e037ad149165e9562f371f5b653ba42cde0b47c619c3874d3e8bdb",
+      "bytes": 114487
+    },
+    {
+      "firmwareID": "makohai",
+      "file": "MANUAL-makohai.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/makohai/cheatsheet/",
+      "format": "html",
+      "sha256": "da18db6bd6d0496fa7e9148204c6f666009691d27c9c8eaba79c9b58b8c57c19",
+      "bytes": 3174
+    },
+    {
+      "firmwareID": "manifold",
+      "file": "MANUAL-manifold.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://stets43.github.io/Manifold/manual/",
+      "format": "html",
+      "sha256": "53c648c9e11f6b75c5e2815328920ecf729256138bc94898a782f7f284640066",
+      "bytes": 162495
+    },
+    {
+      "firmwareID": "manta",
+      "file": "MANUAL-manta.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/manta/cheatsheet/",
+      "format": "html",
+      "sha256": "dd3c543778347f378bc99ef54f87ab608dcb1c7bbd72e93e5facdda869bc8441",
+      "bytes": 3990
+    },
+    {
+      "firmwareID": "mb1",
+      "file": "MANUAL-mb1.txt",
+      "licence": "MIT",
+      "sourceURL": "https://leonardolopezchavira.github.io/minibrute-fm1/cheat/MB-1_cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "19e26a249e81c65c33a1f278767467546aeaac1346f15c385ab8bf03cac09161",
+      "bytes": 6713
+    },
+    {
+      "firmwareID": "memcard",
+      "file": "MANUAL-memcard.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://alb-bis.github.io/MemCard/cheatsheet.html",
+      "format": "html",
+      "sha256": "43de8774ec38d144992995505a4ab6e2072073fb33de67088c38ddb6817c8285",
+      "bytes": 3835
+    },
+    {
+      "firmwareID": "metronome",
+      "file": "MANUAL-metronome.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://daviddwlee84.github.io/fm1-metronome/web/cheatsheet.html",
+      "format": "html",
+      "sha256": "49b3ac299387a43f8f7ef0ad4a94509337fceeaf36500a057f0d5eeac54bd24d",
+      "bytes": 3898
+    },
+    {
+      "firmwareID": "mightyarp",
+      "file": "MANUAL-mightyarp.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://nickculbertson.github.io/FM1-Mighty-Arp/manual/",
+      "format": "html",
+      "sha256": "dea5a6fef46d278bec8bb6135d2dbc0f47db95f517bb31099808a163205177a6",
+      "bytes": 6628
+    },
+    {
+      "firmwareID": "mikufm",
+      "file": "MANUAL-mikufm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/MichaelAPerry/MIKU-FM1/blob/main/docs/CONTROLS.md",
+      "format": "text",
+      "sha256": "9dcd286b42377faf0dd52a274b575a841e8b31d66cc563845b8965dd7d18df72",
+      "bytes": 15686
+    },
+    {
+      "firmwareID": "minigrain",
+      "file": "MANUAL-minigrain.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/eldontyrellcorp/Mini-Grain#the-panel",
+      "format": "html",
+      "sha256": "6b79da7c67cc47d0a551e5c01f8fea00c907cf3db0196912fe461238cbf856b6",
+      "bytes": 23103
+    },
+    {
+      "firmwareID": "monodrone",
+      "file": "MANUAL-monodrone.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://monoeater.github.io/FM-1_Monodrone/manual/",
+      "format": "html",
+      "sha256": "240741bb277c3110fe3c819875e5c6312fffd1f4bba7f784bf309cd563292561",
+      "bytes": 7518
+    },
+    {
+      "firmwareID": "morphogen",
+      "file": "MANUAL-morphogen.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://sedoy26.github.io/morphogen/cheatsheet.html",
+      "format": "html",
+      "sha256": "a06bdb4f948b7db46f1df8ac5aa00aff40fe1b86a33e1903e17a79221124f712",
+      "bytes": 2669
+    },
+    {
+      "firmwareID": "morse",
+      "file": "MANUAL-morse.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://daviddwlee84.github.io/fm1-morse/web/cheatsheet.html",
+      "format": "html",
+      "sha256": "4e2f4dc81cf64b729c083e5d53c547efa3dd32e3192c2198ee731648831f838f",
+      "bytes": 6903
+    },
+    {
+      "firmwareID": "moss1",
+      "file": "MANUAL-moss1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://theowecker.github.io/fm1-moss/manual/",
+      "format": "html",
+      "sha256": "09c58068f4f417c0ce9465172542028407c24661b60aefde32386f4fab5f1fec",
+      "bytes": 28536
+    },
+    {
+      "firmwareID": "mpyre",
+      "file": "MANUAL-mpyre.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://historyofsky.github.io/m-pyre/cheatsheet/",
+      "format": "html",
+      "sha256": "b3386ab72c045d0ccd1f3bc5e2edb1f66a4815984df7b2999ae9deb53d6f7dd0",
+      "bytes": 5014
+    },
+    {
+      "firmwareID": "muckefm",
+      "file": "MANUAL-muckefm.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://marcvannuffel.github.io/MuckeFM/guide/",
+      "format": "html",
+      "sha256": "3a27d85a0ce1864798c89711d17939bdd3aa29046e0a48fdfef63307f2b363cb",
+      "bytes": 58099
+    },
+    {
+      "firmwareID": "mvance",
+      "file": "MANUAL-mvance.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://bk40-home.github.io/M-vance/cheatsheet.html",
+      "format": "html",
+      "sha256": "b7da82258f1bc505ba7273431df467e8278b1be388285457e3de8902bde5ae9b",
+      "bytes": 15756
+    },
+    {
+      "firmwareID": "mvaneyard",
+      "file": "MANUAL-mvaneyard.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://enkerli.github.io/mvane-yard/cheatsheet.html",
+      "format": "html",
+      "sha256": "73f7fd26eecb38e2c8479c737e26bc7be783cb82455a2f5477e4524227f593ca",
+      "bytes": 5029
+    },
+    {
+      "firmwareID": "mvsynth2",
+      "file": "MANUAL-mvsynth2.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://bk40-home.github.io/M-Vsynth2/cheatsheet.html",
+      "format": "html",
+      "sha256": "84dc285c254a5ca951f06de6e0d0a7d821556da7b59629712c97a28a49c0c3d1",
+      "bytes": 5402
+    },
+    {
+      "firmwareID": "nauclerus",
+      "file": "MANUAL-nauclerus.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mr-roboto.github.io/nauclerus/#manual",
+      "format": "html",
+      "sha256": "0a7af3205c164dcd7bdb1d9d5fc65b0f372a99347f90ca6ad88009e43af4058b",
+      "bytes": 7351
+    },
+    {
+      "firmwareID": "nccnovationcircuitcompan",
+      "file": "MANUAL-nccnovationcircuitcompan.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://fenderberg.github.io/fm1-nc-companion/cheatsheet/",
+      "format": "html",
+      "sha256": "cf43220c93b8d27777dd3012e6fa818c9e1811944cbd7563abb249de2ed7b6e3",
+      "bytes": 2277
+    },
+    {
+      "firmwareID": "nd07monolith",
+      "file": "MANUAL-nd07monolith.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/richcer87/ND07-MONOLITH-FM-1/blob/main/docs/QUICKSTART.md",
+      "format": "text",
+      "sha256": "a64678471174bc8086168d0422ad58d45581087ed33af94fcbab59ae7dc7ca32",
+      "bytes": 4033
+    },
+    {
+      "firmwareID": "niagara",
+      "file": "MANUAL-niagara.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://evanyerburgh.github.io/niagara-drift/cheatsheet/niagara-drift-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "c94459d6a97137d6439cbe9ebacc262d8c0641e3c396f9a49016f7ae35b36b89",
+      "bytes": 4410
+    },
+    {
+      "firmwareID": "nimb101",
+      "file": "MANUAL-nimb101.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://Tower0fSilence.github.io/NIMB-101/cheat/",
+      "format": "html",
+      "sha256": "989a5d068f0a8b9f8652cadec55aae10920de68603f837cdcadd79ead5872fe0",
+      "bytes": 4374
+    },
+    {
+      "firmwareID": "noeulim",
+      "file": "MANUAL-noeulim.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://uendeligh.github.io/noeulim-fm1-source/guide/",
+      "format": "html",
+      "sha256": "2a878a2a1b6db6b75ffd427c4316e4862d410ff813ae53ac5730470ab9731269",
+      "bytes": 1662
+    },
+    {
+      "firmwareID": "nullchannel",
+      "file": "MANUAL-nullchannel.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hacha.github.io/nullchannel/manual/",
+      "format": "html",
+      "sha256": "531821aec0257d680e61156372a298ca96dffa26d279c065ed9e1775beaafad7",
+      "bytes": 31783
+    },
+    {
+      "firmwareID": "nullwavefm1",
+      "file": "MANUAL-nullwavefm1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://nullwave.cc/fm1/quick-start/",
+      "format": "html",
+      "sha256": "894ab1a6e2dc298686af4d8f62d366bf89c5ac715394d2fbd2963ad7b2b11b7d",
+      "bytes": 4159
+    },
+    {
+      "firmwareID": "nyma",
+      "file": "MANUAL-nyma.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://tentacletunes.github.io/nyma/docs/cheatsheet.html",
+      "format": "html",
+      "sha256": "369dfd46c4ff74c93c9110f435ea72496458974c46d9d9675c9d33fed5ef2ff5",
+      "bytes": 5683
+    },
+    {
+      "firmwareID": "obscuraline",
+      "file": "MANUAL-obscuraline.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mammothcheese.github.io/obscuraline/guide.html",
+      "format": "html",
+      "sha256": "a24dcc6e5771239520aeca1dac582acff33b179bdf1ade2a8dd37085e16cf6dd",
+      "bytes": 4571
+    },
+    {
+      "firmwareID": "obssynthfm1",
+      "file": "MANUAL-obssynthfm1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://orianbsilva.github.io/obssynth-fm1/#manual",
+      "format": "html",
+      "sha256": "ee8d16163da6849220c45ce33470569262f4969b20f2b60a841bfce49fe04b9f",
+      "bytes": 14360
+    },
+    {
+      "firmwareID": "om1",
+      "file": "MANUAL-om1.txt",
+      "licence": "MIT",
+      "sourceURL": "https://owimahn.de/om-1/#om1-taste",
+      "format": "html",
+      "sha256": "db2eb2b144ecd02a4248af5c3b7cf901bd1e81d4aba1201890182cc517d03bc9",
+      "bytes": 9205
+    },
+    {
+      "firmwareID": "om2",
+      "file": "MANUAL-om2.txt",
+      "licence": "MIT",
+      "sourceURL": "https://owimahn.de/om-2/#om2e-keys",
+      "format": "html",
+      "sha256": "5562a813a9adc318424ef883417dda4310a9fe6211debab79ecd3716196f1460",
+      "bytes": 16818
+    },
+    {
+      "firmwareID": "ombak",
+      "file": "MANUAL-ombak.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://madmooneyham.github.io/Ombak/cheatsheet/",
+      "format": "html",
+      "sha256": "6a4d72c81f17e1811d5c65650d4fcfc4634e9809f5447cbccf00775f839578e4",
+      "bytes": 3537
+    },
+    {
+      "firmwareID": "openvalive",
+      "file": "MANUAL-openvalive.txt",
+      "licence": "MIT",
+      "sourceURL": "https://tom-rfid.github.io/OpenVALive_FM-1/",
+      "format": "html",
+      "sha256": "e68cd4e7abc58a8a74de0d66639113cbd3da0af8e9309508c002a579c0cceb9c",
+      "bytes": 7489
+    },
+    {
+      "firmwareID": "orbita",
+      "file": "MANUAL-orbita.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://drophlex.github.io/ORBITA/docs/Orbita-EN.pdf",
+      "format": "pdf",
+      "sha256": "2b43eba41b30606aae294b1fee963412bfd246256a3217d0c26e89ac7b0c1174",
+      "bytes": 16058
+    },
+    {
+      "firmwareID": "orgigs",
+      "file": "MANUAL-orgigs.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://orgelbobo.github.io/orgigs/docs/OrGigs_FM-1_At_a_glance.pdf",
+      "format": "pdf",
+      "sha256": "d6e26f697db6960b0b4e5524df3c6b8366cbee3fd5db413ecde619964eec65b5",
+      "bytes": 7012
+    },
+    {
+      "firmwareID": "overfallfm",
+      "file": "MANUAL-overfallfm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/overfall-fm/cheatsheet/",
+      "format": "html",
+      "sha256": "68567283a6ec2f4104bd42f33088103f8a8e7d9004791986ad5cc5844c80b546",
+      "bytes": 3109
+    },
+    {
+      "firmwareID": "oxide",
+      "file": "MANUAL-oxide.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/toonvank/fm1-oxide#controls",
+      "format": "html",
+      "sha256": "4bda0381887597916cabf855c5c778e80c86699defb2b19d0f76901ad7fe57a1",
+      "bytes": 42028
+    },
+    {
+      "firmwareID": "paleotone",
+      "file": "MANUAL-paleotone.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://fantasmoslam.github.io/Paleotone/webapp/guide/",
+      "format": "html",
+      "sha256": "7527cd093969088046140fbbb7a89c23ddeaffeeec16cc923f5ae6ad237b3528",
+      "bytes": 21384
+    },
+    {
+      "firmwareID": "paperlagoon",
+      "file": "MANUAL-paperlagoon.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hacha.github.io/paperlagoon/manual/",
+      "format": "html",
+      "sha256": "8b8793bedf93a85dfccf82ba2d86d81564b17b60ed99370ef47d6e79ab386cdd",
+      "bytes": 18196
+    },
+    {
+      "firmwareID": "patchwerk",
+      "file": "MANUAL-patchwerk.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mattkuebrich.com/patchwerk/cheatsheet.html",
+      "format": "html",
+      "sha256": "21d8dcd5f4cf0da3e21f72ba3be6afe511b4fe56904854a82a4295bfeb20e111",
+      "bytes": 6408
+    },
+    {
+      "firmwareID": "penumbra",
+      "file": "MANUAL-penumbra.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://madmooneyham.github.io/Penumbra/cheatsheet/",
+      "format": "html",
+      "sha256": "1a638487fdf5bb7da5eb6694f9a609387911021b626a88130cb7d686e5e7f747",
+      "bytes": 4414
+    },
+    {
+      "firmwareID": "perf1",
+      "file": "MANUAL-perf1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://deamonslinky.github.io/PERF-1/manual/PERF-1-quick-manual.pdf",
+      "format": "pdf",
+      "sha256": "ce8e3d17ffa40dc1ce905555d2f5a499fe653d6094d346a068ee4e2e11a4ee5b",
+      "bytes": 52415
+    },
+    {
+      "firmwareID": "perilcrosser",
+      "file": "MANUAL-perilcrosser.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://perilcrosser.github.io/perilcrosser-fm1/cheatsheet/",
+      "format": "html",
+      "sha256": "5417a241371359790b08c9bace02cd80c7b820df0e5c54515cc7bf900c47c275",
+      "bytes": 2015
+    },
+    {
+      "firmwareID": "petal",
+      "file": "MANUAL-petal.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/killerboof/petal-fm1/blob/petal/docs/CHEATSHEET.md",
+      "format": "text",
+      "sha256": "0a99e8d2bd6c3a1e4b42507c4314ffa1318dfb2013d8e257804f0ef24ce5cb84",
+      "bytes": 6216
+    },
+    {
+      "firmwareID": "phosphorfm",
+      "file": "MANUAL-phosphorfm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://perplexon.github.io/phosphor-fm/",
+      "format": "html",
+      "sha256": "758ac229f337394c3f687020f9ac715c93840dcffee510f4f2b8502c63b102d9",
+      "bytes": 5075
+    },
+    {
+      "firmwareID": "phreak",
+      "file": "MANUAL-phreak.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/Phreak-o-Mat/Phreak/blob/main/docs/cheatsheet_en.pdf",
+      "format": "pdf",
+      "sha256": "f88a342a20c8907e6cf9e7acccd90b7179ee15e9efff26e4a13b078fda402ebb",
+      "bytes": 4570
+    },
+    {
+      "firmwareID": "pikovibe",
+      "file": "MANUAL-pikovibe.txt",
+      "licence": "MIT",
+      "sourceURL": "https://github.com/ewlusky/pikovibe-fm1/blob/main/fm1/README.md",
+      "format": "text",
+      "sha256": "1f8eac51aa69b4c7200a6fa800124da7a0dd6577c3bd44fedc905df445862146",
+      "bytes": 68019
+    },
+    {
+      "firmwareID": "pingos1",
+      "file": "MANUAL-pingos1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://pingaudio.github.io/PING-OS-1/manual/PING-OS-1-Shortcuts.pdf",
+      "format": "pdf",
+      "sha256": "a97c4dd44b10fe046cd8946956f7c54ddda79e7c818cfff4ea5d6fc0034c97a1",
+      "bytes": 3363
+    },
+    {
+      "firmwareID": "piterfly",
+      "file": "MANUAL-piterfly.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://piotrwozniak.github.io/piterfly/webapp/changes/",
+      "format": "html",
+      "sha256": "80ea1fad5a2212f82f319a5afd834fc44d5317c66d7011fdb05f6eb5d7007eba",
+      "bytes": 7419
+    },
+    {
+      "firmwareID": "plattenbau",
+      "file": "MANUAL-plattenbau.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/sog-maker/plattenbau/raw/main/docs/cheatsheet/PLATTENBAU-Cheat-Sheet.pdf",
+      "format": "pdf",
+      "sha256": "c9d398f679098a0febdb7bf76d129d31f60e53ff770865d3dea48fbac9da7b99",
+      "bytes": 2988
+    },
+    {
+      "firmwareID": "playa",
+      "file": "MANUAL-playa.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/juan-ms2lab/playa/blob/playa/docs/PLAYA-MANUAL.md",
+      "format": "text",
+      "sha256": "65c464d00058a1a2a7ae519c5f88112ade3f31d0079e1c09012a7ad2b573e786",
+      "bytes": 7045
+    },
+    {
+      "firmwareID": "playloopfm",
+      "file": "MANUAL-playloopfm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://perplexon.github.io/playloop-fm/",
+      "format": "html",
+      "sha256": "2afaf62658c155cb2d77167ccd55e36af35224bf6fb064b7e976fb99837bd980",
+      "bytes": 25676
+    },
+    {
+      "firmwareID": "pocketband",
+      "file": "MANUAL-pocketband.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/elpabl0/pocketband/blob/main/GUIDE.md",
+      "format": "text",
+      "sha256": "87c41154b0e6c588a653b785316166588b0c30f804f567c3584f54aacd04b7ec",
+      "bytes": 12123
+    },
+    {
+      "firmwareID": "poly5",
+      "file": "MANUAL-poly5.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://questron5000.github.io/poly5/#playing",
+      "format": "html",
+      "sha256": "162df84f0baba225077ae10412a024783e8cd10343531a09d6d557096ef3beb9",
+      "bytes": 14371
+    },
+    {
+      "firmwareID": "prism",
+      "file": "MANUAL-prism.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/shipbuilding/prism-fm1/blob/main/docs/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "7d3d1b5aadff227a5e13de89f6cbaa6f58db382495730fb94f8bac1fbf79b4a6",
+      "bytes": 4379
+    },
+    {
+      "firmwareID": "ptfm",
+      "file": "MANUAL-ptfm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hitosu.github.io/ptfm/manual/",
+      "format": "html",
+      "sha256": "df5d90271ca3ab2d7599bc7623100686296d13758ef30228134af09d1490f0da",
+      "bytes": 312980
+    },
+    {
+      "firmwareID": "pulsar",
+      "file": "MANUAL-pulsar.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://drophlex.github.io/PULSAR/firmware/cheatsheet.html",
+      "format": "html",
+      "sha256": "b948b3d71fedf4f1583f313a7147493a103f7e4577d46ba61dbed5c4149ef68f",
+      "bytes": 2041
+    },
+    {
+      "firmwareID": "pvox",
+      "file": "MANUAL-pvox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://raw.githubusercontent.com/HanzVolt/P-Vox/main/docs/P-Vox_User_Manual.pdf",
+      "format": "pdf",
+      "sha256": "46933bfd3b66ab12e9fc83fa1a7d30d0c1f0827b6917af30353786d8eb5fd147",
+      "bytes": 12521
+    },
+    {
+      "firmwareID": "quantumgammawave",
+      "file": "MANUAL-quantumgammawave.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/Guillel51/Quantum-GammaWave#readme",
+      "format": "html",
+      "sha256": "41ddf4011c9ce28035b47ef8dac0de9a2312f7ce8c15300a4063b9648b8fbe90",
+      "bytes": 16666
+    },
+    {
+      "firmwareID": "quartet",
+      "file": "MANUAL-quartet.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mammothcheese.github.io/quartet/",
+      "format": "html",
+      "sha256": "1feb233a16a1f19601c571453b55d90fae4d5d37a089b6cd4777623078651b69",
+      "bytes": 4909
+    },
+    {
+      "firmwareID": "quartz",
+      "file": "MANUAL-quartz.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://f0nski.github.io/quartz/manual/",
+      "format": "html",
+      "sha256": "036a611414578252c9621dae63cccabd91eb8ef2f2a79e2afa5fa326f5d96f29",
+      "bytes": 36963
+    },
+    {
+      "firmwareID": "radiotodrone",
+      "file": "MANUAL-radiotodrone.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://matiasbrunacci.github.io/radio-to-drone/#manual",
+      "format": "html",
+      "sha256": "1c9c73aaf7926c8c5ef06d5c2cbb72de6005e349cf486fe1befb36ed0a0d3f16",
+      "bytes": 27779
+    },
+    {
+      "firmwareID": "rambeaver",
+      "file": "MANUAL-rambeaver.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/adamcharleswilsonmusic-code/RAMBEAVER/releases/download/v745/rambeaver-quick-start.pdf",
+      "format": "pdf",
+      "sha256": "04df66211b25f085241c3bfc3c76500973e6b53476c235de7a307ea7e3a93621",
+      "bytes": 1827
+    },
+    {
+      "firmwareID": "rave93",
+      "file": "MANUAL-rave93.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://rossfader93.github.io/rave93/rave93-user-manual.pdf",
+      "format": "pdf",
+      "sha256": "1f733625c64d08899a47b9091a26a58e4ba31afa13988db72bd15474039a8cad",
+      "bytes": 12400
+    },
+    {
+      "firmwareID": "ravefm2",
+      "file": "MANUAL-ravefm2.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/MorrisKraken/ravefm2/blob/main/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "335b4c0868268f5e2ae3f4c3028dc918a56e372a73dafea997a51a88d057ea1d",
+      "bytes": 45669
+    },
+    {
+      "firmwareID": "rdpno",
+      "file": "MANUAL-rdpno.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://r-jeb.github.io/rdpno-fm1/screens/",
+      "format": "html",
+      "sha256": "c3917d33e28bf07b0ff9246d5f4a56c6c0f3e9bb471527cdc43fbc7603b15d3c",
+      "bytes": 3591
+    },
+    {
+      "firmwareID": "redoutable",
+      "file": "MANUAL-redoutable.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/gtredlink/redoutable/blob/main/REDOUTABLE_MANUAL_EN.md",
+      "format": "text",
+      "sha256": "7d470ea4452a92aba3642d430b76a4586785f8d4f4b1456febaa11745251ce63",
+      "bytes": 12097
+    },
+    {
+      "firmwareID": "reel6",
+      "file": "MANUAL-reel6.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/merlin1974-ui/Reel-6/blob/main/docs/CUSTOM.md",
+      "format": "text",
+      "sha256": "cae9fc3b66d743633172418b146c05ecb693960cca8ed5db5819b9b2917ce03d",
+      "bytes": 6851
+    },
+    {
+      "firmwareID": "remotefm1",
+      "file": "MANUAL-remotefm1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/Quixotic7/RemoteFM1#using-it",
+      "format": "html",
+      "sha256": "beb828d4abdf7c63a6a35b14a80754aa827d33d3cb932df7571a378907b28ff4",
+      "bytes": 34651
+    },
+    {
+      "firmwareID": "rhinotiger",
+      "file": "MANUAL-rhinotiger.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hacha.github.io/rhinotiger/manual/",
+      "format": "html",
+      "sha256": "6a374ab913ff77d177b189f185fc4cb2571a90fc73bbb6bb5e8d1b270b38504e",
+      "bytes": 51107
+    },
+    {
+      "firmwareID": "rhythmer",
+      "file": "MANUAL-rhythmer.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://jazzyrhythmer.github.io/rhythmer/downloads/Rhythmer-Manual-v0.1.2-dev1.pdf",
+      "format": "pdf",
+      "sha256": "e90c7e04a8b931e02c307ad14f13405a41dbbefb66ca8078225de6c7752f0d32",
+      "bytes": 50911
+    },
+    {
+      "firmwareID": "rhytmsec1",
+      "file": "MANUAL-rhytmsec1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hamperj.github.io/rhytm-sec-1/cheatsheet.html",
+      "format": "html",
+      "sha256": "891a66770b647811b01e9acd2ba611d626dc528342d301d729135696a2d89d4d",
+      "bytes": 4591
+    },
+    {
+      "firmwareID": "rickwright",
+      "file": "MANUAL-rickwright.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/rodrigoalbanovfx/rick-wright/blob/main/docs/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "f1374fb091858c1c8aa692f812abe43f291a422abc2bb26e31862c3a56ec01f5",
+      "bytes": 3943
+    },
+    {
+      "firmwareID": "roboseq",
+      "file": "MANUAL-roboseq.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://joakimskurk.github.io/fm1roboseq/cheat.html",
+      "format": "html",
+      "sha256": "f2a5e47dfce1d9d819eb9652fb890253901476dc9da144786c7b9063060e4270",
+      "bytes": 5368
+    },
+    {
+      "firmwareID": "rock1",
+      "file": "MANUAL-rock1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://youlsaion.github.io/ROCK-1/cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "3df889e31a0cd4e966b2ac5b8b430c469b4fe0b72a2f5bedad323c3cc38c4f86",
+      "bytes": 3072
+    },
+    {
+      "firmwareID": "ruido",
+      "file": "MANUAL-ruido.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://noisexrecords.com/ruido",
+      "format": "html",
+      "sha256": "9cf34b58617c3fc9fb87f00eac2c8d6381fd71acb4381d6b722e8417514daf2a",
+      "bytes": 25443
+    },
+    {
+      "firmwareID": "rupture",
+      "file": "MANUAL-rupture.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://sikkenworks.github.io/RUPTURE/#cheatsheet",
+      "format": "html",
+      "sha256": "1ef2c4ada0401571b02109e690a2cc5cc2def0b9e50dc05bf2851131e5a6a336",
+      "bytes": 3828
+    },
+    {
+      "firmwareID": "sardine",
+      "file": "MANUAL-sardine.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/sardine/cheatsheet/",
+      "format": "html",
+      "sha256": "effbc607898ad8869b1e855840603183efee106a3ea365cd3193dcea284bb321",
+      "bytes": 3437
+    },
+    {
+      "firmwareID": "scan8",
+      "file": "MANUAL-scan8.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://fresh10160-png.github.io/wave8/manual/",
+      "format": "html",
+      "sha256": "bc65868f436c906f94d367c885b7800d2151c71d02556dfb0e7024aba4ae3d2b",
+      "bytes": 6084
+    },
+    {
+      "firmwareID": "schmasound1",
+      "file": "MANUAL-schmasound1.txt",
+      "licence": "MIT",
+      "sourceURL": "https://schema-sound-1.vercel.app/#manual",
+      "format": "html",
+      "sha256": "abf5aac33ef420658d945e8fc722f570eab3e3c29d1b70e188d5ed9848a21ad5",
+      "bytes": 7299
+    },
+    {
+      "firmwareID": "seamonsterchoir",
+      "file": "MANUAL-seamonsterchoir.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/cofab-apps/abyss-1/blob/main/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "84dbfb1b434ab18215c6a9b95f28268c4720115ca3b3d168e7108ad447e6305e",
+      "bytes": 42303
+    },
+    {
+      "firmwareID": "sebastian",
+      "file": "MANUAL-sebastian.txt",
+      "licence": "MIT",
+      "sourceURL": "https://choom-engineering.github.io/JFM-SEBASTIAN/cheat/",
+      "format": "html",
+      "sha256": "a73f5de2dc4bc6eddf50a34ff01ec5df49bc10d4ea3c7168f08afda97354791d",
+      "bytes": 4180
+    },
+    {
+      "firmwareID": "seq1",
+      "file": "MANUAL-seq1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://paoloquaranta.github.io/SEQ-1/#seq1-m-ctrl",
+      "format": "html",
+      "sha256": "b6ff94959de1ed31999d0bec4cfb59b5a7c9455610465b75e31e6305764193ba",
+      "bytes": 246510
+    },
+    {
+      "firmwareID": "sidj",
+      "file": "MANUAL-sidj.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://thomasj.github.io/fm1-sidj/#play",
+      "format": "html",
+      "sha256": "3198f20585159d31c12ef273d4d8148c1801413d301ac0504b1061a7d60324bb",
+      "bytes": 10315
+    },
+    {
+      "firmwareID": "sidou",
+      "file": "MANUAL-sidou.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://dsablic.github.io/sidou/cheatsheet.html",
+      "format": "html",
+      "sha256": "aa607e4061182c7570b60fd0df6466cbbf1ea173b930073573b2be1f32554e7b",
+      "bytes": 20241
+    },
+    {
+      "firmwareID": "sill",
+      "file": "MANUAL-sill.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/sill/cheatsheet/",
+      "format": "html",
+      "sha256": "664fc12aaa3fb9231454a1f2dac6356537494f0f7b7df989be176629d5b656df",
+      "bytes": 2484
+    },
+    {
+      "firmwareID": "sillon",
+      "file": "MANUAL-sillon.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/gtredlink/sillon/blob/main/SILLON_MANUAL_EN.md",
+      "format": "text",
+      "sha256": "4cb7c9b1e86e7a4d3d1bcd8e16f3ed1f55a6df50323883b0f80a8a10e1dd7453",
+      "bytes": 27272
+    },
+    {
+      "firmwareID": "sizhu",
+      "file": "MANUAL-sizhu.txt",
+      "licence": "AGPL-3.0",
+      "sourceURL": "https://sizhu.rollingcode.org/catalog/",
+      "format": "html",
+      "sha256": "ef1f66bf4ab1c37f35f1e7248a1fbeb0a70195faa28041fae10b2dd6790e4b33",
+      "bytes": 23784
+    },
+    {
+      "firmwareID": "skrewellfm1",
+      "file": "MANUAL-skrewellfm1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://gomsamurai.github.io/skrewell-fm1/docs/cheatsheet.html",
+      "format": "html",
+      "sha256": "e9509969092f8a95adcc9d6960802b8386a4b8cd3d7227d670492292e6533416",
+      "bytes": 8855
+    },
+    {
+      "firmwareID": "slowdrift",
+      "file": "MANUAL-slowdrift.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://ctro.net/slow-drift/manual/",
+      "format": "html",
+      "sha256": "c74e02248e52b4eda2956272d481c6b3dfb27e6a24887f2e1655bcdf92656fa6",
+      "bytes": 2365
+    },
+    {
+      "firmwareID": "sm87",
+      "file": "MANUAL-sm87.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://rogerkl.github.io/sm-87/manual/",
+      "format": "html",
+      "sha256": "58c19c88a641e043adf6ec7f485a77c242ca7158923ebaec46402e4078894b5e",
+      "bytes": 58031
+    },
+    {
+      "firmwareID": "smileyface",
+      "file": "MANUAL-smileyface.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://ihavenocluewhatimdoing.com/smileyface/cheatsheet/",
+      "format": "html",
+      "sha256": "fd17a77fba76c360eff0106f589e233563c949e4011fc434b57ddd017cf16060",
+      "bytes": 3624
+    },
+    {
+      "firmwareID": "softwax",
+      "file": "MANUAL-softwax.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://rastapopolix.github.io/soft-wax/cheatsheet/",
+      "format": "html",
+      "sha256": "ee62a4e671c11379f932c5fc7c2f41cbb35bcb3de408532530d356d44dc2747b",
+      "bytes": 5466
+    },
+    {
+      "firmwareID": "somewhereelse",
+      "file": "MANUAL-somewhereelse.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://mammothcheese.github.io/somewhereelse/guide.html",
+      "format": "html",
+      "sha256": "f32404c2a932f13d569fa2adb2d3d529491993d209fe3a5bef3d6d4ca0477bc4",
+      "bytes": 5886
+    },
+    {
+      "firmwareID": "sq80",
+      "file": "MANUAL-sq80.txt",
+      "licence": "MIT",
+      "sourceURL": "https://leonardolopezchavira.github.io/sq80-fm1/cheat/",
+      "format": "html",
+      "sha256": "308973a0cd65e5d937bad15c0768820a98972ccc0b4ebfd7cc02484b5f71cf30",
+      "bytes": 5210
+    },
+    {
+      "firmwareID": "stack",
+      "file": "MANUAL-stack.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://perawoga2-coder.github.io/stack/manual/",
+      "format": "html",
+      "sha256": "c40c1ef25cd3ef43f4e8f453d5c3626997be7a43aba31a5e0bbf26cecd3b4970",
+      "bytes": 24512
+    },
+    {
+      "firmwareID": "stallion",
+      "file": "MANUAL-stallion.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://eberonltd.github.io/stallion-fm1/cheat-sheet.html",
+      "format": "html",
+      "sha256": "4e3f15f85dcaf096af121ed5983ac115df9b2b657c126e762aaf7296ad323723",
+      "bytes": 19062
+    },
+    {
+      "firmwareID": "stampf",
+      "file": "MANUAL-stampf.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/2benten3/stampf#readme",
+      "format": "html",
+      "sha256": "dc0d3aaae5d838ca1935ff77cc34c00082e3d23ecfe93022d292b53c066fed82",
+      "bytes": 7407
+    },
+    {
+      "firmwareID": "stardistroyer",
+      "file": "MANUAL-stardistroyer.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://joakimskurk.github.io/fm1stardistroyer/cheat.html",
+      "format": "html",
+      "sha256": "38fd25efecc92391a5ba1e09ad90afb532c1c2d97df3979940efc1aa0f6e0ce2",
+      "bytes": 6745
+    },
+    {
+      "firmwareID": "starfish",
+      "file": "MANUAL-starfish.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://grandsummoner.github.io/starfish/guide.html",
+      "format": "html",
+      "sha256": "184483dc54701ebdd2345787ff7e907fba3b7a5f773d3f23fb76c5d513050093",
+      "bytes": 4494
+    },
+    {
+      "firmwareID": "submerged",
+      "file": "MANUAL-submerged.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://alb-bis.github.io/Submerged/cheatsheet.html",
+      "format": "html",
+      "sha256": "9b3ae705a66f9745a10a1bf61317c975b0f30986402a636b94e6e3ff15daeb95",
+      "bytes": 4387
+    },
+    {
+      "firmwareID": "subtract101",
+      "file": "MANUAL-subtract101.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://bestchickcorea.github.io/subtract-101/manual/",
+      "format": "html",
+      "sha256": "ac7e29079ea05efba26fb3a0ff8404e4f9e4d732afcfd97ae26b2a32b7645e9f",
+      "bytes": 34118
+    },
+    {
+      "firmwareID": "switchblade20",
+      "file": "MANUAL-switchblade20.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://ollienicklin.com/switchblade/controls/",
+      "format": "html",
+      "sha256": "954b75bbbeb8e356c80aad990b175f779953187293ea1ea39f7993ea4d061aa3",
+      "bytes": 10549
+    },
+    {
+      "firmwareID": "sy1",
+      "file": "MANUAL-sy1.txt",
+      "licence": "MIT",
+      "sourceURL": "https://fenderberg.github.io/fm1-sy1/manual/",
+      "format": "html",
+      "sha256": "5fd0daf13872e48218bb1f1114520217fb702c944448e07718c68e9e122497da",
+      "bytes": 23906
+    },
+    {
+      "firmwareID": "tack",
+      "file": "MANUAL-tack.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://oikoaudio.com/manuals/tack-fm1/cheat-sheet/",
+      "format": "html",
+      "sha256": "4a55b7e7603243b4f3d3188e40206d8f4701c561d8c5fba4c55c380733e6f41c",
+      "bytes": 5396
+    },
+    {
+      "firmwareID": "telegram101",
+      "file": "MANUAL-telegram101.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://thebigbeat.app/fm1/telegram-101/",
+      "format": "html",
+      "sha256": "2b63aec6a7cf5fe619ee5c9163d561547de0b159677dbe49fd0b6b54a3101223",
+      "bytes": 2734
+    },
+    {
+      "firmwareID": "terykons",
+      "file": "MANUAL-terykons.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://gravkode.github.io/gravkode-fm1/docs/pdf/Terykons_Cheat_Sheet_EN.pdf",
+      "format": "pdf",
+      "sha256": "9a06e2df1243fca4cac7c4c212caefe79da1334dfb33a87959ceea01dc227bb0",
+      "bytes": 6579
+    },
+    {
+      "firmwareID": "tessera",
+      "file": "MANUAL-tessera.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://rastapopolix.github.io/tessera/cheatsheet/tessera-cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "535b1c3f8c49f68b3f9ae068201352c40af3b1e910484048d59ec45ee6e978c6",
+      "bytes": 11086
+    },
+    {
+      "firmwareID": "textura",
+      "file": "MANUAL-textura.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/leonardoMirabal/textura/blob/main/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "59fbc23e6cb0e04b7b48115cd5e25e63f24849fdeb6fb9365daaa81f71e3e045",
+      "bytes": 113408
+    },
+    {
+      "firmwareID": "thethereminfiles",
+      "file": "MANUAL-thethereminfiles.txt",
+      "licence": "MIT",
+      "sourceURL": "https://owimahn.de/the-theremin-files/#fm1",
+      "format": "html",
+      "sha256": "82b3e6465ccd4fde012bc1ff74e71cd1e670c3031e3b67c2cbc4f339b65cd601",
+      "bytes": 3687
+    },
+    {
+      "firmwareID": "tla",
+      "file": "MANUAL-tla.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://raw.githubusercontent.com/krachmaninoff/TALA-FM1/main/TALA-Cheat-Sheet.pdf",
+      "format": "pdf",
+      "sha256": "6d9cdf0d7b9163bb94294346914e31a5ab1d7142e096db405466439f99c551e9",
+      "bytes": 17630
+    },
+    {
+      "firmwareID": "tono",
+      "file": "MANUAL-tono.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/pietrobolcato/tono/blob/main/ambplus/CONTROLS.md",
+      "format": "text",
+      "sha256": "0e1fe94f42b6ef65b14eeaebcb591bb148decd800079d1b833a8c6a33dadbc7f",
+      "bytes": 77165
+    },
+    {
+      "firmwareID": "tranquilitybass",
+      "file": "MANUAL-tranquilitybass.txt",
+      "licence": "CC0-1.0",
+      "sourceURL": "https://smogdog.github.io/tranquilitybass/tranquility-bass-card.pdf",
+      "format": "pdf",
+      "sha256": "c67bc685492962800942dfac47fdff65f5710a1ebaf788e3c5a9b798ee8b6635",
+      "bytes": 3159
+    },
+    {
+      "firmwareID": "trumpagotchi",
+      "file": "MANUAL-trumpagotchi.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/adamcharleswilsonmusic-code/Trumpagotchi/releases/download/v1.0.0/trumpagotchi-quick-start.pdf",
+      "format": "pdf",
+      "sha256": "34c0f6b0e9a210190404fa3b7e4f6faf181aa6eae0db87ee440e6d7c17064bbb",
+      "bytes": 1511
+    },
+    {
+      "firmwareID": "tuna",
+      "file": "MANUAL-tuna.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://delirioux.github.io/tuna/cheatsheet/",
+      "format": "html",
+      "sha256": "4c7ccfd7f02130f9589945af3579e7d4ace71b5112b76a2aefc106fa0641e0aa",
+      "bytes": 2650
+    },
+    {
+      "firmwareID": "valle",
+      "file": "MANUAL-valle.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://tammygucci.github.io/valee/webapp/installer/brand/vallee_cheatsheet.pdf",
+      "format": "pdf",
+      "sha256": "e2b44474d4907d33431fa60a54e9d152ac18dff1c1976e12d1f6ae514f79cd03",
+      "bytes": 7348
+    },
+    {
+      "firmwareID": "valvette",
+      "file": "MANUAL-valvette.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://sfrey.github.io/valvette/cheatsheet.html",
+      "format": "html",
+      "sha256": "b55c0d3ddb0dc46feef61ff87511838e7795f7b8760e093c316d70670011c2ac",
+      "bytes": 3403
+    },
+    {
+      "firmwareID": "vavehero",
+      "file": "MANUAL-vavehero.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://joakimskurk.github.io/fm1vavehero/cheat.html",
+      "format": "html",
+      "sha256": "61b7c76db194577fb974483a27903eca3e379e27712b47d74237330866f28407",
+      "bytes": 3444
+    },
+    {
+      "firmwareID": "veffbox",
+      "file": "MANUAL-veffbox.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://galfaroth.github.io/veffbox/#guide",
+      "format": "html",
+      "sha256": "56095198f8aac04aea85c685a1f4ec6d00e6aa1dafdac01288b62451a88b60a2",
+      "bytes": 20993
+    },
+    {
+      "firmwareID": "verbalizer",
+      "file": "MANUAL-verbalizer.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/antfriend/MVAVE-FM1-Verbalizer/blob/main/docs/controls.md",
+      "format": "text",
+      "sha256": "3c31bca0b404ee2882204a630ad20d258ed6a6097286c4ed4176fe513ccc2197",
+      "bytes": 5970
+    },
+    {
+      "firmwareID": "vesper",
+      "file": "MANUAL-vesper.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://fatcatstudios-hub.github.io/vesper-fm1/cheatsheet.html",
+      "format": "html",
+      "sha256": "8f220c035679be33cc16fc5cd3c5c05663cd942f5a6201e563c2970868df4eb4",
+      "bytes": 1826
+    },
+    {
+      "firmwareID": "vibezoo",
+      "file": "MANUAL-vibezoo.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://github.com/hiddenforest-ent/vibe-zoo/blob/main/docs/MANUAL.md",
+      "format": "text",
+      "sha256": "4066580061421b772cf04705306ab2bb608b0fee53c6325456362eb0fb0d2737",
+      "bytes": 12565
+    },
+    {
+      "firmwareID": "visceratape",
+      "file": "MANUAL-visceratape.txt",
+      "licence": "Not stated",
+      "sourceURL": "https://de-pattern.github.io/viscera/manual.html",
+      "format": "html",
+      "sha256": "b027552eb036deaef6541d8312346414aa9d8e6be257881fe2711aeefbd5dc34",
+      "bytes": 24628
+    },
+    {
+      "firmwareID": "vizardfm",
+      "file": "MANUAL-vizardfm.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://vizardfm.com/playground/?docs=1",
+      "format": "html",
+      "sha256": "acec5470bc02309212d9371d848054256dee855f5819beb8eb98d267356fe52e",
+      "bytes": 21467
+    },
+    {
+      "firmwareID": "vnl1",
+      "file": "MANUAL-vnl1.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://samoltz.com/fm1-vnl/manual/",
+      "format": "html",
+      "sha256": "e631d8d600b773c6255e178cc0eccfa62393259b6531b37eae9bd43e2e2e5e1b",
+      "bytes": 27370
+    },
+    {
+      "firmwareID": "walzwerk",
+      "file": "MANUAL-walzwerk.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hacha.github.io/walzwerk/manual/",
+      "format": "html",
+      "sha256": "06adecebeadac59d05d47b6871b9fed819cad00e112227e3fc0a20a04b5e909a",
+      "bytes": 61705
+    },
+    {
+      "firmwareID": "wanderer",
+      "file": "MANUAL-wanderer.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://spinnicholas.github.io/lvm-wanderer-fm1/guide-3.1.html",
+      "format": "html",
+      "sha256": "f9dc6b4cfe592cddca9ce8d91e4a6cb2d6eb32254c24058ec65a785a55d1c6d9",
+      "bytes": 15245
+    },
+    {
+      "firmwareID": "warehouseplanet",
+      "file": "MANUAL-warehouseplanet.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://booleanmuse.github.io/Warehouse-Planet/manual/",
+      "format": "html",
+      "sha256": "f9ee326222423d29edcc578977bee12bcd6d8237574318ba3beb93ff443f67cd",
+      "bytes": 4030
+    },
+    {
+      "firmwareID": "wave",
+      "file": "MANUAL-wave.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://kiframe.github.io/wave-fm1/manual/",
+      "format": "html",
+      "sha256": "0ea3f93bb0f83d3d817173e27b211cad7e242371122431820e110ec72b91b068",
+      "bytes": 3416
+    },
+    {
+      "firmwareID": "wavegraphfm1",
+      "file": "MANUAL-wavegraphfm1.txt",
+      "licence": "Apache-2.0 OR MIT",
+      "sourceURL": "https://github.com/wavegraph-audio/wavegraph/blob/main/wavegraph-fm1/README.md",
+      "format": "text",
+      "sha256": "b1dc76ced9beb9b9977c76790d28f7c18e49622518dbf4e08d2cc342617fb094",
+      "bytes": 145680
+    },
+    {
+      "firmwareID": "wirfahrn",
+      "file": "MANUAL-wirfahrn.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://alb-bis.github.io/Wirfahrn/cheatsheet.html",
+      "format": "html",
+      "sha256": "1656610d5ce4dd356d22871f73f70a943e9ae58e56ef7ff2c414ee07ca35fe00",
+      "bytes": 4021
+    },
+    {
+      "firmwareID": "wt2",
+      "file": "MANUAL-wt2.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://thatsoundshot.com/wt-2/cheat-sheet/",
+      "format": "html",
+      "sha256": "8c090d6bd8d5e1a97ef7ea7a26b0fb707d5cb1c354e37704e80f3829b86ce965",
+      "bytes": 15599
+    },
+    {
+      "firmwareID": "xchord",
+      "file": "MANUAL-xchord.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://xrcstrecords.github.io/fm1-xchord/",
+      "format": "html",
+      "sha256": "be03d51f93aa96668edbe8ca2be71648c4a755bc95f65d6b66cd3c2497e19993",
+      "bytes": 9742
+    },
+    {
+      "firmwareID": "xenolith",
+      "file": "MANUAL-xenolith.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/CaptainChronosis/XENOLITH/blob/main/docs/OPERATOR_MANUAL.md",
+      "format": "text",
+      "sha256": "87782c1aac0157a990efd18591620506cfb3460036ecf0eae17de643628bb464",
+      "bytes": 42111
+    },
+    {
+      "firmwareID": "xmod",
+      "file": "MANUAL-xmod.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://github.com/KotMorderca/XMOD#controls",
+      "format": "html",
+      "sha256": "a487d29ed9db20a9a36d8bcf97298e85bab7ca8033c8ae998cf280938155b588",
+      "bytes": 12731
+    },
+    {
+      "firmwareID": "zenith1",
+      "file": "MANUAL-zenith1.txt",
+      "licence": "MPL-2.0",
+      "sourceURL": "https://sparky480v.github.io/zenith-1/manual/",
+      "format": "html",
+      "sha256": "ef087639f25d394859ac187543637f4a76a8251a7ed8fbe57412680b56a966cb",
+      "bytes": 36178
+    },
+    {
+      "firmwareID": "zodiac",
+      "file": "MANUAL-zodiac.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://zodiac.stephen8n.com/controls/",
+      "format": "html",
+      "sha256": "77d8231d2216f2b03bbf06a48bb0f6df3fc0af09570fd56a8d5565bd13eb13ef",
+      "bytes": 2331
+    },
+    {
+      "firmwareID": "zxfm",
+      "file": "MANUAL-zxfm.txt",
+      "licence": "GPL-3.0",
+      "sourceURL": "https://hitosu.github.io/zxfm/manual/",
+      "format": "html",
+      "sha256": "82ed5c11764b8012761429ad9c0a57d5251479b7e9396330f1dafa022937c194",
+      "bytes": 54404
+    }
+  ],
+  "failures": [
+    {
+      "firmwareID": "argo",
+      "sourceURL": "https://raw.githubusercontent.com/echoe/argo_fm1/refs/heads/main/docs/pics/cheatsheet.png",
+      "error": "image guide"
+    },
+    {
+      "firmwareID": "burgerstudiofm1",
+      "sourceURL": "https://perawoga2-coder.github.io/Fm1sampa/makerhip/guide.pdf",
+      "error": "guide produced no readable text"
+    },
+    {
+      "firmwareID": "cumbia",
+      "sourceURL": "https://pocketcumbia.com/#uso",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "firmwareID": "dabke",
+      "sourceURL": "https://studiomorphik.com/dabke/manual/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "firmwareID": "dsbfm1",
+      "sourceURL": "https://hsdsb.app/fm1/guide",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "firmwareID": "felucca8",
+      "sourceURL": "https://raw.githubusercontent.com/echoe/argo_fm1/refs/heads/main/docs/pics/cheatsheet.png",
+      "error": "image guide"
+    },
+    {
+      "firmwareID": "guru600",
+      "sourceURL": "https://github.com/MarcGoudy/guru-600/releases/latest/download/Guru-600-User-guide.pdf",
+      "error": "guide exceeds 12 MiB"
+    },
+    {
+      "firmwareID": "orrery",
+      "sourceURL": "https://mikato.studio/orrery/cheatsheet.html",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "firmwareID": "porchlight",
+      "sourceURL": "https://raw.githubusercontent.com/andreashxc/porchlight/main/docs/0.6.7/Porchlight-en.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "firmwareID": "sum1",
+      "sourceURL": "https://sum-1.io/cheatsheet-fm1.html",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+    },
+    {
+      "firmwareID": "trapstationos",
+      "sourceURL": "https://github.com/sog-maker/trapstation-os/raw/main/docs/cheatsheet/Trapstation-Cheat-Sheet.pdf",
+      "error": "guide produced no readable text"
+    },
+    {
+      "firmwareID": "vcsfm1",
+      "sourceURL": "https://github.com/DanielB2810/VCS-FM1/blob/main/docs/VCS3_FM-1_User_Manual_v1.5.1.pdf",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

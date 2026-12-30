@@ -1,0 +1,261 @@
+Source: https://enkerli.github.io/mvane-yard/cheatsheet.html
+Firmware: mvane yard (mvaneyard)
+Licence: GPL-3.0
+
+mvane yard cheat sheet
+
+mvane yard: the cheat sheet
+HOME switches the knobs' two pages (lit: SOUND). A layer: hold its button and turn, or tap it open and tap it closed; EDIT and GLO follow the page. While ARP is lit (open, or running), PLAY turns the ARP on and off.
+
+mvane yard's controls: what K1 to K4 and SELECT do on each page and in each layer
+Where
+K1
+K2
+K3
+K4
+SELECT
+The knobs' two pages
+PLAY page
+QUANT
+OFF BASIC FULL
+KEY
+SCALE
+the named list
+GLIDE
+the next family's
+first sound
+SOUND page
+YARD sound / Clipper's
+TONE / BRITE
+ATTACK / TIMBR
+DECAY / MOTN
+RELEASE / SPACE
+as on PLAY
+Layers
+GLO, PLAY page
+SETTINGS
+PLAY
+POLY MONO POLY+BR MONO+BR
+USB AUDIO
+MASTER: as MASTER FULL: full level
+MPE OUT
+ON OFF
+BEND
+2 12 24 48 96
+USB: right, host
+a MIDI device; left, a computer
+GLO, SOUND page
+MORE
+PHONES MAX
+100% to 10%
+SPREAD
+MPE glide
+LOUD
+OFF +3 DB +6 DB
+POLY COMP
+OFF HALF FULL chords eased down
+-
+EDIT, PLAY page
+CHORD
+VOICING
+CLOSE OPEN WIDE PAIRS
+VOICES
+3 to 6
+BASS
+ON OFF
+BANK
+QUALITY / SCALE
+the chord type
+EDIT, SOUND page
+a YARD sound
+DETUNE / WAVE
+/ ONSET / TABLE
+SUB / PW
+/ ONSET LVL / MORPH
+RES / NOISE
+/ LEVEL / MORPH BY
+PLUCK / FILTER
+/ - / -
+the next page
+(four); SAVE: keep the sound
+a WINDCORE sound
+MOUTH / REED
+/ CHIFF / ONSET
+MOUTH STR / BODY
+/ BLOOM / ONSET LVL
+EMBOUCHURE / BELL
+/ VIBRATO / LEVEL
+AIR / RESPONSE
+/ HORNS / -
+the next page
+(four); SAVE: keep the sound
+a Clipper sound
+engine 1 / 5
+engine 2 / 6
+engine 3 / 7
+engine 4 / 8
+the other page
+SAVE: keep it
+ENV
+every sound's envelope
+ATTACK
+DECAY
+SUSTAIN
+(YARD: PLUCK)
+RELEASE
+SAVE: keep
+the sound
+FX
+a Clipper sound's effects
+DRIVE / SPACE
+SPACE: more reverb, delay and width
+CHORUS / ROOM
+ROOM: the reverb's model
+DELAY / HOUSE
+HOUSE: these under every sound
+REVERB / -
+the other page
+SAVE: keep it
+a YARD sound: the house effects
+CHORUS
+REVERB
+SPACE
+ROOM
+HOUSE
+on, off
+SEL
+SCALE: its number
+thousands
+0 to 4
+hundreds
+tens
+units
+the named list;
+SAVE: keep the number in yours
+SEQ, PLAY page
+RECORDINGS
+SLOT
+1 to 8
+LOOP
+ON OFF
+SECTION
+OFF SOLI QUARTET CHOIR
+VERSION
+1 to 3; SAVE: keep it
+the slot
+SEQ, SOUND page
+TUNING
+TUNING
+EQUAL, JUST: 7/4 ALL, 7/4 DOM, NO 7/4
+-
+-
+-
+TUNING
+as K1
+LFO: STEPS
+RHYTHM: 0xDADA
+STEPS 1-4
+a hex digit: beat 1
+STEPS 5-8
+beat 2
+STEPS 9-12
+beat 3
+STEPS 13-16
+beat 4
+the next page (six);
+SAVE: keep the rhythm in yours
+LFO: EUCLID
+E(5,13,2)
+ONSETS
+STEPS
+1 to 64
+ROTATE
+-
+the next page
+LFO: BARLOW
+B(5,16), W(5,16)
+ONSETS
+STEPS
+1 to 64
+WOLRAB
+OFF ON
+-
+the next page
+LFO: MORSE
+D:1,2 SOS
+WORD
+SOS CQ SAMBA ...
+SHORT
+1 to 8 steps
+LONG
+1 to 8 steps
+-
+the next page
+LFO: AKSAK
+D:2,3 ..-
+PART 1
+EMPTY SHORT ... LONG LONG
+PART 2
+PART 3
+PART 4
+an empty part lengthens the last
+the next page
+LFO: SHAPE
+any rhythm
+SHORT
+the short gaps, steps
+LONG
+the long gaps
+ROT BY
+a turn each loop
+ONS TO
+an onset each loop toward it
+the next page
+ARP
+lit: PLAY on, off
+MODE / TEMPO / SOURCE
+SOURCE: LIVE TAKE BOTH
+RATE / LATCH / RHYTHM
+RHYTHM: TRESILLO, CLAVES, AKSAK ...
+GATE / VELO / ROTATE
+VELO: contrast kept ROTATE: the rhythm turned
+OCTAVES / FEEL / ONSETS
+FEEL: accents ONSETS: thinned, filled
+the next page (three);
+left: the one before
+mvane yard's buttons and encoders: what each does, tapped, held and with others
+Control
+Does
+Keys
+NOTES: notes, each on its own MPE channel with its pressure. CHORDS: white keys the scale's degrees, black keys the chord's quality, latched (several together combine); F#5 is HOLD.
+ALGORITHM
+NOTES (left) or CHORDS (right).
+PRESETS
+The sound, by family (a fast turn: the next family).
+SELECT
+What the open layer lists; on the pages, the next or previous family's first sound.
+MASTER
+The volume (GLO on SOUND, PHONES MAX: its top).
+HOME
+The knobs' page, PLAY or SOUND (lit). With GLO or EDIT open: their other half.
+FX, SEL, ENV, EDIT, GLO, SEQ, ARP, LFO
+Layers: hold and turn, or tap to open and tap to close. The screen names the open one.
+LFO
+The RHYTHM layer: ways to make a rhythm (STEPS in hex, EUCLID, BARLOW, MORSE, AKSAK), then SHAPE (SHORT, LONG, ROT BY, ONS TO); SELECT: the next page. SAVE in it: the rhythm playing kept in your list (14).
+OCT- / OCT+
+The octave, -2 to +2. Both together: panic, everything off.
+REC
+Tap: keep the last phrase (since the last 3 s of silence). Hold: keep the whole history. While a recording loops: tap, overdub from now (again: stop at the pass's end); hold, undo the last layer.
+PLAY
+Play or stop the recording. While ARP is lit (its layer open or held, or running): the ARP on, off. With SEQ open or held too: both together.
+SAVE
+The settings, and a recording not yet saved (playing: at its end); it says what it kept. A recording also saves itself once you rest (4 s without a note). With SEL open: the scale into your list. With LFO open: the rhythm into yours. With EDIT on SOUND, ENV or FX open: the sound (held a moment: a favourite too, or no longer).
+mvane yard
+·
+the cheat sheet
+·
+try it: tasks
+·
+the panel map
+·
+the manual

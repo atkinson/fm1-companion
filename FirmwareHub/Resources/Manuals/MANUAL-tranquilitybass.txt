@@ -1,0 +1,150 @@
+Source: https://smogdog.github.io/tranquilitybass/tranquility-bass-card.pdf
+Firmware: Tranquility Bass (tranquilitybass)
+Licence: CC0-1.0
+
+Tranquility Bass flight card
+Print at 100 % (actual size). Cut at the corner marks, fold where the dashed marks point, print outside, and glue the halves. 85.6 x 54 mm folded.
+FX ORBIT
+SEL SHIFT
+ENV IGNITE
+LFO LIFTOFF
+EDIT KEYS
+GLO MIX
+HOME MISSION
+SAVE SAVE
+ARP RESEED
+SEQ BEAT
+PLAY PLAY
+REC FILL
+PRESETS tempo ALGO space SELECT page dial
+Upper keys: transmissions · lower keys: play / steps
+KNOB1-4 follow the page on screen · SAVE keeps all FW 0.9
+MISSION key scale evolve pace
+BEAT voice kit swing crunch
+ORBIT SEL layer, K1-4 shape
+KEYS sound tone release echo
+MIX drums bass keys drive
+Lower keys = steps (on, accent, off)
+OP1-GLO: drum · REC: fill
+SEL+SAVE: restore · SEL+ARP: mutate
+smogdog.github.io/tranquilitybass
+OP1 Countdown
+OP2 Eagle landed
+OP3 Tranquility
+OP4 Small step
+OP5 Turn blue
+OP6 Godspeed
+PIT Zero G
+GLO All weather
+MONO Houston
+POLY Sputnik
+last Morse
+fold
+FX ORBIT
+SEL SHIFT
+ENV IGNITE
+LFO LIFTOFF
+EDIT KEYS
+GLO MIX
+HOME MISSION
+SAVE SAVE
+ARP RESEED
+SEQ BEAT
+PLAY PLAY
+REC FILL
+PRESETS tempo ALGO space SELECT page dial
+Upper keys: transmissions · lower keys: play / steps
+KNOB1-4 follow the page on screen · SAVE keeps all FW 0.9
+MISSION key scale evolve pace
+BEAT voice kit swing crunch
+ORBIT SEL layer, K1-4 shape
+KEYS sound tone release echo
+MIX drums bass keys drive
+Lower keys = steps (on, accent, off)
+OP1-GLO: drum · REC: fill
+SEL+SAVE: restore · SEL+ARP: mutate
+smogdog.github.io/tranquilitybass
+OP1 Countdown
+OP2 Eagle landed
+OP3 Tranquility
+OP4 Small step
+OP5 Turn blue
+OP6 Godspeed
+PIT Zero G
+GLO All weather
+MONO Houston
+POLY Sputnik
+last Morse
+fold
+FX ORBIT
+SEL SHIFT
+ENV IGNITE
+LFO LIFTOFF
+EDIT KEYS
+GLO MIX
+HOME MISSION
+SAVE SAVE
+ARP RESEED
+SEQ BEAT
+PLAY PLAY
+REC FILL
+PRESETS tempo ALGO space SELECT page dial
+Upper keys: transmissions · lower keys: play / steps
+KNOB1-4 follow the page on screen · SAVE keeps all FW 0.9
+MISSION key scale evolve pace
+BEAT voice kit swing crunch
+ORBIT SEL layer, K1-4 shape
+KEYS sound tone release echo
+MIX drums bass keys drive
+Lower keys = steps (on, accent, off)
+OP1-GLO: drum · REC: fill
+SEL+SAVE: restore · SEL+ARP: mutate
+smogdog.github.io/tranquilitybass
+OP1 Countdown
+OP2 Eagle landed
+OP3 Tranquility
+OP4 Small step
+OP5 Turn blue
+OP6 Godspeed
+PIT Zero G
+GLO All weather
+MONO Houston
+POLY Sputnik
+last Morse
+fold
+FX ORBIT
+SEL SHIFT
+ENV IGNITE
+LFO LIFTOFF
+EDIT KEYS
+GLO MIX
+HOME MISSION
+SAVE SAVE
+ARP RESEED
+SEQ BEAT
+PLAY PLAY
+REC FILL
+PRESETS tempo ALGO space SELECT page dial
+Upper keys: transmissions · lower keys: play / steps
+KNOB1-4 follow the page on screen · SAVE keeps all FW 0.9
+MISSION key scale evolve pace
+BEAT voice kit swing crunch
+ORBIT SEL layer, K1-4 shape
+KEYS sound tone release echo
+MIX drums bass keys drive
+Lower keys = steps (on, accent, off)
+OP1-GLO: drum · REC: fill
+SEL+SAVE: restore · SEL+ARP: mutate
+smogdog.github.io/tranquilitybass
+OP1 Countdown
+OP2 Eagle landed
+OP3 Tranquility
+OP4 Small step
+OP5 Turn blue
+OP6 Godspeed
+PIT Zero G
+GLO All weather
+MONO Houston
+POLY Sputnik
+last Morse
+fold

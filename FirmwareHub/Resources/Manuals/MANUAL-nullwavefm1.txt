@@ -1,0 +1,199 @@
+Source: https://nullwave.cc/fm1/quick-start/
+Firmware: nullwave fm1 (nullwavefm1)
+Licence: MPL-2.0
+
+nullwave fm1 quick start
+
+Overview
+Install
+Quick start
+Manual
+
+●
+Version 1.0.0
+
+Quick start
+
+Eleven steps, from switching on to a song in order. The drawing lights what to press; the screen shows
+what you get.
+
+01
+Switch on
+02
+Pick a channel and play
+03
+Change the sound, then shape it
+04
+Make it move: the LFO
+05
+Scales and chords
+06
+Record a loop
+07
+Record a knob's move
+08
+Drums
+09
+Scenes
+10
+A song in order
+11
+Settings
+
+01
+Step 1 of 11
+Switch on
+Switch the FM-1 on: the logo draws itself in, then PLAY shows channel 1. Press any key to skip the animation.
+the screen
+Pick a channel and play →
+02
+Step 2 of 11
+Pick a channel and play
+Turn
+ALGORITHM
+to pick one of the six channels, then play the keys. PLAY draws the sound you play as a moving wave, and names the notes under it.
+ALGORITHM
+keys
+← Switch on
+Change the sound, then shape it →
+03
+Step 3 of 11
+Change the sound, then shape it
+Turn
+PRESETS
+for another sound, from every instrument. KNOB 1–4 shape it as you play: the picture moves with them. For a bigger sound, EDIT's VOICE page sets VCE to UNI (three voices, DTUNE apart) and VOICE 2's SPRD spreads them across the stereo; PITCH tunes the sound (OCT, SEMI, FINE).
+PRESETS
+KNOB 1–4
+← Pick a channel and play
+Make it move: the LFO →
+04
+Step 4 of 11
+Make it move: the LFO
+Tap
+LFO
+: KNOB 1 PRESET picks a move (VIBRATO, TREMOLO, WOBBLE, SWEEP, AUTOPAN, S&H, DRIFT, GATE), RATE is how fast, DEPTH how far, DEST what it moves (pitch, cutoff, shape, amp, pan). The screen says what you hear and the picture moves with it. A preset is a start: tap LFO again for its SHAPE (WAVE, SYNC, RETRIG, PHASE) and turn anything; the name shows a * (WOBBLE*). Hold
+OCT−
+while you turn a knob for FINE, a tenth of a step at a time. Then LFO 2; hold LFO and turn SELECT for the ADVANCED pages and MOD 1–8.
+LFO
+KNOB 1–4
+LFO
+← Change the sound, then shape it
+Scales and chords →
+05
+Step 5 of 11
+Scales and chords
+Hold
+SEL
+and press a key to set the root; tap SEL and turn SCALE, KEYS (WHITE) and CHORD. Now one finger plays a chord in key, named on the screen.
+SEL + keys
+SEL
+KNOB2 + KNOB3 + KNOB4
+keys
+← Make it move: the LFO
+Record a loop →
+06
+Step 6 of 11
+Record a loop
+Tap
+REC
+: the first note you play starts the loop, and REC again stops recording. SHIFT + REC switches OVERDUB (add) and REPLACE (a new take).
+REC
+keys
+REC
+OCT− + REC
+← Scales and chords
+Record a knob's move →
+07
+Step 7 of 11
+Record a knob's move
+While the loop plays, hold
+SEQ
+and tap
+REC
+(MOTION RECORD), then turn a knob (a filter's CUT, say): only its move is recorded, your notes stay as they are, and it plays back with the loop, gliding. REC again leaves; SEQ's last page, MOTION, turns a move off or clears it.
+PLAY
+SEQ + REC
+KNOB1
+REC
+← Record a loop
+Drums →
+08
+Step 8 of 11
+Drums
+Channel 6 is the drum kit. Hold
+SEQ
+and press keys to set steps, then PLAY.
+ALGORITHM
+SEQ + keys
+PLAY
+← Record a knob's move
+Scenes →
+09
+Step 9 of 11
+Scenes
+Hold
+SAVE
+and press a key to launch that scene at the next bar. Hold the key for a second to store what plays now into it.
+SAVE + keys
+SAVE + keys
+← Drums
+A song in order →
+10
+Step 10 of 11
+A song in order
+Tap
+SAVE
+, turn SELECT to CHAIN, and tap scene keys in the order the song goes: A1 A2 A2 A1 A3. PLAY plays it in that order.
+SAVE
+SELECT
+keys
+← Scenes
+Settings →
+11
+Step 11 of 11
+Settings
+Hold
+HOME
+for SETTINGS: the screen, lights, audio, MIDI and more. Turn SELECT for the pages, and hold HOME again to go back.
+HOME
+SELECT
+KNOB 1–4
+HOME
+← A song in order
+What next →
+
+What next
+Everything else is in the
+manual.
+Every button, page and setting, with the full walk through scales and chords.
+
+Open the manual
+→
+
+Try it in the browser
+
+Open-source tools for making music.
+
+nullwave fm1
+Overview
+Installer
+Quick start
+Manual
+Emulator
+Editor
+
+Products
+nullwave fm1
+nullwave learn
+coming soon
+nullwave create
+coming soon
+
+Open source
+GitHub
+Firmware source
+Report a problem
+About
+
+nullwave
+Not affiliated with M-VAVE. FM-1 is their keyboard; nullwave is independent firmware for it.

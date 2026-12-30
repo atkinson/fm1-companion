@@ -1,0 +1,445 @@
+Source: https://github.com/jphrased/hyperspace-afterdark/releases/download/v0.1.0/AFTERDARK-Screen-Guide.pdf
+Firmware: HYPERSPACE AFTERDARK (hyperspaceafterdark)
+Licence: MIT
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+01    /    16
+H Y P E R S P A C E
+AFTERDARK
+FM-1 screen guide
+A visual tour of the six-track groovebox, from the first loop to Cosmic Drift.
+22
+SYNTH ENGINES
+128
+PRESETS
+32
+LIVE EFFECTS
+17
+SHOW SCENES
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+02    /    16
+Find a screen
+Choose a chapter below. Tap CONTENTS at the foot of any page to come back.
+03
+First sound
+04
+Drums and sub
+05
+Four melodic tracks
+06
+Inside a patch
+07
+Motion and timing
+08
+Live effects
+09
+Global settings
+10
+Program a pattern
+11
+Arrange and save
+12
+The visual stage
+13
+Into orbit
+14
+Gravity and feedback
+15
+Meshes and light
+16
+Through the belt
+About this edition
+Jay’s experimental FM-1 firmware combines eight drum lanes, twelve synth voices and a
+16-step sequencer. These 56 images come from the board simulator. Physical hardware
+operation and recovery remain unverified. Back up the whole flash before testing.
+GitHub repository
+Preset list
+Performance video
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+03    /    16
+First sound
+Start with the HYPERSPACE demo. Count white and black keys separately, from the left.
+POWER ON
+AFTERDARK
+The opening animation gives way to GRID. Start
+with the output level low.
+HOME
+Read the grid
+The top line shows transport, pattern and tempo.
+The bottom four values follow knobs K1 through
+K4.
+PLAY  /  REC
+Start a loop
+Press PLAY to start or stop. Tap REC to arm
+recording, then play along with the running
+pattern.
+HOLD SEL
+Pick a track
+While holding SEL, use white keys 1–6 to select a
+track or black keys 1–6 to mute one. Tap SEL
+alone to advance.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+04    /    16
+Drums and sub
+Start with the kick and sub. Use SELECT to move between tracks without leaving the page.
+SEL + WHITE 1
+Drum kit
+Play white keys 1–8 for single hits. Hold keys 9–16
+for rolls. Black keys 1–8 mute individual lanes.
+DRUMS  /  EDIT
+Shape one hit
+Turn ALGORITHM to pick a drum. K1–K4 adjust its
+tuning, decay, tone and level. The outline marks
+the selected lane.
+EDIT AGAIN
+Mix the whole kit
+The same drum grid stays in view. Check the
+bottom row for kit level, echo, reverb and swing.
+SEL + WHITE 2
+Sub bass
+Pick a low patch with PRESET. Start with a short
+note on the kick, then move the next one
+between beats.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+05    /    16
+Four melodic tracks
+With key lock on, white keys follow the selected scale. Turn PRESET to browse 128 patches.
+SEL + WHITE 3
+Bass
+Try Nexus Bass. Turn K1 to open the filter and K2
+to change the oscillator shape while the pattern
+runs.
+SEL + WHITE 4
+Chords
+Play a whole chord from one white key. Black
+keys choose the voicing, from triads and
+sevenths to clusters.
+SEL + WHITE 5
+Lead
+Orbit Signal starts on this track. Turn ALGORITHM
+to change the synth engine, or PRESET for a
+complete sound.
+SEL + WHITE 6
+Cosmos
+Ghost Cloud uses the Ghost Grain engine. Hold a
+note and turn K3 and K4 to blend in echo and
+reverb.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+06    /    16
+Inside a patch
+On a melodic track, press EDIT or ENV twice to reach its second set of four controls.
+EDIT
+Oscillator
+Shape and Color change with the engine. Add
+detune for movement, then bring up drive for a
+rougher edge.
+EDIT AGAIN
+Weight and position
+Set sub oscillator, glide, pan and level. Use glide
+to hear the pitch slide from one note to the next.
+ENV
+Amplitude envelope
+Attack sets the rise. Decay leads to the sustain
+level. Release controls how long the note rings
+after you let go.
+ENV AGAIN
+Filter envelope
+Use cutoff and resonance to find the edge of the
+sound. Adjust filter envelope and pump to make
+it breathe.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+07    /    16
+Motion and timing
+Use LFO for movement inside a note and ARP for a repeating series of notes.
+LFO
+Low-frequency oscillator
+Pick a target with K3 and a wave with K4. Turn
+up depth slowly, then set a rate that fits the
+beat.
+ARP
+Arpeggiator
+Choose a mode with K1 to switch the arpeggiator
+on. Set rate, octave range and gate, then hold
+several notes.
+HOME
+Return to the mix
+From an editor, press HOME once to see the six
+track meters. The highlighted track keeps its
+current patch.
+TURN A KNOB
+Wake the editor
+After Cosmic Drift starts, use a control to wake
+the previous page. Here K1 returns to SOUND and
+changes Shape.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+08    /    16
+Live effects
+Hold white keys to perform. Release to return to the dry pattern. Black keys 1–6 mute tracks.
+FX  /  BANK 1
+Repeats and cuts
+The four rows map to white keys 1–16. Try keys
+1–4 for stutters, 5 for Tape Stop or 6 for Reverse.
+WHITE 1 + 9
+Stack effects
+The two bright pads show Stutter 1/8 and Crush
+held together. Release one key to leave the other
+effect running.
+FX AGAIN  /  BANK 2
+Pitch and space
+Try Freeze on key 3, Shimmer on 4 or Doppler on
+12. The knobs now set track echo, reverb, pump
+and level.
+BANK 2  /  WHITE 16
+NOVA
+Hold the last white key to build the effect.
+Release it on the downbeat for a burst of sound
+and light.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+09    /    16
+Global settings
+Press GLO repeatedly to cycle through three banks. The bottom labels tell you which bank is
+active.
+GLO
+Tempo and key
+Set tempo from 60 to 200 BPM, swing, root and
+scale. The opening arrangement uses D minor at
+136 BPM.
+GLO AGAIN
+Keyboard and MIDI
+Toggle key lock, metronome and MIDI output
+with K1–K3. Turn K4 to choose one of eight color
+palettes.
+GLO A THIRD TIME
+Show controls
+Set shimmer and space with K1 and K2. Choose
+the scene with K3 and its palette with K4.
+HOME  /  HOME
+Full-screen show
+From an editor, press HOME twice. From GRID,
+press it once. The four show controls still work
+with the labels hidden.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+10    /    16
+Program a pattern
+Press SEQ for STEPS. White keys 1–16 toggle steps. Hold a step to reveal its own controls.
+SEQ  /  MELODIC
+Place a note
+Play the pitch you want, then tap a white step
+key to place it. Tap an occupied step to remove
+it.
+HOLD A MELODIC STEP
+Edit a note
+Turn K1–K4 for pitch, length, ratchet and chance.
+Ratchet repeats a note within one step.
+SEQ  /  DRUMS
+Choose a lane
+Black keys 1–8 select a drum. Read across the
+highlighted lane and tap white keys to build a
+beat.
+HOLD A DRUM STEP
+Add an accent
+Use K1 for hit strength, K2 for repeats and K3 for
+chance. Try a quieter hit just ahead of the snare.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+11    /    16
+Arrange and save
+Save a copy before loading a demo or starting over. Loading another song replaces the working
+copy.
+SEQ AGAIN
+Chain patterns
+White keys 1–8 launch A–H at the next bar. Keys
+9–16 append A–H to a chain of up to 16 entries.
+SAVE
+Open the vault
+Stop playback first. The vault holds eight songs.
+A separate autosave keeps your edits after four
+quiet seconds.
+WHITE 1–8
+Store or recall
+Choose a slot and press SAVE again to write it.
+To recall a saved song, tap its occupied slot key
+twice.
+VAULT  /  WHITE 16
+Start empty
+Key 16 loads a blank song at 120 BPM. The empty
+grid is ready for a new drum pattern. Save your
+old work first.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+12    /    16
+The visual stage
+HOME advances the scene while SHOW is open. K3 selects a scene directly. K4 changes the
+palette.
+VAULT  /  WHITE 15
+Reload HYPERSPACE
+Keys 9–15 load seven demos. The v0.1.0 vault
+label says 9–14, but key 15 also works. Press
+HOME to return to GRID.
+SHOW  /  00
+Auto
+Auto rotates scenes every four bars while
+playing. When stopped, it follows a slower timer.
+This frame shows Nexus Knot.
+SHOW  /  17
+Cosmic Drift
+Select scene 17 for a slow tour through the five
+AFTERDARK environments. The scene shown
+here is Neon Circuit.
+AUTOMATIC  /  30 SECONDS
+Idle screensaver
+Stop the transport and let the sound fade. After
+30 seconds without input, Drift takes over until
+you touch a control.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+13    /    16
+Into orbit
+SHOW 01–04 / Compare the same groove across a tunnel, a planet, solid shapes and a skyline.
+01
+Wormhole
+A rippling tunnel wraps around a rotating solid.
+Watch the center pulse with the kick.
+02
+Planet
+A bright ring crosses a striped planet. Look for
+the small moon passing through the surrounding
+dust.
+03
+Crystal
+Faceted shapes split apart on the beat. Let the
+song run for several bars to see the form
+change.
+04
+Hypercity
+Towers stream past in perspective. Change the
+track balance and watch the skyline rise and fall.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+14    /    16
+Gravity and feedback
+SHOW 05–08 / Try holding a sustained chord, then bring the kick back into the mix.
+05
+Black Hole
+A luminous disk bends around a dark center.
+Compare its smooth band with the particle
+streams in scene 12.
+06
+Mind Melt
+Each frame feeds into the next. Moving shapes
+leave a swirling trail that builds across the
+screen.
+07
+Galaxy
+Two streams of stars spiral through the center.
+Look for changes in the arms as different tracks
+come forward.
+08
+Cube Wave
+A field of blocks rises and falls with the
+waveform. Short drum hits and long notes
+produce different contours.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+15    /    16
+Meshes and light
+SHOW 09–12 / The first three scenes use the selected patch’s Shape and Color settings.
+09
+Nexus Knot
+Interwoven surfaces rotate in depth. Follow one
+band as it crosses behind another.
+10
+Prism Bloom
+A cluster of lit facets opens and folds. Switch to
+a patch with different Shape and Color values to
+vary the form.
+11
+Ghost Lattice
+Wire loops and bright particles trace the outline
+of a moving structure around a solid core.
+12
+Event Horizon
+A tilted stream of particles sweeps around an
+evolving dark center. Kick and sub change its
+apparent size.
+
+AFTERDARK
+M-VAVE FM-1     /     v0.1.0
+CONTENTS
+FM-1 SIMULATOR     /     240 × 240
+16    /    16
+Through the belt
+SHOW 13–16 / Finish with the four remaining AFTERDARK scenes. Advance once more for Cosmic
+Drift.
+13
+Asteroid Belt
+Faceted rocks move through layers of depth.
+Watch the near shapes expand as they pass the
+camera.
+14
+Meteor Rain
+Shooting stars cross a cloud of dust. Play the
+lead over the drums to stretch their bright trails.
+15
+Neon Circuit
+A glowing track runs through a series of gates.
+Listen for the sub as the horizon shifts.
+16
+Nebula Tide
+Colored filaments rotate in depth. Play Cosmos
+to spread the particles and chords to brighten
+the gas.

@@ -1,0 +1,200 @@
+Source: https://alb-bis.github.io/Submerged/cheatsheet.html
+Firmware: Submerged (submerged)
+Licence: GPL-3.0
+
+Submerged: cheat sheet
+
+SUBMERGED
+
+Cheat sheet for the M-VAVE FM-1 firmware. A dark dub machine: five layers you play and sequence, a page of punch-in effects, and a ghost that answers your chords.
+
+Start
+
+Power on
+Seven-second intro, any key skips it. The loop is already playing when it ends.
+
+PLAY
+Start and stop. HISS fades out and in with it.
+
+SAVE
+Keeps patterns and sounds over power-off. ECHO, EDIT and ENV values are not kept.
+
+GLO
+A four-page guide, then CPU now, CPU peak, dropouts and version. GLO turns the page, HOME leaves.
+
+HOME
+
+K1-K4
+SHAPE of CHORDS, BASS, KICK, HATS: sine, triangle, saw, square. On the hats it is DIRT, clean to drowned and driven.
+
+SELECT
+Picks DARK, NIGHT, WEAR, BPM, DRIFT or HISS. ALGORITHM then changes it.
+
+ALGORITHM
+With nothing picked, it chooses the chord the keys play: m7, M7, m9, M9, 7, 9, sus2, sus4, add9, m11, 6, m, maj.
+
+PRESETS
+20 scenes from 112 to 131 BPM, entering at the next bar line. The tempo glides to the scene's, 1 BPM a bar.
+
+Black keys
+Eleven small sounds: drop, sonar, bubbles, swell, chime, creak, buoy, clicks, thud, whale, radio.
+
+Ghost
+
+HOME on HOME
+GHOST on and off (off at power-on). The message says GHOST ON or GHOST OFF.
+
+How it plays
+The two bars before come back reversed, an octave down. Play chords and rest two beats: at the next bar it answers with your rhythm and related notes, closing on the root or fifth.
+
+Just switched on
+It listens for two bars.
+
+Playing
+
+Chord keys
+The sequenced chords and bass move to the chord you play, until another. C brings them back.
+
+OCT
+An octave down or up.
+
+SEL + OCT
+White keys a semitone up or down. Again: natural.
+
+SEL: layer pages
+
+SEL
+Tap from any page. PRESETS then walks CHORDS, BASS, KICK, HATS, HISS and PAD.
+
+Layer page
+Keys play. K1-K4 shape the sound. ALGORITHM changes the SHAPE (on CHORDS, the chord type). ARP mutes the layer.
+
+PAD
+A bed under everything: the notes of the playing chord folded into one octave, dark and slow. It has no row on HOME.
+
+REC
+
+1st press
+Opens the REC page: one bar at a time, the sequences and your take in red.
+
+2nd press
+Starts. One bar is counted in and the header counts the beats left (REC IN 5). Press in the first two sixteenths of a bar and it starts at once (REC NOW), keeping what you just played.
+
+3rd press
+Stops.
+
+SELECT
+Turns the bars over.
+
+SEL
+On the REC page: undo the last take. Once more: clear the loop.
+
+SEL + REC
+Loop length: 2, 4, 8 or 16 bars.
+
+SEQ
+
+Page
+16 steps a bar, each with its note, for the layer you are on. It follows the bar being played.
+
+White keys
+Set and take steps.
+
+Step held
+ALGORITHM changes its note, SELECT its type (chords).
+
+SELECT
+Bar (it looks at another bar for 4 s).
+
+OCT
+Length: 1, 2 or 4 bars.
+
+REC
+Clears.
+
+Moving
+When the chord loop is done (four bars at least), chords and bass move to a neighbouring chord of the key, often back home.
+
+ARP: ECHO
+
+SELECT
+What feeds the echo: CHORDS (at power-on), BASS, KICK, HATS, ALL. PAD can feed it too.
+
+Page 1
+K1 TIME (1 to 4 sixteenths), K2 FEED, K3 TONE, K4 SEND.
+
+Page 2
+K1 CROSS, K2 WOBBLE, K3 VOICE, K4 REVERB.
+
+PRESETS / ALGORITHM
+Turn the page.
+
+EDIT
+
+For the chords or the bass (SELECT).
+
+K1 CHIFF
+A short rimshot on each hit. Starts at 0.
+
+K2 HAZE
+How washed it is, and how much goes into the echo.
+
+K3 BLOOM
+Each hit starts in the middle and its tail opens wide.
+
+K4 TUNE
+Sharp or flat in cents. 50 is level; the chords start at 70, and PAD follows.
+
+FX
+
+Keys
+26 effects and CLEAR. Tap latches, hold is momentary.
+
+SELECT
+Target: CHORDS, BASS, KICK, HATS, ALL.
+
+K1-K4
+RUNAWAY, RISE, ORBIT, SWELL, per target.
+
+LFO: TIDE
+
+K1
+Depth by hand.
+
+K2
+Bars to sink or rise.
+
+K3
+MURK.
+
+K4
+TAIL.
+
+LFO again
+Sink, or rise.
+
+ENV
+
+SELECT
+CHORDS, BASS, KICK, HATS or ALL.
+
+K1-K4
+ATTACK, RESO, HI CUT (24 dB low-pass), LO CUT (high-pass).
+
+Good to know
+
+Scenes.
+SEQ edits the scene you are in. SAVE keeps the changed ones (8 at most).
+
+Pages with four knobs
+(the layers, ENV, TIDE, ECHO and EDIT) draw one small animated picture a knob.
+
+NIGHT
+is the room next door: the whole mix through a wall, from nothing at 0 to dull and thin at 100 (50 at power-on).
+
+Samples
+are CC0: the hat (freesound 509972) and the rimshot (freesound 875600).
+
+Submerged by alb:bis, GPL-3.0-only, built on fm1-base.
+
+github.com/alb-bis/Submerged

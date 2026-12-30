@@ -1,0 +1,1532 @@
+Source: https://xforsa.github.io/kriechstrom/manual/en.html#cheat
+Firmware: KRIECHSTROM (kriechstrom)
+Licence: GPL-3.0
+
+KRIECHSTROM manual
+
+KRIECH
+STROM
+
+Home
+Install
+Editor
+GitHub
+По-русски
+
+MANUAL
+/
+
+0.6
+
+Firmware for the M-VAVE FM-1 for dark industrial and EBM: four tracks, a sequencer with locks, drums,
+distortion and live effects.
+
+KRIECHSTROM is built on
+Felucca 1.8.2
+by Leo Kuroshita (Hügelton Instruments), GPL-3.0. The
+GLCH engine, the DESTROY kit, the MUFF / BASS / SMASH pedals and the ROLL and GATE effects come from
+
+Glitchbox
+by erikdevos. Glitchbox itself runs only on the older FM-1 flash chip; KRIECHSTROM brings these parts to the newer
+units. Everything Felucca does still works: this manual covers what you need to play, and what KRIECHSTROM added.
+
+Cheat sheet
+
+Everything that is not written on the panel, on one screen.
+
+Do
+What happens
+
+Any button
+tap = its pages, again = next page; hold = its layer; double-tap = the layer stays open
+
+ALGORITHM / PRESETS / SELECT
+track / sound / tempo, on every page
+
+SAVE
+hold
+undo (hold again: redo)
+
+HOME
+hold
+the menu
+
+Stop,
+SAVE
+, K1,
+OCT+
+,
+OCT+
+save the sound to a user slot
+
+REC
+arm the track: stopped on STEP the keys write steps, playing they record live
+
+STEP: hold a step + knob
+a lock: that value on that step only
+
+STEP: hold a step +
+EDIT
+clear the step's locks
+
+Drum grid
+black keys pick the lane, white keys are steps 1-16
+
+Screen reader
+USB, then charlesvestal.github.io/fm1-reader in Chrome or Edge, Connect
+
+SEQ
+hold + F5 / G5
+DICE (a new part) / MOOD (the next mood)
+
+SEQ
+hold + K1-K4
+LEN, DIV, SWING, GATE
+
+SEQ
+hold +
+OCT−
+the track back as before the layer
+
+EDIT
+hold + white key
+the engine
+
+EDIT
+hold + E5 / F5 / G5
+INIT / CLEAN / OOPS (happy accident)
+
+FX
+hold + white key
+an effect on, tap again: off
+
+FX
+hold +
+OCT−
+every effect off
+
+FX
+hold + black key
+mute a track
+
+FX
+hold + SELECT
+WALL, quiet to wall
+
+FX
+hold, key held + PRESETS
+put another effect on that key (EDIT: its default)
+
+GLO
+hold
+F#3-C#4 mute, F3-B3 solo, C4 unmute all, D4 MIDI LEARN, E4 FILL, F4 TAP, K1-K4 levels
+
+GLO
+hold + SELECT
+tempo (when SELECT does something else)
+
+SCL
+hold + key
+the root note
+
+LFO
+hold + knob
+MOMENTARY: let go, the value jumps back (
+OCT+
+keeps it)
+
+FX > DAMAGE, K1-K4
+DMG (wear), CHAR (tape to digital), WALL (quiet to wall), HISS (tape noise)
+
+FX > RESONATE, K1-K3
+AMT, KEY, CHORD: the mix rings four strings tuned to a chord
+
+SCL > SPINE, K1-K4
+ON, KEY (AUTO: as heard), BARS a chord, STEPS; the keys move the chords live
+
+SCL > SPINE 2, K1-K3
+STEP, its CHORD, FOLLOW (the tracks that follow)
+
+FX > SPLICE, K1
+how often and how hard the tape is cut and glued back wrong
+
+FX > PEDAL, INFCT
+sidechain: SRC (the track it listens to), MODE (GATE DUCK CRUSH FOLD RING VOX), DEPTH
+
+GLCH, WAVE HOWL / MIC
+feedback: GAIN (under ~45 % a pluck, over it a howl), CHAOS, BITE, BLOOM
+
+MIDI CC85 / CC86
+WALL / DAMAGE
+
+Cheat sheet
+
+Install
+
+The panel
+
+First five minutes
+
+Changing sounds
+
+The GLCH engine
+
+HOWL and MIC: feedback
+
+HAPPY ACCIDENT (OOPS)
+
+The sequencer
+
+Drums
+
+SEQ TOOLS
+
+DICE and moods
+
+SPINE: the song's chords
+
+Live: the FX layer
+
+Mutes, solos, fills, songs
+
+Effects: what is what
+
+DAMAGE and WALL
+
+INFECT: the sidechain pedal
+
+RESONATE
+
+SPLICE
+
+Saving and undo
+
+MIDI and USB audio
+
+Menu and screen
+
+All sounds
+
+Credits and source
+
+Install
+
+Connect the FM-1 by USB. Use Chrome or Edge on a computer (the installer needs Web MIDI).
+
+Open the
+installer
+, press Connect, then Install. Do not unplug until it says done.
+
+The FM-1 restarts with the KRIECHSTROM splash. On the computer it shows up as
+KRIECHSTROM
+(MIDI and audio).
+
+Tested on the FM-1 with the new flash chip. Your Felucca projects load as they are. To go back
+to the official firmware, the installer has a Restore option.
+
+Power-on.
+
+The panel
+
+Every button has two jobs:
+tap
+it for its pages (tap again for the next page),
+hold
+it for its
+layer, a map of what the keys do right now. Double-tap a layer button to keep the layer open without holding.
+On pages and dialogs
+OCT+
+does it and
+OCT−
+goes back.
+
+Button
+Tap
+Hold
+
+HOME
+HOME, MIXER, CLOCK
+the menu
+
+SEQ
+STEP (piano roll or drum grid), DETAIL, AUTOMATION
+SEQ TOOLS (with DICE)
+
+GLO
+SONG
+mutes, solos, FILL, TAP tempo, MIDI LEARN, levels
+
+SAVE
+USER, PRESETS, PHRASES, PROJECT, TOOLS
+UNDO
+
+LFO
+LFO, LFO 2, LFO DEST, MOD
+with a knob: MOMENTARY (springs back)
+
+EDIT
+EDIT 1, EDIT 2, VOICE pages (engine pages too)
+engines on the keys, INIT, CLEAN, OOPS
+
+FX
+SENDS, SLICER, PEDAL, PEDAL MIX, DELAY, REVERB, CHORUS, DAMAGE
+the live effects on the keys
+
+SCL
+SCL, CHORD, SPINE, SPINE 2 (the song's chords)
+any key sets the root
+
+ENV
+,
+ARP
+their pages
+
+REC
+arms the track for recording
+CLEAR, CLICK, COUNT-IN, click level
+
+PLAY
+start / stop
+
+Knob
+Does
+
+ALGORITHM
+picks the track, 1 to 4, on every page
+
+PRESETS
+changes the track's sound on every page that is not a list
+
+SELECT
+tempo
+
+K1 K2 K3 K4
+the four cards at the top of the screen
+
+MASTER
+volume
+
+The footer always says what the buttons do on the screen you are on. With HELP on (the default) a short hint shows
+for two seconds whenever a page or layer opens.
+
+HOME: the four cards are K1-K4, the header shows track, pattern slot, play state and tempo.
+
+First five minutes
+
+Press
+PLAY
+. A beat and a bass start.
+
+Turn
+ALGORITHM
+to pick a track. The number in the top left corner is the track.
+
+Turn
+PRESETS
+: the sound of that track changes while it plays. The pattern stays.
+
+Play the keys: they play the selected track.
+
+Hold
+SEQ
+and press
+F5
+(DICE): the track gets a new pattern in the current mood. Press again for another.
+
+Hold
+FX
+and tap a white key: repeat, filter, tape stop and more go on. Tap it again: off.
+OCT−
+with FX held: all off.
+
+Didn't like it? Hold
+SAVE
+: undo.
+
+Changing sounds
+
+PRESETS
+
+Turn PRESETS anywhere. Tap
+SAVE
+twice for the PRESETS list: K2 picks the engine, K3 marks a favourite,
+K4 shows one category only (BASS, LEAD, PAD, PLUCK, KEYS, DRUM, FX).
+
+SAVE > PRESETS.
+
+Engines
+
+Hold
+EDIT
+: the white keys are the engines. Press one and the track switches to it with its first sound.
+
+EDIT held. E5 INIT, F5 CLEAN (the bare engine), G5 OOPS.
+
+Engine
+What it is good for
+
+ANALOG
+subtractive: basses, sequences, leads
+
+FM6
+six-operator FM: electric pianos, bells, metallic tones
+
+PHASE
+phase distortion: pads and leads
+
+LOFI
+wavetable chip sounds
+
+SAMPLE
+the piano and other samples
+
+VOICE
+formants, choirs, whispers
+
+TRIO
+three oscillators, fat basses
+
+GLCH
+from Glitchbox: clipping, wavefolding, a resonant filter, bit crushing, micro-stutter
+
+GRAIN
+granular clouds
+
+PHYS
+plucked and struck strings, metal
+
+NOISE
+noise sources: static, wind, alarms, rumble
+
+SLICE
+a sliced break
+
+DRUM
+the drum machine, eight lanes
+
+Editing
+
+Tap
+EDIT
+: EDIT 1 and EDIT 2 are the engine's eight parameters on K1-K4. Tap again for VOICE (poly / mono,
+glide), and the engine's own pages.
+ENV
+is the envelope,
+LFO
+the LFOs and the mod matrix.
+
+EDIT on ANALOG.
+
+Hold
+LFO
+and turn a knob for a MOMENTARY move: let go of LFO and the value jumps back.
+
+The GLCH engine
+
+GLCH is an oscillator (17 waves: SAW, SQR, DUAL, RING, NOIS, FAT, FM, FMX, FUZZ, REES,
+808, GRIT, GROW, SYNC, SUPR, and the feedback waves HOWL and MIC, below) into a resonant filter, a clipper and folder, a bit crusher and a micro-stutter that
+chops the note into pieces. Most of its 56 sounds come with a PEDAL already set (MUFF, BASS, SMASH, FUZZ, FOLD,
+CRUSH).
+
+Knob
+EDIT 1
+EDIT 2
+
+K1
+WAVE
+CRSH: bit crush
+
+K2
+CUT: filter cutoff
+GLCH: how often the stutter cuts in
+
+K3
+RES: resonance, up to self-oscillation
+SIZE: the stutter's slice length
+
+K4
+DRV: drive into the clipper
+PJMP: pitch jumps between slices
+
+HOWL and MIC: feedback
+
+Two GLCH waves with no oscillator at all: a loop that feeds itself, like a guitar too close to its amp. A note
+starts it with a burst of noise; what comes round goes through the filter and a drive and back in.
+
+HOWL
+: the loop is as long as the note, so it plays in tune. With GAIN low a note is plucked and dies away;
+past about 45 % it sustains by itself and screams as you turn it up.
+
+MIC
+: a microphone in front of a speaker in a room. The key picks what rings; the howl locks onto the room
+and CHAOS moves the microphone, so it jumps and wanders.
+
+Knob
+On HOWL and MIC
+
+CUT, RES
+the tone in the loop (the filter envelope moves it as usual); on MIC, RES is how narrow the ring is
+
+GAIN (EDIT 1, K4)
+how close the loop is to running away: a pluck, a sustain, a scream
+
+CRSH
+bits lost inside the loop: the grit goes round and round
+
+CHAOS
+the loop's length wanders: the pitch drifts and slips
+
+BITE
+the noise burst that starts each note
+
+BLOOM
+how slowly the howl swells in, up to about 3 seconds
+
+Sounds: FEEDBACK, STRUNG OUT, SCREAMER, SWELL, WOUNDED (HOWL), PA HOWL, WRONG ROOM, STAGE FRIGHT (MIC).
+
+Two bars dry, then the melody turns into FEEDBACK, later SCREAMER.
+
+GLCH with WAVE HOWL: K4 is GAIN.
+
+HAPPY ACCIDENT (OOPS)
+
+Hold
+EDIT
+and press
+G5
+. Two or three of the sound's parameters jump somewhere else, sometimes an
+effect send too. The screen says what moved, for example
+OOPS: CUT RES DLY
+. Press again for more. Kept
+something good? Save it (SAVE > USER). Went too far? Hold
+SAVE
+: the sound comes back as it was before the
+first OOPS.
+
+It never touches the level, the pattern, the engine or the kit, so the track keeps playing as part of the song.
+
+The sequencer
+
+Each track has its own pattern, up to 64 steps. Tap
+SEQ
+for STEP. On a synth track STEP is a piano roll.
+
+SEQ > STEP on a synth track while playing.
+
+Writing notes: step by step
+
+Stop. Go to SEQ > STEP. Press
+REC
+to arm the track.
+
+Play a key (or a chord: hold the keys together). The note goes to the step under the cursor and the cursor moves on.
+
+K1 moves the cursor (STEP), K2 changes the note, K3 the length (hold over several steps = a tie), K4 the flags:
+ACCENT and SLIDE.
+
+Press
+REC
+again to disarm.
+
+Writing notes: live
+
+Press
+PLAY
+, then
+REC
+, and play. The loop records what you play, overdubbing every pass. Your timing
+is kept as a NUDGE; QUANTIZE on the SCL page decides if it is played as you played it or on the grid. Hold
+
+REC
+for the click and a count-in.
+
+Locks: one step, its own value
+
+On STEP hold a step (its key) and turn any knob: that value is set for that step only. A dot marks steps with
+locks. Hold the step and press
+EDIT
+to clear its locks.
+
+Steps with locks.
+
+DETAIL and AUTOMATION
+
+Tap
+SEQ
+again for DETAIL: the cursor step's CHANCE (also conditions like 1:2, 3:4 and FILL), RATCHET
+(2-4 hits in a step), NUDGE and VELOCITY. PRESETS moves the cursor here. Once more for AUTOMATION: a list of
+everything that happens on the steps, locks and recorded knob moves, which you can edit or delete one by one.
+
+DETAIL.
+
+AUTOMATION.
+
+Length, speed, swing
+
+Hold
+SEQ
+: K1 LEN (1-64 steps), K2 DIV (4 bars to 1/32), K3 SWING, K4 GATE. Odd lengths on different
+tracks drift against each other: 16 on the drums, 14 on the bass, 7 on a line.
+
+Drums
+
+On a DRUM track STEP is a grid:
+white keys are steps 1-16
+,
+black keys pick the lane
+(kick, snare, clap,
+closed hat, open hat, tom, rim, bell). Pick a lane with a black key, then press white keys to set or clear its hits.
+K1 moves along the steps (pages of 16), K2 picks the lane, K3 the hit, K4 the accent.
+
+The drum grid. The lit keys are the hits of the selected lane.
+
+Locks work here too: hold a step key and turn a knob. Hold
+EDIT
+on a drum track: the black keys mute lanes.
+The kits: DRUM KIT, DEEP KIT, TIGHT KIT, PERC KIT, DESTROY (from Glitchbox, with the SMASH pedal), and the KRIECHSTROM kits
+FACTORY, STOMP, GATED, BUNKER, TOMB, RIOT, METAL SHOP, DRY BONES. Change the kit with PRESETS like any sound.
+
+KRIECHSTROM's own kits
+
+KIT has six kits made for KRIECHSTROM, each with its own voices and its own room or grit, not Felucca's kits
+re-tuned. Every hit is a short impact, not a note. They load with ROOM KIT, GATE KIT, MARCH KIT, ARC KIT, ROT KIT and
+SLAB KIT, or turn KIT on the EDIT page.
+
+ROOM
+: live drums in a big room squashed by a compressor; the whole kit driven and crushed alongside. A crash
+on BELL.
+
+GATE
+: the huge gated snare: a room cut dead after a quarter of a second, the kick gated too, the kit through a
+12-bit sampler. Plays best in half time.
+
+MARCH
+: only impacts, nothing rings: a driven kick with a beater click, a dry crack, boots on CLAP, war drums
+on TOM and BELL, a drag on RIM for fills.
+
+ARC
+: electricity: the kick throws sparks, the arc runs through the snare, the hats are a hiss of current.
+
+ROT
+: digital decay: the sample rate falls through every hit, a reverse swell on BELL.
+
+SLAB
+: power electronics: every drum made of noise, a punch under the kick, a noise crash on BELL.
+
+TUNE moves the pitch of every lane, TONE its filters up or down an octave, DECY its length (half to double). DRV
+pushes the kit's grit.
+
+ROOM on its beat, two bars alone, then with a bass and a synth.
+
+GATE.
+
+MARCH.
+
+ARC.
+
+ROT.
+
+SLAB.
+
+SEQ TOOLS
+
+Hold
+SEQ
+on any page. The white keys become tools for the selected track. Each tool is one undo
+(
+SAVE
+held), and
+OCT−
+puts the track back as it was when you opened the layer.
+
+SEQ held, synth track.
+
+SEQ held, drum track: the lane tools (G4-C5) act on the lane picked with the black keys.
+
+Key
+Tool
+
+F3
+CLEAR the pattern
+
+G3
+REVERSE
+
+A3, B3
+SHIFT one step left / right
+
+C4
+RANDOM: a new beat, or new notes in the scale on the same rhythm
+
+D4
+COOK: changes the pattern a little each press
+
+E4
+BEAT (drums): a new beat
+
+F4
+EUCLID: hits spread evenly (K1 hits, K2 steps, K3 rotate; OCT+ applies)
+
+G4 A4 B4 C5
+drums: CLEAR, REVERSE, FILL, RANDOM of the selected lane
+
+D5
+DOUBLE: the pattern twice as long, copied
+
+E5
+HALF: only its first half
+
+F5
+DICE
+: a whole new part in the current mood
+
+G5
+MOOD
+: the next mood (its name is on the key's cell)
+
+DICE and moods
+
+DICE writes a part that fits the track: on a drum track a beat, on track 1 a bass line, on track 2 stabs and
+chords, on tracks 3 and 4 a high line, riser or drone. Notes are in the track's scale and root (hold
+SCL
+and
+press a key to change the root). Every press is different. MOOD picks what kind of part:
+
+Mood
+Feel
+
+MACHINE
+straight sixteenths on the root, kick on every beat, hats on the offbeat
+
+GRIND
+slower: the bass slides to the flat second, low held chords
+
+MARCH 7/8
+14 steps, accented notes on every other step
+
+GLITCH
+random hits and notes, gaps in the beat
+
+SPIRAL
+descending lines, tom rolls
+
+GHOST
+sparse: a held root, an arpeggio, a single bell
+
+SURGE
+dense: offbeat bass, open hats, claps, a riser
+
+HUSH
+quiet: eighth notes in the bass, a held chord, a drone
+
+The mood is not saved: the FM-1 starts with MACHINE.
+
+SPINE: the song's chords
+
+Tap
+SCL
+until SPINE. It names the key your tracks are in and walks them through a progression of up to
+eight chords. K1
+ON
+, K2
+KEY
+(AUTO: as heard in the notes of the tracks that follow, or C to B), K3
+
+BARS
+a chord (1, 2 or 4), K4
+STEPS
+(1 to 8). The next tap, SPINE 2: K1
+STEP
+, K2 that step's
+
+CHORD
+(I to VII of the key), K3
+FOLLOW
+(which tracks follow: 123 at first).
+
+A track that follows plays its notes moved to each chord's root, the nearest way up or down. With QNT on SEQ or
+SEQ+T the moved notes land on the track's scale; otherwise they move note for note. Drum kits and slices never follow.
+Nothing is written into the tracks: turn SPINE off and they play as before. The progression starts at the top of the
+song, on each PLAY.
+
+On both SPINE pages the keys play no notes: a key moves the chords live, by its distance from the key (the key
+itself: back). The screen shows the key, the chords as cards (the one playing lit) and the move.
+
+SCL > SPINE in A minor, the third chord playing.
+
+SPINE is saved with the project. The first chords are i VI iv v, i VI VII v.
+
+Live: the FX layer
+
+Hold
+FX
+and tap a white key: its effect goes on for the whole mix and its cell lights. Tap it again: off.
+
+OCT−
+with FX held turns every effect off. Black keys mute tracks. K1-K4 are macros: FILTER, CRUSH, THROW,
+DEPTH. Turn
+SELECT
+with FX held for WALL (see DAMAGE). If you would rather have an effect only while a key is
+held, set MENU > CONTROL > FX LATCH to OFF.
+
+FX held.
+
+Key
+Effect
+Key
+Effect
+
+F3
+repeat 1/8
+G4
+PRESS: the mix pumped on every quarter and driven
+
+G3
+repeat 1/16
+A4
+PISTON: the mix chopped, faster the longer it is held
+
+A3
+reverse
+B4
+BUILD: a high-pass rising over two bars, the full mix back the moment you let go
+
+B3
+TAPE STOP
+C5
+TUNNEL: the mix darkened and sent into the song's delay and reverb
+
+C4
+FREEZE
+D5
+SHREDDER: the last beat's 1/16s repeated, cut up wilder over two bars
+
+D4
+ECHO THROW: every delay send full
+E5
+BLACKOUT: the power fails, the mix slows and darkens to a hum
+
+E4
+ROLL (from Glitchbox): a roll that speeds up
+F5
+SHORTWAVE: the mix in a narrow, drifting radio band
+
+F4
+GATE 1/32 (from Glitchbox)
+G5
+CORRODE: fewer samples and levels, crackle, worse the longer it is held
+
+G4 to G5 are KRIECHSTROM's own, each at its own pace: PRESS and SHORTWAVE are there at once, the rest grow while
+the key is held. Let go and each eases back on the next 1/16 (BUILD at once). SHREDDER is mono and needs 61 BPM or
+more. TUNNEL's tail is the song's own delay and reverb: with DLY MIX and the reverb at 0 it has none.
+
+Any key can hold any effect: hold the key in the layer and turn PRESETS. Repeat 1/32, the low-pass and high-pass
+sweeps, octave up and down, FLANGER, PHASER, REV THROW, CRUSH SWEEP and RANDOM are there too.
+
+Mutes, solos, fills, songs
+
+Hold
+GLO
+: black keys F#3-C#4 mute tracks 1-4, white keys F3-B3 solo while held, C4 unmutes all,
+D4 MIDI LEARN, E4 FILL while held (steps with the FILL condition play), F4 TAP tempo. K1-K4 are the track levels.
+
+GLO held.
+
+Tap
+GLO
+for SONG: up to 16 sections, each plays the project slots A-D on every track, with repeats.
+
+Effects: what is what
+
+Tap
+FX
+again and again: the pages go round. The big line under the knobs says what the page does.
+Every value that turns an effect off reads
+OFF
+at zero.
+
+Page
+What it is
+Off
+
+SENDS
+how much of
+this track
+goes into distortion, chorus, delay and reverb (K1-K4)
+a knob at OFF
+
+SLICER
+chops this track in time: GATE or STUTTER, in time with the tempo
+K1 OFF
+
+PEDAL
+one effect only on this track, like a pedal in front of an amp: SOFT, HARD, FOLD, FUZZ, CRUSH,
+PHASR, FLANG, CHOR, MUFF (fuzz pedal), BASS (bass amp drive), SMASH (heavy compression and clipping), DAMG (wear, see below),
+INFCT (the sidechain, see INFECT)
+K1 OFF
+
+PEDAL MIX
+how much of the pedal you hear, dry to wet
+OFF
+
+DELAY
+one delay shared by all tracks: TIME, FEEDBACK, COLOUR, MIX
+MIX OFF (all tracks), or a track's DLY send
+
+REVERB
+one reverb for all tracks: ROOM, SPRING, HALL, size, damping
+a track's REV send
+
+CHORUS
+one chorus for all tracks
+a track's CHO send
+
+DAMAGE
+tape or digital degradation of the whole mix, WALL, HISS
+DMG OFF, WALL OFF
+
+RESONATE
+four strings tuned to a chord, rung by the whole mix
+AMT OFF
+
+SPLICE
+the tape of the whole mix cut and glued back wrong
+AMT OFF
+
+Delay, reverb and chorus are shared: a track gets them through its SENDS. That is why the delay "does not turn off"
+when you change the sound: the preset's sound has its own DLY send. Set DELAY > MIX to OFF to silence the delay for
+everyone, or SENDS > DLY to OFF for one track.
+
+SENDS: this track into the effects.
+
+DELAY: shared, MIX 0 = off.
+
+DAMAGE and WALL
+
+FX > DAMAGE, four separate things:
+
+DMG
+(K1) degrades the whole mix: drive, then, as
+CHAR
+(K2) goes from tape to digital, a
+darker tone, the pitch wobbling and dips like a stretched tape, or lost bits, a dropped sample rate and hard cuts.
+
+WALL
+(K3) is one knob from quiet to a wall of sound, with no wear in it. A wall is layers: it adds two
+more takes of the whole mix (copies 13 and 21 ms late that drift, one left, one right, like a double-tracked guitar)
+and an octave below the low end, squeezes it all hard under the dry, pushes every track's distortion and effect sends
+up, and from 80 % on plays the FILL steps. The level stays where it was: bigger, not louder. Turn it while playing:
+hold
+FX
+and turn
+SELECT
+.
+
+HISS
+(K4) is a tape's noise floor, on its own: it hisses while the tape runs, that is while PLAY plays, and when stopped while you play and for a second after. Stopped and silent: none. OFF: never.
+
+Two bars dry, then DAMAGE on tape, then digital.
+
+Two bars dry, then WALL.
+
+From a controller: CC85 is WALL, CC86 DMG. The pedal
+DAMG
+does the same wear on one track (AMT, CHAR, LEVEL).
+
+FX > DAMAGE.
+
+PEDAL DAMG on one track.
+
+INFECT: the sidechain pedal
+
+On FX > PEDAL set INSRT to
+INFCT
+. Now this track reacts to another one: K2
+SRC
+picks the source
+track (T1-T4), K3
+MODE
+what happens, K4
+DEPTH
+how much. PEDAL MIX blends it as on any pedal.
+
+MODE
+What you hear
+
+GATE
+the track plays only while the source hits: a choppy gate from your kick
+
+DUCK
+it dips on every hit and swells back: the pumping pad
+
+CRUSH
+every hit crushes it to fewer bits
+
+FOLD
+every hit folds it into a scream
+
+RING
+the two tracks multiplied: a metallic ring, the drums through the synth
+
+VOX
+a vocoder: the source talks through this track (drums through a pad). The same sidechain, in 8
+frequency bands
+
+The source can sit at LEVEL 0: you do not hear it, only what it does. A hidden kick on its own track is the classic
+sidechain trigger. Put a bright, held sound (a pad, a saw) on the track for VOX: it has to have something to shape.
+
+Two bars dry, then a silent kick pumps the pad (DUCK), then the drums crush the bass.
+
+Two bars dry, then the drums speak through the pad (VOX).
+
+PEDAL INFCT: this track ducks under track 4.
+
+RESONATE
+
+FX > RESONATE puts four strings on the whole mix, tuned to a chord: K1
+AMT
+, K2
+KEY
+(C to B), K3
+
+CHORD
+(OCT, 5TH, MIN, MAJ, SUS, MIN7, DIM, CLST). Everything that plays makes them ring, like a piano with the
+pedal down or a sheet of metal: a kick rings the root, a snare the whole chord, a note out of the key beats against
+them. You hear it most in the gaps. AMT sets how long they ring, from half a second to about two.
+
+Two bars dry, then RESONATE in A minor: listen to the silences.
+
+FX > RESONATE in A minor.
+
+SPLICE
+
+FX > SPLICE cuts the tape of the whole mix and glues it back wrong. It keeps the last moment of the mix; on the
+sixteenths (never on the first of a bar) a piece is glued in instead of what plays: the last sixteenth again or
+backwards, a piece from a beat ago, the tape dragged an octave down, or nothing at all. One knob,
+AMT
+: low, a
+cut now and then; at the top, one sixteenth in two, longer and harsher. The same project is cut the same way each time
+you press PLAY.
+
+Two bars dry, then SPLICE, harder from bar 6.
+
+FX > SPLICE.
+
+HAUNT
+
+FX > HAUNT haunts the tape of the whole mix, one way at a time: K1
+MODE
+, K2
+AMT
+.
+
+SUCK
+: a reverse swell into every snare and clap, as a reversed cymbal: noise whose band opens as it rises
+over the beat before the hit, cut dead on it. The drum tracks' steps say where the next one falls. Without a drum
+track it rises into beats 2 and 4.
+
+DRAG
+: a tape brake. Over the last beat of every bar the tape slows and its level sags, down to an octave at
+the bar line with AMT at the top, and on the one it is back at once.
+
+Both follow PLAY, on the song's grid, also when you turn them on in the middle of a song. AMT sets how loud the swell
+is and how far DRAG brakes.
+
+Two bars dry, then SUCK.
+
+Two bars dry, then DRAG.
+
+Saving and undo
+
+Undo:
+hold
+SAVE
+. Works for sound loads, tools, DICE, OOPS, clearing.
+
+A sound:
+stop, tap
+SAVE
+(USER), pick a slot with K1,
+OCT+
+, name it with the keys,
+OCT+
+. 32 slots.
+
+The music:
+SAVE > PROJECT: four projects, K4 saves, K3 loads, K2 erases.
+
+Patterns:
+SAVE > PHRASES loads ready-made patterns into the track.
+
+Autosave:
+turn the FM-1 off and on and the music is as you left it (MENU > RESTORE LAST).
+
+SAVE > PROJECT.
+
+MIDI and USB audio
+
+USB and TRS MIDI in: channels 1-4 play tracks 1-4 (MENU > MIDI > MIDI IN for other channels).
+
+The keys send MIDI out on the track's channel. Clock from internal, USB or TRS.
+
+CCs: 5 glide, 7 level, 10 pan, 71 resonance, 74 brightness, 72/73/75 release/attack/decay, 91/93/94 reverb, chorus, delay. GLCH: 74 cutoff, 71 resonance.
+
+MIDI LEARN: hold GLO, press D4, move a knob and a CC on your controller.
+
+USB audio: the FM-1 is a stereo audio input called KRIECHSTROM. Record it in any DAW, no driver.
+KRIECHSTROM ships with the USB serial console off, so macOS 13-15 sees the audio input right away.
+
+Screen reader
+
+KRIECHSTROM works with Charles Vestal's
+FM-1 Screen Reader
+,
+for blind and low-vision musicians. Plug the FM-1 into the computer or phone with USB, open the reader page in Chrome or
+Edge and click Connect. The FM-1 says where you are (the page, the track and its sound, the four knobs and their
+values), each knob as you turn it, the menu's rows with their place, dialogs and how to answer them, messages, PLAY
+and STOP. The page speaks in its own voice or hands the words to VoiceOver, NVDA, JAWS or TalkBack. The FM-1 sends
+nothing until a reader asks, so a DAW on the same port sees no extra MIDI.
+
+Menu and screen
+
+Hold
+HOME
+for the menu. ALGORITHM moves between the tabs, PRESETS through the rows, any knob changes the
+value, HOME closes it. KRIECHSTROM starts with the STROM palette (black and red), LARGE on (big values) and HELP on.
+For other colours: DISPLAY > COLOR.
+
+The menu.
+
+All sounds
+
+185 sounds. In brackets: the category for LIST on SAVE > PRESETS (K4).
+
+ANALOG · 24
+
+SAW LEAD
+(lead)
+, SOFT PAD
+(pad)
+, SQR BASS
+(bass)
+, PWM STR
+(pad)
+, ACID
+(bass)
+, SINE KEY
+(keys)
+, RAVE
+(lead)
+, SUB BASS
+(bass)
+, PLUCK
+(pluck)
+, BRASS
+(lead)
+, WIND
+(lead)
+, STRINGS
+(pad)
+, RUST SAW
+(bass)
+, PISTON
+(bass)
+, COLD SQUARE
+(bass)
+, BLACK PULSE
+(bass)
+, IRON LUNG
+(bass)
+, SUB FLOOR
+(bass)
+, HAMMER
+(bass)
+, SEQUENCE
+(bass)
+, SPINE
+(bass)
+, SLOW BURN
+(bass)
+, HOLLOW
+(pad)
+, GUTTER
+(bass)
+
+FM6 · 20
+
+TINE EP
+(keys)
+, BELL
+(pluck)
+, FM BASS
+(bass)
+, BRASS
+(lead)
+, PAD
+(pad)
+, MARIMBA
+(pluck)
+, ORGAN
+(keys)
+, PLUCK
+(pluck)
+, BROKEN PIANO
+(keys)
+, GLASS BELL
+(pluck)
+, CHAPEL
+(keys)
+, WIRE HARP
+(pluck)
+, MERCY
+(keys)
+, SHARDS
+(pluck)
+, GRAVE BELL
+(pluck)
+, RUSTED EP
+(keys)
+, TOY PIANO
+(keys)
+, MOURNING
+(pad)
+, FERRIC
+(bass)
+, NEEDLE
+(pluck)
+
+PHASE · 16
+
+BRASS
+(lead)
+, ORGAN
+(keys)
+, STRING
+(pad)
+, RESO
+(lead)
+, BELL
+(pluck)
+, WIRE
+(pluck)
+, SICK PAD
+(pad)
+, ICE
+(pad)
+, STATIC ANGEL
+(pad)
+, COMA
+(pad)
+, VAULT
+(pad)
+, LAST LIGHT
+(pad)
+, HYMN
+(pad)
+, SCREAM LEAD
+(lead)
+, RAZOR
+(lead)
+, SIREN
+(pad)
+
+LOFI · 5
+
+PULSE LD
+(lead)
+, WAVE BASS
+(bass)
+, ARP 8BIT
+(lead)
+, WAVE LEAD
+(lead)
+, STEP LEAD
+(lead)
+
+SAMPLE · 3
+
+PIANO
+(keys)
+, FLUTE
+(lead)
+, SAX
+(lead)
+
+VOICE · 4
+
+CHOIR AAH
+(pad)
+, VOX LEAD
+(lead)
+, WOW BASS
+(bass)
+, WHISPER
+(fx)
+
+TRIO · 5
+
+FAT BASS
+(bass)
+, ARP LEAD
+(lead)
+, SYNC LEAD
+(lead)
+, RING BELL
+(pluck)
+, CHIP CHOIR
+(pad)
+
+GLCH · 56
+
+DESTROYER
+(lead)
+, FUZZ BASS
+(bass)
+, BROKEN
+(fx)
+, SCREAM
+(lead)
+, NOIZ HIT
+(fx)
+, HUM
+(bass)
+, NASTY FM
+(lead)
+, CRUSH LEAD
+(lead)
+, SQR FUZZ
+(bass)
+, FM BASS
+(bass)
+, MELTDOWN
+(lead)
+, RUST SAW
+(bass)
+, REESE
+(bass)
+, 808 DIST
+(bass)
+, GRIT BASS
+(bass)
+, GROWL
+(bass)
+, ACID FUZZ
+(bass)
+, OCTA SMASH
+(bass)
+, GRINDER
+(bass)
+, FILTH
+(bass)
+, SCAR TISSUE
+(lead)
+, DEAD WIRE
+(lead)
+, BITROT
+(bass)
+, BREAKER
+(bass)
+, FAULT LINE
+(lead)
+, FUZZ GUT
+(bass)
+, VOLTAGE
+(lead)
+, NERVE
+(pluck)
+, WIRE BRUSH
+(fx)
+, SPLINTER
+(fx)
+, BLOODLINE
+(bass)
+, SICK ENGINE
+(bass)
+, RUST BELT
+(bass)
+, CONCRETE
+(bass)
+, STATIC LEAD
+(lead)
+, HOWLER
+(lead)
+, BURN UNIT
+(lead)
+, CAUTERIZE
+(pluck)
+, STUTTER BASS
+(bass)
+, FRACTAL
+(fx)
+, HUSHED FUZZ
+(pad)
+, WARHEAD
+(bass)
+, SCREWDRIVER
+(lead)
+, CORRODED PAD
+(pad)
+, TERMINAL HUM
+(pad)
+, BROKEN RADIO
+(fx)
+, SPIKE
+(pluck)
+, MACHINE GUN
+(fx)
+, FEEDBACK
+(pad)
+, STRUNG OUT
+(pluck)
+, SCREAMER
+(lead)
+, SWELL
+(pad)
+, WOUNDED
+(lead)
+, PA HOWL
+(fx)
+, WRONG ROOM
+(fx)
+, STAGE FRIGHT
+(fx)
+
+GRAIN · 4
+
+CLOUD PAD
+(pad)
+, GLITCH
+(fx)
+, FROZEN
+(pad)
+, SHIMMER
+(pad)
+
+PHYS · 9
+
+BELL TREE
+(pluck)
+, MARIMBA
+(pluck)
+, PLUCK
+(pluck)
+, BOWED METAL
+(pad)
+, KALIMBA
+(pluck)
+, HAND DRUM
+(drum)
+, TOMS
+(drum)
+, DRONE STRING
+(pad)
+, HARP
+(pluck)
+
+DRUM · 19
+
+DRUM KIT
+(drum)
+, DEEP KIT
+(drum)
+, TIGHT KIT
+(drum)
+, PERC KIT
+(drum)
+, DESTROY
+(drum)
+, FACTORY
+(drum)
+, STOMP
+(drum)
+, GATED
+(drum)
+, BUNKER
+(drum)
+, TOMB
+(drum)
+, RIOT
+(drum)
+, METAL SHOP
+(drum)
+, DRY BONES
+(drum)
+, ROOM KIT
+(drum)
+, GATE KIT
+(drum)
+, MARCH KIT
+(drum)
+, ARC KIT
+(drum)
+, ROT KIT
+(drum)
+, SLAB KIT
+(drum)
+
+NOISE · 18
+
+WIND
+(fx)
+, RAIN
+(fx)
+, ARCADE
+(fx)
+, METAL
+(fx)
+, STATIC
+(fx)
+, TV DEATH
+(fx)
+, CRACKLE
+(fx)
+, FEEDBACK
+(fx)
+, VACUUM
+(fx)
+, RISER
+(fx)
+, GEIGER
+(fx)
+, RADIO GHOST
+(fx)
+, GENERATOR
+(fx)
+, RUST WIND
+(fx)
+, EARTHQUAKE
+(fx)
+, DEAD AIR
+(fx)
+, ALARM
+(fx)
+, SHOCK
+(fx)
+
+SLICE · 2
+
+CHOP
+(drum)
+, STUTTER
+(drum)
+
+Credits and source
+
+KRIECHSTROM is free software under the GNU GPL 3.0. It is a fork of
+Felucca
+by Leo Kuroshita, Hügelton
+Instruments (GPL-3.0, its engines MIT). Parts of
+Glitchbox
+by erikdevos: the GLCH engine, the DESTROY kit, the
+MUFF / BASS / SMASH inserts, ROLL and GATE. Ideas from
+DIRGE
+by sinscum. The screen reader's device side is from
+
+fm1-base
+by Charles Vestal (MPL-2.0), for his FM-1 Screen Reader. The source of this exact build is on
+the
+home page
+.
+
+KRIECHSTROM 0.6 · on Felucca 1.8.2 · GPL-3.0 ·
+source on GitHub

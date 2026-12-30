@@ -1,0 +1,686 @@
+Source: https://questron5000.github.io/poly5/#playing
+Firmware: POLY5 (poly5)
+Licence: GPL-3.0
+
+POLY5 for the M-VAVE FM-1
+
+P
+O
+L
+Y
+5
+
+A synth
+
+Video manual
+
+Random
+
+Play it
+
+Playing
+
+Master effects
+
+Sequencer
+
+Saving
+
+Patches
+
+Install
+
+P
+O
+L
+Y
+5
+
+Five synths in one, for the M‑VAVE FM‑1. Every note you play goes to the next synth, or to a random one.
+
+Lofi and melodic, with worn tape, wow and flutter, and noise used on purpose. 24 factory patches, each with its own sequence. An arpeggiator, a step sequencer and eight effects on everything. Open firmware, GPL-3.0.
+
+ROUND ROBIN
+
+Install
+
+Play it in your browser
+
+Watch the manual
+
+Source on GitHub
+
+POLY5 running, straight from the firmware. Each shape is a synth: its wave is the shape, its number and colour are its own. A shape fills with light while its synth sounds; the amber bars mark who plays next.
+
+A synth's page
+
+Five synths, each its own
+
+Press a synth's button and its page opens: the keys play only that synth, and the four dials at the top follow
+KNOB1
+to
+KNOB4
+.
+ALGORITHM
+turns its ten pages, round and round, just as it turns the pages on the home screen:
+
+Wave
+Amp envelope
+Filter envelope
+Filter
+LFO
+
+Noise
+Saturation
+Modulation
+Delay
+Reverb
+
+PRESETS
+is its
+noise
+on every page: a little breath, hiss or static in the sound. Chance and noise are POLY5's two secret weapons.
+
+Synth 1's WAVE page: wave, octave, tone and detune; its shape and its wave running.
+
+Video manual · 11 chapters · 9 minutes
+
+Learn POLY5 in nine minutes
+
+Eleven short chapters, made from the firmware itself: the screen and the sound are POLY5 running, the panel lights up what is pressed. Each one leads into the next; pick any chapter from the list. Or download them
+all in one
+.
+
+▶ Start the manual
+
+01
+Meet the five synths
+Next: Random: the key to everything
+
+01
+Meet the five synths
+0:44
+
+02
+Random: the key to everything
+1:15
+
+03
+Play modes
+0:59
+
+04
+Patches and random sounds
+0:47
+
+05
+Performance knobs
+0:59
+
+06
+On, silent, skip
+0:32
+
+07
+A synth's page
+0:40
+
+08
+The effects pages
+1:01
+
+09
+The sequencer
+0:50
+
+10
+The arpeggiator
+0:36
+
+11
+Saving your patches
+0:41
+
+The key to everything
+
+Random
+
+POLY5 is built around chance. Three things can be left to it, and you keep what you love.
+
+01 · WHO PLAYS
+
+Random play mode
+
+Press
+ARP
+and turn
+KNOB3
+to RANDOM. Each note jumps to a random synth, never the same one twice in a row. Start the sequence and the same six notes come out differently every pass.
+
+02 · WHAT THEY SOUND LIKE
+
+Random sounds
+
+Press
+GLO
+and all five synths get a brand new sound: wave, filter, envelope, noise. Keep pressing until something makes you smile. It works on whatever you are looking at: on a synth's page it re-rolls the page you are on (hold it for that whole synth), on an effects page that effect, on the sequencer's page the notes.
+
+03 · THE ORDER
+
+Random arpeggio
+
+Press
+ARP
+, turn
+KNOB4
+to RANDOM and hold a chord. Its notes come in a random order, each from a random synth. Chance on chance.
+
+Found something good?
+SAVE
+
+SAVE
+keeps it.
+
+Play it here
+
+Try POLY5 in your browser
+
+This is the real firmware, the same code the FM‑1 runs, compiled for your browser. Switch it on and play.
+
+Play
+click or tap the keys, or your keyboard:
+A
+is C,
+W
+
+S
+
+E
+
+D
+… up to
+'
+. A MIDI keyboard plays it too (Chrome, Edge).
+
+Knobs
+drag up or down, or scroll over them.
+
+Buttons
+click them; hold for a hold. Shortcuts:
+R
+GLO (random sounds),
+1
+–
+5
+a synth's page,
+Space
+PLAY,
+Q
+ARP,
+B
+HOME,
+Z
+
+X
+octave.
+
+Saved patches
+stay in this browser.
+
+Playing
+
+The panel
+
+POLY5 is played from the FM‑1's own panel: the 27 keys, seven rotaries and fourteen buttons. The first five buttons of the top row are the five synths, in their colours; GLO beside them is random.
+
+Play modes
+
+Press
+ARP
+and turn
+KNOB3
+to choose one. POLY5 starts in round robin.
+
+ROUND ROBIN
+Each note goes to the next synth. Chords are dealt across them: every chord is a little ensemble.
+
+RANDOM
+Each note jumps to a random synth, never the same one twice in a row.
+
+UNISON
+Every synth plays every note together: one big layered sound.
+
+SINGLE
+One synth plays everything, like an ordinary polysynth.
+SELECT
+chooses which.
+
+Key and scale
+
+On
+ARP
+'s page,
+KNOB1
+sets the key and
+KNOB2
+the scale: major, minor, harmonic minor, dorian, phrygian, lydian, mixolydian, locrian, major and minor pentatonic, blues. With a scale chosen, every note is moved to the nearest note of the key, whether it comes from the keys, from MIDI or from the sequence: whatever you play is in key. The keyboard on the screen shows the key in blue, with its root in white. OFF plays every note as it is. The key is saved with the patch.
+
+Buttons
+
+Button
+Tap
+Hold
+On a synth's page
+
+FX
+
+SEL
+
+ENV
+
+LFO
+
+EDIT
+Open synth 1–5's page. It stays open; the same button again goes back.
+Back to the home screen, or another synth's page
+
+GLO
+Random
+, for what you are looking at. Home screen: five new synths. An effects page: that effect. The sequencer's page: new notes, in key. ARP's page: a new key.
+On a synth's page: a new sound for that synth, all of it
+New values for the page you are on
+
+ARP
+Its page, on the four knobs: key, scale, play mode, and the arpeggiator (off, up, down, up-down, random, as played, climb, chord). ARP again goes back.
+
+SEQ
+The sequencer's page
+
+PLAY
+Start and stop the sequence (it flashes on the beat)
+This synth ON, SILENT or SKIP
+
+REC
+Stopped: step entry. Playing: record live.
+1.2 s: clear the sequence
+
+SAVE
+The save page; there, SAVE again does it
+
+HOME
+From an effects page back to PLAY; leaves the save page and ARP's page
+Back to the home screen
+
+OCT−
+
+OCT+
+The keyboard's octave, two each way
+This synth's octave
+
+Rotaries
+
+Rotary
+Home screen
+A synth's page
+Sequencer page
+
+KNOB1–4
+Filter (left lowpass, right highpass), length (every synth's release, longer or shorter; 12 o'clock is the patch), delay, reverb. On an effects page: its four dials. On ARP's page: key, scale, play mode, arpeggiator.
+The page's four dials
+Tempo, step length, gate, length
+
+ALGORITHM
+Turn the effects pages. With the cursor showing: that synth ON, SILENT or SKIP.
+Its ten pages
+The step's note (with a key: from one note of it to the next)
+
+SELECT
+A cursor on the synths (in SINGLE, the one the keys play)
+The wave: saw, square, triangle, sine, FM, metal
+The step
+
+PRESETS
+The patches: F01–F24, then yours, U01–U32
+Noise
+, on every page
+
+MASTER
+Volume
+
+On, silent, skip
+
+Shape the round robin. Turn
+SELECT
+and a cursor appears over a synth; turn
+ALGORITHM
+and it goes
+SILENT
+(it still takes its turn but makes no sound: a rest in the rhythm) or
+SKIP
+(left out of the cycle, so the pattern lands differently).
+
+Effects on everything
+
+Master effects
+
+On the home screen,
+ALGORITHM
+turns through nine pages of effects on everything, each with its dials and its own picture.
+HOME
+jumps back to PLAY.
+
+Page
+The four dials
+
+Saturation
+drive, type (soft, hard, fold), volume, on/off
+
+Filter
+sweep (lowpass, open, highpass), resonance, on/off
+
+Length
+every synth longer or shorter than its patch; 0 is the patch (the same as KNOB2 on the home screen)
+
+Modulation
+type (chorus, flanger, phaser), speed, depth, mix
+
+Delay
+amount, time, repeats, on/off
+
+Reverb
+amount, size, damping, on/off
+
+Bit reduction
+bits, rate, mix, on/off
+
+Lofi
+wow
+(slow drift),
+flutter
+(fast tremble),
+age
+(duller),
+fail
+(the tape drops out and crackles; silence stays silent)
+
+Mastering
+compressor, release, gain, on/off; a limiter is always on
+
+ALGORITHM turning through all nine pages while the sequence plays. Each has its own picture: the drive bending a wave, the filter's ridges, the delay's echoes, the hall, and LOFI's tape loop with its reels.
+
+The quick knobs
+
+On PLAY, the four knobs are filter, length, delay and reverb for the whole mix. The one you turn takes the screen for a moment. Length makes every synth ring longer or shorter than its patch says; the knob stops at 12 o'clock on the way back, so the patch's own lengths are easy to find again. The filter's resonance is on the FILTER page.
+
+KNOB1 · FILTER
+The spectrum as ridges in the five colours, cut where the filter cuts.
+
+KNOB2 · LENGTH
+Every synth rings longer or shorter. A tick marks where the patch has each; at 12 o'clock they meet again.
+
+KNOB3 · DELAY
+Each note you play as its synth's shape, and its echoes one delay time apart.
+
+Each step is a glass bar as high as its note, in the colour of the synth that played it.
+
+Sequencer and arpeggiator
+
+Every patch has a sequence
+
+SEQ
+opens its page and
+PLAY
+starts it. Each step goes through the play mode like a key press, so round robin hands the pattern round the five synths, random scatters it, and a silent synth makes a rest. Thirteen of the factory sequences have chords.
+GLO
+on its page rolls new notes for the steps, in key if one is set; the rests stay where they are.
+
+Write your own:
+hold
+REC
+to clear, tap
+REC
+while stopped for step entry (play a note or chord, let go, the cursor moves on;
+SELECT
+leaves a rest), or tap it while playing to record live. MIDI clock sets the tempo and starts and stops it.
+
+The arpeggiator:
+press
+ARP
+, turn
+KNOB4
+to a style and hold a chord. Up, down, up-down, random, as played, climb, chord: at the sequencer's tempo, and through the play mode too.
+
+Saving
+
+Keep what you love
+
+Nothing saves itself. What you play is a working copy, and a
+*
+after the patch name means unsaved changes.
+
+SAVE
+opens the save page:
+KNOB1
+picks the slot (U01–U32),
+KNOB2
+what to do (save, load, erase), The name is ready at once, a random one:
+GLO
+rolls another,
+KNOB3
+and
+KNOB4
+turn its two words, or type your own on the keys (the lowest is A, the top one a space; the page shows which).
+OCT−
+takes a letter away.
+SAVE
+again stores it. So
+SAVE
+
+SAVE
+always keeps what you hear; overwriting another patch or erasing asks once more.
+
+Your patch keeps its sequence. The patch and octave you were on are kept when you switch off.
+
+24 factory patches
+
+The patches
+
+Lofi, melodic, in the manner of Boards of Canada, Bonobo, Tycho and Porter Robinson's Nurture. Each has its own sequence.
+
+#
+Name
+Mode
+What it is
+
+F01
+Knuckles of Chalk
+ROUND ROBIN
+Five keyboards for chords: FM piano, soft saw, hollow square, warm triangle, a bell; heavy wow and flutter
+
+F02
+Ladder of Wax
+RANDOM
+An old polysynth that swells in and holds, badly drifting tape
+
+F03
+Climbing the Echo
+RANDOM
+Harp, nylon guitar, kalimba, music box, ringing in a long delay
+
+F04
+That Never Climbs Back
+UNISON
+Detuned pad, a wash of hiss swept over four bars, huge reverb
+
+F05
+Gravity's Lawyer
+UNISON
+One thick keyboard: FM, saw, square, sub, hissy triangle on top
+
+F06
+Billing My Falls
+RANDOM
+Cassette drum kit: soft kick, FM rim, noise snare and hat, low tom
+
+F07
+Taught Me to Orbit
+ROUND ROBIN
+Swells and wind; synths 2 and 5 silent, so the rests are built in
+
+F08
+Ungraspable Walls
+SINGLE
+Worn FM piano on the keys; bass, kalimba, lead and hat on MIDI channels 2–5
+
+F09
+Coroner's Tongue
+ROUND ROBIN
+Bright detuned saw plucks, pumping compressor
+
+F10
+Wrapped in Tin
+RANDOM
+Toy piano and music boxes, thin, a little crushed
+
+F11
+Grief Goes Viral
+ROUND ROBIN
+Soft felt piano with breath in it, long room
+
+F12
+Before It Begins
+UNISON
+Wide saw pad rising slowly, phaser
+
+F13
+Lanterns of Static
+ROUND ROBIN
+Static in every voice moves the filters; worn tape
+
+F14
+Hung from the Pews
+RANDOM
+Small church organ in a fast chorus, a hall
+
+F15
+Pulpit's a Mirror
+ROUND ROBIN
+Warm singing lead and plucks in a dotted-eighth delay
+
+F16
+Laughing at You
+RANDOM
+Chopped-voice chirps: resonant plucks that fall onto the note
+
+F17
+Ballot of Rumors
+ROUND ROBIN
+Plucked bass and guitar figures, filters in time, flanger
+
+F18
+Signed in Milk
+ROUND ROBIN
+Lullaby: round sines, triangles, soft bells, thick chorus
+
+F19
+Velvet the Motive
+UNISON
+Brassy detuned lead whose filter opens after the note; heavy wow
+
+F20
+Gospel the Guilt
+RANDOM
+Electric pianos and a small choir of slow bandpassed saws
+
+F21
+Fingertips Counting
+ROUND ROBIN
+Crisp short plucks made for the arpeggiator (arp up)
+
+F22
+Doors Made of Hum
+ROUND ROBIN
+Low drones that rise slowly and beat against each other
+
+F23
+Knocking in Latin
+RANDOM
+Wood: marimba, kalimba, wood block, log drum (arp random)
+
+F24
+Answered in Drum
+RANDOM
+Crunchy drum kit: kick, clap, hat, tom, rim; crushed and driven
+
+Install
+
+Put it on your FM‑1
+
+Install it from your browser: the synth and its 24 patches, in one go. No download, no driver, about a minute.
+
+Install POLY5
+
+Release notes and the file
+
+Works in Chrome and Edge. Connect the FM‑1 by USB, press Install, and the page does the rest.
+
+From a terminal
+
+Download
+poly5-1.4.fwsc
+, then in the folder it went to:
+
+curl -LO https://raw.githubusercontent.com/questron5000/poly5/main/dinghy/tools/fm1_install.py
+pip3 install mido python-rtmidi
+python3 fm1_install.py poly5-1.4.fwsc --yes
+
+Build it yourself
+
+POLY5 runs on
+Dinghy
+, an open platform for the FM‑1. Building needs Docker, the JieLi toolchain (
+tools/get_toolchain.sh
+) and the AC79 SDK.
+
+git clone https://github.com/questron5000/poly5.git
+cd poly5/dinghy
+APP=poly5 ./build.sh --release 1.0
+python3 tools/fm1_install.py build/dinghy-1.0.fwsc --yes
+
+Safe to try
+
+Older and newer FM‑1s.
+Both flash chips are supported: the Puya P25Q80 of older units and the UC25HQ80 of newer ones. A unit with any other chip is refused before anything is erased.
+
+Checked before it writes.
+The installer and the update loader refuse a package for another keyboard, check the whole package's checksum, and verify every block they write. The parts of the flash that start the FM‑1 are never touched.
+
+A way back, always.
+Hold
+OCT−
+while switching on for the USB rescue: no sound, only the updater, ready for any firmware. If a firmware crashes twice while starting, the FM‑1 goes there by itself.
+
+Back to the official firmware
+at any time with the
+FM‑1 Firmware Hub
+in Chrome or Edge.
+
+Installing firmware is still at your own risk: keep the USB cable in until the FM‑1 restarts on its own.
+
+Try it without the device:
+APP=poly5 tests/run_host.sh tests/scripts/poly5.txt
+runs the same firmware on your computer and writes the sound as WAV and the screens as PNG.
+
+P
+O
+L
+Y
+5
+v1.0 for the M‑VAVE FM‑1. Built on
+Dinghy
+by zvenson. Free software under the GPL-3.0: whoever gets the firmware gets its source. Not affiliated with M‑VAVE.
+
+github.com/questron5000/poly5
+
+Made by
+B. Danos

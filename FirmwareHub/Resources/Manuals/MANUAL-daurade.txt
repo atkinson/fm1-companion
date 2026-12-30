@@ -1,0 +1,197 @@
+Source: https://delirioux.github.io/daurade/cheatsheet/
+Firmware: Daurade (daurade)
+Licence: GPL-3.0
+
+Daurade cheat sheet
+
+Daurade
+
+FM-1 · 1.2.1
+
+Grooves in chrome: filtered, pumping, robotic. Press PLAY, then drop it.
+
+The basics
+
+▶
+Start · stop
+– with the intro (ARC on)
+
+SELECT
+The
+tempo
+·
+MASTER
+: the volume
+
+PRESETS
+Another
+style
+, on the next bar line
+
+ALGO
+ALGORITHM
+: another
+song
+in the same style, on the next bar
+– new chords, bass line and hook
+
+1–4
+The four cards on the screen, on every page
+
+HOME
+Back to PLAY
+
+Play it live
+
+●
+DROP
+: all but the filtered loop out for two bars
+
+●
+hold
+Out until you let go
+
+SEQ
+A
+solo
+from the next beat
+– again: it stops
+· opens
+SOLO
+: SPEED · BEND · RANGE · BARS
+
+KEYS
+Play the lead
+, as you press them
+– they only ever play music
+
+OCT−
+OCT+
+The keys’ octave
+
+PLAY’s four knobs
+
+1
+SWEEP
+: the filter, how far it opens over sixteen bars
+
+2
+PUMP
+: how deep the mix ducks on each kick
+
+3
+VOICE
+: the robot, from off, to the hook every second half of eight bars, to all the way
+
+4
+ENERGY
+: ghost notes, sixteenth hats, extra chops
+
+The ten styles
+
+CHROME
+FILTER HOUSE · ROBOT POP · SHRED · NIGHT DRIVE · SLOW JAM
+
+SESSION
+DISCO · SEQUENCER · FUNK · BALLAD · FINALE
+
+Sound
+
+FX
+SOUND
+: STABS · BASS · LEAD
+(ten each)
+· DRUMS
+(CRISP, SESSION, MACHINE)
+
+FX
+× 2
+TONE
+: RESO · DRIVE · PHASER · CRUSH
+
+LFO
+VOICE
+: VOWELS · SHIFT · TALK
+(1/16 to 1/2)
+· GLIDE
+
+EDIT
+DRUMS
+: KIT · KICK
+(PUNCH, ROUND)
+· SNARE
+(CLAP, SNARE, BOTH)
+· SNAP
+
+GLO
+MIX
+: STABS · BASS · LEAD · DRUMS
+
+GLO
+× 2
+SPACE
+: REVERB · DELAY · TIME · WIDTH
+
+The music
+
+SCL
+KEY
+: KEY · SCALE · CHORDS
+(twelve loops)
+· BARS
+a chord
+
+ARP
+GROOVE
+: SWING · HUMAN · HATS · FILLS
+
+ENV
+ARC
+, the song’s shape: ARC
+(ON: then the next song; LOOP: the same again)
+· BUILD · DROP · SOLO
+(both OFF or AUTO)
+
+SHAPE
+Intro › main › build › drop › solo › breakdown
+
+Keep and connect
+
+SAVE
+SETS
+, eight: KNOB 1 picks ·
+LOAD
+and
+STORE
+: turned right ·
+CLEAR
+: turned right three times
+
+HOME
+hold
+MENU
+: COLOR · LOOK ·
+SNAP
+
+(the keys onto the scale)
+·
+GLUE
+
+(the mix's compressor)
+
+– and the CPU load
+
+MIDI CH
+Stabs
+1
+· bass
+2
+· lead
+3
+· drums
+10
+
+SAVING
+By itself, while stopped
+
+× 2: press the button again for its second page. Every detail: the manual in the repository.

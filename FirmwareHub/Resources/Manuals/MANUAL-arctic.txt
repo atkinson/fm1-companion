@@ -1,0 +1,730 @@
+Source: https://polarpatch.github.io/Arctic-scream-FM-1/cheatsheet.html
+Firmware: Arctic Scream (arctic)
+Licence: GPL-3.0
+
+Arctic Scream Cheat Sheet
+
+ARCTIC
+SCREAM
+
+at a glance
+
+Arctic Scream p0larpatch 1.3, drone firmware for the M-VAVE FM-1 by PolarPatch. Every button, knob and combo on
+one page: four tracks, nine sources, a feedback loop that wakes on its own, and a piece that plays itself.
+
+PLAY THE DEMO
+
+EDITOR
+
+PRINT
+
+Summoning the screams from the arctic tundra
+
+THE FAST WAY
+
+Turn
+PRESETS
+to
+DRONE
+and the last seven:
+POLAR HOWL, WENDIGO, FROZEN SCREAM, WHITEOUT, DEAD SIGNAL, III, ICE WRAITH
+(ICE WRAITH is there from the start).
+
+Press a
+low key
+once. LATCH is on: the note stays until you press the key again.
+
+Wait. The loop grows out of silence by itself in a few seconds.
+
+Press
+EDIT
+and turn
+KNOB 1–4
+: you are playing the loop itself.
+
+Press
+LFO
+twice for
+DRONE
+: BORGA already lets the howl wander on its own. Turn up
+STOARBMA
+and the storm rises over
+GOHCCAT
+'s 8 bars.
+
+FROM NOTHING
+
+EDIT
+twice to SOURCE,
+KNOB 1
+to
+Holvut
+,
+KNOB 2
+LATCH ON.
+
+EDIT
+again (SOUND), hold a note, and bring
+FEEDBACK
+up slowly.
+
+THE THRESHOLD: KNOB 1 FEEDBACK
+
+ASLEEP
+THRESHOLD
+HOWLING
+
+0 · −60 dB
+~64
+127 · +12 dB
+
+The sound lives on the edge. Set FEEDBACK just under the threshold and play short notes: each key is a burst that
+provokes
+the loop, which flares and dies away. Higher up it screams on its own; the saturation keeps it from blowing up. At the very top (120–127) it
+overblows
+: it leaps up its overtones and screams higher. A MIDI keyboard's
+aftertouch
+does the same: press harder.
+
+K2 BODY
+A second resonance, 1–92 ms. It
+glides
+when turned, so the whole sound bends; it also wanders a little by itself. Short = metal, long = hollow.
+
+K3 DAMP
+The loop's filter: a
+scream
+(18 kHz) down to a
+growl under the ice
+(100 Hz).
+
+K4 DRIVE
+Clean to
+torn
+. High DRIVE + low DAMP is the dirtiest beast.
+
+MAKE IT WORSE
+
+LFO → FEEDBACK
+LFO page, DESTINATION
+FEEDBACK
+, slow RATE: the loop breathes in and out of the threshold, waking and falling asleep.
+
+LFO → BODY
+A slow, twisting scream. Shape
+DRIFT
+or
+RANDOM
+for the uneasy kind.
+
+SCALE HORROR
+SEL → SCALE, last in the list: close semitones, every note wrong in the right way.
+
+DELAY > 100 %
+FX → DELAY, FEEDBACK past 100 % (to 150 %): the echo runs away and saturates. Watch the volume.
+
+Two Holvuts
+Two tracks of Holvut with a slightly different BODY beat against each other.
+
+Low notes
+Everything is an octave down already. Below ~43 Hz the string jumps an octave: a strange, shivering seam.
+
+Getting around
+
+ALGORITHM
+Picks the track,
+T1–T4
+. Every page shows that track.
+
+PRESETS
+The next or previous sound, by category. On the sequencer: the tempo.
+
+SELECT
+HOME: the tempo. Sequencer: the cursor.
+
+KNOB 1–4
+The four values at the bottom of the screen, on every page.
+
+MASTER
+Volume.
+
+tap a button
+Its first page; tap again for the next. The header says where you are.
+
+OCT− / OCT+
+Octave down / up. In SAVE's pages: back / do it.
+
+EDIT + OCT− / +
+Undo / redo.
+
+Turn a knob slowly for fine steps, fast to sweep. The work saves itself when the sequencer is stopped and all is silent, or after 30 s left alone under a drone.
+
+Playing
+
+keys
+Play the selected track. The first white key is
+F2
+: an octave down, for drones.
+
+LATCH ON
+Press once to start, again to stop (EDIT → SOURCE, KNOB 2). The seven Holvut sounds and SVALBARD CELLO latch.
+
+hold SEL
+Chord mode on / off: one key, a whole chord.
+
+hold ARP
+Arpeggiator on / off. It plays the keys held (with LATCH: they stay).
+
+hold GLO + key
+White keys 1–4 mute T1–T4, 5–8 solo them.
+
+Six voices are shared by the four tracks. A note beyond six takes the oldest, faded out.
+
+Sound: EDIT
+
+EDIT
+: SOUND → (FM: FM ALGO → FM OP →; Holvut: LOOP →) SOURCE.
+
+SOURCE
+K1
+K2
+K3
+K4
+
+VA
+WAVE
+DETUNE
+CUTOFF
+RESONANCE
+
+FM
+PATCH
+BRIGHT
+DECAY
+DETUNE
+
+SAMPLE
+SLOT
+START
+LENGTH
+REVERSE
+
+VOICE
+VOWEL
+SHIFT
+BUZZ
+BREATH
+
+PHYS
+MODEL
+STRUCTURE
+DAMP
+BOW
+
+PHASE
+WAVE
+WAVE2
+DCW
+DETUNE
+
+Holvut
+FEEDBACK
+BODY
+DAMP
+DRIVE
+
+LOOP
+GATE
+BLOOM
+LOWCUT
+EXCITE
+
+Biegga
+GUST
+HOWL
+TONE
+SNOW
+
+Biegga
+Wind.
+Noise singing at the note like wind in a gap. GUST: steady … gusting, the howl bending up. HOWL: a breath … a whistle. TONE: the rush, ~150 Hz – ~10 kHz. SNOW: grains on the ice.
+
+LOOP
+Holvut's loop. GATE: dies into its tail once let go. BLOOM: the effects back into the loop. LOWCUT: ~70 Hz – ~1.9 kHz. EXCITE: the track's sample into the string.
+
+FM ALGO
+ALGO 1–32, FEEDBACK, OP (pick 1–6), FINE.
+
+FM OP
+RATIO, LEVEL, ATTACK, DECAY of that operator.
+
+ENV and LFO
+
+K1
+K2
+K3
+K4
+
+ENV
+ATTACK
+DECAY
+SUSTAIN
+RELEASE
+
+ENV 2
+LOOP
+ONSET
+SPREAD
+DETUNE
+
+LFO
+RATE
+DEPTH
+DESTINATION
+SHAPE
+
+DRONE
+BORGA
+STOARBMA
+GOHCCAT
+LATCH
+
+JIEHKKI
+LENGTH
+DRIFT
+RUOHCAT
+START
+
+RUOHCAT
+AMOUNT
+SAMPLE
+SHARE
+VARY
+
+JAHKI
+YEAR
+SEASON
+DEPTH
+SKY
+
+DESTINATION
+PITCH, VOLUME, PAN,
+the source's four knobs
+by name, REV SEND, GRAIN SEND, the track's CUTOFF.
+
+SHAPE
+SINE, TRIANGLE, SAW UP, SAW DOWN, SQUARE, RANDOM, DRIFT.
+
+The LFO never restarts with a note, so drones keep breathing. RATE goes from 60 s a cycle to 20 Hz.
+
+LFO
+again:
+DRONE
+, the sound living on its own (North Sami names).
+
+BORGA
+Snowdrift.
+Four slow random walks move the filter, the source's shape and its own knob (Holvut: FEEDBACK around the threshold) and the reverb's distance; each voice drifts a few cents and breathes. Never the same twice. 0 %: the sound exactly as set.
+
+STOARBMA
+Storm.
+The tension: the filter opens, resonance and drive rise, the voices spread up to ±12 cents, the walks get deeper and faster.
+
+GOHCCAT
+To wake.
+OFF or 1–32 bars for the storm to reach STOARBMA, on the tempo. A drone woken from silence starts calm and rises.
+
+LFO
+a third time:
+JIEHKKI
+(
+glacier
+), a piece that plays itself; a fourth:
+RUOHCAT
+, your samples among the ice's sounds; a fifth:
+JAHKI
+(
+year
+), the eight Sami seasons.
+
+LENGTH
+5, 10, 15, 25, 30, 60 MIN, 2, 4, 8 HOURS or ENDLESS. At the end a dusk (its tracks go one by one), it stops, the screen goes dark; a touch wakes it.
+
+DRIFT
+How much moves: its own notes, a track resting, the filters. 0: only the rise and the fade (a sleep timer).
+
+RUOHCAT
+To creak.
+Ice cracks, drips and deep booms around the drone, one a minute … a storm; your note answered from the ice; the reverb held still now and then. Plays whenever it is up.
+
+START
+Nothing playing: its own notes, one a track from the SCALE, rising out of silence. Notes playing: it takes them. ALWAYS: again at every power-on.
+
+YEAR
+JAHKI: a year's time, 8 MIN … 24 HOURS, or STILL. SEASON: DALVI … CAKCADALVI, where it is. DEPTH: how far the seasons lean the filters, SPACE and SHIMMER (0: not at all). SKY: the season's picture on HOME.
+
+Scales and chords: SEL
+
+SCALE
+ROOT, SCALE (shared by all tracks): the keys snap to it. Last in the list:
+HORROR
+.
+
+SUOKNA
+A tone, its sound
+(KNOB 3): the tuning from ROOT. EQUAL, JUST (pure thirds and fifths), PYTHAG (pure fifths), HARMONIC (the harmonic series).
+
+CHORD
+CHORD TYPE (SCALE, MIN, MAJ, SUS2, SUS4, FIFTH, MIN7, MAJ7, DIM, ADD9, CLUSTER), VOICING (CLOSE, OPEN, SPREAD, +OCT, DROP).
+
+ARP
+MODE (UP, DOWN, UP-DOWN, RANDOM, AS PLAYED, CHORD), RATE, OCTAVES 1–4, GATE.
+
+Sequencer: SEQ, PLAY, REC
+
+K1
+K2
+K3
+K4
+
+GRID
+NOTE
+CHANCE
+RATCHET
+LENGTH
+
+PATTERN
+STEPS
+DIVISION
+SWING
+PLAY MODE
+
+PLAY / REC
+Start / stop; record. Stopped + REC: each key fills a step. Playing + REC: notes land on the nearest step.
+
+hold SEL + knob
+Lock a sound value to the step. + OCT−: clear its locks.
+
+hold SEQ + SELECT
+The pattern's length.
+
+hold REC ~1 s
+Clear the track's pattern (undoable).
+
+REC held + a knob
+MOTION: the move recorded, then looped by itself. REC + OCT−: the track's moves cleared.
+
+HOLD SEQ + A WHITE KEY
+
+1
+CLEAR
+2
+RANDOM
+3
+SHIFT ←
+4
+SHIFT →
+5
+COPY
+6
+PASTE
+7
+DOUBLE
+8
+MUTATE
+
+DICE: HOLD SEQ + G3 … G4
+
+G3
+HUSH
+A3
+STILL
+B3
+SWELL
+C4
+DRIFT
+D4
+ECHO
+E4
+PULSE
+F4
+ARP
+G4
+MACHINE
+
+hold EDIT + E4 / F4 / G4
+ACCIDENT: two or three settings moved at random, a little, more, wildly. EDIT + OCT− undoes.
+
+Effects: FX
+
+K1
+K2
+K3
+K4
+
+TAPE
+WOW
+SATURATION
+TONE
+HISS
+
+GRAIN
+SIZE
+DENSITY
+SCATTER
+MIX
+
+DELAY
+TIME
+FEEDBACK (to 150 %)
+WEAR
+MIX
+
+SPACE
+SIZE (to INF)
+DAMP
+MIX
+PRE-DELAY
+
+MASTER
+CUTOFF
+RESONANCE
+TYPE (LP HP BP)
+POSITION
+
+DRIVE
+AMOUNT
+TYPE (SOFT FUZZ CLIP FOLD)
+TONE
+MIX
+
+AIR
+PING-PONG
+SHIMMER
+
+DRIVE's AMOUNT tears the whole mix, each TYPE about as loud; 0 is off. MASTER filters the whole mix: PRE FX, POST REVERB or at the END. AIR: DELAY's echoes left and right, SPACE's tail an octave up.
+
+HOLD FX + A WHITE KEY (WHILE HELD)
+
+1
+FREEZE
+2
+REV THROW
+3
+ECHO THROW
+4
+TAPE STOP
+5
+REVERSE
+6
+FILTER DOWN
+7
+FILTER UP
+8
+STUTTER
+
+FREEZE is a toggle: tap to hold the grain cloud, tap again to let go. The sends: MIXER 1, or FX on HOME.
+
+HOLD FX + A BLACK KEY: GENERATE
+
+F#2
+T1
+G#2
+T2
+A#2
+T3
+C#3
+T4
+D#3
+MODE
+F#3
+OCT −
+G#3
+OCT +
+A#3
+RANGE
+
+A track plays by itself in its SCALE: DRIFT, PULSE, STORM. With a track's key held, D#3–A#3 set that track only; alone, all four.
+
+HOME and the mix
+
+K1
+K2
+K3
+K4
+
+HOME
+BORGA
+CUTOFF
+WARP
+DISTANCE
+
+MIXER 1
+LEVEL
+DLY SEND
+REV SEND
+GRAIN SEND
+
+MIXER 2
+PAN
+TYPE (LP HP BP)
+POS (PRE POST)
+RESONANCE
+
+HOME draws each track's wave as it plays. WARP twists the sound smoothly from still to wild in eight layers; BORGA lets it drift by itself (DRONE's). DISTANCE pushes the track back into the room: less direct sound, more SPACE and DELAY, darker. MORPH is on EDIT's SOURCE page now. GRAIN and DELAY hear only the sends: turned up on a track that sends nothing, its send goes on.
+
+Saving and loading
+
+HOLD SAVE + A WHITE KEY
+
+1
+RECALL A
+2
+RECALL B
+3
+RECALL C
+4
+RECALL D
+5
+SAVE A
+6
+SAVE B
+7
+SAVE C
+8
+SAVE D
+
+SAVE → SOUNDS
+SLOT, CATEGORY, TYPE, ACTION (LOAD, SAVE, CLEAR): 64 slots for your own sounds. OCT+ does it.
+
+SAVE → PROJECTS
+SLOT A–D, ACTION (LOAD, SAVE, ERASE,
+NEW
+). NEW: four tracks of ICE WRAITH, empty patterns.
+
+GLO → SONG
+SECTION, PATTERN, REPEATS, MODE (OFF, SONG, SONG LOOP). REC + PLAY there records the slots you switch to.
+
+Settings: hold HOME
+
+K1
+K2
+K3
+K4
+
+SYSTEM
+COLOUR
+MIDI CHANNEL
+TUNE
+SCREEN OFF
+
+SYSTEM 2
+MIDI LEARN
+SEQ MIDI OUT
+SAMPLES
+CLOCK
+
+SYSTEM 3
+LATCH
+USB LEVEL
+MOD
+PICTURE
+
+SYSTEM 4
+SOUND
+HELP
+
+COLOUR
+ICE, AURORA, VIOLET, PLASMA, MONO (black and white, in dots).
+
+SCREEN OFF
+NEVER, 1 … 30 MIN dark, or GUOVSSAHAS (
+the northern lights
+): the aurora after 2 min. The first touch only wakes it.
+
+MIDI CHANNEL
+1-4 … 13-16, ALL > SEL, CH n > SEL (channel n alone, the selected track). MIDI in: USB or the TRS jack.
+
+CLOCK
+INT; I+OUT (clock out over USB); USB or TRS (follows a MIDI clock: START, CONTINUE, STOP).
+
+LATCH
+FROM SOUND (a sound brings its own) or ALWAYS OFF. Any page: hold SEL + OCT+ for the track's LATCH.
+
+USB LEVEL
+The computer's recording, −12 … +24 dB (0 dB: the volume knob at the top); past +24 dB with SPK OFF, the speaker quiet while the computer listens.
+
+SAMPLES
+CLEAR, then OCT+: the four sample slots emptied.
+
+OCT− + OCT+
+Together, on SYSTEM 2: reset CPU PEAK and USB REC DROPS.
+
+Good to know
+
+factory sounds
+38, in PAD, DRONE, BELL, VOICE, KEYS, OTHER, TEXTURE. Your own come after each category's.
+
+Holvut is loud
+At full FEEDBACK and DRIVE with DELAY past 100 %, mind MASTER and your ears.
+
+own saves
+Arctic Scream keeps its own saves, apart from other FM-1 firmwares; samples already on the FM-1 stay.
+
+samples
+Four slots, your own WAVs from the editor.
+
+stuck?
+The Rescue page on the
+FM-1 Firmware Hub
+.
+
+In the browser demo
+
+Z
+–
+/
+White keys from F2 ·
+S
+–
+'
+black ·
+Q
+–
+O
+B3–G4.
+
+1
+–
+6
+FX, SEL, ENV, LFO, EDIT, GLO.
+
+7
+–
+=
+HOME, SAVE, ARP, SEQ, PLAY, REC.
+
+[
+
+]
+OCT−, OCT+ ·
+↑
+
+↓
+SELECT ·
+←
+
+→
+ALGORITHM.
+
+combos
+Hold a button's key and press others. Right-click or Shift-click holds a button.
+
+Arctic Scream p0larpatch by PolarPatch, inspired by
+GR!MM
+(GPL-3.0) · its Holvut source and HORROR scale follow
+Audrey II
+(Nick Donaldson, Infrasonic Audio; Synthux Academy, MIT), written anew ·
+credits and licences
+
+M-VAVE and FM-1 are trademarks of their respective owners. Arctic Scream p0larpatch is not affiliated with or endorsed by them.

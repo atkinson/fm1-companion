@@ -1,0 +1,148 @@
+Source: https://sikkenworks.github.io/RUPTURE/#cheatsheet
+Firmware: RUPTURE (rupture)
+Licence: GPL-3.0
+
+RUPTURE V2.1.5 | Firmware, Documentation & WebInstaller
+
+SIKKENWORKS
+BORN OUT OF PASSION.
+README/CHANGELOG
+FM1 RECOVERY WINDOWS
+CHEAT SHEET
+INSTALL FIRMWARE ↗
+
+M-VAVE FM1 / CUSTOM FIRMWARE / V2.1.5
+RUPTURE
+.
+Cycle Exchange Synthesis.
+Made to break the ordinary.
+A monophonic bass synthesizer built around CXS, two independent suboscillators, a 128-step sequencer and ten creative effects.
+INSTALL V2.1.5
+↗
+EXPLORE CONTROLS
+↓
+
+THE RUPTURE INTRO / 1-BIT
+240 × 240
+
+02
+Suboscillators
+10
+Creative effects
+128
+Sequencer steps
+12 × 8
+Project / sequence slots
+
+01 /
+Documentation
+Always sourced from the release files.
+README and CHANGELOG update automatically on the website.
+
+README.md
+PROJECT / FEATURES
+LOADING README.md
+01 / 02
+Loading documentation…
+DOWNLOAD README.md
+TOP ↑
+
+CHANGELOG.md
+RELEASE HISTORY
+LOADING CHANGELOG.md
+02 / 02
+Loading release history…
+DOWNLOAD CHANGELOG.md
+TOP ↑
+
+02 /
+Cheat Sheet
+Everything on the FM1, explained by screen and control. Search or filter to find it quickly.
+
+Search controls
+ALL
+SYNTH
+SEQ / MIDI
+FX
+SYSTEM
+
+LOADING CHEAT-SHEET.html
+—
+
+No matching controls. Try another search term.
+SELECT navigates · ALGORITHM changes values · SEL confirms · HOME goes back · Hold GLO for PANIC.
+
+03 /
+Firmware Installer
+Original FM1 Web MIDI update procedure. Package integrity is verified before any firmware transfer.
+
+WEB MIDI / VERIFIED PACKAGE
+Install RUPTURE V2.1.5
+Choose a firmware version, then connect your M-VAVE FM1 over USB. The original CHECK / OTA-loader WRITE sequence remains unchanged.
+
+Firmware version
+STABLE · SINGLE CORE (RECOMMENDED)
+CORE2 EXPERIMENTAL · DUAL CORE (HIGH RISK)
+
+HIGH RISK · NOT HARDWARE VERIFIED.
+Core 2 can misread shared memory, glitch audio or force RP2040 transporter recovery. Select this only for a spare FM1 with a confirmed recovery method.
+
+Device identity
+FM-1_968
+Firmware package
+Verifying…
+
+SHA-256 fingerprint
+Verifying embedded firmware…
+
+Validating embedded firmware…
+
+01 / CONNECT FM1
+02 / INSTALL FIRMWARE
+
+Choose the FM1 MIDI input/output pair:
+IDENTIFY
+
+I have backed up my projects and verified that I can recover my FM1 before updating.
+
+I understand CORE2 EXPERIMENTAL can cause a brick, and I have tested my RP2040 recovery route.
+
+Requires desktop Chrome or Edge, Web MIDI SysEx and HTTPS or localhost. Updating only starts when the connected FM1 approves the OTA CHECK stage. STABLE is the default. CORE2 EXPERIMENTAL is not yet hardware-qualified.
+
+UPDATE PROGRESS
+0%
+0%
+Waiting for firmware check…
+
+✓
+INSTALLATION COMPLETE
+CHECK FM1 CONNECTION AGAIN
+I SEE V2.1.5 RUNNING ON MY FM1
+
+TECHNICAL LOG
+
+BEFORE YOU START
+Installation guide
+Back up your work.
+Existing PJT33 projects are not backward-readable by RUPTURE V1.16 or older.
+Use Chrome or Edge.
+Open this page on GitHub Pages (HTTPS), or on localhost.
+Connect the FM1.
+Use a reliable USB cable and click CONNECT FM1.
+Approve the update.
+Select the FM1 MIDI ports if necessary, tick the backup confirmation, and start the installer.
+Watch the device.
+Keep USB connected until the loader completes. Verify the new V2.1.5 version on the FM1 screen.
+
+Recovery first.
+OCT− ROM recovery and REC Safe Mode remain unchanged by this firmware. The protected 16 KiB bootheader and trusted OTA loader are left intact. Do not repeatedly retry after an unverified loader handoff.
+
+DOWNLOAD SELECTED VERIFIED .FWSC ↓
+READ FULL REQUIREMENTS ↗
+Felucca MIDI/OTA foundation: Leo Kuroshita / Hügelton Instruments, GPL-3.0. Upstream and additional credits are preserved in README.md and the complete source package.
+
+SIKKENWORKS
+Born out of passion.
+RUPTURE V2.1.5 / FM-1_968
+CYCLE EXCHANGE SYNTHESIS
+Built for the M-VAVE FM1 · Independent firmware project

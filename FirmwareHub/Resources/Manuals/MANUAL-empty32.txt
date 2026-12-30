@@ -1,0 +1,430 @@
+Source: https://stuff.8bitdev.org/empty32#controls
+Firmware: EMPTY32 (empty32)
+Licence: GPL-2.0
+
+EMPTY-32 — MT-32 & GM/GS Synth Firmware for the M-VAVE FM-1
+
+EMPTY-32
+
+v1.0
+
+Background
+
+Meet EMPTY-32
+
+Listen
+
+Controls
+
+Install & Flash
+
+Version 1.0
+
+M-VAVE FM-1 Custom Firmware
+
+Classic PC game synth magic, shrunk down to pocket size.
+
+EMPTY-32
+is standalone firmware that turns the tiny M-VAVE FM-1 into a clean-room
+
+Roland MT-32
+and
+General MIDI / GS
+sound module. Plug it into a
+retro PC, MiSTer, DOSBox, or modern computer over USB or TRS MIDI, and hear those iconic soundtracks
+come alive on real hardware.
+
+Listen to Demos
+
+Flash Your FM-1
+
+M-VAVE FM-1 running EMPTY-32 in MT-32 mode.
+
+A Quick Primer
+
+Wait — what's an M-VAVE FM-1?
+
+If you haven't crossed paths with it yet, the
+M-VAVE FM-1
+is a surprisingly capable,
+inexpensive pocket synthesizer you can pick up online for well under a hundred bucks. Out of the box
+it's a little battery-powered FM synth with a 27-key button keyboard, a crisp 240×240 color LCD,
+a built-in speaker, headphone/line out, 3.5 mm TRS MIDI input, and USB-C for both MIDI and digital audio.
+
+Inside sits a dual-core 240 MHz JieLi AC7911B chip with just
+512 KiB of RAM
+
+and
+1 MiB of flash
+. That modest, hackable footprint sparked an enthusiastic
+tinkering community — and turned out to be a wonderfully fun target for squeezing in a full retro
+MIDI sound module.
+
+The FM-1's 240×240 display during EMPTY-32's cold boot scroll.
+
+Why the MT-32 & SC-55 still matter
+
+If you grew up playing PC games in the late '80s and early '90s, you probably remember the shock of
+hearing a game go from scratchy beeps and FM bleeps to a lush cinematic score. In 1987, the
+
+Roland MT-32
+changed PC gaming overnight. Using Roland's Linear Arithmetic (LA)
+synthesis, composers at Sierra, LucasArts, Origin, and Dynamix didn't just trigger factory presets —
+they streamed custom sounds and cheeky little LCD text messages straight into the box over MIDI SysEx.
+
+A few years later in 1991, Roland followed up with the
+SC-55 Sound Canvas
+, the
+benchmark module that helped define the
+General MIDI (GM)
+and
+GS
+
+standards. Suddenly games like
+Doom
+,
+Duke Nukem 3D
+, and thousands of '90s MIDI
+arrangements had a rich, standardized palette of instruments, drum kits, and effects. Together, the
+MT-32 and SC-55 defined an entire golden era of computer music.
+
+The original 1987 Roland MT-32 desktop sound module (public domain photo).
+
+Meet EMPTY-32
+
+Built from scratch — zero Roland ROMs required
+
+EMPTY-32
+is an independently designed, clean-room LA synthesizer engine written in
+fixed-point C99 from the ground up. It genuinely uses
+Linear Arithmetic synthesis
+—
+combining short attack PCM transients with digital saw/square oscillators, time-variant filters, ring
+modulation, and classic reverb — and speaks the MT-32's native MIDI and SysEx language, including custom
+timbre uploads and those nostalgic 20-character LCD messages. What it does
+not
+use is any
+Roland firmware or copyrighted ROM dumps.
+
+Switch over to
+GM/GS mode
+(or leave it in
+AUTO
+and let incoming SysEx
+flip modes for you), and EMPTY-32 stretches well beyond a traditional MT-32. Because 1 MiB of flash
+doesn't leave room for giant multi-megabyte wavetables, GM/GS mode pairs compact sampled voices with
+
+enhanced LA synthesis
+(adding filtered PCM partials and overdrive/cabinet modeling),
+
+physical struck-string synthesis
+for expressive plucked and hammered instruments, and
+
+vocal formant / phoneme synthesis
+for choirs, reeds, and voice pads. Everything splits
+across both FM-1 CPU cores in real time.
+
+EMPTY-32 MT
+— Classic green LCD, 8 melodic parts + rhythm, 32 partials.
+
+EMPTY-32 GM/GS
+— Sound Canvas orange LCD, 16 channels, up to 56 partials.
+
+EMPTY-32 AUTO
+— Starts in GM/GS and switches automatically on SysEx.
+
+Mode Specifications at a Glance
+
+Feature
+
+MT-32 Mode
+
+GM / GS Mode
+
+Synthesis Engine
+
+Clean-room LA synthesis (synth oscillators + attack/loop PCM partials, TVF, TVA, ring modulation)
+
+Enhanced LA synthesis (filtered PCM, overdrive/cabinet) + physical struck-string + vocal formant/phoneme + compact sampled voices
+
+Channels / Parts
+
+9 parts (8 melodic channels + 1 rhythm part)
+
+All 16 MIDI channels (channel 10 percussion, GS multi-drum support)
+
+Partial Polyphony
+
+32 partials (matching original hardware)
+
+Up to 56 partials in Playback (64 ms) mode / 48 in Low-Latency (12 ms), with adaptive load guard
+
+Sound Bank
+
+128 factory presets, 64 RAM SysEx timbres, 30 rhythm timbres (zero Roland ROMs)
+
+189 GM + GS variation programs, GS Bank 127 MT-32 map, 10 drum kits
+
+Effects & Output
+
+4-mode MT-32 reverb (Room, Hall, Plate, Tap Delay) + toggleable 1st-gen analogue DAC filter
+
+Stereo reverb + chorus + soft-clipped listening stage
+
+SysEx & LCD
+
+MT-32 DT1 timbre/patch dumps & 20-character LCD messages
+
+GM On, GS Reset, SC-55 32-character LCD messages & GS controllers
+
+Audio & I/O
+
+32 kHz dual-core fixed-point DSP → hardware SRC to 44.1 kHz; USB-MIDI + USB Audio + 3.5 mm TRS MIDI IN; 12 ms live / 64 ms playback buffer
+
+Hear EMPTY-32 in Action
+
+Every track below is a direct, unedited render from EMPTY-32's exact fixed-point engine — no external
+EQ, mastering, or DAW sweetening.
+
+Choose a demo track
+
+PLAY
+
+0:00
+/
+0:00
+
+Operating Guide
+
+Finding your way around the panel
+
+EMPTY-32 maps everything you need onto the FM-1's knobs and buttons and keeps unused keys completely dark
+so you always know what's live. Settings survive power-off once saved — and if you ever want to jam right
+on the unit, the 27-key keyboard works out of the box.
+
+Active EMPTY-32 controls are shown in green; unmapped buttons stay dark on the hardware.
+
+Modes, Latency & Tone
+
+GLO
+or
+SELECT
+Cycle between
+EMPTY-32 AUTO
+(auto-switches on MT-32 / GM / GS SysEx), locked
+MT
+, and locked
+GM/GS
+.
+
+FX
+Toggle buffer latency between
+Playback (64 ms)
+for dense MIDI files and
+Low-Latency (12 ms, LED on)
+for live keyboard playing.
+
+EDIT
+Toggle the
+1st-gen MT-32 analogue output filter
+(LED on = authentic treble lift enabled).
+
+Audio Routing & Connections
+
+PLAY
+Cycle audio output between
+ALL
+(speaker/line-out + USB, idle LED),
+DIRECT
+(unit only, solid red LED), and
+USB
+(USB audio only, solid green LED — handy when recording quietly).
+
+MASTER
+Adjusts overall output volume for both the unit's speaker/line-out and USB audio.
+
+MIDI In:
+Plug in via
+USB-C
+(shows up as a class-compliant USB-MIDI + USB Audio device) or
+3.5 mm TRS MIDI IN
+. Both work simultaneously.
+
+Live Keyboard & Reverb
+
+PRESETS
+Browse patches on the active keyboard channel (
+1–128
+in MT-32 mode,
+1–189
+in GM/GS mode).
+
+OCT−
+
+OCT+
+Shift the 27-key panel keyboard (
+F3–G5
+) across
+−2 to +2 octaves
+.
+
+K1
+
+K2
+
+K3
+Dial in MT-32
+Reverb Mode
+(0–3),
+Time
+(0–7), and
+Level
+(0–7).
+
+K4
+Select the active keyboard MIDI channel (
+1–16
+).
+
+Backlight, Panic & Saving
+
+LFO
+Cycle idle button backlighting on usable buttons:
+DIM
+(steady low glow) →
+BREATHE
+→
+OFF
+.
+
+HOME
+Full
+MIDI Panic & Reset
+— flushes USB/TRS buffers and SysEx parsers, clears stuck notes and sustains, kills FX tails, and resets all 16 channels.
+
+SAVE
+Tap to save your current settings to flash.
+Hold for 5 seconds
+to factory-reset active and saved parameters back to defaults.
+
+Get EMPTY-32
+
+Installing & flashing your FM-1
+
+Flashing takes about a minute over a standard USB-C data cable — no opening the case, no soldering, and
+no special programmer needed. Before you dive in, I strongly recommend grabbing the community's protective
+bootloader first so your FM-1 always has an easy safety net.
+
+1
+
+Back up & install the protective bootloader
+
+Before trying custom firmware, download
+
+M-Flasher
+
+and install the community
+
+m-bootloader
+.
+M-Flasher lets you save a full backup of your unit's factory flash and gives you built-in hardware-button
+recovery if an update is ever interrupted.
+
+Take a full flash backup with M-Flasher and tuck it somewhere safe.
+
+Install
+m-bootloader
+so you can recover with physical keys if anything ever goes sideways.
+
+Switching from another custom firmware (ORBIT, Felucca, SLOOP)? Use M-Flasher to restore stock V15/V16 first rather than flashing directly over another custom build.
+
+Get M-Flasher on GitHub
+
+2
+
+Flash EMPTY-32 v1.0 from this page
+
+Already backed up and running stock FM-1 firmware (or an earlier EMPTY-32 build)? You can install
+
+EMPTY-32 v1.0
+directly over Web MIDI right here — no extra software required.
+
+Open this page in
+Chrome, Edge, Brave, or Opera
+(Web MIDI with SysEx isn't supported in Safari or Firefox).
+
+Connect your FM-1
+directly to your computer
+with a USB data cable (skip USB hubs if you can) and close any DAW or MIDI apps.
+
+Don't panic if it pauses at 100%:
+it's completely normal for the progress bar to sit at 100% for a bit while the FM-1 finishes writing its instrument banks and verifying flash. Leave the cable plugged in and this tab open until it finishes rebooting into EMPTY-32.
+
+Flash EMPTY-32 v1.0
+
+Ready — plug in your FM-1 and click Flash EMPTY-32 v1.0.
+
+Using Safari or Firefox? Switch to Chrome or Edge to use the web flasher, or grab
+empty32.fwsc
+below for an M-UPGRADE
+.fwsc
+installer.
+
+Standalone firmware package (
+empty32.fwsc
+)
+
+For offline installation with an M-UPGRADE
+.fwsc
+installer such as Felucca's
+fm1_install.py
+
+(
+SHA256SUMS
+·
+
+Apache-2.0 SDK License
+).
+
+SHA-256: 990a98d8b99fc8b48e9a709728e13ccbfbb6c3cfa73937b1466188ccf47dea7a
+
+Download empty32.fwsc (973 KiB)
+
+Do not use M-Flasher to write a raw firmware image:
+M-Flasher is fantastic for taking
+full flash backups, installing
+m-bootloader
+, and returning to stock firmware, but its raw
+firmware write leaves the FM-1's upper user-data flash region untouched. EMPTY-32 stores its compressed
+instrument bank and hybrid tables in that region — writing only the raw app slot will leave the sample
+bank missing and trigger a warning on boot. Always install
+empty32.fwsc
+through the
+
+web flasher above
+(or an M-UPGRADE
+.fwsc
+installer) so EMPTY-32's bundled
+updater writes both the firmware and its instrument bank together.
+
+Heads up:
+EMPTY-32 is hobbyist custom firmware offered free of charge and without warranty.
+The update loader checks your chip key and payload CRCs before erasing anything and never touches the
+bootloader region, but you flash at your own risk — taking that M-Flasher backup first is always worth
+two minutes!
+
+EMPTY-32 — created by Mike Saarna, author of several retro things. (RevEng at AtariAge)
+
+Built atop the open-source
+Felucca BSP
+
+(MPL-2.0) with sound bank samples sourced from GeneralUser GS and clean-room synthesis. The installable
+
+empty32.fwsc
+package includes three unmodified JieLi AC79 SDK boot/config files licensed under
+
+Apache-2.0
+. Self-hosted typography: DM Sans (SIL OFL 1.1).
+
+Roland, MT-32, Sound Canvas, SC-55, General MIDI, GS, M-VAVE, and FM-1 are trademarks of their respective owners.
+EMPTY-32 is an independent community project and is not affiliated with or endorsed by Roland Corporation or M-VAVE.

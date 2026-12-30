@@ -1,0 +1,395 @@
+Source: https://ollienicklin.com/switchblade/controls/
+Firmware: SwitchBlade 2.0 (switchblade20)
+Licence: GPL-3.0
+
+Controls · Switch Blade 2.0 for the M-VAVE FM-1
+
+2.0
+
+Machines
+Perform
+Beats
+Workflow
+Controls
+Spec
+Try it
+Install
+
+Install free
+
+Controls
+
+Every key and shortcut
+
+The whole panel, screen by screen. Buttons act when you let go; holding one opens its shortcut layer instead. A
+NEW
+tag marks the newest controls.
+
+A
++
+B
+hold A, then press B
+
+Tap
+press and let go
+
+Hold
+keep it down
+
+Double tap
+two quick taps
+
+White 1–16
+F3 to G5 ·
+Black 1–11
+F♯3 to F♯5
+
+Everywhere
+
+MASTER
+Output volume.
+
+SELECT
+The selected part’s level. MENU › CONTROL › SELECT can make it step pages, play the mod wheel or set key velocity instead.
+
+ALGORITHM
+Selects part 1–4. On a page of rows (FX, ENV, LFO, EDIT, ARP, SEL) it moves between the rows.
+
+PRESETS
+The selected part’s sound, through every machine and then your user presets. On HOME, the machine’s own sounds.
+
+KNOB 1–4
+The four controls the screen names for them.
+
+Keys
+Play the selected part.
+
+PLAY
+Start or stop; it also stops a count-in.
+
+REC
+Arms the selected part to record. Pressed while stopped, it starts playback as well (on STEP it arms step entry instead).
+
+OCT−
+/
+OCT+
+Octave down or up, ±3. Both together reset it. On lists, dialogs and the menu: OCT− back or cancel, OCT+ do it.
+
+OCT+
++
+PRESETS
+Switches the selected part to another machine.
+
+OCT+
++
+KNOB 1
+Tempo, on every screen.
+NEW
+
+GLO
++
+SELECT
+Tempo, even with MENU › BPM LOCK on.
+
+Hold
+SAVE
+Undo the last load or edit; hold again to redo.
+
+Hold
+HOME
+Opens the menu; HOME closes it.
+
+Hold
+LFO
++ knobs
+Momentary:
+knob moves snap back when LFO is let go. Press OCT+ before letting go to keep them.
+
+Hold
+OCT−
++
+OCT+
+5 seconds: UPDATE MODE, for the installer. A countdown shows from 2 s; let go to cancel.
+
+Page buttons (tap)
+
+Tap the same button again for its next page.
+
+HOME
+HOME › MIXER › CLOCK › HOME. From any other page, back to HOME.
+
+FX
+Sends and drive, SLICER, INSERT effect, DELAY, REVERB, CHORUS.
+
+SEL
+Turns BEAT-Z drum mode on and off.
+NEW
+
+ENV
+The amp envelope and its destinations.
+
+LFO
+LFO, LFO 2, LFO destinations, MOD matrix.
+
+EDIT
+The machine’s pages: MACHINE 1 and 2, FILTER, envelope, VOICE (glide, unison, pan, spread), and each machine’s extras.
+
+GLO
+GLOBAL: the 16 scenes and the live effects.
+
+SAVE
+USER › PRESETS › PHRASES › PROJECT › TOOLS.
+
+ARP
+ARP and ARP 2. The button flashes on the beat while an arp plays.
+
+SEQ
+STEP › DETAIL › AUTOMATION.
+
+HOME, MIXER, CLOCK
+
+HOME
+KNOB 1–4: the machine’s CUT, RES, ENV and its own fourth control. PRESETS: the machine’s sounds. ALGORITHM: the part.
+
+MIXER
+KNOB 1 LEVEL, 2 PAN, 3 REVERB send, 4 MUTE, for the selected part.
+
+CLOCK
+KNOB 1 BPM, 2 SWING, 3 clock source (internal, USB, TRS).
+
+Sequencer: STEP and DETAIL
+
+STEP knobs
+KNOB 1 (or PRESETS) the cursor · 2 NOTE · 3 note length, tie or rest · 4 ACCENT / SLIDE.
+
+REC
+then keys
+Stopped and armed: step entry. Keys pressed together make the step (up to 4 notes); letting go moves on. PLAY then records live.
+
+EDIT
+Clears the cursor step and moves on.
+
+Hold a step +
+KNOB 1–4
+Parameter lock
+for that step, on the four controls of the sound page you saw last.
+
+Hold a step +
+EDIT
+Clears that step’s locks; the notes stay.
+
+Hold a step +
+PRESETS
+NUDGE the step by sixteenths of a step (plays with QUANTIZE off).
+
+DETAIL knobs
+KNOB 1 CHANCE, then the conditions 1:2 … 4:4, FILL, !FILL · 2 RATCHET ×1–×4 · 3 NUDGE · 4 VELOCITY. EDIT resets all four.
+
+Live recording
+Armed and playing: keys record notes and knob turns record automation.
+
+Sequencer: AUTOMATION
+
+KNOB 1
+The row (or PRESETS): PLAY, QUANTIZE, each lock or move, + ADD.
+
+KNOB 2 · 3 · 4
+The row’s step · its parameter · its value. On PLAY and QUANTIZE, KNOB 4 is ON / OFF.
+
+PLAY row +
+OCT+
+Clear the part’s automation
+: a dialog, OCT+ again to confirm. Notes stay; SAVE held undoes.
+
++ ADD row +
+OCT+
+Adds a lock, CHANCE, RATCHET or NUDGE on the step KNOB 2 / 3 set, or shows the VEL rows.
+
+A record +
+OCT+
+Switches it between LOCK (that step only) and AUTO (holds until the next).
+
+EDIT
+Deletes the row’s record, or puts a CHANCE / RATCHET / NUDGE / VEL back to default.
+
+OCT−
+Back to HOME.
+
+SAVE pages and naming
+
+Quick save
+SAVE
+
+OCT+
+
+OCT+
+: the sound into the USER slot with its suggested name.
+
+USER
+KNOB 1 the slot; turn KNOB 2 LOAD, 3 ERASE or 4 SAVE right to pick it, OCT+ to do it. EDIT renames the slot.
+
+PRESETS
+KNOB 1 (or PRESETS) the sound · 2 the machine · 3 favourite (right marks, left unmarks) · 4 the list: ALL, FAV or a category.
+
+PHRASES
+KNOB 1 a pattern, OCT+ loads it into the part (asks first over your own steps).
+
+PROJECT
+KNOB 1 the slot; KNOB 2 ERASE, 3 LOAD, 4 SAVE; OCT+ does it. EDIT renames.
+
+TOOLS
+KNOB 1 CLEAR the part’s sequence; KNOB 2 INIT the sound (right again: CLEAN INIT); OCT+ does it.
+
+NAME screen
+White keys type, phone style (tap again for the next letter). Black keys: F♯ left, G♯ space, A♯ right, C♯ delete, D♯ letters / digits. KNOB 1 cursor, 2 character, 3 category (a sound) or a random name (a project). OCT+ saves, OCT− cancels.
+
+Hold layers
+
+Hold a button: its keys and knobs become shortcuts and its map shows.
+Double tap
+it to lock the layer open; tap it to close. In GLO, SEL, EDIT, SEQ and REC, OCT− undoes what the layer changed.
+
+FX
+White keys play the live effects while held; black 1–4 mute parts 1–4 while held. KNOB 1 FILTER (left low-pass, right high-pass) · 2 CRUSH · 3 THROW · 4 DEPTH. Hold a white key and turn PRESETS to put another effect on it; EDIT gives it back its default. With MENU › FX LATCH on, taps latch and OCT− turns all off.
+
+GLO
+Black 1–4 mute or unmute parts · white 1–4 (F3–B3) solo while held · C4 unmute all · D4 MIDI LEARN · E4 FILL while held · F4 TAP tempo. KNOB 1–4 part levels. GLO + PLAY restarts from the top without stopping. (On GLOBAL, GLO is its modifier instead.)
+
+SEL
+Any key sets the ROOT. KNOB 1 ROOT · 2 SCALE · 3 CHORD · 4 VOICING.
+
+EDIT
+White keys pick the machine: F3 OB-Z · G3 WAVE · A3 NANO · B3 JUNO · C4 JP-Z · D4 CZ-Z · E4 PRO-5 · F4 MICRO; G4 INIT, A4 CLEAN INIT. KNOB 1 machine · 2 sound number · 3 favourite.
+
+SEQ
+Tools:
+F3 CLEAR · G3 REVERSE · A3 SHIFT ‹ · B3 SHIFT › · C4 RANDOM · D4 COOK · F4 EUCLID (KNOB 1–3 HITS, STEPS, ROTATE; OCT+ applies, OCT− cancels) · D5 DOUBLE · E5 HALF. KNOB 1 BARS 1–4 for every part
+NEW
+· 2 DIV · 3 SWING · 4 GATE.
+
+REC
+F3 CLEAR the part’s steps and automation · G3 CLICK (off, rec, on) · A3 COUNT-IN (off, 1 bar, 2 bars) · B3 CLICK LEVEL. KNOB 1–3 the same three.
+
+GLOBAL: scenes and live effects
+
+KNOB 1
+Picks a scene. Stopped, it loads after a moment; playing, it queues for the end of the loop. Turn back to cancel.
+
+GLO
++
+KNOB 1
+Jump to the scene now.
+
+KNOB 2 · 3 · 4
+FILTER sweep · THROW to delay and reverb · AMOUNT of the last effect touched.
+
+GLO
++
+KNOB 4
+With TRANCE GATE on: picks one of its 16 patterns.
+
+PRESETS
+MORPH toward the highlighted scene.
+
+ALGORITHM
+How many loops the highlighted scene plays in scene song (×1–×16).
+
+White keys
+Effects: tap latches on or off, hold plays while held. Each starts on the next sixteenth. Defaults: REPEAT 1/16, REPEAT 1/32, REVERSE, GLITCH · LPF, HPF, BUILD, DOWNLIFTER · TAPE STOP, FREEZE, TRANCE GATE, PUMP · ECHO THROW, REVERB THROW, RANDOMISE, CRUSH.
+
+Black keys
+1–4 mute parts · 5 PREV · 6 MUTATE · 7 NEXT · 8 FILL while held · 9 RESTART · 10 RANDOM scene · 11 GLIDE on / off.
+
+Tap
+GLO
+All effects and macros off.
+
+GLO
++
+SAVE
+Saves into the highlighted slot; over a full slot, keep SAVE held for a second.
+
+Hold
+GLO
++
+OCT−
+One second: clears the highlighted scene.
+NEW
+
+GLO
++
+PLAY
+Scene song: each scene plays its loops, then the next. Again to leave it; PLAY stops.
+
+MIDI channel 16
+Program Change recalls a scene, CC 85 selects one, CC 86 drives MORPH.
+
+BEAT-Z drum mode
+NEW
+
+Tap SEL to open it and again to leave; the parts keep playing. OCT+ / OCT− go MAP › SOUND › PATTERN; OCT− on MAP leaves.
+
+MAP
+KNOB 1–4 density of KICK, SNARE, HAT, PERC (all start at 0) · PRESETS moves across the map · ALGORITHM up and down · SELECT drum level.
+
+SOUND
+ALGORITHM (or PRESETS) the drum, KNOB 1–4 its four controls. On the PERC row, PRESETS picks PERC, RIM or TOM LO / MID / HI.
+
+PATTERN
+PRESETS the style (playing: from the next bar) · KNOB 1 CYCLE · 2 FILL · 3 SHUFFLE · 4 CHAOS.
+
+White keys
+1–8 KICK, SUB, SNARE, CLAP, HAT, OPEN HAT, PERC, COWBELL · 9–12 TOM LO, MID, HI, RIM.
+
+Black keys
+1–4 lock a lane where it is · 5 random position · 6 random densities · 7 fill now · 8–11 mute a lane.
+
+MIDI LEARN
+
+Hold
+GLO
++ D4
+Turns MIDI LEARN on (and off).
+
+Then
+Turn a knob to pick its parameter, then move a control on your controller. Repeat for the next.
+
+OCT−
+/
+OCT+
+OCT− clears the picked parameter’s CC; OCT+ finishes. MENU › MIDI › LEARN CLEAR forgets them all.
+
+Menu (hold HOME)
+
+Moving
+PRESETS the row · ALGORITHM the tab · KNOB 1–4 or OCT± change the value · HOME closes.
+
+DISPLAY
+STYLE, LARGE, ANIM, LEDS, SCREEN OFF, SCOPE.
+
+CONTROL
+HOLD time, KNOB ACCEL, FX LATCH, BPM LOCK, SCALE LEDS, STEP PREVIEW, CHORD ENTRY, SELECT.
+
+AUDIO
+SPEAKER EQ, USB LEVEL, CLICK, CLICK LEVEL, COUNT-IN, TUNE.
+
+MIDI · MIDI OUT
+MIDI IN, part channels, AUTO SELECT, PC IN, LEARN CLEAR · part outputs, CLOCK OUT.
+
+SYSTEM
+USB SERIAL, RESTORE LAST, HELP, SCREEN WAKE, CLEAR SCENES (OCT+, then OCT+ again)
+NEW
+, CALIBRATION, INFO, ABOUT.
+
+Dialogs
+OCT+ confirms, OCT− cancels.
+
+Switch Blade 2.0
+by Ollie Nicklin. Built on Felucca by Leo Kuroshita (Hügelton Instruments). NANO’s acid voice is a port of Open303 via X0X. JUNO is a port of the Ultramaster KR-106 DSP by Karl LaRocca. CZ-Z’s waveform follows MAME’s uPD933. PRO-5 is a port of the Prophet-5 engine from Melodee by Kerem Kilic, and its 50 programs are Sequential’s own factory programs, used with attribution; rights stay with Sequential. WAVE is the Void Wave voice. Some factory presets are converted from other instruments’ factory sounds, with attribution: Roland JP-8000 patches and Alan Marcero’s JP-8000 bank (with his permission) on JP-Z, the Casio CZ-230S’s tones on CZ-Z and the KR-106’s Juno presets on JUNO.
+
+Independent project, not affiliated with M-VAVE, Hügelton Instruments or any synth maker named in the credits.
+
+Source on GitHub
+· GPL-3.0
+
+Typefaces Oswald, Exo 2 and Inter Tight on the device, Oswald on this site (all SIL OFL 1.1).

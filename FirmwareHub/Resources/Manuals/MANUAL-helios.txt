@@ -1,0 +1,419 @@
+Source: https://starmojo.github.io/Helios/cheat/
+Firmware: Helios (helios)
+Licence: GPL-3.0
+
+Helios | FM-1 panel guide
+
+✺ HELIOS
+
+Emulator
+
+FM-1 guide
+
+FM–1   /   Performance guide
+
+FM-1 controls
+
+Play GIFs
+
+Controls ↓
+
+Effects ↓
+
+01
+Scale guide
+OCT− + OCT+
+
+02
+Load a preset
+SEL + SELECT
+
+03
+Delay throw
+Hold REC
+
+04
+Arpeggiator
+ARP
+
+05
+Sequencer
+SEQ → PLAY
+
+06
+Global settings
+GLO
+
+01 / 06
+
+Scale guide
+
+OCT− + OCT+
+
+Press both OCT buttons together. Turn K1 to enable GUIDE, K2 to set ROOT and K3 to choose MODE.
+
+02 / 06
+
+Load a preset
+
+SEL + SELECT
+
+Hold SEL and turn SELECT. Release SEL to load the sound, or press HOME to cancel.
+
+03 / 06
+
+Delay throw
+
+Hold REC
+
+Use FX + REC to select ECHO THROW. Release both. On HOME, hold REC and turn K3 for repeats or K4 for time. Release REC to hear the tail.
+
+04 / 06
+
+Arpeggiator
+
+ARP
+
+Press ARP and hold a chord. Press ARP again on the ARP page to stop.
+
+05 / 06
+
+Sequencer
+
+SEQ → PLAY
+
+Press SEQ to open the sequencer. PLAY/STOP starts and stops playback on this page. Press SEQ again to return.
+
+06 / 06
+
+Global settings
+
+GLO
+
+Press GLO to open GLOBAL. Press again for BACKLIGHT and once more for OUTPUT. K1 selects STEREO or MONO.
+
+HELIOS
+
+M-VAVE FM-1
+Hold the SEL button and turn the SELECT knob to choose a preset.
+
+MASTER
+SELECT
+
+PRESETS
+ALGORITHM
+
+OCT−
+OCT+
+
+FM-1
+
+K1
+K2
+K3
+K4
+
+FX
+SEL
+ENV
+LFO
+EDIT
+GLO
+
+HOME
+SAVE
+ARP
+SEQ
+PLAY/STOP
+REC
+
+Home: the sun
+
+K1
+CUTOFF
+the filter (in Hz); the moon slides over the sun
+
+K2
+RESO
+resonance; from ~90 % the filter sings on its own
+
+K3
+ENV AMT
+how far the filter envelope moves the cutoff, ±63
+
+K4
+PITCH
+a bend of ±12 semitones that stays; HOME again resets it
+
+SELECT
+quick panel: K1–K4 become the envelopes', character's, oscillators', echo's or hall's knobs while the sun stays
+
+PRESETS / ALGORITHM
+OSC1's / OSC2's footage: 32′ 16′ 8′ 4′
+
+OCT− / OCT+
+octave ±3; both together: the scale guide
+
+Keys and gestures
+
+MASTER
+output volume, including USB audio
+
+One key
+both oscillators
+
+Two keys
+OSC1 the lower, OSC2 the higher; one filter and envelope (TRIG: LEGATO or MULTI)
+
+PLAY/STOP
+on the sequencer's page: start / stop. Elsewhere HOLD: OSC1 keeps the bass, OSC2 holds the last melody note. Strike a held note again to let it go. With ARP, HOLD keeps the chord.
+
+REC held
+Default mode, DELAY THROW: the echo climbs into self-oscillation; K3 repeats, K4 time (a tape bend). Let go: a tail of a few seconds
+
+FX + PLAY
+tap quarter notes for ARP and SEQ tempo
+
+FX + REC
+choose THROW, TREMOLO or FREEZE (hold a note as a hall pad)
+
+SEQ
+the sequencer's page (TEMPO, STEPS, GATE, RATE), again: back; on it PLAY: start / stop. Playing: a key transposes. Stopped on its page: keys write steps (two together: a two-note step), REC a rest, SELECT the cursor, hold REC 1.2 s to clear the pattern
+
+ARP
+the arpeggiator and its page: MODE, RATE, OCTAVES, GATE; ARP on its page: off
+
+Pages: press a button again for the next
+
+ENV
+AMP ENVELOPE → FILTER ENVELOPE → FILTER MOD
+
+LFO
+LFO → CHORUS → PHASER → TREMOLO → ROTARY
+
+FX
+ECHO → HALL REVERB → MASTER
+
+EDIT
+OSCILLATORS → CHARACTER → GLIDE NOISE → HARMONICS → SUB FEEDBACK
+
+GLO
+GLOBAL → BACKLIGHT → OUTPUT
+
+HOME
+back to the sun
+
+K4 usually sets the blend. CHORUS has four switches. HALL leaves K3 free.
+
+The voice (EDIT, ENV)
+
+OSCILLATORS
+WAVE 1, WAVE 2 (OFF, SAW, PULSE, BOTH, SINE, TRI) · WIDTH · BLEND (OSC1 ↔ OSC2)
+
+GLIDE NOISE
+GLIDE1 · GLIDE2 (each OFF, 5 ms – 5 s) · COLOR (WHITE, PINK) · NOISE
+
+HARMONICS
+DRIVE (×1–×16) · BIAS (the interval's root below the chord) · SYNC (OSC2 hard-synced to OSC1) · FILT FM (OSC2 shakes the cutoff: growl)
+
+SUB FEEDBACK
+SUB (sine one octave below OSC1) · FEEDBACK (filter output back to DRIVE) · TRIG (LEGATO; MULTI: every key attacks)
+
+CHARACTER
+FILTER (24 DB, 12 DB, HP) · X-MOD (OSC2 → OSC1) · VINTAGE (drift, every note a little different) · DETUNE
+
+AMP ENVELOPE
+ATK · DEC · SUS · REL (the filter's release too)
+
+FILTER ENVELOPE
+ATK · DEC · SUS
+
+FILTER MOD
+ENV AMT · KEY TRK
+
+Modulation (LFO)
+
+LFO
+RATE (0.05–30 Hz) · SHAPE (TRI SAW RAMP SQR S+H RND) · TARGET (PITCH, CUT, PWM) · DEPTH
+
+CHORUS
+MODE 1–4: a dimension chorus, any together; all off: none
+
+PHASER
+RATE · TYPE (45, 90) · SCRIPT · AMOUNT
+
+TREMOLO
+RATE · SHAPE (SINE CHOP SAW) · HARMONIC · DEPTH
+
+ROTARY
+SPEED (0.5–8 Hz) · BALANCE (horn ↔ drum) · DRIVE · AMOUNT
+
+Effects and output (FX)
+
+ECHO
+TIME (10 ms – 1.5 s) · REPEATS · TONE · MIX: lo-fi, each repeat darker
+
+HALL REVERB
+SIZE (0.9–9.4 s) · AIR · K4 MIX
+
+MASTER
+FILTER (DJ: left low-pass, right high-pass) · DRIVE · COMP · MIX (dry → compressed). A setting, not a preset's
+
+OUTPUT
+GLO × 3, K1. STEREO for headphones or MONO for one pedal input. USB follows this setting.
+
+Presets
+
+Load
+Hold SEL and turn SELECT. Release SEL to load, or press HOME to cancel.
+
+Store
+SAVE: name it (K1 place, K2 letter, K3 slot), hold SAVE; or SEL held, pick, SAVE
+
+*
+after the name: edited, not stored (lost at power-off)
+
+Factory
+01 HeliOS · 02 FAT BASS · 03 GLIDE BASS · 04 CROSS MOD · 05 DRONE · 06 THROW LEAD · 07 METAL BITE · 08 ACID · 09 SOFT PAD · 10 PLUCK · 11 BELLS · 12 ORGAN · 13 WOBBLE · 14 WIND · 15 STRINGS · empty (16–32): INIT, two plain saws, everything at zero
+
+MIDI
+
+In
+USB and TRS: notes, bend, mod wheel (vibrato), sustain, program change, clock
+
+CC
+7 volume · 74 cutoff · 71 resonance · 5 both glides
+
+GLOBAL
+CHANNEL · SYNC (AUTO, INT) · TEMPO · HOME (ORIGINAL, HORIZON, EVENT HORIZON, TWO WAVES)
+
+Rescue
+hold OCT− while switching on: the updater alone
+
+FM-1 · Effects
+
+From HOME, press the button the number of times shown. FX + REC cycles through three modes. Release both, then hold REC to play the effect. On the stopped SEQ page, REC enters a rest.
+
+EDIT ×2 · K3–4
+
+Vintage & detune
+
+DETUNE shifts OSC2 up or down for a steady beat between the notes. VINTAGE adds slow drift and small changes with each attack.
+
+EDIT ×3 · K1–4
+
+Glide & noise
+
+K1 and K2 set how fast each oscillator slides to the next note. K3 chooses white hiss or darker pink noise. K4 adds it to the mix.
+
+EDIT ×5 · K1–2
+
+Sub & feedback
+
+SUB adds a sine one octave below OSC1, whatever BLEND says; OSC1 off mutes it. FEEDBACK returns the filter to DRIVE: raise it slowly for bite.
+
+EDIT ×2 · K2
+
+X-Mod
+
+OSC2 bends OSC1’s pitch at audio rate. Raise X-MOD for a growl, then change the interval for metallic overtones.
+
+EDIT ×4 · K3
+
+Hard sync
+
+OSC1 restarts OSC2 each cycle. Hold a low key and move the higher note to sweep the vowel-like tone.
+
+EDIT ×4 · K4
+
+Filter FM
+
+OSC2 moves the cutoff at audio rate. Raise FILT FM for grit. Add RESO to make the filter ring with the note.
+
+EDIT ×4 · K1–2
+
+Drive & bias
+
+DRIVE saturates both oscillators together before the filter. Raise BIAS to make the two halves uneven and bring out low tones.
+
+HOME · K1–2
+
+Voice filter
+
+CUTOFF sets the edge. RESO accents it. In CHARACTER choose 24 DB for a steep roll-off, 12 DB for a gentler one or HP to thin the bass.
+
+LFO ×1 · K1–4
+
+LFO
+
+Set RATE and SHAPE, then choose PITCH for vibrato, CUT for a filter sweep or PWM for a moving pulse. K4 sets DEPTH.
+
+LFO ×2 · K1–4
+
+Chorus
+
+Two gently detuned copies move around the centre voice. Combine modes for width. Try MODE 1 alone for a subtle shimmer. All off bypasses it.
+
+LFO ×3 · K1–4
+
+Phaser
+
+Sweeping notches give a hollow swirl. TYPE 45 has one notch, 90 has two. SCRIPT ON smooths the sweep. K4 sets AMOUNT.
+
+LFO ×4 · K1–4
+
+Tremolo
+
+Pulse the volume with SINE, CHOP or SAW. HARMONIC alternates lows and highs. In TREMOLO mode hold REC for a burst of depth.
+
+LFO ×5 · K1–4
+
+Rotary
+
+The horn and bass drum spin at different speeds. Set BALANCE and AMOUNT.
+
+FX ×1 · K1–4
+
+Echo
+
+TIME spaces the repeats. REPEATS extends the tail. Lower TONE to darken each pass. Turn TIME while playing to bend the pitch.
+
+FX + REC · THROW
+
+Delay throw
+
+Hold REC to push the echo into self-oscillation. On HOME, K3 sets repeats and K4 bends time. Release to let the surge fade.
+
+FX ×2 · K1, K2, K4
+
+Hall reverb
+
+SIZE sets how long the room rings. AIR brightens the tail and adds movement. K4 blends the hall with the direct sound.
+
+FX + REC · FREEZE
+
+Freeze
+
+Play an interval and hold REC with it: the hall keeps it as a pad at any MIX. Play dry over it. Release to let it decay.
+
+FX ×3 · K1
+
+Master filter
+
+Turn left to roll off highs or right to cut bass across the whole mix, including tails. Centre the knob to bypass.
+
+FX ×3 · K2
+
+Master drive
+
+Round off peaks and add harmonics to the full mix. Turn up slowly to hear the echo and hall thicken with the voice.
+
+FX ×3 · K3–4
+
+Compression
+
+COMP lifts quieter detail. Turn MIX toward dry to keep the attack, or toward compressed to bring the tails forward.
+
+Helios is GPL-3.0, built on Dinghy, Felucca and SLOOP;
+bugs and wishes
+. Print double-sided on A4.

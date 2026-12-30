@@ -1,0 +1,201 @@
+Source: https://sedoy26.github.io/morphogen/cheatsheet.html
+Firmware: MORPHOGEN (morphogen)
+Licence: MPL-2.0
+
+MORPHOGEN cheat sheet
+
+MORPHOGEN
+for the M-VAVE FM-1, version 0.7.0
+Print it (PDF)
+
+Start
+PLAY.
+Hold keys: the voices gather round them.
+Turn PRESETS for another scene.
+FX + OP1: under water. Again: off.
+Turn SELECT for another picture.
+
+Buttons
+
+PLAY
+start, stop
+HOME
+ENSEMBLE › MACROS › DIRECTOR
+
+SEQ
+PULSE › FIGURE › PHRASES › LINES › CYCLE
+
+FX
+EFFECTS › HALL › ECHO › WAVES › ILLUSION › ILLUSION 2 › SENDS
+
+EDIT
+TIMBRE › VISUALS
+ENV
+BREATH › KEYS › SOUNDS
+LFO
+TONE › LFO 1 › LFO 2
+
+GLO
+HARMONY
+SEL
+VOICES
+REC
+hold what plays, 4 bars
+
+ARP
+held keys feed the pulse
+SAVE
+keep everything (lit: changes)
+
+Hold SEL and
+
+SELECT
+turn: the layer, A to D
+PLAY
+silence every note
+GLO
+SETUP, MASTER, MASTER 2
+SAVE
+undo a pattern change
+
+ARP
+keys: PIANO, NOTES, CHORDS
+REC
+hold, this layer only
+SEQ
+the ensemble set up afresh
+White 1–4
+layers A, B, C, D on or off
+
+Hold HOME and press
+
+FX
+MIRROR
+SEL
+PIXELS
+ENV
+POSTER
+LFO
+DUOTONE
+EDIT
+STROBE (flashes)
+GLO
+HUE DRIFT
+
+Knobs
+KNOB 1–4
+the four values on the screen
+PRESETS
+the scene
+SELECT
+the picture: 36 worlds
+ALGORITHM
+how the layer writes
+
+FX + a black key: effects (tap or hold)
+OP1
+DIVE
+OP2
+CRUSH
+OP3
+GATE
+OP4
+RING
+OP5
+WASH
+OP6
+RADIO
+
+Black keys in NOTES, CHORDS
+RATCHET, HALF-RATE, DOUBLE, REVERSE, FREEZE, MUTATE, MIRROR, GATE, DRIFT, DUB, VOID, left to right.
+
+The whole piece
+
+DENSITY
+how much happens
+MEMORY
+up: the theme returns
+TENSION
+up: strain; down: rest
+EVOLVE
+how fast it changes
+
+COHERENCE
+the voices together or apart
+STATE
+the director: STILL, EMERGE, ORBIT, GATHER, RESOLVE, FRACTURE, DISSOLVE, RETURN
+
+Scenes
+1 DEEP CURRENT
+,
+2 COUNTERPOINT
+,
+3 CELL GARDEN
+,
+4 SLOW ASCENT
+,
+5 MODAL WALK
+,
+6 PENTA DRIFT
+,
+7 NIGHT ENGINE
+,
+8 CONVERGENCE
+,
+9 DUB TECHNO
+,
+10 ACID LINE
+,
+11 MINIMAL PULSE
+,
+12 DARK AMBIENT
+,
+13 IDM GLITCH
+,
+14 BEATING DRONES
+,
+15 LO-FI KEYS
+,
+16 ARP RUSH
+,
+17 CINE TENSION
+,
+18 ALIEN SIGNAL
+,
+19 TINTINNABULI
+,
+20 BERLIN SCHOOL
+,
+21 GAMELAN
+,
+22 PSYDUB
+,
+23 DRONE METAL
+,
+24 FELT PIANO
+
+Timbres
+CHOIR, GLASS, ORGAN, BOWED, VAPOR, SHIMMER, REED, ABYSS, GRAIN, STRING, TUBE, TABLE, PARTIALS, XENAKIS, FOLD, FM6
+
+Waves
+OCEAN, SOLAR WIND, PULSAR, WHISTLERS, AURORA, DEEP FIELD, GLASS RAIN, MAGNETAR
+
+MIDI (channel 16 at first)
+
+Program 0–23
+scenes 1–24
+CC 20–23
+ACTIVITY, EVOLVE, COLOR, SPACE
+CC 24
+COHERENCE
+CC 28–31
+CUTOFF, RESONANCE, BLOOM, DRIVE
+
+CC 85–90
+hall SIZE, DAMP, MIX; echo TIME, FEEDBACK; hall MOTION
+CC 102–105
+DENSITY, MEMORY, TENSION, DIRECTOR
+CC 106–108
+STATE, PACE, DEPTH
+CC 109–112
+SECOND, SILENCE, LANES, VARY

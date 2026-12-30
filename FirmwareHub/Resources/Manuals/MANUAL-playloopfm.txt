@@ -1,0 +1,913 @@
+Source: https://perplexon.github.io/playloop-fm/
+Firmware: PlayLoop FM (playloopfm)
+Licence: GPL-3.0
+
+PlayLoop FM: mirror and manual
+
+Manual
+
+Firmware Hub
+
+GitHub
+
+PlayLoop FM manual
+
+Manual
+
+PlayLoop FM
+turns the M-VAVE FM-1 into a drum machine. Four tracks, sixteen steps,
+sixteen punch-in effects. Every sound is synthesized live. It is PlayLoop from the Playdate, rebuilt for the
+FM-1's keys and knobs.
+
+The four tracks are
+K
+kick,
+S
+snare,
+H
+hat and
+P
+perc. Each
+track has four sounds. The screen sits right above the keys: every column of steps lines up with its white
+key, and the bar at the bottom shows what
+KNOB 1–4
+do on this page.
+
+For PlayLoop FM 2.8.1. Online, with the mirror:
+perplexon.github.io/playloop-fm
+.
+
+Download this manual as a PDF
+.
+
+The panel
+
+WHITE 1–16
+The 16 steps. Tap: note on or off. Hold + knob: edit the step.
+
+K S H P
+Pick a track. Stopped: you hear it; running: silent. With
+REC
+: play it in live.
+
+1 2 3 4
+The track's sound, heard only while stopped. With steps held: only those steps.
+
+M
+Tap: mute, tap again: play. Hold: solo, hold again: play.
+M
++ track key: mute that track.
+
+C
+Hold: clear the page (track, pattern, effect lane; on the LFO page the tab's four LFOs;
+UNDO
+brings them back).
+
+U
+Undo. Hold: redo.
+
+KNOB 1–4
+The four values at the bottom of the screen.
+
+SELECT
+Tempo. While the tempo card shows,
+KNOB 4
+sets the swing.
+
+ALGORITHM
+Morph: blend all sounds towards their targets. Hold
+FX
+and turn it to put a punch-in on it instead (see Effects).
+
+PRESETS
+Browse sounds: factory first, then your own.
+
+MASTER
+Volume.
+
+OCT− OCT+
+Page back and on, in the order of the page map. Both together: help.
+
+PLAY REC
+Start and stop. Record: live while it plays, step by step while it stands.
+
+First beat
+
+Press
+PLAY
+. The playhead runs along the steps.
+
+Press
+K
+and tap white keys
+1
+
+5
+
+9
+
+13
+. Four on the floor.
+
+Press
+S
+and tap
+5
+and
+13
+. Press
+H
+and tap every other key.
+
+Hold a step and turn
+KNOB 1
+to make it softer,
+KNOB 2
+for a ratchet.
+
+Hold
+FX
+and press white keys: punch-in effects over the beat.
+
+Out of ideas? Press
+ARP
+, then
+ARP
+again: the dice write a new pattern for the track, and a long press rolls everything, kit included. You can even choose style and density with the dials.
+
+Like the pattern but want it to breathe? Hold a track key (
+K
+
+S
+
+H
+
+P
+) and press
+ARP
+: every note of that track gets a little of its own volume, pitch, delay and pan. Press again right away for more (nudge, mix, wild). The notes stay where they are, and one
+U
+brings it all back.
+
+Pages
+
+Each button opens a page. Press it again for its second page. Hold
+HOME
+for a map of all pages:
+
+SELECT
+picks one, let go to jump there. With no step held, the knobs set the next note you place.
+
+BUTTON
+PAGE
+KNOB 1 · 2 · 3 · 4
+
+HOME
+Step
+Level · Ratchet (1–6 hits) · Chance · Loops (play only on loop n of m)
+
+HOME
+again
+Tracks
+Length of K · S · H · P. A white key ends the picked track there. Hold a track key + knob: its clock, x2 · x1 · /2 · /4 (1/32 to 1/4), shown under its length.
+
+SEL
+Pitch, held: keyboard
+Note · Octave · Bend · Bend rate
+
+LFO
+Groove
+Delay · Pan · Note length · Swing (whole song)
+
+LFO
+again
+LFO
+Target · Shape · Rate · Depth of one LFO; K S H P tabs, 1–4 rows (see LFO below).
+
+ENV
+Sound
+Tune · Decay · Tone · Morph target.
+ENV
+again: roll the dice on the sound, gently first, then harder. Hold
+ENV
+: roll the whole kit, wide (all 16 sounds, each its own way; the notes stay).
+
+EDIT
+Synth
+The sound's parameters, in five columns.
+EDIT
+again: next column. A synth voice has its own (see Synth voices).
+
+ARP
+Random
+Style · Density · Evolve · Every.
+ARP
+again: roll the track. Hold: roll everything, kit included.
+
+FX
+Punch-in
+The knobs bend the effects.
+KNOB 4
+: amount of the held effect,
+PRESETS
+: another effect on its key (from 2.8).
+
+FX
+again
+Reverb
+(From 2.8.) Reverb (as on Mix: right ROOM, left SPACE) · Pre-delay, how long until the wash begins (all the way up as before; down to 0 it comes at once) · Low cut · Tone, left dark, right bright and longer. Saved with the song. Hold
+CLEAR
+: the last three as they were.
+
+GLO
+Mix
+Level · Compressor · Drive · Reverb for the sum, the track rail beside it. Reverb turns both ways from OFF in the middle: to the right ROOM (the stereo room), to the left SPACE (a big, dark hall up to 25 seconds for pads and synths, no bass in it; turned up, the dry sound steps back and the notes sink into the wash). The reverb comes after Compressor and Drive. Hold
+K
+
+S
+
+H
+
+P
+: the knobs set that track’s Level · Pan · Drive · Reverb send (saved with the song). At the bottom the DSP load and, from 2.8.1, the battery: three bars, or a flash while a computer powers the FM-1. When it is nearly empty, a small empty battery blinks in the title bar of every page.
+
+GLO
+again
+Setup
+Colors · USB out · LEDs · Sync (see Connect)
+
+GLO
+a third time
+MIDI
+Notes in · Notes out · MIDI map (see Connect). The last row shows the last note that came in and where it went.
+
+GLO
+a fourth time
+Colors
+(From 2.6.2.) Your own two colors on a color wheel. KNOB 1 picks which one:
+TEXT
+or
+BACK
+. KNOB 2 Hue (around the wheel) · KNOB 3 Strength (from the middle out) · KNOB 4 Light. The screen changes as you turn. Too close to read: the text turns black or white until they are apart again. Hold
+CLEAR
+: start again. In Setup they are
+CUSTOM
+, the last of the Colors. On the viewer page, slide a finger on the wheel. Once more: back to Mix.
+
+SEQ
+Pattern
+16 patterns on the white keys. A tap picks one (playing: it comes in at the next bar) and ends song mode: the song’s pattern plays out, then yours; on SONG its start slot twice brings the song back. Hold one and tap another: copy. Hold one and press
+ENV
+, then
+ENV
+again: its kit goes to all 16 patterns (notes kept).
+
+SEQ
+again
+Song
+Pattern · Repeats per position. Hold
+SEQ
+: fill the song with every pattern that has notes.
+
+SAVE
+Library
+16 songs.
+SAVE
+again: save. Hold a white key: load.
+
+Random styles: four, break, euclid, electro, hip hop, glitch, idm, trap, clicks, dnb, dub, garage,
+footwork, ambient, and three for synths only:
+melody
+(IDM, after Aphex Twin, Orbital, Squarepusher: a sparse pedal bass, a slow pad,
+an arp of the mode's colours in eighths and 5 to 9 steps turning against the bar, now and then a sad line
+above, no glide),
+minimal
+(after Steve Reich: a short cell on S, the same cell a step
+longer on H, so the two drift apart and meet again, a pulse below and a second cell in an odd length) and
+
+drone
+(a root, a fifth and colours, held for many seconds on slow tracks of 16, 15, 13 and 11 steps,
+most notes only every second or fourth round: nothing comes back for minutes). They roll four synths in one key and mode; rolling one track keeps the key.
+
+Synth voices
+
+Any sound slot can be a synth that plays notes: bass lines, plucks, leads, pads. Turn
+PRESETS
+
+past the percussion to the T sounds (T01 rubber to T12 grit, from 2.8 T13 to T15 for chords), or on the Synth page turn
+VOICE
+(knob 1 of
+the first column) up to
+SYNTH
+; turned back down it is the drum it was, with your edits (from 2.8), and up again the synth. A synth sits in a track like any
+other sound, so a track can mix drums and notes.
+
+The steps play the notes:
+Note
+and
+Octave
+on the Pitch page (
+SEL
+), the length on the
+Groove page. On a synth,
+Bend
+becomes
+Filter
+, how far each note opens the filter (0 none,
+negative closes it), and
+Rate
+becomes
+F.Decay
+, how long that takes: an accent per step.
+Tune, Decay, Tone (the filter) and Morph on the Sound page, the LFOs, FM, PITCH and the dice work on it too;
+the dice keep its notes.
+
+Keyboard:
+hold
+SEL
+on any page, or tap it again on the Pitch page. The screen shows a piano
+with a black KEYBOARD banner and the title reads KEYS; the
+SEL
+light blinks slowly all the while. Now all 27 keys play
+the selected track chromatically, the C key (the fifth white key) its own note.
+OCT-
+and
+
+OCT+
+shift an octave (±3; a step keeps notes from two octaves down to three up, higher ones are recorded an octave lower), KNOB 1 picks the track, KNOB 2 the octave, KNOB 3 and 4 stay the next
+note's bend (Filter on a synth). With
+REC
+on and playing, each note lands on the nearest step with
+its pitch.
+FX
+held still fires the punch-ins.
+SEL
+again, or any other page: the keys
+are steps again.
+
+Step input:
+press
+REC
+while it stands, on a step page or the keyboard. The sequencer waits:
+each note goes into the write position and the position moves on a step (past the track's end back to step 1).
+
+REC
+blinks fast. On the keyboard the banner reads STEP IN and a strip under the keys shows the track's
+steps, the write position inverted; the keys write, KNOB 2 moves the position (
+OCT-
+
+OCT+
+keep the octave). On a step page the write position blinks on its key and is framed: the
+sound keys
+1
+–
+4
+write that sound,
+C
+a rest (the step emptied),
+U
+one
+back (emptied too), a white key puts the position there. A note goes over what was on the step. The steps
+follow the track's clock: for an arp in eighths set the track to 1/8 first. A pad controller and notes in write
+their track and sound; hits within 60 ms land on the same step.
+PLAY
+plays the result; with
+
+REC
+still on, what you play from there is live. Each note is one undo step.
+
+A synth is one of five
+machines
+, each with its own Color. All of them drift a little, like two analogue
+oscillators, and run warm into the filter. The filter envelope also moves the machine's timbre, so a note
+opens and settles.
+
+DUAL
+Two saws. Color up to half: the second one detunes, up to 30 cents. Past half: a sync voice
+sweeps in, its pitch ratio falling with the filter envelope (the classic sync lead).
+
+PULSE
+Two pulses a few cents apart, each breathing on its own slow PWM. Color narrows them.
+
+TONE
+Phase-modulated sines: Color is the FM, from a pure sine through electric piano and brass to
+bells. The brightness falls with the filter envelope.
+
+BITS
+A chip. Color goes from a 4-bit triangle to stepped pulses (50, 25, 12.5 %), with fewer
+steps per cycle as it goes up: from clean to crumbled. Its sub is square.
+
+CHORD
+(From 2.8.) A whole chord from one note, up to six saws through one filter. Color becomes
+
+Chord
+: 5, maj, min, sus2, sus4, 6, min6, 7, maj7, min7, 9, maj9, min9, add9, M7#11 (maj7 with a sharp 11), min11, 13, maj13,
+min13, dim7 or stacked 4ths. Sub becomes
+Voicing
+: close, three inversions, open, wide, or with the root an
+octave lower. The step's note moves the whole chord. An LFO on COLOR changes the chord with each note.
+
+COLUMN
+KNOB 1 · 2 · 3 · 4
+
+OSC
+Voice · Note (the key it plays, a C) · Machine (dual, pulse, tone, bits, chord) · Color (what moves in
+the machine, see above)
+
+MORE
+Sub (an octave below) · Noise · Glide (slides from the note before, when that still sounds)
+
+FILTER
+Low, band or high pass · Cutoff · Resonance · Envelope (octaves up, or down)
+
+ENV
+Attack · Decay · Filter decay
+
+OUT
+EQ · EQ gain · Drive · Level
+
+In the dice:
+holding
+ARP
+on RANDOM (everything and the kit) now and then puts a synth on P,
+written for the style: off-beat basses and stabs in four, acid in electro, kick-locked basses in hip hop, dub
+and garage, a reese in dnb, bells and arps in idm, pads in ambient. One key per pattern; slot 2 is a brighter
+take of it (MORPH opens the synth), slots 3 and 4 stay percussion. Rolling P alone writes a new line in the
+same key. Most rolls still give plain drums.
+
+Morph:
+a synth morphs smoothly to another synth of its track. If its morph target is a drum,
+it morphs to its own open take instead: filter wide open, more colour and bite.
+
+Each track plays one note at a time. A song with synth sounds needs PlayLoop FM 2.2 or later.
+
+LFO
+
+Waves that move things for you, always on the tempo. Press
+LFO
+twice (or pick LFO in the page map).
+There are twenty: four for
+all tracks
+and four of each track's own. The rail on the right is the tabs,
+ALL K S H P; the one shown is inverted, and four pips under each tab show which of its LFOs are at work. The
+page opens on ALL. Tap
+K
+
+S
+
+H
+
+P
+for that track's four, the same key
+again for ALL. The black keys
+1
+–
+4
+(the sound keys) pick the row the knobs set; its number
+turns black and the key lights up (a row at work glows half). Each tab keeps its row. Holding a track key
+while you turn sets that track's picked row.
+
+KNOB 1
+Target. On the notes: level, pitch, pan, delay, decay, tone, chance. Then the punch-in
+effects, each with its picture. A track's own LFO only offers what works on one track: REPEAT, ROLL, SKIP
+(its steps) and FM, PITCH, MORPH (its notes). The LFO for all tracks offers all 16: FILTER, CRUSH, FUZZ, RING
+sweep the whole mix; REVERSE, TAPE, ECHO, SPEW, SWEEP, HALF, REPEAT, ROLL, SKIP switch on in the top of the
+wave, at their own setting from the FX page. When the track (or, for all tracks, any track) has a synth,
+the synth's own values follow: MACHINE, COLOR, SUB, NOISE, GLIDE, RESO, F.ENV, DRIVE, set afresh for each
+note.
+
+KNOB 2
+Shape: sine, triangle, ramp, square, S+H (a new value each cycle), drift (a slow random
+glide), per hit (a new value for every note).
+
+KNOB 3
+Rate: 1/16 to 8 bars per cycle. With per hit: a new value every hit, or every 2nd, 3rd or 4th hit of each track (it holds in between).
+
+KNOB 4
+Depth, -100 to +100 (minus turns the wave over). For switching effects it sets how
+often they come on.
+
+Each row shows its wave with a dot where the music is. A
+∿
+in the top bar means an LFO is at work. The
+LFOs are saved with the song. A punch-in you hold by hand wins over its LFO. Several LFOs on one target add up
+(two on PITCH at +100 reach two octaves); on an effect the strongest one wins. Older firmware loads a song with
+each tab's first LFO.
+A track's own REPEAT or ROLL that starts where the track has no note holds on to its last note, so it never goes
+silent. A REPEAT or ROLL punched in for all tracks takes the tracks with a note where it starts; where none
+has one, the last moment that sounded.
+
+Effects
+
+Hold
+FX
+on any page and the white keys become sixteen effects. They last as long as you hold
+the key. While you hold one,
+KNOB 4
+sets its amount (the small word).
+
+REP
+length
+ROLL
+ratchet
+HALF
+tape
+SKIP
+chance
+REV
+length
+TAPE
+brake
+ECHO
+time
+SPEW
+feedback
+FILTER
+cutoff
+SWEEP
+rate
+CRUSH
+grit
+FUZZ
+gain
+RING
+pitch
+FM
+amount
+PITCH
+shift
+MORPH
+depth
+
+On ALGORITHM:
+hold
+FX
+and turn
+ALGORITHM
+to choose which effect the knob
+turns: MORPH (as always) or one of the punch-ins. Let go of
+FX
+to keep it; the FX page marks it
+with a small knob, and it stays after power-off. Then the knob works like an effect knob on a DJ mixer: at
+the left end the effect is off, turned up it comes in and goes deeper (REPEAT shorter, FILTER closes, PITCH
+rises), and it stays where you leave it. A key held for the same effect wins. With
+REC
+on, the
+knob lands in the effect lane beside what is there.
+
+Another effect on a key
+(from 2.8): hold an effect's key and turn
+PRESETS
+. You hear the new
+one at once; let go and it stays there, saved with the song. All 16 keys take any of the 19 effects, also the same
+one twice (one FILTER dark, one bright), each with its own amount. Three come from here:
+MUTE
+
+silences everything, tails too (
+KNOB 4
+: at once, or a fade of up to 2 s),
+GATE
+chops the sound in
+time (1/8 to 1/32, also triplets),
+CLIMB
+loops the last eighth and moves its pitch with each step
+(
+KNOB 4
+: semitones a beat, left down, right up). Everything recorded on that key plays the new effect,
+in all patterns. The keys on a Launchpad and in the MIDI map follow.
+
+Record them:
+press
+REC
+, then hold effects. They land in the effect lane and play back with
+the pattern.
+REC
++ hold
+C
+erases the lane as it passes.
+
+The lane's length:
+on the FX page,
+KNOB 2
+sets how many steps the lane has (1–16) and
+
+KNOB 3
+its clock (1/16, 1/8, 1/4, 1/2). At 1/4 with 16 steps the lane spans four bars and runs
+against the loop; effects are recorded on its grid (coarser). It starts again with each new pattern.
+
+Songs
+
+Patterns and song
+
+A song holds 16 patterns. Each pattern has its own kit, so rolling new sounds in one leaves the others
+alone. An empty pattern takes the kit that is playing. On the Song page, each position plays a pattern up
+to 8 times.
+
+On the Patterns page,
+KNOB 2
+sets when a pattern picked while playing takes over:
+at bar
+
+(at the next bar line) or
+at once
+(on the next step, the tracks run on where they are). The choice
+is kept in the settings.
+
+Saving
+
+PlayLoop saves by itself: 4 seconds after your last change, the song goes to the autosave and comes back
+at the next power-on. This works while playing too, without a click. The library keeps 16 more songs.
+
+Connect
+
+USB
+
+The FM-1 is a USB audio and MIDI device for Mac, PC, iPhone and iPad. It sends MIDI clock with start
+and stop.
+Setup › USB out
+sets where the sound goes:
+
+BOTH
+Speaker, headphones and USB.
+
+ONLY
+Silent on the device while a computer records.
+
+STEMS
+Six channels to the computer: K S H P and the mix. The four tracks are taken before the mix bus: they carry the note effects (PITCH, HALF, FM, morph), not the bus effects and reverb, which are in the mix.
+
+GRID
+A controller on the FM-1's USB port plays along.
+
+DRUM
+A pad controller plays the tracks.
+
+In
+ONLY
+and
+STEMS
+,
+MASTER
+turns only the speaker and headphones: the computer records the full mix whatever the knob says.
+
+Controllers
+
+Launchpad
+Mini MK3, Pro MK3 or X, from 2.8.1 also the older Mini (MK1) and S, and
+monome grid
+(64 or 128), in
+GRID
+: steps on
+top, punch-ins below them; track select, mute and the four drum pads (K S over H P, played live, recorded with
+
+REC
+) beside the steps; the 16 patterns bottom right, in orange against the yellow punch-ins: tap
+one to play it next (at the bar line, it blinks until then; at once when stopped). Morph in the right column.
+Hold a track pad and tap a step: the track ends there. Top row: play, REC, the arrows
+left
+and
+
+right
+(blue) undo and redo as the FM-1's UNDO,
+Drums
+(red) rolls the whole kit wide as holding
+
+ENV
+on SOUND,
+Keys
+(orange) rolls the whole pattern with its kit as holding
+ARP
+
+on RANDOM. On a monome 128 the right half's first six pads: play, REC, pattern dice, kit dice, undo, redo.
+SMC-PAD
+: punch-ins in
+GRID
+, the four
+middle pads play K S H P in
+DRUM
+; press both lower corner pads to switch. GRID and DRUM
+reset at power-on. The older Launchpads light in red, green and amber only: green stands for white (playhead, held pads) and for blue (morph, undo).
+
+Connecting them.
+The FM-1 can't power its USB port or negotiate USB-C roles, so some hubs never wake
+up, even with their own power supply. If Setup says "nothing on port", skip the hub: use a USB-C OTG adapter
+with a charging input, plug in a charger, and connect the Launchpad with a USB-A cable.
+
+OTG adapter
+The simplest way for one controller. It has a USB-C plug, a USB-A socket, and a socket for a charger.
+
+With a hub
+Hubs with USB-A sockets probably work better than hubs with only USB-C sockets. Successfully tested with generic 5in1 USB-C hubs providing USB-A ports + iPad charger in the hub's charging (PD) socket. The hub needs its own power supply. Even then, some hubs stay off: they wait for power from the computer's cable, and the FM-1 sends none.
+
+Hub stays silent
+Put a USB-C power/data splitter between the FM-1 and the hub: power comes from a charger, data from the FM-1. With the splitter, leave the hub's own charging (PD) socket empty.
+
+No connection?
+The line at the bottom of Setup says what the port sees:
+
+nothing on port
+No data line reaches the FM-1. Use the OTG adapter without the hub, as above. With a Y cable, the charger's data contacts can also block the line: use another charger or a USB data blocker on the charger's plug.
+
+hub, no MIDI dev
+The hub works, but no controller answers on it: try another of its sockets, USB-A first.
+
+Sync
+
+OFF
+No clock pulse; the headphones play normal stereo.
+
+MIDI IN
+Follow a clock over USB or the 3.5 mm MIDI IN jack: start, stop and tempo come from outside. A song loaded (or PLAY pressed) while the clock runs starts on its next bar.
+
+PULSE
+Pocket Operator or Volca clock on the left channel, only while headphones are in. The drums then play on the right only, so headphones sound lopsided and scratchy. Sound smashed with headphones? Set Sync to
+OFF
+.
+
+BT OUT
+
+BT IN
+Bluetooth build: lead or follow another FM-1.
+
+LINK AP
+Ableton Link (from 2.6.1) over the FM-1's own Wi-Fi. Its name and password show under the knob: join it with the iPad or computer, and the FM-1 is in the Link session (tempo, beat, start and stop).
+
+LINK WIFI
+Ableton Link on your own Wi-Fi. Set it up once on this page: connect,
+WIFI
+in the bar,
+SCAN
+, pick your network from the list (Other network... for a hidden one), its password,
+JOIN
+. The FM-1 keeps it and joins it whenever Sync is LINK WIFI.
+
+Notes in
+
+A drum pad (Roland SPD, a drum module) on the MIDI IN jack, or a computer over USB, plays K S H P with
+velocity; with
+REC
+on, the hits are recorded. Channel: the
+MIDI
+page
+(
+GLO
+three times), KNOB 1 (
+OFF
+, 1–16; default 10). General MIDI drums go where they belong: 36 kick, 38/40 snare,
+37 rim, 39 clap, 42/44/46 hats, 49 crash (H), toms on P. Any other note: note mod 16, in the order
+K1–K4, S1–S4, H1–H4, P1–P4. The page shows the last note and where it went. A DIN pad needs a DIN-to-3.5 mm
+MIDI adapter (the same as for clock).
+
+Notes out
+
+The FM-1 sends the notes it plays over USB, to layer other synths and drum machines:
+MIDI
+page,
+KNOB 2.
+CH 1-4
+: each track on its own channel (K 1, S 2, H 3, P 4) with its
+note (C4 = 60 plus the step's pitch);
+GM 10
+: drum notes on channel 10 (36 kick, 38 snare,
+42 hat, 39 P). Velocity follows the step's volume, the note's length its decay. Not while a grid is on the
+USB port; the clock comes along as before.
+
+MIDI map
+
+Any MIDI controller, a DAW or the MIDI IN jack can do what the Launchpad does:
+MIDI
+
+page, KNOB 3 to pick the map's channel (off by default). On that channel:
+
+Notes
+
+0–15
+Steps 1–16 of the picked track: set or clear.
+
+16–19
+Pick track K, S, H, P.
+
+20–23
+Mute K, S, H, P.
+
+24–27
+Play K, S, H, P (velocity counts; with REC on, recorded).
+
+32–47
+Punch-ins 1–16, held as long as the key.
+
+48–63
+Patterns 1–16 (at the bar line while playing).
+
+64–69
+Play / stop, REC, undo, redo, roll the kit, roll the pattern.
+
+CCs
+
+1
+ALGORITHM: the morph, or the effect put on the knob.
+
+2
+The held punch-in's amount (none held: the one picked on the FX page). It stays.
+
+20–23
+Length of K, S, H, P (1–16 steps).
+
+102–107
+As notes 64–69, for buttons that send CCs (64 and up is a press).
+
+The map comes first on its channel: notes in on the same channel do nothing. A controller on the FM-1's
+own USB port works in
+DRUM
+mode (the port hosts it).
+
+Mirror
+
+This page,
+perplexon.github.io/playloop-fm
+, shows the FM-1's screen big, on an iPad, phone or computer, over the USB cable. On iPad and
+iPhone open it in the
+MIDIWeb Browser
+app; on a computer use Chrome or Edge. Plug in the FM-1, press
+
+Connect
+and allow MIDI with SysEx. The mirrored screen is a touchscreen: touch a cell to press its
+key: a step, a punch-in, a pattern, a page on the page map, a piano key on the keyboard. On TRACKS a track's quarter
+picks it and the small steps of the one picked set where it ends; on MIX the rail held is that track's mix; on the LFO
+page a row picks it, a tab its track, ALL the tab shown again; on help a finger closes it. MIX's rows, SETUP and
+SYNTH are knobs only. Slide up or down on a held punch-in to set its amount. In full screen the bar goes away; tap beside the picture to bring it back.
+
+Library:
+in the bar,
+LIBRARY
+then
+SAVE KIT
+saves the kit of the pattern on screen (all 16 sounds and
+their tune, decay, tone and morph target) as a file on your computer or iPad.
+LOAD KIT
+puts a saved kit into
+the pattern on screen; its notes stay, and
+UNDO
+on the FM-1 brings back the kit it had. Share kit
+files with other PlayLoop FM users.
+SAVE SONG
+saves the song you are working on as a file (.plsong);
+LOAD SONG
+
+sends one back. The FM-1 asks first (
+ENV
+: load it, any other key: keep yours), as your unsaved work
+goes;
+SAVE
+on the FM-1 then puts the loaded song in the library. Songs from older PlayLoop FM versions load as they always did.
+
+Backup:
+
+BACKUP
+then
+BACKUP ALL
+saves all 16 library
+songs and your user sounds and settings as one zip.
+RESTORE
+puts a backup back (the zip, or its files
+if your computer unpacked it): the FM-1 asks once, then all 16 places become the backup's, an empty one
+emptied too.
+
+WAV:
+
+WAV
+in the bar takes the song from the FM-1 and plays it here, with PlayLoop's own sound
+engine, faster than real time. If the song has a song chain, choose
+PATTERNS
+or
+SONG
+.
+PATTERNS gives each pattern in use as its own WAV, exactly one loop long and seamless: the start already
+holds the reverb and echo of the loop before, so it loops cleanly in a sampler or DAW (several come as a zip).
+SONG gives the chain once through from its first step, with 5 seconds after it to ring out. 44.1 kHz, 24 bit,
+the mutes as on the FM-1. What is saved is in it: notes, kits, mix, recorded punch-ins, LFOs. What your hands
+do live (a held punch-in, a knob turned while it plays) is not, and evolve stays off.
+
+Rescue
+
+Hold
+OCT−
+and
+OCT+
+for 5 seconds while powering on: update mode. The FM-1 also goes
+there by itself after two failed starts. From there you can install PlayLoop FM again, another firmware, or
+M-VAVE's original.
+
+PlayLoop by Perplex On. Built on Felucca by Leo Kuroshita, Hügelton Instruments. Font Roobert by Panic,
+CC BY 4.0. Free software under GPL-3.0.
+
+perplexon.github.io/playloop-fm
+
+PDF
+
+NETWORK
+Press SCAN
+
+NAME
+
+PASSWORD

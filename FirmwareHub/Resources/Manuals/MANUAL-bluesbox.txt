@@ -1,0 +1,157 @@
+Source: https://provostprovost.github.io/blues/
+Firmware: Blues Box (bluesbox)
+Licence: GPL-3.0
+
+Blues Box — Web Installer for M-VAVE FM-1
+
+Blues Box
+v2.4.2
+
+12-Bar Blues Backing Band & Lead Synth Firmware for M-VAVE FM-1
+
+Before you flash:
+Use
+Chrome, Edge, or Opera
+on desktop (WebMIDI with SysEx is required; Safari/Firefox do not support WebMIDI). Connect your
+M-VAVE FM-1
+with a USB-C data cable and power it on. Back up any stock patterns you want to keep first.
+
+Disclaimer:
+Flashing custom firmware is at your own risk. This software is provided as-is without warranty, and the author is not responsible if flashing or using it damages or bricks your device.
+
+Connect & Install Blues Box v2.4.2
+
+▶ Play in Browser
+
+Use Custom .fwsc
+
+Package:
+bluesbox.fwsc
+(v2.4.2, FM-1)
+
+Ready. Plug in your FM-1 and click Install.
+
+Boot Splash & 4 Screens on the FM-1
+
+Press
+PLAY/STOP
+to start the band (starts with a style-matched
+Lead-In Intro
+and
+Alto Sax + Legato + Easy Lead
+on Preset 1; watch the
+8-bit 3-piece band & Tweed amp
+animate in time with the groove!).
+
+Turn
+SELECT
+for 19 grooves,
+KNOB1
+for tempo,
+ALGORITHM
+for 18 keyboard tones, and
+PRESETS
+for 25 lead voices.
+
+Intros & Outros:
+When stopped, press
+REC
+to cycle 7 Lead-In Intros (
+AUTO
+default,
+1B V7
+,
+2B TURN
+,
+2B FUNK
+,
+4B BAND
+,
+1B CLICK
+,
+OFF
+) and
+EDIT
+to cycle 5 Outros (
+SLIDE
+,
+V-bV-IV
+,
+IV-I TRN
+,
+1B QUICK
+,
+STINGER
+). While playing, press
+REC
+or
+EDIT
+anytime to trigger the Outro on the
+next measure
+.
+
+Press
+HOME
+to cycle:
+Lead Sheet
+→
+Band Mixer
+→
+Band Style
+(
+[GLO]+K3/K4
+: Intro/Outro) →
+Band Feel
+.
+
+Band Heat Escalation (1–5):
+Press
+FX
+(or turn
+KNOB2
+on the Lead Sheet; hold
+GLO
++
+FX
+to step down) to escalate the jam from
+1: SIMMER
+(sparse & quiet) to
+5: SMOKIN'
+(full band, hot volume, Beat-4 drum fills). Stage footlights, note bursts, and Tweed amp chord flashes shift
+Blue → Green → Yellow → Orange → Red
+.
+
+M-VAVE Chocolate MIDI Footswitch:
+Plug-and-play via USB or 3.5mm TRS MIDI IN (
+PC 0–3
+,
+CC 80–83
+,
+CC 20–23
+, or
+Note 60/62/64/65
+):
+Sw A
+= Start / Next-Bar Outro,
+Sw B
+= Cycle Intro / Vamp Toggle (
+i7/iv7
+or
+I7/IV7
+),
+Sw C
+= Band Heat Down (
+5→1
+),
+Sw D
+= Band Heat Up (
+1→5
+).
+
+Recovery:
+Hold
+OCT-
+while powering on to enter USB Rescue Mode anytime.
+
+Full manual & source code:
+github.com/provostprovost/blues

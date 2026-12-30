@@ -1,0 +1,103 @@
+Source: https://zodiac.stephen8n.com/controls/
+Firmware: Zodiac (zodiac)
+Licence: GPL-3.0
+
+Zodiac: the controls
+
+ZODIAC
+by CU_STE
+
+AISLING
+FM-1
+AISLING on the M-VAVE FM-1
+SMK-37
+AISLING on the M-VAVE SMK-37 Elite
+VOXBOX
+A touch screen beside the FM-1, a kit
+FX-1
+SESH
+GNOMES
+OTHERS
+LO-FM
+A lofi record player for the FM-1
+ZODIAC
+Twelve signs that play themselves, for the FM-1
+DROVER
+A generative sequencer, for VIBE FM
+
+Install
+in the browser
+controls
+source
+theme
+
+zodiac · the controls · 1.0.0
+by CU_STE ·
+www.stephen8n.com
+
+Every knob and button.
+
+To begin you need three: OCT− stops the music and starts it again, MASTER is the volume, and ALGORITHM turns through the tips on the FM-1's own screen. The rest is below.
+
+your FM-1:
+Black
+Orange
+
+The drawing is wide: slide it sideways.
+
+the knobs and buttons
+
+MASTER
+the volume
+
+SELECT
+turns the wheel of the twelve signs; rest on one and it opens
+
+PRESETS
+straight to the next sign, or the one before
+
+ALGORITHM
+the tips: how to use it, a page a click
+
+OCT−
+stops the music, and starts it where it stopped
+
+OCT+
+keeps the four knobs K1 to K4 for next time
+
+K1
+low pass: turn up to close the piece down to a rumble
+
+K2
+high pass: turn up to thin it to a whisper
+
+K3
+echo: a dub echo that feeds on itself
+
+K4
+reverb: a great hall
+
+FX to REC
+the twelve signs, Aries to Pisces, a button each; the playing sign's button is lit
+
+the lower buttons
+
+The bottom left button makes the sign answer: the ram bleats, the lion roars, the water pours.
+
+Every other one is an effect for as long as you hold it, and you can hold several. Let go and the piece is as it was.
+
+Try this: hold Tape stop (count nine along the bottom edge), choose another sign, and let go. The new piece winds up to speed.
+
+by itself
+
+Each piece composes itself as it plays, so it never repeats. After 30 minutes of playing, the next sign takes over: like the 30 degrees each has in the sky. Left alone, it goes round all twelve in six hours.
+
+from outside
+
+The FM-1 also listens to MIDI, by its USB cable or its MIDI socket. Any note makes the sign answer, as the bottom left button does. Program change 0 to 11 chooses the sign, Aries to Pisces.
+
+Zodiac is free software under the GNU General Public License, version 3. Source:
+github.com/stephencummins/fm1-zodiac
+.
+
+Not made by or connected with M-VAVE.

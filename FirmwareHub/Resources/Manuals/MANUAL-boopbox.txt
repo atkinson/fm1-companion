@@ -1,0 +1,199 @@
+Source: https://github.com/Josh-McFarlin/boopbox/blob/main/docs/boopbox-cheat-sheet.pdf
+Firmware: BoopBox (boopbox)
+Licence: GPL-3.0
+
+BoopBox 1.9.10 · cheat sheet
+M-VAVE FM-1 ﬁrmware
+Every button, layer and combination on one page
+Layers
+Hold + Keys KNOB 1 KNOB 2 KNOB 3 KNOB 4 Other
+FX punch-in eﬀects: 16 white keys, 11 black keys master FILTER DUST DUCK track
+FILTER
++ HOME: lock
+EDIT erase sound / note · black key: drum MUTE mode (white keys mute /
+unmute)
+SHIFT LENGTH ×2 / ½ TRANSPOSE — OCT− undo · OCT+ redo
+ARP note repeat RATE — — — OCT− / OCT+: ghost / hard (drums)
+SEQ steps · black keys 1–4: page SOUND / NOTE DIV SWING LENGTH OCT− / OCT+: page
+SEQ + step more steps drums: which sound ·
+synths: NOTE
+drums: LEVEL ·
+synths: VEL
+RATCHET NUDGE PRESETS lock · ALGORITHM lock parameter · OCT+ ﬁll condition · OCT−
+clear nudge, locks, condition
+SEL key of the song CHORD SCALE KEYS TRANSPOSE —
+GLO 1–4 mute · 5–8 solo (the bank shown: 1–4 or 5–8) · 9 ﬁll · 10 ﬁll bar · 16
+tap tempo · F#3 MIDI LEARN
+level 1 / 5 level 2 / 6 level 3 / 7 level 4 / 8 SELECT: tempo
+SAVE 1–4 play A–D (several: chain) · 5–8 save A–D · 13 loop / song · 14 SONG
+REC · 16 song screen
+— — — — —
+any layer +
+HOME
+lock it open any other button unlocks
+Buttons alone
+Do Result
+PLAY start / stop
+REC record / arm / close a free
+take
+hold REC ~2 s clear the selected track
+tap HOME TRACKS · on TRACKS:
+visualiser
+hold HOME menu
+tap SAVE SAVE pages (USER,
+SECTION, TOOLS, CLEAR) ·
+on SONG: save the song
+tap ENV, LFO, FX, SEL,
+EDIT, ARP, SEQ, GLO
+their ﬁrst page (again: next
+page)
+tap SEQ, then turn
+SELECT
+PATTERNS, CHAIN, SCENES,
+SONG (the SEQ pages after
+PLAY)
+white keys 1–8, on
+PATTERNS, CHAIN,
+SCENES
+the patterns of the track
+(CHAIN: into the chain)
+white keys 9–16, on
+SCENES
+launch scenes 1–8
+tap SEQ / EDIT, drum
+track
+DRUMS grid (again: TIMING,
+PLAY, PATTERNS, CHAIN,
+SCENES) / kit (again: sound)
+OCT− / OCT+ octave (both: 0) · drums:
+ghost / hard while held
+ALGORITHM track (1–8)
+PRESETS sound · drum kit
+SELECT tempo · pages · visualiser
+style · menu section
+Chord mode (CHORD on)
+Hold + white key
+nothing the chord of the scale on
+that key (C4 = I)
+F# major ↔ minor
+G# + 7th
+A# sus4
+C# + 9th
+D# inversion
+Power-on and special
+Do Result
+OCT− held at power-on USB rescue
+OCT− + OCT+ held at
+power-on
+hardware calibration
+OCT− + OCT+ held 5 s,
+stopped
+update mode (UBOOT)
+EDIT + OCT− / OCT+ undo / redo
+GO values (LOAD,
+SAVE, ERASE, NEW,
+CLRSQ, INIT, SONG)
+one click arms (TURN
+AGAIN: …). A second click
+within ~1.5 s acts
+SAVE + key 5–8 on a
+used section
+press again within 3 s
+SONG screen: REC on a
+used section · OCT+
+press again within 3 s
+Where is…?
+Looking for It is
+tempo SELECT on TRACKS · GLO +
+key 16 (tap) · GLO →
+GLOBAL → BPM
+Looking for It is
+swing TRACKS KNOB 1 (global) ·
+SEQ + KNOB 3 (track) · GLO
+→ GLOBAL
+metronome GLO → GLOBAL → CLICK
+the level / pan of a
+track
+TRACKS KNOB 2 / KNOB 4 ·
+GLO + KNOB 1–4
+the drum kit PRESETS on the drum track ·
+DRUMS kit page KNOB 1
+the drum level / reverb DRUMS kit page KNOB 2 / 3 ·
+GLO → DRUMS
+the drum delay (2.5) GLO → DRUMS → DLY (KNOB
+4)
+the ﬁlter of a track FX + KNOB 4 · FX → FILTER
+delay time FX → DLY → TIME
+chords SEL + KNOB 1 · SEL page
+STRUM, VLEAD SEL 2
+your sections A–D SAVE + keys 1–4 (play) / 5–8
+(save) · SAVE → SECTION
+(LOAD, SAVE, ERASE)
+your sounds SAVE → USER · PRESETS: the
+sound browser (USER, at the
+end)
+the MIDI pages hold HOME → SEQ → MIDI
+SETTINGS, OCT+
+the clock that BoopBox
+follows
+SYSTEM → SYNC
+the MIDI channel of
+each track
+MIDI (CH1–CH4) · MIDI 2
+(CH5–CH8)
+the clock out, the
+punch-ins over MIDI,
+the drum map
+MIDI 4 (CLOCK, FX CH, DR
+MAP, REMOTE)
+MIDI in / out, the other
+channels, the bend
+MIDI 3 (IN OTHER OUT
+BEND)
+Looking for It is
+a vinyl / tape / rain bed
+under the mix
+GLO → TEXTURE (2.6)
+MIDI LEARN GLO + F#3 · forget: hold
+HOME → SYSTEM → MIDI
+LEARN CLEAR
+the eﬀect of a track
+(INSERT)
+FX → INSERT (its MIX on FX
+→ FILTER)
+tempo-synced
+envelope / LFO
+ENV DEST → ESYNC · LFO →
+LFO 2 → SYNC
+ANALOG band-pass /
+high-pass
+EDIT → FILTER → TYPE
+the length of a note in
+steps
+SEQ → NOTES page, KNOB 3
+on the note (LEN)
+delete a note SEQ + its step · NOTES:
+EDIT (tap) or LEN to 0
+drum mutes EDIT + a black key, then the
+keys of the sounds
+a beat from the keys drum track: SEQ → PLAY
+page, hold white keys
+patterns, chain, scenes tap SEQ, then turn SELECT
+past PLAY
+the key and chords of
+the song
+SEL → HARMONY · the
+CHORDS screen
+synth ↔ drum track SAVE → TOOLS → KIND ·
+KNOB 1 in the sound
+browser
+clear the whole song SAVE → CLEAR → SONG
+key velocity,
+aftertouch, USB HOST
+hold HOME → KEYS
+lights, colours, USB
+audio level
+hold HOME (menu)
+the version hold HOME → SYSTEM →
+ABOUT
+The full guide: GUIDE.md · github.com/Josh-McFarlin/boopbox BoopBox is free software (GPL-3.0), based on SLOOP by isod89 and Felucca by Hügelton Instruments. M-VAVE and FM-1 are trademarks of their owners.

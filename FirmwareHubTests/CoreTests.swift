@@ -1319,4 +1319,18 @@ final class ManualCacheTests: XCTestCase {
         XCTAssertEqual(raw.host, "raw.githubusercontent.com")
         XCTAssertEqual(raw.path, "/maker/repo/main/docs/GUIDE.md")
     }
+
+    func testBundledMakerGuideIsReadableOffline() throws {
+        let catalogue = try CatalogueLoader.load()
+        let firmware = try XCTUnwrap(catalogue.firmwares.first(where: { $0.id == "bubba" }))
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("FM1BundledManual-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let cache = ManualCache(directory: directory)
+        let text = try XCTUnwrap(cache.cachedText(for: firmware))
+        XCTAssertTrue(text.contains("Source: https://erbubar23.github.io/bubba-machine/"))
+        XCTAssertTrue(text.localizedCaseInsensitiveContains("Bubba"))
+        XCTAssertEqual(cache.state(for: firmware), .cached)
+    }
 }

@@ -1,0 +1,204 @@
+Source: https://delirioux.github.io/sill/cheatsheet/
+Firmware: Sill (sill)
+Licence: GPL-3.0
+
+Sill cheat sheet
+
+Sill
+
+FM-1 · 1.2.1
+
+90s eurodance, pickled in 1995. Press PLAY: it writes the song, you break it down.
+
+The basics
+
+▶
+Start · stop
+– with the intro (ARC on)
+
+SELECT
+The
+tempo
+·
+MASTER
+: the volume
+
+PRESETS
+Another
+style
+, on the next bar line
+
+ALGO
+ALGORITHM
+: another
+song
+in the same style, on the next bar
+– new chords, bass line, hook and sounds
+
+1–4
+The four cards on the screen, on every page
+
+HOME
+Back to PLAY
+
+Play it live
+
+●
+BREAK
+: the stabs alone for three bars, a roll, the chorus back
+
+●
+hold
+The break goes on until you let go
+
+SEQ
+KEY UP
+: a semitone up from the next bar · again +2, +3, then home
+
+KEYS
+Play the hook
+, as you press them
+– they only ever play music
+
+OCT−
+OCT+
+The keys’ octave
+
+PLAY’s four knobs
+
+1
+LIFT
+: the filter on the stabs
+(and the hook in some styles)
+
+2
+PUMP
+: how deep the mix ducks on each kick
+
+3
+VOX
+: the choir OFF, in the CHORUS, or ALL the song
+
+4
+ENERGY
+: sixteenth hats, pickup kicks, extra stabs
+
+The ten styles
+
+CLUB
+EUROSTOMP · VIKING · BUBBLEGUM · HEARTACHE · RAVE
+
+RADIO
+SKANK · PIANOHOUSE · PARTY · BALLAD · ITALO
+
+Sound
+
+FX
+SOUND
+: STABS · BASS · HOOK
+(sixteen each)
+· DRUMS
+(EURO, SESSION, MACHINE)
+
+FX
+× 2
+TONE
+: RESO · DRIVE · DETUNE · CRUSH
+
+LFO
+VOX
+: VOWELS · SHIFT · CHOIR
+(OH, AH, MIX)
+· GLIDE
+
+EDIT
+DRUMS
+: KIT · KICK
+(PUNCH, ROUND; tuned to each chord)
+· CLAP
+(CLAP, SNARE, BOTH)
+· CRASH
+
+GLO
+MIX
+: STABS · BASS · HOOK · DRUMS
+
+GLO
+× 2
+SPACE
+: REVERB · DELAY · TIME · WIDTH
+
+The music
+
+SCL
+KEY
+: KEY · SCALE · CHORDS
+(twelve loops)
+· BARS
+a chord
+
+ARP
+GROOVE
+: SWING · HATS · BASS
+(OFFBEAT, OCTAVE, ROLLING, REGGAE, LONG, BOUNCE)
+· FILLS
+
+ENV
+ARC
+, the song’s form: ARC
+(ON: then the next song; LOOP: the same again)
+· VERSE · CHORUS · KEY UP
+for the last chorus
+
+FORM
+Intro › verse › pre › chorus › break › chorus
+
+ENV
+× 2
+HOOK
+: SPEED
+(SLOW, MID, FAST, PAD)
+· RANGE · GATE · REPEAT
+
+Keep and connect
+
+SAVE
+SETS
+, eight: KNOB 1 picks ·
+LOAD
+and
+STORE
+: turned right ·
+CLEAR
+: turned right three times
+
+HOME
+hold
+MENU
+: COLOR · LOOK ·
+SNAP
+
+(the keys onto the scale)
+·
+GLUE
+
+(the mix's compressor)
+
+– and the CPU load
+
+MIDI CH
+Stabs
+1
+· bass
+2
+· hook
+3
+· drums
+10
+
+– the choir is not sent
+
+SAVING
+By itself, while stopped
+
+× 2: press the button again for its second page. Every detail: the manual in the repository.

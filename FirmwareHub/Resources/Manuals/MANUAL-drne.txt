@@ -1,0 +1,188 @@
+Source: https://github.com/MatejGyarfas/drone-fm1/blob/main/docs/DRONE-cheatsheet.pdf
+Firmware: DRⓄNE (drne)
+Licence: GPL-3.0
+
+DR NE D A R K  A M B I E N T  ·  C H E A T  S H E E T
+A drone synthesizer for the M-VAVE FM-1 · nine engines · four notes at once
+Version 1.2 · created by PHRAGMENTS
+P L A Y
+KEYS HOLD on: a key switches its note on, and off
+again. Four notes; a fifth shows FULL
+ARP Tap: HOLD on / off. Hold: every note ends
+PRESETS The engine. What sounds goes on in its own
+engine
+KNOB 1–4 The four dials on the screen
+OCT− OCT+ The octave, −3 .. +3 (wakes at −1)
+MASTER The volume
+S P A C E  A N D  C O L O U R
+SELECT SPACE: reverb off, 1.5 s .. 60 min, for ever
+FX Tap: FREEZE, the tail stays as it is
+ALGORITHM DOOM: folds and frays the sound
+FX + ALGORITHM CHORALE: sympathetic strings in the key of
+the lowest note
+P A G E S
+EDIT MORE: KNOB 1 the engine's extra setting · KNOB
+2 DRIFT (everything wanders) · KNOB 3 ABYSS
+(grit and rumble below) · KNOB 4 SIZE (the
+room). SELECT = ATTACK, ALGORITHM =
+RELEASE
+ENV Second page: CHOIR, LYR, NTRON, FLUCTUS,
+GRANUM
+LFO LYR: TUNE · NTRON: SYNC, PWM, SPEED
+GLO GLOBAL: MIDI channel, sync, tempo, click;
+PRESETS there = LIGHTS, the backlight
+HOME Back to the first page
+S A V E
+SAVE held ½ s Saves everything; the screen says SAVED.
+Nothing is saved by itself. The button is lit
+while something is unsaved
+OCT− at power-on USB rescue: no sound, only the updater
+A SWARM
+Four oscillators a note
+SPREAD
+unison,
+detune in
+Hz, chords
+WARP
+they push
+each other
+COLOR
+sine folded
+HORN
+towards low
+brass
+MORE MASS octaves and a twelfth around the
+note
+B L AYERS
+Sub, a bowed bed, air and metal
+BOW
+sine .. bass,
+celli, violins
+BED
+its level
+AIR
+pitched
+wind
+METAL
+struck
+bars, now
+and then
+MORE SUB the sine an octave below
+C RES N
+Eight modes of something that rings
+MODEL
+string,
+tube, bar,
+plate, bell,
+gong ..
+RING
+a thud ..
+minutes
+DUST
+noise ..
+strikes
+BRIGHT
+the high
+modes
+MORE SUB a sine an octave below
+D CH IR
+Many voices on every harmonic. Chords are
+darker than single notes
+VOWEL
+U O A E I
+CHOIR
+a few .. a
+hall full
+SWELL
+sections
+come and
+go
+MOVE
+vowels
+wander
+MORE THROAT giants .. children · ENV
+HARMONY three more sections · GHOST falsetto
+above
+E LŸR
+Eight voices on the white keys, two delays
+SHARP
+triangle ..
+square
+FM
+voices push
+each other
+TIME
+the delay
+FEEDBK
+to self-
+sustain
+MORE SOURCE · ALGORITHM DRIVE · ENV MIX
+RATE DEPTH DIST · LFO TUNE: KNOB 4 the
+voice, KNOB 1 semitones, KNOB 2 fine · SAVE
+tap: next tuning · SAVE + white key: store it
+F NTR N
+Two oscillators, a filter, an overdrive
+SHAPE
+sine .. pulse
+DETUNE
+to 4 Hz
+CUTOFF
+30 Hz .. 10
+kHz
+RESO
+nearly
+sings
+MORE OSC 2 its interval · ALGORITHM DRIVE ·
+ENV MODE PULSE DEPTH NOISE · LFO SYNC
+PWM SPEED
+G BJECT
+Bodies rubbed, bowed and scraped
+BODY
+gong,
+cymbal,
+bowl,
+water, wire
+EXCITE
+rub, bow,
+scrape
+PRESS
+light .. hard
+DAMP
+how long it
+rings
+MORE SCALE its size · ATTACK and RELEASE:
+how the hand comes and damps
+H FLUCTUS
+Three layers on one pitch, always moving
+CHOIR
+three saws
+PARTIAL
+eight
+harmonics
+BREATH
+noise in
+resonators
+MOTION
+how far all
+wanders
+MORE TIMBRE · ENV DETUNE STRETCH GLASS
+TIDE
+I GRANUM
+Grains cut live from the other engines
+GRAIN
+10 ms .. 1 s
+DENSITY
+1.5 .. 96 a
+second
+SPRAY
+scatter
+SCALE
+octaves,
+fifths, Hijaz
+MORE SOURCE engines / its own tone · ENV
+SCAN REVERSE SHAPE LOCK
+g i t h u b.c o m / M a t e j Gya r f a s /d ro n e - f m 1  ·  G P L - 3 .0  ·  n o  s a m p l es ,  eve r y t h i n g  i s  m a d e  i n  c o d e T h e  re d  s t r i p e  by  t h e  n a m e  b rea t h es  w h i l e  t h a t  e n g i n e  s o u n d s
+O
+O
+O O
+O

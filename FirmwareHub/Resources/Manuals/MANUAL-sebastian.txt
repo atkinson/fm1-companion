@@ -1,0 +1,190 @@
+Source: https://choom-engineering.github.io/JFM-SEBASTIAN/cheat/
+Firmware: SEBASTIAN (sebastian)
+Licence: MIT
+
+SEBASTIAN for the M-VAVE FM-1 — cheat sheet
+
+SEBASTIAN
+
+Bradbury Apartments Instruments · binaural hybrid polysynth for the M-VAVE FM-1 · cheat sheet
+
+The panel
+
+HOME
+
+SEL
+
+EDIT
+pages PERF, OSC, FILT
+
+ENV
+
+LFO
+
+GLO
+
+FX
+pages ENV, LFO, VOICE, FX — the page's own button again: its next row
+
+K1 – K4
+the four settings of the row on screen (turn fast to go further)
+
+SELECT
+the row
+
+ALGORITHM
+DDS 1's wave, from any page
+
+PRESET
+the sound: F01–F20 factory, U01–U64 yours
+
+SAVE
+PRESET picks a user slot,
+SAVE
+again writes it; a page button cancels
+
+OCT-
+
+OCT+
+the keys' octave, −2 … +2
+
+MASTER
+volume
+
+keys
+velocity; press harder on a held key for vibrato
+
+Pages ·
+K1 · K2 · K3 · K4
+
+PERF
+cutoff · reso · env amt · super detune / binaural detune · drift · chorus · delay mix / VCA attack · release · LFO 1 rate · → filter /
+chord · strum · binaural
+
+OSC
+DDS 1 wave · morph · octave · level / super · detune · mix · ring / DDS 2 shape · octave · coarse · fine / PW · sync · level · x-mod / env 1 → DDS 2
+
+FILT
+HPF · cutoff · reso · env amt / key track · saturation · velocity
+
+ENV
+ENV 1 (filter) ADSR / ENV 2 (amp) ADSR / velocity → filter, → amp
+
+LFO
+LFO 1 rate · shape · → pitch · → filter / delay · fade · → PW · key sync / LFO 2 rate · shape · → DDS 1 · → morph / → PW
+
+VOICE
+binaural · detune · filter offset · LFO phase / mode · unison detune · glide · drift / bend · theme · CPU
+
+FX
+drive · chorus · delay mix · volume / delay time · feedback · tone · ping-pong
+
+ARP
+arp · mode · rate · octaves / gate · tempo · sync / seq length · rate · gate · swing / chord
+
+The voice
+
+Binaural
+on: 6 voices, each played by two engines, one per ear, a little apart in pitch, filter and LFO. Off: 12 voices.
+
+DDS 1
+: 16 band-limited wavetables, morph to the next;
+Super
+: 7 detuned copies.
+
+DDS 2
+: saw, pulse (PWM), triangle, noise; hard sync to DDS 1, cross and ring modulation.
+
+Filters
+: 12 dB high-pass, 24 dB ladder with saturation.
+
+Mode
+: POLY, MONO (legato), UNI 2 / 4 / 6.
+
+Effects
+: drive, chorus I / II / I+II, stereo or ping-pong delay to 600 ms.
+
+Chords ·
+each sound its own
+
+Row
+CHORD
+(PERF or ARP): one key plays the chord, transposed.
+STRUM
+spreads its notes, 0–100 ms.
+
+OCT · 5TH · OCT+5 · SUS2 · SUS4 · MAJ · MIN · MAJ7 · MIN7 · MIN9 · ADD9 ·
+VANGELIS
+(1 5 9 10 12) ·
+VANGEL 2
+(1 5 8 10 13) · USER
+
+Your own
+:
+REC
+on a CHORD row, play up to six notes, release — kept from its lowest note as USER.
+SAVE
+keeps it with the sound.
+
+The arpeggiator arpeggiates the chord; a one-note sequence step plays it.
+
+Arpeggiator · sequencer
+
+ARP
+arpeggiator on / off, and its page. UP · DOWN · UP-DN · RANDOM · ORDER, 1/4 … 1/32, 1–4 octaves. A sound may bring its own (RBATTY, TYRELL, KOWALSKI).
+
+SEQ
+the sequencer's row;
+SEQ
+again: step recording — a note or chord per step, release to go on,
+PLAY
+= rest,
+SEQ
+= done
+
+PLAY
+sequence play / stop; a key transposes it while it plays; the step lights on the white keys
+
+PLAY
+held
+HOLD
+: notes, or the arpeggio, latched
+
+clock
+TEMPO 40–240 · SYNC
+AUTO
+follows MIDI clock, start and stop when it comes · INT · MIDI
+
+MIDI · system
+
+in
+USB, TRS, Bluetooth, every channel (OMNI) or one: VOICE › SYSTEM › MIDI IN. Notes, bend, mod wheel (vibrato), sustain, all notes off, clock, start / stop
+
+out
+the keys, over USB and Bluetooth
+
+REC
+held 1 s
+Bluetooth MIDI on / off
+
+THEME
+DARK or LIGHT (VOICE, row SYSTEM)
+
+CPU
+360 or 396 MHz, from the next start; a failed start comes back at 360
+
+footer
+octave · mode, chord, HOLD · CPU load, and
+X n
+: late audio blocks since the start (Sebastian sheds a voice at once, and gives it back when calm)
+
+battery
+top right: three bars (the last one empty in amber), a bolt when USB powers the FM-1
+
+F01 RBATTY · F02 RACHAEL · F03 GAFF · F04 PRIS · F05 TYRELL · F06 KOWALSKI · F07 CHEW · F08 BRADBURY · F09 BRASS 80 · F10 RAINFALL · F11–F19 the plugin's · F20 INIT
+
+choom-engineering.github.io/JFM-SEBASTIAN
+·
+play it in the browser
+·
+manual (FR)

@@ -1,0 +1,204 @@
+Source: https://tower0fsilence.github.io/FMtron/webapp/cheatsheet.html
+Firmware: FMTRON (fmtron)
+Licence: GPL-3.0
+
+FMtron — cheat sheet
+
+FM
+TRON
+
+CHEAT SHEET · FM-1
+
+Mellotron rompler for the FM-1 · checked against the FMtron source
+
+A Mellotron-style tape groovebox: three tape tracks and a CC0 drum kit.
+ALGORITHM picks the track, PRESETS picks the tape instrument, the keys play it — one A3 tape
+sample per instrument, pitched across the keyboard, with per-instrument tape varispeed and
+per-track tape character (FX → TAPE: SAT · WOW · FLUT · WEAR).
+
+Print
+
+DRUM TRACK (white keys 1–16):
+kick · kick 2 · snare · flam · hat · open hat ·
+snare long · rim · snare short · tom 1 · tom 2 · crash · ride · ride edge · splash · crash 2
+
+Getting around
+
+tap HOME
+Back to the TRACKS screen.
+
+turn ALGORITHM
+Pick the track: 1–3 tape instruments, 4 drums. The selected line turns ice blue (reversed).
+
+turn SELECT
+Tempo on TRACKS; on other screens, the next page.
+
+tap LFO
+LFO pages; tap again for the next page.
+
+hold FX + tap HOME
+Lock a held layer open; any other button closes it.
+
+hold HOME
+Settings menu; OCT− closes it.
+
+tap HOME + tap HOME
+On TRACKS: full-screen Mellotron animation (the visualiser); SELECT cycles its styles, HOME again closes it. This is also the boot/start animation.
+
+Playing
+
+turn PRESETS
+Change the track's tape instrument (tracks 1–3), or the drum kit on track 4 (default: TAPE).
+
+tap OCT−
+Octave down; both OCT buttons together: back to 0.
+
+hold OCT− + white key 1–16
+Drum track: ghost hit (OCT+: hard hit).
+
+hold SEL + white key 1–16
+Set the song's key for all tape tracks.
+
+hold SEL + turn KNOB 1
+One-key chords: TRIAD, 7TH, 9TH, SUS4, POWER.
+
+hold ARP + white key 1–16
+Note repeat / drum roll; KNOB 1 sets its rate.
+
+tap ARP + turn KNOB 1
+Arpeggiator mode (OFF turns it off).
+
+Sound
+
+turn KNOB 2
+On TRACKS: level of the selected track.
+
+turn KNOB 1
+On TRACKS: swing (KNOB 3 length, KNOB 4 pan).
+
+tap EDIT
+Tape pages: SET (instrument), TUNE, BITS, LOOP — then CUT,
+VARIS
+, DRV.
+
+EDIT 2 · VARIS
+Tape speed −10 % … +10 % (0 = nominal), continuous, per instrument — saved with the settings.
+
+tap ENV
+Envelope: attack, decay, sustain, release on KNOB 1–4.
+
+hold GLO + turn KNOB 1
+Level of track 1 (KNOB 2–4: tracks 2–4).
+
+GLO · TEXTURE
+Tape hiss bed: SRC OFF/TAPE (default TAPE), LEVEL (default 32), TONE, MOVE; TEXTURE 2: RATE, WHEN, DUCK. The hiss is under the tape tracks only — never on the drum track.
+
+Sequencer / patterns
+
+tap PLAY
+Start / stop all four tracks.
+
+tap REC
+Playing: record now, on top. Stopped: arm, first note starts.
+
+tap REC
+Empty song: play freely, REC on the next 1 closes the loop.
+
+hold REC
+Hold 2 seconds: clear the selected track.
+
+hold EDIT + tap OCT−
+Undo (OCT+: redo).
+
+hold SEQ + white key 1–16
+Set or clear steps 1–16.
+
+hold SEQ + turn KNOB 4
+Pattern length (KNOB 2 step size, KNOB 3 swing).
+
+hold EDIT + white key 1–16
+Erase that note or drum sound from the loop.
+
+hold GLO + white key 1–4
+Mute tracks 1–4 (keys 5–8: solo).
+
+hold GLO + white key 16
+Tap tempo.
+
+Effects
+
+hold FX + white key 1–16
+Punch-in effect while held (loops, stutter, reverse…).
+
+hold FX + black key 1–11
+More punch-ins: kills, rewind, freeze, fade out…
+
+hold FX + turn KNOB 1
+Master DJ filter (KNOB 2 dust, KNOB 3 duck).
+
+hold FX + turn KNOB 4
+Filter (HP/LP) of the selected track.
+
+tap FX
+Track sends: drive, chorus, delay, reverb.
+
+FX · TAPE page
+Tape character per track:
+SAT
+saturation ·
+WOW
+slow pitch wander ·
+FLUT
+flutter ·
+WEAR
+worn-tape dropouts, jitter and crackle — all off at 0.
+
+Saving & loading
+
+hold SAVE + white key 5–8
+Save the loop as section A–D (used: press twice).
+
+hold SAVE + white key 1–4
+Play section A–D (on the next bar if playing).
+
+tap SAVE
+On TRACKS: song screen; elsewhere: presets and section pages.
+
+Sample editor
+fmtron-editor.html
+in Chrome/Edge: Sample edit (pick, order and name your 12 tape instruments from 125, or tape your own WAVs) → Install (choose ONE rhythm section: TAPE / ETHNIC / ORCHESTRAL / FOUND / GHANA / RUSTY; Connect → Install selected over USB, from any FM-1 firmware). Download .fwsc works too.
+
+Backup & capture page
+webapp/backup/
+: download a full backup (working project, settings, sections A–D, user presets, sample slots), restore it later, and live-record the device's USB audio to WAV while an arrangement plays.
+
+Recovery
+
+hold OCT− + power on
+USB rescue mode: reinstall from the web installer.
+
+hold OCT− + hold OCT+ + power on
+Hardware calibration: teach each button and knob.
+
+Good to know
+
+Default 12:
+FLUTE, VIOLINS, CELLOS, OBOE, CLARINET, BASSOON, HORN, TRUMPET, ORGAN, HARP, TENOR SAX, PIANO — changeable in the sample editor (125 instruments in the library).
+
+Keys play the tape instrument on tracks 1–3 (one A3 sample pitched across the keyboard); on track 4 the white keys are the 16 drum sounds.
+
+The drums are 8 kHz with 0.7 s tails, a hidden low-pass and gentle bus saturation — comfortably lo-fi, hiss-free.
+
+Every function button is a layer: hold it and the keys and knobs change job.
+
+Autosave: stop and leave it 2.5 s; it comes back as you left it at power-on.
+
+A short tap of FX, SEL, EDIT, GLO, ARP, SEQ or SAVE opens its pages instead.
+
+The REC screen (REC while stopped): KNOB 1 free / tempo, KNOB 2 bars, KNOB 3 count-in.
+
+Everything is played live: there are no factory patterns.
+
+A community cheat sheet modeled on The Firmware Hub's SLOOP sheet — when in doubt, the source is right.
+FMtron is free software under the GNU GPL-3.0, based on Felucca / SLOOP by Leo Kuroshita (@kurogedelic)
+and the AC79 SDK. Samples are CC0 (VSCO 2 CE + VCSL, Versilian Studios). Unofficial firmware: install at your own risk.

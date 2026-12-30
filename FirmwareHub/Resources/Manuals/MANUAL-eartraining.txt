@@ -1,0 +1,69 @@
+Source: https://saeen007.github.io/EAR-Training/cheatsheet.pdf
+Firmware: EAR-Training (eartraining)
+Licence: GPL-3.0
+
+EAR TRAININGCheat sheet · learn synthesis by ear on the MVAVE FM1 V1.0.0
+A ROUND
+ ALGORITHM picks a lesson, PRESETS a sound,
+PLAY starts it.
+ The target plays once. SEL switches target ↔
+yours. Play the keys to compare.
+ KNOB 14 change your sound (only this lesson's
+controls).
+ Hold SAVE to check. Not right? It shows how
+many controls match.
+ Stuck: REC for a hint (up to three, each stronger).
+ Matched: stars, then the next sound loads by
+itself. PLAY = now, SEL = stay.
+STARS
+★★★ 12 tries, no hints
+★★☆ up to 4 tries, 1 hint
+★☆☆ anything else; your best result is
+kept
+Compare on the same key. A pitch target can be
+an octave or a fifth away from the key you press.
+Headphones help with the subtle lessons.
+CONTROLS
+SEL Target ↔ yours; stops the
+phrase
+SAVE (hold) Check your match
+REC Hint 1  2  3
+KNOB 14 The 4 controls at the bottom
+of the screen
+SELECT Next page in the group
+EDIT Oscillators; again for filters
+ENV · LFO · FX Envelopes · LFOs and mod
+matrix · effects
+PLAY/STOP Loop or stop the test phrase
+SEQ Phrase: held, short notes,
+melody, bass
+PRESETS Previous / next sound
+ALGO · HOME Lesson map
+GLO Settings
+OCT / OCT Keyboard octave; both =
+reset
+MASTER Volume
+HOW IT'S JUDGED
+Only what you can hear counts (e.g. decay
+is ignored at full sustain).
+Pitch is one total: OCT 1  SEMI 12.
+Swapping osc 1 and 2, or reordering mod
+slots, still matches.
+Easy Normal Hard
+Levels 14 10 6
+Cutoff, rates 10 7 4
+Times 12 8 5
+Fine tune 10¢ 6¢ 3¢
+SETTINGS (GLO)
+KNOB 1 Difficulty
+KNOB 2 Unlock all lessons
+REC (hold 3 s) Reset progress
+KNOB 3 Audio: keep on NORMAL
+LESSONS
+1 Waveforms · 2 Pitch · 3 Cutoff · 4 Resonance
+· 5 Filter types · 6 Amp env · 7 Filter env · 8
+Two oscs · 9 Pulse width · 10 LFO · 11 Sub &
+noise · 12 Unison · 13 Two filters · 14 Glide &
+mono · 15 Effects · 16 Classic patches · then
+Free play.
+Manual, emulator and video: saeen007.github.io/EARTraining Download: github.com/saeen007/EARTraining/releases

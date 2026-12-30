@@ -1,0 +1,297 @@
+Source: https://saeen007.github.io/FM-ATARI/cheatsheet.html
+Firmware: FM-ATARI (fmatari)
+Licence: GPL-3.0
+
+FM-ATARI cheat sheet
+
+FM-ATARI cheat sheet
+
+Title page:
+SELECT changes the game. K1 to K4 change its settings, from left to right.
+
+PLAY
+starts and pauses.
+HOME
+goes back to the title page.
+MASTER
+is the volume.
+
+Low key pair:
+the two lowest white keys.
+High key pair:
+the two highest. The keys a game uses are lit while you play.
+
+Big screen:
+plug the FM-1 into a computer, tablet or phone, open saeen007.github.io/FM-ATARI/screen, press Start and allow MIDI. Use Chrome, Edge or Firefox on a computer, Chrome on Android, and a browser app with MIDI (such as MIDIWeb Browser) on an iPhone or iPad. With two FM-1s, take one each.
+
+COMET
+1 or 2 players. Keep the comet out of your side; the sun bends its path.
+SELECT
+Left shield up and down (one player: any knob)
+K1
+Two players: right shield
+Low key pair
+Left shield down, up
+High key pair
+Two players: right shield down, up
+Settings: VERSUS, LEVEL, POINTS, SUN
+
+MOTHS
+1 or 2 players. The most moths when the time is up. Gold is worth 3; the red wasp stings.
+SELECT
+Left gecko climbs (one player: any knob)
+K1
+Two players: right gecko climbs
+Low key pair
+Left tongue: hold to reach further
+High key pair
+Right tongue (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, WASPS
+
+TRENCH
+Dive as deep as you can. A bubble fills your air. Doors take three torpedoes.
+SELECT, K1, K2, K3
+Steer
+K4
+Diving speed
+Any lit key
+Fire: hold to keep firing
+Settings: LEVEL, HULLS
+
+KILN
+Four or more of a colour that touch melt. It ends when glass is left over the edge.
+SELECT, K1
+Turn the drum
+K2, K3
+Turn the piece
+K4
+Clockwise: down a row
+Low key pair
+Turn the piece left, right
+Second highest white key
+Hold: fall fast
+Highest white key
+Drop
+Settings: LEVEL, COLOURS
+
+DRONE
+Take all the gold to clear the tunnels. Walls and red drones wreck you.
+Any knob
+Turn the drone
+Second highest white key
+Reverse, and forwards again
+Highest white key
+Fire, the way you are flying
+Settings: LEVEL, DRONES
+
+BROOD
+Cross to the henhouse. Chicks you reach follow you, and are worth more brought home.
+SELECT
+Hop on and back
+K1
+Hop right and left
+Low key pair
+Hop left, right
+High key pair
+Hop back, on
+Settings: LEVEL, HENS
+
+ECHO
+1 or 2 players. Sing back the tune you hear. A mistake, or silence, costs a heart.
+Lowest 12 keys
+Left owl, F to E
+The 12 above
+Right owl, the same notes (one player: either half)
+Settings: VERSUS, LEVEL, HEARTS, KEYS
+
+SUMO
+1 or 2 players. Stay on the table. It starts to shrink after 5 seconds.
+SELECT
+Left top steers (one player: any knob)
+K1
+Two players: right top steers
+Low key pair
+Left shove: hold to wind up, let go
+High key pair
+Right shove (one player: also yours)
+Settings: VERSUS, LEVEL, WINS, TABLE
+
+TANDEM
+1 or 2 players. A sloping plank loses its eggs, and so does touching rock. Grubs are points; burrows pay for every egg.
+SELECT
+Left end up and down
+K1 to K4
+Right end up and down
+Low key pair
+Left end down, up
+High key pair
+Right end down, up
+Settings: LEVEL
+
+INK
+1 or 2 players. The most paper when the time is up. You are slower in the other's ink.
+SELECT
+Left beetle steers (one player: any knob)
+K1
+Two players: right beetle steers
+Low key pair
+Left throws a blot
+High key pair
+Right throws a blot (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, POTS
+
+MORTAR
+1 or 2 players, in turn. A turn is 25 seconds, and the wind changes every turn.
+SELECT
+Left snail aims (one player: any knob)
+K1
+Two players: right snail aims
+Any lit key
+Hold to wind up, let go to fire
+Settings: VERSUS, LEVEL, WINS, WIND
+
+BEACON
+1 or 2 players, on the same side. A ship in the light sails home; one in the dark drifts. Cross both beams on a rock to put a buoy there.
+SELECT
+Left lamp turns (alone: any knob)
+K1
+Two players: right lamp turns
+Low key pair
+Left beam wide, while the oil lasts
+High key pair
+Right beam wide (alone: also yours)
+Settings: CREW, LEVEL
+
+SAUCER
+Take every ruby, then land back on your platform: green lights mean slow and upright enough. Green tanks are fuel.
+Any knob
+Lean the saucer
+Any lit key
+Hold: thrust
+Settings: LEVEL, SAUCERS
+
+TANK FIGHT
+1 or 2 players. 100 health each: a normal round costs 5, a special up to 20. After seven rounds the gun cools for 5 seconds.
+SELECT
+Left tank turns (one player: any knob)
+K1
+Two players: right tank turns
+Three lowest white keys
+Left: drive, fire, special
+Three highest white keys
+Right: drive, fire, special (one player: also yours)
+Settings: VERSUS, LEVEL, WINS, MAP
+
+HARPOON
+1 or 2 players. Neither sub is seen until a ping, a shot, bubbles or a bump gives it away. The dials show which way each one points.
+SELECT
+Left sub turns (one player: any knob)
+K1
+Two players: right sub turns
+Three lowest white keys
+Left: engine (hold), ping, harpoon
+Three highest white keys
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, HULLS, SEA
+
+REEL
+1 or 2 players. Strike when a fish nibbles, then wind it in. Ease off when it runs: too tight snaps, too slack loses it. Strike at a fish on the other's line to steal it.
+SELECT
+Left reel: clockwise winds in (one player: any knob)
+K1
+Two players: right reel
+Three lowest white keys
+Left: row left, row right, strike (hold: give line)
+Three highest white keys
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, LAKE
+
+ORBIT
+1 or 2 players. Let go and you fall round the planet; the dots show where. Don't touch it. The shield lasts a second and throws shots back.
+SELECT
+Left ship turns (one player: any knob)
+K1
+Two players: right ship turns
+Three lowest white keys
+Left: thrust, fire, shield
+Three highest white keys
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SHIPS, SKY
+
+FORGE
+1 or 2 players. Bring the bar down to the white line. A tap takes one step, a hold two or three. Cool iron gives less; too long in the fire burns it. Eight perfect blows earn sparks to throw.
+SELECT
+Left hammer along the bar (one player: any knob)
+K1
+Two players: right hammer
+Three lowest white keys
+Left: fire (hold), hammer (hold, let go), sparks
+Three highest white keys
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, COAL
+
+YARN
+1 or 2 players, on the same side, sharing five lives. Shoot every ball: each hit splits it in two, and the smallest is gone. Left alone for 8 seconds, a smallest one winds itself up again. Don't get touched.
+SELECT
+Left cat runs (one player: any knob)
+K1
+Two players: right cat runs
+Two lowest white keys
+Left: throw, jump
+Two highest white keys
+Right: the same (one player: also yours)
+Settings: PLAYERS, LEVEL
+
+HOOPS
+1 or 2 players. Turn the dotted line onto the hoop, hold a key for power, let go to shoot: the farther, the longer. 3 points from the line, 2 from nearer. Take as long as you like, but the game's clock runs.
+SELECT
+Left player aims (one player: any knob)
+K1
+Two players: right player aims
+Low key pair
+Left: hold, let go
+High key pair
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS
+
+PUCK
+1 or 2 players. You are the skater with the ring: the one with the puck, or the nearest to it. The key sends the puck to a mate in the direction you point, or else it is a shot. When your goalkeeper has it, the knob slides the keeper.
+SELECT
+Penguins: steer (one player: any knob)
+K1
+Two players: bears steer
+Two lowest white keys
+Penguins: shoot or pass (hold for power), tackle
+Two highest white keys
+Bears: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, SKATERS
+
+SLUGGER
+1 or 2 players. Aim at the ring, hold a key for power, and let go as the ball reaches you. Early goes left, late goes right. A nearer ring needs less power; in the red the ball goes anywhere. The aim starts from the middle for every pitch.
+SELECT
+Left batter aims (one player: any knob)
+K1
+Two players: right batter aims
+Low key pair
+Left: hold, let go to swing
+High key pair
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, PITCHES
+
+TAG
+1 or 2 players. You always run; steer, and sprint while your breath lasts. Points for every moment you aren't it. Whoever is caught is it, and stands still for a moment. Sand, ponds and wet floors are slow.
+SELECT
+Left one steers (one player: any knob)
+K1
+Two players: right one steers
+Low key pair
+Left: tap for a burst, hold to sprint
+High key pair
+Right: the same (one player: also yours)
+Settings: VERSUS, LEVEL, SECONDS, PLACE
+
+About FM-ATARI
+·
+Play in your browser
+·
+Big screen

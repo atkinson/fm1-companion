@@ -1,0 +1,287 @@
+Source: https://mr-roboto.github.io/nauclerus/#manual
+Firmware: Nauclerus (nauclerus)
+Licence: GPL-3.0
+
+Nauclerus: drum-machine firmware for the M-VAVE FM-1
+
+NAUCLERUS
+
+Play
+Manual
+Releases
+
+Power
+
+A new course for the FM‑1.
+
+Nauclerus by Mr. Roboto. Eight tracks of drums and ACID, TB-3PO phrases, ORB Remix and expressive modulation. Built on Hortator by DEADACTIVE and Felucca by Leo Kuroshita. Play the actual local firmware below.
+
+Eight tracks · two ACID voices · 256 ORB mappings · four routing slots per track.
+Current preset bank, compiled from source.
+
+Play it
+
+Learn the instrument
+
+Scroll
+
+Loading…
+
+Controls
+
+Reset to demos
+
+Erase your saves in this browser and restore the four demos?
+
+Erase and restart
+
+Keep my saves
+
+More below
+↓
+
+Mouse and touch
+
+Keys and buttons play while held, several at once.
+
+Knobs: drag up or down, the mouse wheel, or hover and press ↑ ↓. Endless encoders have no position tick; MASTER volume keeps its indicator.
+
+To hold a button (GLO, FX, SEQ + a key), right-click or long-press it; tap again to let go.
+
+Getting around
+
+SELECT turns the pages (on TRACKS: the tempo). ALGORITHM picks the track.
+
+GLO opens MENU; hold HOME for Settings. HOME in Settings cycles pages.
+
+REC on TRACKS arms the selected track; elsewhere it toggles REC ALL.
+
+Hold GLO: the white keys mute the tracks.
+
+Computer keyboard
+
+Lower keys: Z X C V B N M , . / and S D F H J L ; '
+
+Upper keys: Q W E R T Y and 3 4 6.
+
+Space PLAY, Enter REC, Esc HOME, ← OCT−, → OCT+.
+
+The instrument, explained.
+Source-backed Nauclerus controls. Explore the panel, choose a context, or search the full guide. The manual never changes your pattern without an explicit simulator action.
+
+Find a topic
+Panel context
+Follow live page
+General
+ACID EDIT
+TB-3PO
+REMIX
+GRIDS
+PROJECT
+MENU
+
+Point to a control, tap it, or focus its explanation.
+Try the live simulator
+
+Loading current guide…
+Open the static manual
+.
+
+Hear what it does.
+
+Every picture is drawn by the firmware's own sound code. Turn the knobs; press Play.
+
+45 engines in three banks
+
+MD has 21, measured from the Machinedrum: 13 TRX and 8 EFM. MODERN has 10, among them
+ACID, a 303-style bass. CLASSIC has 14, the 808 and 909 family. 152 factory presets and 128 user slots.
+
+EDIT
+, then
+KNOB1
+picks the model; on the HOME screen (
+HOME
+) four knobs shape it.
+
+The FM-1’s own screen.
+
+Resonators
+
+Any track can ring through a string, pipe, chord or modal bar, tuned in semitones. Grey is the dry
+hit, bright the ring.
+
+FX
+, then
+SELECT
+to RESON.
+
+The FM-1’s own screen.
+
+A compressor that pumps
+
+The Streams compressor, keyed by the kick (here BDTRX), ducks the rest: ACID's bass line and the
+hats pump. Amber is the gain reduction. GHOST keeps the pump with the kick muted.
+
+HOME
+to the HOME screen,
+SELECT
+to COMP; a white key ducks a track.
+
+The FM-1’s own screen.
+
+Two LFOs on every track
+
+Ten waves with shape morphing and four routing slots. Each slot selects either LFO in BIP, UNI+ or UNI−. Here they move a
+hi-hat's MTAL and decay.
+
+LFO
+: LFO 1 on
+KNOB1
+-
+KNOB2
+, LFO 2 on
+KNOB3
+-
+KNOB4
+; DEST is the last page.
+
+The FM-1’s own screen.
+
+Steps that roll dice
+
+A step can play by chance, ratchet, or wait for a fill bar. Mutes can wait for the next bar, and
+knob moves record into the pattern. Parameter locks give one step its own value for a knob, on any sound
+page: the next step plays the knob again.
+
+SEQ
+: hold a step,
+KNOB1
+chance,
+KNOB2
+ratchet. Hold
+GLO
+for mutes;
+REC
+records knob moves.
+
+ENV
+: the keys are the steps on every page; hold one and turn a knob to lock it,
+OCT-
+clears.
+
+The FM-1’s own screen.
+
+Grids
+
+Mutable Instruments' map of drum patterns: move through it and the kick, snare and hat lanes
+rewrite. Three densities; drum tracks can follow a lane. On GRIDS page 2, K4 assigns T1–T3; stopped, OCT+ writes a 64-step snapshot for Remix.
+
+ARP
+;
+SELECT
+to the fills.
+
+The FM-1’s own screen.
+
+Effects, per track and live
+
+Each track has a filter, resonator, distortion and slicer, then delay, reverb and chorus. Hold FX
+and the black keys repeat, reverse, filter, stop or freeze the mix.
+
+Delay TIME includes dotted quarter (4D), eighth (8D) and sixteenth (16D) alongside normal and triplet divisions. The values are ordered from longer to shorter note duration. Very long times are limited by the existing approximately 1.49 s buffer.
+
+FX
+for the pages; hold
+FX
+and play the black keys.
+
+The FM-1’s own screen.
+
+ACID · PWM · polarity
+SAW, PULSE and MORPH run through the real engine. Route the LFO in BIP, UNI+ or UNI− and hear the difference.
+EDIT
+: use the full panel for normal editing.
+The firmware’s own screen.
+Read the controls
+·
+Play on the full instrument
+
+TB-3PO · phrases with a memory
+NEW and restrained MUTATE call the original production generator; this isolated lab never changes your browser project saves.
+ARP
+: use the full panel for normal editing.
+The firmware’s own screen.
+Read the controls
+·
+Play on the full instrument
+
+ORB · different order, same clock
+Choose the owner-created mapping. Stored steps stay intact; the production sequencer selects source events.
+SEQ
+: use the full panel for normal editing.
+The firmware’s own screen.
+Read the controls
+·
+Play on the full instrument
+
+Conditions · ratchets · Motion and locks
+Capture knob movement and layer a step lock using production functions. Probability cycles and ratchets keep chronological timing.
+SEQ
+: use the full panel for normal editing.
+The firmware’s own screen.
+Read the controls
+·
+Play on the full instrument
+
+Explore now. Install deliberately.
+Nauclerus — exact local source build.
+This preview has no installation controls enabled.
+Install the verified stable Nauclerus package
+Nauclerus 1.0.0 Stable includes the 0.25.1 corrections, expanded flash-chip support and improved FM-1 installer discovery (USB: Nauclerus FM-1). The accepted resonance-character limitation remains. Save project backups and prepare recovery before installation.
+Nauclerus releases
+·
+Matching simulator source
+·
+Source manifest
+·
+Licenses and provenance
+
+NAUCLERUS
+
+Independent instruments. Shared timing. Nauclerus for the FM-1.
+
+Play it in the browser
+
+Interactive manual
+
+Release status
+
+Source repository
+
+Source code (GPL-3.0)
+
+Nauclerus development, modifications and remix work by Mr. Roboto. Based on Hortator by DEADACTIVE, built on Felucca by Leo Kuroshita (@kurogedelic),
+
+Hügelton Instruments
+. GPL-3.0, no warranty.
+Saves stay in this browser.
+
+Drum algorithms (Plaits, stmlib), GRIDS and the compressor (Streams): Emilie Gillet,
+
+Mutable Instruments
+. SKIN
+and RESON:
+DaisySP
+
+(Electrosmith, Emilie Gillet). Samples: Versilian Studios VSCO-2 CE and VCSL (CC0 1.0). Font: Terminus (Dimitar
+Toshkov Zhekov,
+SIL OFL 1.1
+). Recovery: jl-uboot-tool (Andrey Grigoryev).
+Icons: Fukiai (Hügelton Instruments). Pixel font: DEADACTIVE. TB-3PO: X0X-RMX v1.1.0, retaining Charles Vestal / schwung-tb3po / djphazer and contributors. ORB data: independently created and authorized by Mr. Roboto; Future Retro Orb is conceptual inspiration only.
+
+MD voices measured from Joe Landers' Machinedrum emulator, a fork of
+
+Gearmulator
+by The Usual
+Suspects; measurements only, no code or data. Machinedrum is a trademark of Elektron; Nauclerus is not
+affiliated. M-VAVE and FM-1 are trademarks of their owners; not affiliated with M-VAVE.

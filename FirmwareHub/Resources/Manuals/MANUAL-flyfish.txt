@@ -1,0 +1,188 @@
+Source: https://delirioux.github.io/flyfish/cheatsheet/
+Firmware: Flyfish (flyfish)
+Licence: GPL-3.0
+
+Flyfish cheat sheet
+
+Flyfish
+
+FM-1 · 1.1.4
+
+One piece: Chopin’s Op. 10 No. 1, on a sampled Steinway. Hear it, shape it, practise it.
+
+The basics
+
+▶
+Start · stop
+– on from the bar it stopped in; loop on: from FROM
+
+SELECT
+The
+tempo
+
+(the score’s is 176)
+·
+MASTER
+: the volume
+
+PRESETS
+The
+sound
+, on any page
+
+ALGO
+ALGORITHM
+: go to a
+bar
+, 1 to 79
+– playing: at the next bar line
+
+OCT−
+OCT+
+A bar back · on, at once
+
+1–4
+The four cards on the screen, on every page
+
+HOME
+Back to the waterfall
+
+Perform it
+
+HOME
+RUBATO
+·
+TOUCH
+
+(the dynamics)
+·
+ACCENT
+·
+PEDAL
+
+(SCORE, HALF, DRY, WASH)
+
+FX
+PIANO
+: STYLE, a whole reading
+(CLASSIC, ROMANTIC, VIRTUOSO, NOCTURNE, or your OWN)
+· LEGATO · SOFT
+(una corda)
+· TUNING
+(EQUAL, KIRNBERGER, VALLOTTI)
+
+EDIT
+SOUND
+: SOUND · BRIGHT · DECAY · WIDTH
+
+GLO
+MIX
+: RIGHT · LEFT
+(the hands)
+· REVERB · SPACE
+(ROOM, HALL, CATHEDRAL)
+
+Practise it
+
+SEQ
+PRACTICE
+: SPEED
+(down to 25 %)
+· FROM · TO · YOU
+(the hand you play: it is left out)
+
+●
+The
+loop
+FROM to TO: on · off
+
+SEQ
+× 2
+PRACTICE 2
+: MODE · RAMP
+(faster each time round)
+· CLICK · COUNT
+(a bar in)
+
+SEQ
+× 3
+PRACTICE 3
+: RHYTHM
+(dotted pairs, accents)
+· CHORDS
+(each group as one chord)
+· SHOW
+(your BEST, your MISSES)
+· ERASE
+(turn it twice)
+
+The keys: PRACTICE 2’s MODE
+
+FREE
+Play along
+, any note
+
+TAP
+Each key plays the
+next note
+, whichever you press
+
+WAIT
+The music
+waits for the right key
+, in any octave
+– set YOU to your hand first; a chart keeps each bar’s best clean SPEED and its wrong keys
+
+KEYS
+They only ever play music, never a setting
+
+Move it
+
+ARP
+VARIATIONS
+: KEY · MODE
+(SCORE, MINOR, DORIAN, LYDIAN)
+· BASS
+(OCTAVE, SINGLE, DRONE, NONE)
+
+ARP
+4
+ROUNDS
+: 1 to 16, or INF
+– for ever, through a seam you won’t hear
+
+The nine sounds
+
+SOUND
+GRAND · PLEYEL · TINE EP · HARP · CELESTA · MUSIC BOX · KALIMBA · MARIMBA · SINE KEY
+
+Keep and connect
+
+HOME
+hold
+MENU
+: COLOR · LOOK ·
+VIEW
+
+(the waterfall, or the score)
+· PITCH
+(A = 440, 435, 430)
+
+SAVE
+Saves the settings, stopped
+– they also save by themselves
+
+MIDI CH
+Right hand
+1
+· left hand
+2
+· the keys
+3
+
+– sustain and soft pedal (CC64, CC67) on 1 and 2
+
+NOT USED
+SCL · ENV · LFO
+
+× 2, × 3: press the button again for its next page. The whole story: the README in the repository.

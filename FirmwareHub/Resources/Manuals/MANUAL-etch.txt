@@ -1,0 +1,664 @@
+Source: https://sikkenworks.github.io/ETCH/CHEAT-SHEET.html
+Firmware: ETCH (etch)
+Licence: GPL-3.0
+
+ETCH // V1.88 CHEAT SHEET
+
+ETCH
+V1.88
+
+DRAW. MORPH. MODULATE.
+
+// INDEX
+
+START HERE
+SHORTCUTS
+SOUND DESIGN
+DRAW & EDIT
+PLAY & PERFORM
+SAVE & RECOVER
+IF SOMETHING GOES WRONG
+
+M-VAVE FM1 / PHOSPHOR UI
+SIKKENWORKS
+BORN OUT OF PASSION.
+
+ETCH / QUICK REFERENCE / 2026
+OFFLINE READY
+
+SIKKENWORKS / FIELD GUIDE
+V188 A/S
+
+THE
+CHEAT
+SHEET
+.
+
+Everything you actually need while making music on ETCH. Shortcuts, wave editing, live FX, saving, recovery and fast answers. Built for the M-VAVE FM1 running ETCH V1.88.
+
+64 SCREENS
+3 DRAWABLE WAVES
+PJT32
+NO INTERNET REQUIRED
+
+Search cheat sheet
+×
+
+PRINT / PDF ↗
+
+ALL
+START HERE
+SHORTCUTS
+SOUND DESIGN
+DRAW & EDIT
+PLAY & PERFORM
+SAVE & RECOVER
+IF SOMETHING GOES WRONG
+
+LOADING CARDS...
+TIP: PRESS / TO SEARCH
+
+NO MATCHES FOUND
+Try another phrase or select ALL.
+
+// START
+START HERE
+The shortest route from power-on to a usable sound.
+04 CARDS
+
+01 / FOUNDATION
+The ETCH concept
+WAVE A + WAVE B
+create one carrier shape.
+MORPH
+moves between them.
+WAVE C
+modulates phase, morph or FX.
+WAVE AMP
+can turn a wave into audio-rate volume movement.
+A + B
+→
+MORPH
+→
+FILTER / FX
+→
+AUDIO
+
+02 / NAVIGATION
+Startup & workflow
+Wait for the VHS intro and the SIKKENWORKS title.
+Choose
+SIMPLE
+or
+ADVANCED
+with
+K1
+, confirm with
+SEL
+.
+Change later via
+GLO
+→
+WORKFLOW
+→
+K2
+.
+SIMPLE
+has five core pages.
+ADVANCED
+gives access to all 64 screen IDs via the WORKFLOW catalog:
+K3
+select,
+K4
+open.
+
+03 / QUICK START
+First sound in 60 seconds
+Lower
+MASTER
+, play a key and raise it gradually.
+HOME
+→ SOUND: turn
+K1
+MORPH,
+K2
+ETCH,
+K3
+TONE and
+K4
+SPACE.
+MORPH
+→ select Wave A/B and blend them.
+FILTER
+→ refine cutoff and resonance.
+Save a named
+PRESET
+and wait for a success message.
+
+04 / REMEMBER
+Three things to save
+WAVE
+64 slots
+PRESET
+32 slots
+PROJECT
+4 slots
+A
+wave
+is a reusable drawn shape. A
+preset
+is a complete sound. A
+project
+includes working/performance/sequence data. A
+.etchpreset
+backs up the active
+sound
+, not a whole project.
+
+// SHORTCUTS
+SHORTCUTS
+The button combinations worth memorising.
+04 CARDS
+
+01 / BUTTONS
+Daily navigation
+Back to SOUND
+HOME
+Named presets
+Hold
+HOME
+1.5 s
+Change octave
+OCT−
+/
+OCT+
+MONO ↔ POLY
+OCT−
++
+OCT+
+BPM in normal use
+PRESETS
+knob
+
+02 / COMBINATIONS
+Hidden combinations
+Projects
+HOME
++
+SAVE
+GROUPS / keyboard splits
+HOME
++
+FX
+PERFORMANCE macros
+HOME
++
+ARP
+FX BYPASS (ADV)
+Hold
+FX
+700 ms
+Flat wave (DRAW)
+Hold
+EDIT
+700 ms
+
+03 / EDITOR KEYS
+Inside DRAW
+Undo / Redo
+ENV
+/
+LFO
+Switch A / B / C
+SELECT
+encoder
+Waveform processing
+FX
+Store edited wave
+SAVE
+Leave editor
+HOME
+or short
+EDIT
+
+04 / BOOT KEYS
+Emergency & special boot
+USB MIDI keyboard mode
+Hold
+SEQ
+at boot
+Silent application safe mode
+Hold
+REC
+at boot
+Request loader route
+Hold
+OCT−
+at boot
+PC6 analogue mute diagnostic
+Hold
+GLO
+at boot
+Safe Mode and loader access do
+not
+guarantee independent firmware recovery.
+
+// SOUND
+SOUND DESIGN
+The controls that most change your sound.
+08 CARDS
+
+01 / THE HOME PAGE
+SOUND: the four macros
+K1
+MORPH
+Wave shape
+K2
+ETCH
+C modulation
+K3
+TONE
+Cutoff
+K4
+SPACE
+Reverb
+This is the fastest way to sculpt a loaded preset.
+
+02 / WAVE BLEND
+MORPH: sculpt the carrier
+K1
+WAVE A
+K2
+WAVE B
+K3
+MORPH
+K4
+C RATE
+Set two contrasting shapes, hold a note and sweep MORPH. The
+ALGORITHM
+encoder adjusts ETCH depth here.
+
+03 / SHAPE & TONE
+ENV + FILTER
+ENV
+K1 Attack · K2 Decay · K3 Sustain · K4 Release
+FILTER
+K1 Type · K2 Cutoff · K3 Resonance · K4 Drive
+Short attack/release: plucks. Longer attack/release: pads and strings.
+
+04 / MODULATION
+MOD WAVE: give Wave C a job
+K1
+Wave C source
+K2
+DEPTH
+K3
+RATE / ratio
+K4
+Destination: PHASE or MORPH
+SELECT
+switches KEYED / FREE / TEMPO. Start with low depth; high-rate modulation can become aggressive.
+
+05 / AUDIO-RATE VOLUME
+WAVE AMP
+Your drawn waveform becomes a
+repeating volume curve at oscillator speed
+, not a one-shot ADSR envelope.
+K1 SOURCE
+OFF / A / B / MORPH
+K2 DEPTH
+0–100%
+At full depth: high wave = full volume, low wave = silence. Use a rounded shape for softer results. Set SOURCE OFF or DEPTH 0 to disable.
+
+06 / MOVEMENT
+ORGANIC + EVOLUTION
+ORGANIC
+Drift · Rate · Phase · Variance
+EVOLUTION
+Depth · Rate · Shape · Sync
+ORGANIC introduces slow, smooth analogue-style drift. EVOLUTION animates the waveform (FOLD / SHARP / STAIR) without rewriting it.
+Some advanced editors are MONO-only to protect FM1 performance.
+
+07 / ROUTING
+MOD MATRIX
+Up to
+four
+real-time routes:
+K1
+Route 1–4
+K2
+Source (e.g. velocity, envelope, C, keytrack)
+K3
+Destination: MORPH / C DEPTH / FILTER / SPACE
+K4
+Amount −100 to +100
+Set SOURCE OFF or AMOUNT 0 to disable. Aftertouch requires compatible MIDI input.
+
+08 / CPU-AWARE EFFECTS
+FX BYPASS
+Switch to ADVANCED and
+hold FX
+about 700 ms.
+K1
+selects an effect.
+K4
+or
+SEL
+toggles ON / BYP.
+K2
+bypasses all;
+K3
+restores all.
+Heavy effect processing is skipped where supported. FX values remain unchanged. Bypass state is temporary in RAM.
+
+// EDITING
+DRAW & EDIT
+Turn a blank shape into your own instrument.
+08 CARDS
+
+01 / FOUR KNOBS
+DRAW: the essentials
+K1
+X
+128 points
+K2
+Y
+Draw
+K3
+PART
+Harmonic
+K4
+GAIN
+Harmonic level
+EDIT
+enters DRAW.
+SELECT
+picks A/B/C.
+ALGORITHM
+chooses the brush. Undo =
+ENV
+; Redo =
+LFO
+.
+Piano keys audition the wave without editing it.
+DRAW filters unwanted encoder steps for 65 ms around key-on/off; normal drawing resumes while a note is held.
+
+02 / BRUSHES
+DETAIL / SOFT / EDGE
+Rotate the
+ALGORITHM
+encoder in DRAW:
+DETAIL
+5-point local brush for fine shapes.
+SOFT
+17-point smooth brush for rounded waves.
+EDGE
+1-point edit for sharp, overtone-rich waves.
+All 128 points are available. This controls the
+shape
+, not an extra synthesis effect.
+
+03 / HEAR THE DIFFERENCE
+Make each wave sound different
+Try
+EDGE
+for sharp corners and
+SOFT
+for rounded contours.
+Use middle/lower notes and open FILTER cutoff.
+Reduce wet FX and audition each wave alone in DRAW.
+DRAW responds to encoder input every 20 ms; audible wave rebuild requests are load-adaptive (40 ms normal, 55 ms over USB, 90/140 ms when audio is stressed). Cursor/brush-only moves do not rebuild audio. Actual sound publication may take longer. High notes intentionally lose upper harmonics to limit aliasing.
+
+04 / FLAT LINE
+Blank waveform: start fresh
+Enter DRAW and select Wave A, B or C.
+Hold EDIT
+for ~700 ms.
+Choose
+YES
+with
+K1
+; confirm with
+SEL
+.
+Draw from the flat zero line.
+ENV
+undoes the change.
+NO is selected by default; only the chosen wave is cleared.
+
+05 / SHAPING
+Wave tools & BAKE
+TOOLS offers LINE, SMOOTH, MIRROR, INVERT, NORMALIZE, FLATTEN, RANDOM, SINE, TRIANGLE, SAW, SQUARE, PHASE ROTATE, WAVE GENETICS, PHASE WARP and HALF SYMM.
+From DRAW, use
+FX
+for
+WFX 1 → WFX 2 → SCULPT
+. A confirmed
+BAKE
+writes processing into editable wave points. Use Undo before saving if needed.
+
+06 / REUSE
+Library: save & load a wave
+SAVE
+DRAW → SAVE → K1 slot · K2 position · K3 character · K4 backspace → SAVE
+LOAD
+LIBRARY → K1 slot → K2 A/B/C target → REC twice
+A wave stored in the library is not the same as saving the full preset.
+
+07 / PHASE WARP
+PHASE WARP
+EDIT
+→
+FX
+repeatedly to reach
+TOOLS
+. Choose
+13
+with K1. Turn
+K2
+to stretch one part of the wave cycle and compress another.
+127
+is neutral. K3 selects Wave A/B/C.
+CYAN
+is original,
+AMBER
+is preview. Press
+SAVE
+to apply.
+ENV
+in DRAW undoes.
+
+08 / HALF SYMM
+HALF SYMM
+In
+TOOLS
+choose
+14
+with K1. K2 sets signed intensity around neutral
+127
+; K3 selects Wave A/B/C. Positive values invert the first half into the second, reducing even harmonics. Negative values repeat the first half, creating strong octave/even-harmonic content.
+Compare raw/preview then press
+SAVE
+. All changes use the existing 128 points and Undo/Redo.
+
+// RHYTHM
+PLAY & PERFORM
+Move from a single note to a full pattern.
+05 CARDS
+
+01 / QUICK RIFF
+ARP + RIFF
+Choose your root and scale in HARM.
+Open ARP and select
+mode 7 (RIFF)
+with
+K1
+.
+Set rate on
+K2
+and octave range on
+K3
+.
+Hold a note and turn
+K4
+to generate a 16-step riff.
+Save the preset to retain it.
+RIFF LAB: K1 Density · K2 Mutate · K3 Variant · K4 New Riff.
+
+02 / RHYTHM
+SEQ + live record
+SEQ
+K1 Length · K2 Rate · K3 Swing · K4 Gate
+TRANSPORT
+PLAY/STOP to run; REC to start/stop live recording
+STEP EDIT
+Stop transport; SELECT chooses step; keyboard enters note triggers
+Up to 256 steps with eight triggers per step. Advanced editors: GRID, HOLD, LOCKS, BAKE, CLOCK. Destructive edits require confirmation.
+
+03 / STAY IN KEY
+HARM + SCALE GUIDE
+K1
+Root
+K2
+Mode / scale
+K3
+Keylock OFF / GUIDE / LOCK
+K4
+Chord type
+GUIDE shows scale and chord information. Its NOTE control changes the
+displayed chord root
+; it does not automatically transpose the synth.
+
+04 / LIVE PLAY
+GROUPS / PERFORMANCE
+GROUPS
+HOME + FX → split keyboard into two optional preset zones + MAIN
+PERFORMANCE
+HOME + ARP → assign four macros and capture scenes A/B
+GROUPS share the total eight-voice budget. Save a PROJECT to retain group ranges and performance scene assignments.
+
+05 / AUTOMATION
+MOTION REC
+On SYSTEM → MOTION,
+REC
+starts/stops recording movement of MORPH, ETCH, CUTOFF and SPACE.
+PLAY/STOP
+toggles motion playback.
+Up to ~6.4 seconds. Starting a new motion clip replaces the previous working clip.
+
+// SAVING
+SAVE & RECOVER
+Protect the sounds you cannot recreate.
+05 CARDS
+
+01 / PERSISTENCE
+Save a preset or project
+Outside DRAW, press
+SAVE
+.
+Choose
+PRESET
+or
+PROJECT
+with
+SELECT
+.
+K1
+slot ·
+K2
+name position ·
+K3
+character ·
+K4
+backspace.
+Press
+SAVE
+, confirm overwrite if requested.
+Wait for the final success confirmation.
+
+02 / .ETCHPRESET
+Back up the current sound to PC
+Connect FM1 with a USB data cable.
+Open the V1.88 Project/Preset Manager in desktop Chrome or Edge.
+Grant MIDI/SysEx, choose FM1 and check the protocol.
+Read current sound
+→
+Save .etchpreset
+.
+Requires V1.77+ firmware with live-snapshot support. The file includes sound/waves, not complete projects or samples.
+
+03 / RAM IMPORT
+Restore a .etchpreset
+Back up any currently active unsaved sound first.
+Use
+Open .etchpreset
+in the Manager.
+Stop the sequencer and release held notes.
+Select
+Send to FM1 (RAM only)
+.
+Save the imported sound separately on the FM1 if you want it stored permanently.
+
+04 / DON’T WIPE BLINDLY
+STORAGE LOCKED / foreign data
+Storage blocked?
+Keep your sound in RAM. Export it before rebooting or flashing.
+At first boot, ETCH may offer to format its
+designated storage area
+.
+NO
+preserves foreign data;
+YES
+can erase previous samples in the affected sectors.
+YES requires an additional confirmation and a deliberate
+SAVE hold for 3 seconds
+. Back up foreign data before taking ownership.
+
+05 / SAFETY
+Firmware and compatibility
+V1.88
+uses project format
+PJT32
+and fixed firmware identity
+FM-1_1500
+. It can read PJT31; older ETCH versions may not read newly saved PJT32 projects.
+Flashing, full stock recovery and cross-firmware transitions are
+not physically qualified
+by software tests alone. Verify checksums, back up your data and use a proven independent recovery procedure.
+
+// HELP
+IF SOMETHING GOES WRONG
+Fast diagnosis without risky recovery guesses.
+04 CARDS
+
+01 / AUDIO
+No sound / silent modulation
+Check MASTER, ENV sustain, FILTER cutoff, and FX BYPASS. For Wave C, verify SOURCE, DEPTH, RATE and PHASE/MORPH destination. If POLY hides advanced editors, switch to MONO.
+
+02 / PERFORMANCE
+Clicks, pops or overload
+Lower output volume, DRIVE and active FX. Test a clean patch with one note. V1.88 uses a smooth 256-sample note-on fade and rounded transitions for wavetable swaps and voice stealing. Analogue startup/output pops are
+not proven eliminated
+.
+For
+AUDIO STOP
+, review SYSTEM diagnostics; HOME + PLAY/STOP for ~1 second may locally rearm audio if responsive.
+
+03 / STORAGE & MIDI
+Cannot save / cannot connect
+If saving fails: check final SAVE status and storage ownership. Do not reboot an unsaved sound. If the Manager cannot connect: use Chrome/Edge, grant SysEx, verify the cable/port, and close DAWs using the same MIDI device.
+
+04 / PHOSPHOR UI
+What the colours mean
+TEXT
+ACTIVE
+WAVE A
+WAVE B
+SELECT
+BYPASS
+ERROR
+ETCH V1.88 PHOSPHOR palette; status meaning also depends on the page and its labels.
+
+ETCH V1.88 · SOFTWARE-TESTED EXPERIMENTAL FIRMWARE · REAL DEVICE BEHAVIOUR MAY DIFFER.
+GITHUB / SIKKENWORKS
+DRAW. MORPH. MODULATE. // BORN OUT OF PASSION.

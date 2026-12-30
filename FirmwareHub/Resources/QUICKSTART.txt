@@ -41,8 +41,9 @@ INSTALL FIRMWARE
 FIRMWARE-SPECIFIC INSTRUCTIONS
 - Open a firmware's Getting Started section for its maker guide, browser demo,
   editor and video links.
-- Use "Download Guide for Offline" to keep a searchable plain-text copy on this
-  Mac. The app stores maker guides under Application Support/FM1Companion/Manuals.
+- Most maker guides are already bundled. Choose "Read Offline Guide".
+- If a guide was added after this release, use "Download Guide for Offline" to
+  keep a searchable plain-text copy under Application Support/FM1Companion/Manuals.
 - If no maker guide is listed, the app shows the maker page and repository
   instead. Do not guess controls from the port name.
 

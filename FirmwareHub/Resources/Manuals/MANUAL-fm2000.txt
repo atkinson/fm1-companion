@@ -1,0 +1,447 @@
+Source: https://fm2000.disorientator.workers.dev/help
+Firmware: FM-2000 (fm2000)
+Licence: Not stated
+
+FM-2000 help and usage
+
+← Firmware installer
+·
+Bank uploader
+·
+Patch export
+·
+DWGS waves
+
+FM-2000
+help and usage
+
+A quick guide to the controls, the display and the first steps. Names in capitals are the labels printed on the FM-1.
+
+First steps
+The display
+Buttons and knobs
+Parameter pages
+Saving programs
+Arpeggiator and sequencer
+Pattern player
+Song mode
+MIDI
+Notes
+
+Loud sounds are possible.
+With high resonance, certain cutoff settings can produce very loud peaks, especially on low-frequency or noisy sounds. Turn your volume down before experimenting with cutoff and resonance, and use caution with headphones to protect your hearing and your speakers.
+
+First steps
+
+Install the firmware with the
+installer page
+. The firmware comes without factory sounds.
+
+Page indicator: the line under the program name shows one segment per page of the current button (EDIT has six, ENV two, and so on); the lit segment is the page you are on. Click the button again, or turn ALGORITHM, for the next page.
+
+DWGS waves (optional): if you own a Korg MS2000, the
+DWGS waves page
+measures the 64 waves from your own unit and stores them in the FM-2000; they stay on the unit across firmware updates and apply the next time a program is loaded.
+
+Load sounds: open the
+bank uploader
+and load the 64 included presets into locations A01 to D16, or send a Korg MS2000/microKORG bank file (
+.syx
+) that you own.
+
+Choose a program with the
+SELECT
+knob (one program per click). The
+PRESETS
+knob jumps 16 programs at a time, which is one bank (A to H, 16 programs each). On the sequencer step editor and the Pattern page it moves the step cursor instead.
+
+Play the keys.
+OCT+
+shifts the keyboard up and
+OCT-
+brings it back down.
+
+Turn
+KNOB 1–4
+to edit the four values shown on screen. Press
+SAVE
+twice to store the change (see Saving programs).
+
+The display
+
+Top:
+the program slot (for example A01) and mode (Single, Split or Layer), then the program name. A red
+OVR
+in the top-right corner appears if the processor was overloaded.
+
+Middle:
+the four parameters of the current page, as bars with values that the four knobs control in order, left to right. Nearly every page also shows a live picture above them: the oscillator waves, the mixer levels and glide, the filter response, the key and velocity slopes, the amp, the envelopes, the LFO shape, the delay echoes, the mod FX sweep and the EQ curve; on the first arpeggiator page the pattern for the keys you hold, and on the second one a bar of time with the step grid, the swing and the latch and target; the sequencer's 16 steps with the last step and direction; the keyboard split between the two timbres on Program mode; the four voice lanes (mono, poly or unison) on Voice 1/2; and a patch cable between the source and the destination on the virtual patch pages. The sequencer steps, pattern, song, global, system, program name and manage pages and the signal path pages have screens of their own (see the
+page map
+).
+
+Bottom bar:
+the current timbre (T1 or T2; the label shows in orange for two seconds after SEL switches it), the voice mode (Mono, Poly or Unison),
+ARP
+,
+SEQ
+and
+PAT
+(ARP and SEQ light up when switched on; PAT is green while the pattern plays and red while record mode is on), the octave shift, and the name of the current page in the middle of the line above.
+
+A short message (for example PRESS SAVE AGAIN) appears briefly when something needs your attention.
+
+Buttons and knobs
+
+Control
+Short press
+Hold (about 0.5 s)
+
+SELECT knob
+Next / previous program
+–
+
+PRESETS knob
+Jump 16 programs (one bank). On the sequencer step editor and the Pattern page: move the step cursor
+–
+
+ALGORITHM knob
+Next / previous page within the current group
+–
+
+KNOB 1–4
+Change the four values on the page. Quick turns speed up: the faster you turn, the bigger the steps.
+–
+
+EDIT
+Step through the sound pages: Oscillator 1, Oscillator 2, Mixer/Porta, Filter, Key/Velocity, Amp
+Virtual patches 1–4
+
+SEL
+Program mode, then voice pages 1 and 2 (click again to step on)
+Switch between timbre 1 and timbre 2
+
+ENV
+Filter envelope, then amp envelope
+–
+
+LFO
+LFO 1, then LFO 2
+–
+
+FX
+Delay, then mod FX, then EQ
+–
+
+ARP
+Switch the arpeggiator on or off
+Arpeggiator settings pages
+
+SEQ
+Switch the motion sequencer on or off
+Sequencer settings and step editor
+
+SAVE
+Press once, then again within 2 seconds, to store the program (on the Pattern page: to store the pattern)
+Name editor and program page (store to, delete, init)
+
+GLO
+Global settings (MIDI channel, tune, transpose, clock), then the system page (pattern save Auto/Manual, DSP load, firmware)
+Patch overview (audio path, then modulation)
+
+HOME
+The HOME screen: a live scope of the output. The four knobs set the view: time, gain, trigger, hold. The unit starts here
+–
+
+OCT- / OCT+
+OCT+ shifts the keyboard up (up to four octaves), OCT- brings it back down. In record mode on the Pattern page: OCT- deletes the note on the cursor step and OCT+ inserts one, each moving on to the next step
+–
+
+PLAY/STOP
+Starts or stops the pattern
+All notes off
+
+REC
+Pattern page; pressed again on the Pattern or Song page, it switches to the other one
+Record mode on or off (Pattern page)
+
+Holding a button for its second, third or fourth page works the same way: each further hold moves on to the next page in that group. The ALGORITHM knob stays inside the group you are in. When you come back to a group from another one, its button returns to the page you were last on in that group, not to its first page. For example, in the EDIT group it cycles through the six sound pages, and in the FX group through delay, mod FX and EQ.
+
+Parameter pages
+
+Page
+The four knobs (left to right)
+
+Oscillator 1
+Wave, Ctrl 1, Ctrl 2, DWGS (wave number); live graph of the wave (two cycles; the DWGS wave is an approximation)
+
+Oscillator 2
+Wave, Mod (Off, Ring, Sync, Ring + Sync), Semitone, Tune; live graph of oscillator 2 at its pitch against two cycles of oscillator 1, with sync and ring drawn
+
+Mixer / Porta
+Osc 1, Osc 2, Noise, Porta; live graph of the three levels and the glide
+
+Filter
+Cutoff, Res, EG Int, Type (24 dB LPF, 12 dB LPF, BPF, HPF); live response graph
+
+Key / Velocity
+Filter key tracking, filter velocity, amp key tracking, amp velocity
+
+Amp
+Level, Pan, Gate, Distort; live graph of the level, the flattened peaks with Distort on, and the pan position
+
+Filter EG / Amp EG
+Attack, Decay, Sustain, Release; live envelope graph
+
+LFO 1 / LFO 2
+Wave, Key Sync, BPM (tempo sync on or off), Freq (or the note value when synced)
+
+Delay
+Type (Stereo, Cross, L/R), Sync, Time, Depth; live graph of the echoes
+
+Mod FX
+Type (Chorus/Flanger, Ensemble, Phaser), Speed, Depth; live graph of the delay sweep (the phaser: its notches, with a strip showing the sweep rate)
+
+EQ
+Hi Freq, Hi Gain, Lo Freq, Lo Gain; live curve
+
+Arpeggiator 1 / 2
+Tempo (20 to 300), Type, Range, Gate / Resolution, Swing, Latch, Target; the first page draws the first eight steps for the keys you hold (nothing when no key is held)
+
+Sequencer 1 / 2
+Resolution, Last Step, Type, Key Sync / Loop, Lane 1, Lane 2, Lane 3 (the knob each lane moves)
+
+Pattern (REC)
+Note (of the selected step), Length (of that note, in steps), Steps (pattern length), Tempo; ALGORITHM nudges the note on the cursor earlier or later; SELECT picks the pattern slot (P1 to P32)
+
+Song (REC, second click)
+Slot (of the entry under the cursor), Repeat, Length (entries in the song), Play (Song or Pattern)
+
+Program mode (SEL)
+Mode (Single, Split, Layer), Voices (how the four voices are shared between the timbres: 1+3, 2+2, 3+1), Split At (the split key, shown as a note name)
+
+Voice 1 / 2 (SEL again)
+Assign (Mono, Poly, Unison), Trigger, Priority, Unison Detune / Tune, Bend, Transpose, Vibrato
+
+Virtual patches (hold EDIT)
+Source, Dest, Intensity for patches 1 to 4. The page draws a patch cable between a plate for the source and a plate for the destination: the cable gets thicker as the intensity grows, turns orange when the intensity is negative and hangs unplugged at 0. KNOB 1 picks the source, KNOB 2 the destination, KNOB 3 the intensity
+
+Global (GLO)
+MIDI channel, Tune, Transpose, Clock (Internal, External or Auto)
+
+Patch overview (hold GLO)
+Two read-only pages that show the whole patch at a glance. The first is the audio path: oscillators, noise, mixer, filter, amp, mod FX, delay and EQ with their main values. The second is the modulation: LFO 1 and 2, the filter and amp envelopes and the four virtual patches. The ALGORITHM knob switches between them. The block you edited last has an orange frame; blocks that are off (noise at 0, a flat EQ, a virtual patch with no intensity) are greyed. The knobs change nothing on these pages.
+
+System (GLO, second page)
+Pattern save (Auto or Manual; turn KNOB 1 to change it), then Song mode (Loop or Once; KNOB 2), Theme (the accent colour: Cyan, Amber, Green, Magenta, Ice or Red; KNOB 3), Peak DSP load, Overruns and Firmware version (read only)
+
+Download the page map
+(PNG, 6388 × 4140): every page of the unit with its screen, one column per button and one row per page, in the order the button steps through them.
+
+Saving programs
+
+Quick save:
+press
+SAVE
+, then press it again within two seconds. The program is stored in the slot it came from. The first press only shows PRESS SAVE AGAIN, so nothing is written by accident.
+
+Rename:
+hold
+SAVE
+. KNOB 1 chooses the character position and KNOB 2 changes the character. KNOB 3 jumps to the last character (turn right) or the first (turn left).
+OCT-
+clears the whole name and
+OCT+
+is a backspace (it deletes the character under the cursor and moves back one).
+
+Store to another slot, delete or initialise:
+hold
+SAVE
+, then hold it again to move to the program page. KNOB 1 chooses the slot and KNOB 2 chooses Store To, Delete or Init. Then press
+SAVE
+briefly, and again within two seconds, to confirm.
+
+Programs are kept when the unit is switched off. There are 128 slots. The pattern is stored separately (see
+Pattern player
+).
+
+Arpeggiator and sequencer
+
+Press
+ARP
+to switch the arpeggiator on, then hold notes. Hold
+ARP
+for its settings, and either use the
+ALGORITHM
+knob or hold it again for the other page(s).
+
+Press
+SEQ
+to switch the three-lane, 16-step motion sequencer on. Hold
+SEQ
+for its settings, and either use the
+ALGORITHM
+knob or hold it again for the other page(s). The third page is the
+step editor
+.
+
+In the step editor, the
+PRESETS
+knob selects steps 1 to 16 (the keys play notes as usual); the step that is playing is shown on the screen only.
+KNOB 1
+sets the value of the step,
+KNOB 2
+picks the lane,
+KNOB 3
+switches smoothing on and off, and
+KNOB 4
+chooses which knob the lane moves.
+
+With the clock set to
+External
+or
+Auto
+in the global settings, the arpeggiator and the sequencer follow the incoming MIDI clock, and the sequencer stays locked to it.
+
+Pattern player
+
+The pattern player is for trying out a sound without holding keys. Press
+REC
+to open the Pattern page, which shows a note roll of 16 steps at a time (two octaves; it scrolls by an octave when the note you are editing leaves the view). The pattern starts empty.
+
+The
+PRESETS
+knob moves the cursor along the steps.
+KNOB 1
+sets the note of the cursor step (turn down past the lowest note for a rest).
+KNOB 2
+sets the length of that note in steps: a note lasts for its length even when other notes start in the meantime, so notes can overlap (up to 4 sound at once; a fifth cuts the oldest), a long note shows as a longer bar, and a note can be as long as the whole pattern, in which case it rings on into the next pass (on a rest the length shows “--”).
+ALGORITHM
+nudges the note on the cursor step in eighths of a step, from half a step early to half a step late: the bar moves to show it, and the note starts earlier or later than the grid (nothing on a rest). A note that is nudged early on the first step starts at once.
+KNOB 3
+sets the pattern length (1 to 64 steps; a pattern longer than 16 steps is shown in pages of 16, the title shows the page, for example PATTERN 2/4, the cursor moves from page to page, and while the pattern plays the roll follows the playing step) and
+KNOB 4
+the tempo (40 to 240 BPM; the pattern does not follow MIDI clock).
+
+PLAY/STOP:
+a short press starts or stops the pattern. Holding it (half a second) switches all playing notes off. The pattern keeps playing while you edit other pages or change programs, and it plays through the arpeggiator if that is on. Notes from the keys or MIDI IN play along with it.
+
+Key lights:
+while the pattern plays, the key of each sounding pattern note lights up, as if you were pressing it. Notes outside the keyboard’s current octave range have no key to light (change the octave with OCT-/OCT+ to bring them into range). With the arpeggiator on, the keys show the pattern notes, not the arpeggio.
+
+Entering notes:
+keys only play notes, unless record mode is on. Hold
+REC
+for half a second to switch record mode on or off;
+PAT
+turns red while it is on. In record mode, pressing a key puts its note into the cursor step and moves on.
+OCT-
+deletes the note on the cursor step and moves to the next step (so repeated clicks clear a run of steps).
+OCT+
+inserts a note there (the pitch you used last) if the step is empty, and moves to the next step (a step that already has a note keeps it). Outside record mode OCT-/OCT+ change the keyboard octave as usual. Record mode ends when you leave the page.
+
+Pattern slots:
+there are 32 pattern slots, P1 to P32 (the title shows the one you are editing, for example PATTERN P3). Turn
+SELECT
+on the Pattern page to move between them (a fast turn moves several slots, and it wraps around); on this page SELECT picks the slot instead of the program (change the program on any other page, the pattern keeps playing). Each slot keeps its own notes, length and tempo, and what you edited in a slot stays when you move on.
+
+Saving the patterns:
+the patterns are stored separately from the programs and are not part of a
+.syx
+export. By default it is saved automatically about a second after you stop editing (not while it is playing; it is written once you stop it) and it is loaded again at power-on. A star after the title means the pattern has changes that are not stored yet.
+
+SAVE on the Pattern page
+stores the pattern, and on the Song page the pattern and the song (press it twice; it also works while playing). On every other page SAVE still stores the program.
+
+Clearing a pattern:
+hold
+SAVE
+on the Pattern page (the screen asks
+CLEAR PATTERN? SAVE
+), then press SAVE within 2 seconds. The pattern being edited becomes empty (no notes, 16 steps, 120 BPM) and is stored at once. Holding SAVE on other pages still opens the program pages.
+
+Manual saving:
+press
+GLO
+twice to reach the system page and turn
+KNOB 1
+to switch
+Pattern save
+from Auto to Manual. Edits are then kept only until you press SAVE on the Pattern page, and are lost at power-off if you do not.
+
+Song mode
+
+On the Pattern page the step number is shown at the top right (the cursor step, or the playing step while it plays) with the pattern length.
+
+A song plays the pattern slots one after another.
+Click REC
+on the Pattern page to open the Song page (click again to go back; holding REC still switches record mode on the Pattern page). The page shows the entries of the song as eight tiles (two rows of four, two pages for 16 entries); each tile is a pattern slot and a number of repeats, for example
+P3 x2
+. While the song plays, the tile that sounds turns green and shows the pass, for example
+2/4
+.
+
+PRESETS
+moves the cursor along the entries.
+KNOB 1
+(or
+SELECT
+) sets the pattern slot of the entry,
+KNOB 2
+its repeats (1 to 16),
+KNOB 3
+the length of the song (1 to 16 entries; new entries copy the last one) and
+KNOB 4
+whether PLAY/STOP plays the
+Song
+or just the
+Pattern
+you are editing.
+
+Playing:
+with
+Song
+selected, PLAY/STOP starts the song from the first entry. Each pattern plays at its own tempo, and notes that are still sounding at a change ring on into the next pattern. A green mark shows the entry playing. An entry on the slot you are editing plays what is on the Pattern page right now, other slots play as they were stored, and an empty slot is silent.
+
+At the end:
+the song starts again from the first entry (
+Loop
+), or stops (
+Once
+; the notes ring out). Choose with
+KNOB 2
+on the second GLO page,
+Song mode
+.
+
+The song is saved with the patterns, in the same way (automatically when nothing is playing, or with SAVE on the Song page), and comes back at power-on, together with the pattern slot you were editing. It is not part of a
+.syx
+export. The unit does not change programs between entries.
+
+MIDI
+
+Set the MIDI channel in the global settings (GLO). The unit responds to notes, program change, pitch bend and controller messages such as the mod wheel.
+
+Korg MS2000/microKORG program dumps (
+.syx
+) load over SysEx. Use the
+bank uploader
+for whole banks. To get a program
+out
+of the unit, use the
+patch export page
+: it reads the program you are playing and gives you a
+.syx
+file (for an MS2000 or another FM-2000), a QR code and a share link. Scanning a QR code on a phone opens the page with the patch loaded.
+
+Master tune (±50 cents) and transpose (±12 semitones) are also in the global settings.
+
+Notes
+
+Vocoder programs from the MS2000/microKORG are not supported. DWGS waves are approximations generated by the firmware; they do not come from Korg's ROM and do not sound identical to the original.
+
+Button lights:
+idle buttons glow dim. The button of the page you are on, a button you are holding, and ARP and SEQ when they are on are at full brightness. PLAY/STOP turns from dim red to green while a pattern or the song plays. REC blinks while record mode is on. OCT- and OCT+ are half bright when the keys are one octave away from the centre and full when they are two octaves away.
+
+Hold times are about half a second. If a page opens when you only wanted to switch something on or off, release the button a little sooner.
+
+FM-2000 is an unofficial community firmware, not affiliated with M-VAVE or Korg. Installing is at your own risk. M-VAVE’s own updater can always take the unit back to the original firmware.

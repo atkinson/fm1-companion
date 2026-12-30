@@ -1,0 +1,1414 @@
+Source: https://noisexrecords.com/ruido
+Firmware: Ruido (ruido)
+Licence: GPL-3.0
+
+Ruido User Guide | M-VAVE FM-1 Field Manual
+
+Skip to content
+
+// FM-1
+
+Menu
+
+INDEX
+
+·
+
+FAQ
+
+[ INSTALL FIRMWARE ]
+
+FIELD MANUAL // M-VAVE FM-1 // V0.9.5
+
+USER GUIDE
+
+A practical, hands-on field manual for playing, shaping, and patching Ruido.
+
+INDEX
+
+17 CHAPTERS
+
+00. OVERVIEW
+
+01. GUIDE CONVENTIONS
+
+02. HARDWARE OVERVIEW
+
+03. GET STARTED
+
+04. HOW RUIDO WORKS
+
+05. THE SCREEN
+
+06. VOICES
+
+07. FILTERS & MODULATION
+
+08. KEYBOARDS
+
+09. SAVE SCENE
+
+10. AUTO RUIDO PATCH
+NEW
+
+11. REC KEY LOOP
+NEW
+
+12. MODIFIERS
+
+13. GLOBAL SETTINGS
+
+14. MIDI
+NEW
+
+15. HOW TO
+
+16. FAQ
+
+00 // OVERVIEW
+
+↑ INDEX
+
+Ruido is open-source custom firmware that turns the M-VAVE FM-1 into a four-voice CMOS drone and noise synthesizer, built as a dry stereo sound source for guitar pedals and Eurorack. Instead of a built-in step sequencer or piano roll, four coupled oscillators and resonant filters run continuously while you shape rail coupling, modulation, scene morphs, finger pressure, and external MIDI in real time.
+
+01 // GUIDE CONVENTIONS
+
+↑ INDEX
+
+Notation used throughout this manual:
+
+[FX]
+
+BUTTON
+
+(KNOB1)
+
+KNOB
+
+OP1
+
+MONO
+
+LABELED KEY
+
+Shift
+
+Keys 1–16
+
+UNLABELED KEY
+
+[OCT-]
+
+HELD CONTROL
+
+[OCT-]
+
++
+
+(KNOB1)
+
+CONTROL COMBO
+
+02 // HARDWARE OVERVIEW
+
+↑ INDEX
+
+2.1 CONNECTIONS
+
+All connections and the power switch run along the top edge of the chassis.
+
+01.
+HEADPHONES / LINE OUT
+
+3.5 MM STEREO
+
+Outputs 3.5 mm stereo audio for headphones, pedals, mixer, or Eurorack modular gear.
+
+02.
+MIDI IN
+
+3.5 MM TYPE A
+
+Receives 3.5 mm Type A MIDI notes, CCs, clock, and run/stop transport.
+
+03.
+USB-C
+
+AUDIO + POWER
+
+Charges the internal battery, streams stereo digital audio and MIDI to a computer or tablet, and updates firmware.
+
+04.
+POWER
+
+ON / OFF SWITCH
+
+Switches the unit on and off.
+
+2.2 FRONT PANEL
+
+All controls are direct and accessible without nested menus.
+
+M-VAVE FM-1 · RUIDO CONTROL MAP (DIMMED BUTTON UNUSED)
+
+01.
+MASTER
+
+Sets analog output volume.
+
+02.
+SELECT
+
+Steps through views, voices, LFO slots, MIDI modes, loop directions, keyboards, and settings, or zooms the clean scope when no page is open.
+
+03.
+PRESETS
+
+Morphs continuously from one saved scene to the next in a loop (1 → 2 → 3 → 4 → 1), skipping empty slots.
+
+04.
+ALGORITHM
+
+Sags the shared virtual power rail so the four oscillators pull into chorus and hard sync; hold
+Shift
+(the lit top-right key) while turning to set master tempo.
+
+05.
+KNOB1–KNOB4
+
+Tunes voices 1–4 from the clean scope, or adjusts the four parameters along the bottom of the screen.
+
+06.
+OCT- / OCT+
+
+Act as momentary speed gears. Hold
+[OCT-]
+while turning any knob for fine adjustments, or hold
+[OCT+]
+for fast full-range sweeps.
+
+07.
+MODE BUTTONS
+
+Open Filters
+[FX]
+, Keyboards
+[SEL]
+, Modulation
+[LFO]
+, or Voice Mixer
+[EDIT]
+; press again to cycle voices, keyboards, LFOs, or views. Press
+[ARP]
+for Auto Ruido Patch,
+[REC]
+for Rec Key Loop,
+[SEQ]
+for MIDI, or
+[GLO]
+for Global Settings.
+
+08.
+HOME, SAVE & PLAY/STOP
+
+[HOME]
+returns to the clean scope (press multiple times to cycle Frequency, Duty, and Drift),
+[SAVE]
+steps through Save, Delete, and Init Scene, and
+[PLAY/STOP]
+toggles audio output.
+
+09.
+KEYBED
+
+Splits into 20 pressure-sensitive performance keys on the left across three selectable keyboards and 7 utility switches on the right for Latch, Tap, Shift, and voice Mutes 1–4.
+
+03 // GET STARTED
+
+↑ INDEX
+
+3.1 POWER & AUDIO SETUP
+
+01.
+CONNECT AUDIO
+
+Set
+(MASTER)
+low and plug headphones or a 3.5 mm TRS stereo breakout cable into the output jack (avoid plugging a mono 3.5 mm TS cable directly into the stereo jack).
+
+02.
+SWITCH ON
+
+Flip the power switch on the top edge of the chassis. Ruido boots with audio output stopped so startup never pops or blasts your monitors.
+
+03.
+PRESS PLAY & RAISE VOLUME
+
+Press
+[PLAY/STOP]
+to start the four-voice drone and raise
+(MASTER)
+gradually; press
+[PLAY/STOP]
+anytime to fade output on or off.
+
+TIP:
+If the factory presets feel too noisy, run Clean Init under Factory Reset in Global Settings
+[GLO]
+for an unmodulated set of scenes. Factory Presets can be restored from the same row.
+
+3.2 BUILD YOUR FIRST DRONE
+
+01.
+TUNE A CHORD
+
+Open Oscillators with
+[HOME]
+and turn
+(KNOB1)
+–
+(KNOB4)
+to set a low root note and three close harmonies; hold
+[OCT-]
+while turning to find slow, warm beating.
+
+02.
+ADD RAIL COUPLING
+
+Turn
+(ALGORITHM)
+to around 40% so close pitches pull into chorus, then turn past 45% to hear the oscillators tug and lock into hard sync.
+
+03.
+SCULPT THE FILTERS
+
+Open Filters with
+[FX]
+, turn
+(SELECT)
+to select voice 1 and roll
+(KNOB3)
+down for deep bass; select voice 2 and raise
+(KNOB4)
+until the filter begins to sing.
+
+04.
+ADD SLOW MOTION
+
+Open Modulation with
+[LFO]
+, set
+(KNOB1)
+to LPF, choose a smooth wave on
+(KNOB2)
+, keep rate slow on
+(KNOB3)
+, and raise depth on
+(KNOB4)
+so the filter breathes on its own.
+
+05.
+LEAN INTO THE KEYS
+
+Select Live Mixer with
+[SEL]
+, then press
+Keys 1–4
+on the bottom left to open and close each voice's filter by finger pressure.
+
+06.
+SAVE YOUR SCENE
+
+Tap
+[SAVE]
+, then tap one of the four blinking scene keys,
+Keys 9–12
+, on the bottom row to save your patch.
+
+04 // HOW RUIDO WORKS
+
+↑ INDEX
+
+Each of the four voices (labeled OSC 1–4 on screen) runs through an identical signal path into the stereo mix:
+
+SOLID: AUDIO & V+ RAIL · DASHED: MODULATION & CONTROL
+
+01.
+VOICE & POWER RAIL
+
+Four pulse oscillators run continuously in parallel without built-in envelopes, coupled through a shared V+ power rail that pulls them into chorus and hard sync as it sags. Each voice passes through pre-filter drive, series high-pass and low-pass filters, a VCA, and stereo pan into the master mix.
+
+02.
+MODULATION & SCENE MORPHING
+
+Each voice has two LFOs (A and B) reaching into audio rate to modulate pitch, duty, filters, level, or pan, and LFO B can also cross-modulate LFO A. Four scenes store the full patch state for continuous loop morphing or live pressure blending.
+
+03.
+PRESSURE KEYBED & UTILITY SWITCHES
+
+Instead of triggering chromatic notes, the left 20 keys respond continuously to finger pressure across three selectable keyboards and return to the resting patch on release. The 7 right-side keys act as dedicated switches for Latch, Tap, voice Mutes, and Shift.
+
+05 // THE SCREEN
+
+↑ INDEX
+
+The display is divided into three horizontal zones:
+
+OSCILLATORS · FREQUENCY VIEW
+
+01.
+TOP BAR
+
+Shows the current page on the left and status readouts on the right. Adjusting other controls updates this bar briefly without closing your open page.
+
+02.
+CENTER VIEW
+
+Shows the live four-voice waveform or the active page view, with quick clean-scope tweaks fading out on their own. Stopping audio with
+[PLAY/STOP]
+dims active sound visualizations while keeping headers, knob strips, footers, and utility screens bright.
+
+03.
+BOTTOM STRIP
+
+Maps four sliders and live values directly to
+(KNOB1)
+–
+(KNOB4)
+. When a view does not use the four knobs, this strip shows short control hints instead and
+(KNOB1)
+–
+(KNOB4)
+stay inactive.
+
+06 // VOICES
+
+↑ INDEX
+
+6.1 OSCILLATORS
+
+[HOME]
+sets pitch, pulse width, and analog drift across voices 1–4 using
+(KNOB1)
+–
+(KNOB4)
+, and returns to the clean scope from any open page. Press
+[HOME]
+again or turn
+(SELECT)
+to step through the three views.
+
+OSCILLATORS · FREQUENCY VIEW
+
+01.
+FREQUENCY
+
+Tunes voices 1–4 in whole-number Hz stops from 1 Hz to 20 kHz at Standard speed, or continuously from 0.05 Hz to 20 kHz while holding
+[OCT-]
+or
+[OCT+]
+. Three dots under each voice show active filter and LFO modulation.
+
+02.
+DUTY
+
+Adjusts pulse width from 5% to 95% around a hollow 50% square wave, thinning the tone without shifting pitch.
+
+03.
+DRIFT
+
+Adds independent analog-style pitch wander per voice, from locked pitch (0%) to wide drift (100%).
+
+6.2 RAIL COUPLING
+
+(ALGORITHM)
+controls how strongly the four oscillators pull and starve each other across their shared power rail.
+
+RAIL COUPLING · STARVED VIEW
+
+01.
+(ALGORITHM)
+RAIL COUPLING
+
+Pulls close oscillator pitches into chorus from 0–45%, then starves the shared power rail past 45% for pitch sag, duty skew, and hard sync.
+
+6.3 VOICE MIXER
+
+[EDIT]
+balances volume, pre-filter drive, and stereo placement across voices 1–4 using
+(KNOB1)
+–
+(KNOB4)
+. Press
+[EDIT]
+again or turn
+(SELECT)
+to switch between Edit Levels and Edit Pan.
+
+VOICE MIXER · EDIT LEVELS
+
+01.
+EDIT LEVELS
+
+Sets clean voice volume from 0–70%, then adds up to 4.5x pre-filter overdrive from 70–100%. Turning a muted voice's knob clockwise unmutes it and fades it in smoothly from 0%.
+
+02.
+EDIT PAN
+
+Places voices 1–4 across the stereo field from L100 to R100.
+
+07 // FILTERS & MODULATION
+
+↑ INDEX
+
+7.1 FILTERS
+
+[FX]
+shapes one voice at a time through series 12 dB/oct high-pass and low-pass filters using
+(KNOB1)
+–
+(KNOB4)
+. Press
+[FX]
+again or turn
+(SELECT)
+to step through voices 1–4.
+
+FILTERS · PASSBAND VIEW
+
+01.
+(KNOB1)
+HPF
+
+Cuts low frequencies from 2 Hz up to 28 kHz to tighten bass or isolate upper harmonics.
+
+02.
+(KNOB2)
+HP RES
+
+Boosts a resonant peak at the high-pass cutoff, self-oscillating and driving into diode clipping at higher levels.
+
+03.
+(KNOB3)
+LPF
+
+Rolls off high frequencies from 28 kHz down to 2 Hz for darker, warmer drones.
+
+04.
+(KNOB4)
+LP RES
+
+Boosts a resonant peak at the low-pass cutoff, self-oscillating into a sine tone and driving into diode clipping at higher levels.
+
+7.2 MODULATION
+
+[LFO]
+provides two independent modulators per voice using
+(KNOB1)
+–
+(KNOB4)
+. Press
+[LFO]
+again or turn
+(SELECT)
+to step through the eight slots (A1–B4).
+
+MODULATION · WAVEFORM VIEW
+
+01.
+(KNOB1)
+TARGET
+
+Chooses the modulated parameter: pitch, duty, filter cutoff or resonance, level, or pan. LFO B can also modulate LFO A's rate or depth.
+
+02.
+(KNOB2)
+SHAPE
+
+Morphs continuously across sine, triangle, sawtooth, square, and smooth random waves.
+
+03.
+(KNOB3)
+RATE
+
+Sweeps speed from 0.01 Hz up to 2 kHz audio-rate modulation, stepping cleanly onto exact whole numbers and decimals across Fine, Standard, and Coarse speeds.
+
+04.
+(KNOB4)
+DEPTH
+
+Sets modulation intensity from 0% (bypassed) to 100%.
+
+08 // KEYBOARDS
+
+↑ INDEX
+
+[SEL]
+switches the pressure keys between three keyboards. Press
+[SEL]
+again or turn
+(SELECT)
+to step through them.
+
+8.1 UTILITY KEYS
+
+The 7 right-side utility keys stay active across the keyboards.
+
+KEYBOARD · UTILITY KEYS
+
+01.
+Shift
+SHIFT
+
+Stays lit at the top right to access voice solo, scene recall, tempo, and keyboard selection.
+
+02.
+MONO
+LATCH
+
+Holds any pressed pressure keys hands-free until tapped again or switched to another keyboard.
+
+03.
+POLY
+TAP
+
+Sets tempo by tapping while Rhythm Lab is active, and pulses on quarter notes across all three keyboards whenever external MIDI clock is connected.
+
+04.
+Keys 13–16
+MUTE
+
+Mutes or unmutes voices 1–4, using Latching or Momentary mode set in Global Settings
+[GLO]
+.
+
+8.2 LIVE MIXER
+
+Shapes mix balance, filtering, harmonic intervals, and stereo width in real time.
+
+KEYBOARD 1/3 · LIVE MIXER
+
+01.
+TONE
+
+Adds overdrive and rail coupling, drops sub-octaves, or locks harmonic ratios.
+
+02.
+FILTER
+
+Sweeps resonant low-pass and high-pass filters across the full mix.
+
+03.
+WIDTH
+
+Pulls voices to unison, adds chorus detune, or widens stereo spread.
+
+04.
+FILTER
+
+Sweeps per-voice formant peaks, or swells muted voices in smoothly.
+
+05.
+OCTAVE
+
+Bends individual voices up one to two octaves.
+
+06.
+DUTY
+
+Narrows individual pulse widths toward a thin pulse.
+
+8.3 CIRCUIT LAB
+
+Bends the four voices with rail starvation, cross-modulation, wavefolding, and clock crush.
+
+KEYBOARD 2/3 · CIRCUIT LAB
+
+01.
+MOD
+
+Starves the power rail, ring-modulates voice pairs, or pushes LFOs into audio rate.
+
+02.
+LOCK
+
+Drives filters into self-oscillation or hard-syncs voices 2–4 to voice 1.
+
+03.
+BENDS
+
+Scatters tuning and pan, adds sub-octave XOR, or feeds the mix back into drive.
+
+04.
+CROSS
+
+Patches each voice's neighbor into pitch FM and XOR cross-modulation.
+
+05.
+FOLD
+
+Routes each voice through a multi-stage wavefolder.
+
+06.
+CRUSH
+
+Reduces sample rate with sub-octave grit per voice.
+
+8.4 RHYTHM LAB
+
+Turns the continuous drone into rhythmic pulses, clock divisions, and Euclidean patterns, synced to internal tempo or incoming MIDI clock.
+
+KEYBOARD 3/3 · RHYTHM LAB
+
+01.
+PULSE
+
+Adds quarter-note ducking pump, a four-voice chase, or up to 4x clock speed.
+
+02.
+GATE
+
+Shapes active gates into resonant filter plucks or short percussive clicks.
+
+03.
+FX
+
+Adds off-beat shuffle, stereo ping-pong alternation, or rapid gate rolls.
+
+04.
+POLY
+TAP
+
+Pulses on the beat and sets tempo by tapping.
+
+05.
+STUTTER
+
+Runs unsynced vactrol-style stutters per voice.
+
+06.
+DIVIDE
+
+Triggers tempo-synced polyrhythmic clock divisions per voice.
+
+07.
+EUCLID
+
+Generates phase-offset 16-step Euclidean rhythms per voice.
+
+09 // SAVE SCENE
+
+↑ INDEX
+
+Each of the four scene slots saves rail coupling plus every voice's frequency, duty, drift, filters, level, pan, mute state, and both LFOs for live recall, blending, or morphing.
+
+9.1 SAVE
+
+Saves your current sound into one of the four scene slots.
+
+SAVE SCENE 1/3 · SAVE
+
+01.
+[SAVE]
++
+Keys 9–12
+SAVE
+
+Press
+[SAVE]
+, then tap one of
+Keys 9–12
+to save your current sound.
+
+9.2 DELETE
+
+Clears a saved scene slot back to empty.
+
+SAVE SCENE 2/3 · DELETE
+
+01.
+[SAVE]
++
+Keys 9–12
+DELETE
+
+From Save Scene, press
+[SAVE]
+again or turn
+(SELECT)
+, then tap one of
+Keys 9–12
+to clear that scene.
+
+9.3 INIT
+
+Resets a single scene slot to an unmodulated starting patch.
+
+SAVE SCENE 3/3 · INIT
+
+01.
+[SAVE]
++
+Keys 9–12
+INIT
+
+From Delete Scene, press
+[SAVE]
+again or turn
+(SELECT)
+, then tap one of
+Keys 9–12
+to reset that scene to an unmodulated patch.
+
+9.4 PLAYING SCENES
+
+Switches, blends, or morphs between saved scenes while playing live.
+
+01.
+Shift
++
+Keys 9–12
+RECALL
+
+Switches directly to a saved scene on tap.
+
+02.
+Shift
++
+Keys 9–12
+BLEND
+
+Blends two or more saved scenes together by finger pressure.
+
+03.
+(PRESETS)
+MORPH
+
+Morphs smoothly through saved scenes in a loop (1 → 2 → 3 → 4 → 1), skipping empty slots.
+
+TIP:
+Factory Scenes 2–4 are built to showcase each keyboard: pair Scene 2 with Live Mixer, Scene 3 with Circuit Lab, and Scene 4 with Rhythm Lab.
+
+10 // AUTO RUIDO PATCH
+
+↑ INDEX
+
+[ARP]
+opens Auto Ruido Patch to generate random four-voice patches.
+
+AUTO RUIDO PATCH · ROLL VIEW
+
+01.
+ROLL
+
+First tap on
+[ARP]
+opens at Original without changing your sound; each further tap generates a new random four-voice patch.
+
+02.
+UNDO
+
+Tap
+Shift
++
+[ARP]
+from any screen to undo manual edits on the current roll, then step back through up to 12 rolls to Original.
+
+03.
+KEEP
+
+Press
+[HOME]
+, open another page, or turn
+(KNOB1)
+–
+(KNOB4)
+or
+(ALGORITHM)
+to leave and tweak the sound. Undo history stays available until you save, recall, morph, or reset a scene.
+
+11 // REC KEY LOOP
+
+↑ INDEX
+
+[REC]
+records up to 20 seconds of key presses (with pressure) and plays them back in a loop while you keep playing. It records the keys themselves, not audio, so switching keyboards triggers the new keyboard's effects with the same loop. Loops keep running until erased or powered off.
+
+REC KEY LOOP · PLAYBACK VIEW
+
+11.1 CAPTURING & EDITING
+
+Tap
+[REC]
+to record, loop, or update a capture, and use
+Shift
++
+[REC]
+from any screen to pause or erase it.
+
+01.
+[REC]
+CAPTURE
+
+Starts recording as soon as you press any pressure key; tap
+[REC]
+again to start the loop.
+
+02.
+[REC]
+REDO
+
+During playback, opens Redo Key Loop so you can re-record individual keys while leaving the rest of the loop intact; tap
+[REC]
+again to finish.
+
+03.
+(SELECT)
+DIRECTION
+
+Steps playback direction across Forward, Reverse, and Bounce.
+
+04.
+Shift
++
+[REC]
+PAUSE
+
+Pauses or resumes the loop from any screen.
+
+05.
+Shift
++
+[REC]
+ERASE
+
+Hold for 1 second from any screen to clear the loop.
+
+11.2 LOOP CONTROLS
+
+Turn
+(KNOB1)
+–
+(KNOB4)
+on the Rec Key Loop screen to trim, scale, and quantize the loop.
+
+01.
+(KNOB1)
+START
+
+Trims where the loop starts.
+
+02.
+(KNOB2)
+SPEED
+
+Scales playback speed from 0.25x to 4.0x, or in beat-synced steps (/4 to 4x) when recorded with MIDI clock or Rhythm Lab.
+
+03.
+(KNOB3)
+QUANTIZE
+
+Pulls key timing toward a 1/16 grid (0–100%) without changing hold length or pressure.
+
+04.
+(KNOB4)
+END
+
+Trims where the loop ends.
+
+12 // MODIFIERS
+
+↑ INDEX
+
+12.1 KNOB SPEED
+
+Hold
+[OCT-]
+or
+[OCT+]
+while turning
+(KNOB1)
+–
+(KNOB4)
+,
+(ALGORITHM)
+, or
+(PRESETS)
+to change encoder speed.
+
+01.
+[OCT-]
+FINE
+
+Slows knob response for micro-tuning intervals, 0.1 BPM tempo steps, and subtle scene morphs.
+
+02.
+[OCT+]
+COARSE
+
+Speeds knob response to sweep a full range in under two turns or step whole scenes on
+(PRESETS)
+.
+
+12.2 SHIFT
+
+Hold
+Shift
+from any page to open the on-screen map of secondary controls.
+
+SHIFT · CONTROL MAP
+
+01.
+(SELECT)
+/
+OP1
+–
+OP3
+KEYBOARD
+
+Switches between the three keyboards while holding
+Shift
+.
+
+02.
+(ALGORITHM)
+TEMPO
+
+Adjusts internal master tempo from 20 to 3,000 BPM, or shows EXT when synced to incoming MIDI clock.
+
+03.
+Keys 9–12
+SCENE
+
+Recalls a saved scene on tap, or blends multiple scenes by finger pressure when held together.
+
+04.
+Keys 13–16
+SOLO
+
+Isolates voices 1–4, using Latching or Momentary mode set in Global Settings
+[GLO]
+.
+
+05.
+[ARP]
+UNDO
+
+Undoes manual edits on the current Auto Ruido Patch roll and steps back toward Original.
+
+06.
+[REC]
+LOOP
+
+Pauses or resumes the active key loop on tap, or erases it when held for 1 second.
+
+13 // GLOBAL SETTINGS
+
+↑ INDEX
+
+[GLO]
+opens and closes device settings. Turn
+(SELECT)
+to pick a row and
+(ALGORITHM)
+to change it.
+
+GLOBAL SETTINGS · MENU VIEW
+
+01.
+OUTPUT ROUTING
+
+Switches the main output between Stereo and Mono.
+
+02.
+KEY SENSITIVITY
+
+Adjusts key pressure response in five steps from Very High to Very Low; pressing a pressure key on this row shows a live force meter.
+
+03.
+MUTE MODE
+
+Chooses Latching or Momentary behavior for the voice mute and solo keys.
+
+04.
+SCENE MODE
+
+Chooses Latching or Momentary behavior when recalling scenes from the keybed.
+
+05.
+MIDI CLOCK IN
+
+Locks automatically to incoming MIDI clock over 3.5 mm TRS Type A or USB-C, or runs on internal clock when set to Off. Synced with MIDI
+[SEQ]
+.
+
+06.
+MIDI RUN/STOP
+
+Sets MIDI Start and Stop messages to Off, Beat 1 (resets Beat 1 on Start without stopping audio), or Sync (starts and mutes audio). Synced with MIDI
+[SEQ]
+.
+
+07.
+MIDI CHANNEL IN
+
+Receives on all MIDI channels (Omni) or a single channel (1–16). Synced with MIDI
+[SEQ]
+.
+
+08.
+FACTORY RESET
+
+Restores Factory Presets (default patch, scenes, and settings) or Clean Init (unmodulated patch and empty scenes).
+
+09.
+ABOUT
+
+Displays firmware version, author credits, and license information.
+
+14 // MIDI
+
+↑ INDEX
+
+[SEQ]
+opens the MIDI page for 3.5 mm TRS Type A and USB-C MIDI. Selecting a note mode below makes Ruido pitch, transpose, or gate its four voices from incoming notes and respond to MIDI CCs and expression. Choose Clock Only to ignore MIDI notes and stay a standalone drone.
+
+MIDI · MONITOR VIEW
+
+14.1 NOTE MODES
+
+Turn
+(SELECT)
+on the MIDI page to choose how incoming notes play voices 1–4.
+
+01.
+CHORD GATE
+
+Transposes your tuned drone chord with gated dynamics and adjustable release tail.
+
+02.
+CHORD DRONE
+
+Transposes your tuned four-voice drone chord from incoming notes with continuous sustain.
+
+03.
+POLY HOCKET
+
+Plays four-voice polyphonic lines and rotating note patterns across voices 1–4.
+
+04.
+PING 1-4
+
+Strikes voices 1–4 through percussive low-pass gates while keeping their panel tuning.
+
+05.
+4-CH GATE
+
+Gates and pitches voices 1–4 independently across four consecutive MIDI channels.
+
+06.
+CLOCK ONLY
+
+Plays as a standalone drone and ignores MIDI notes while keeping external MIDI clock and Run/Stop active.
+
+14.2 MIDI SETTINGS
+
+Turn
+(KNOB1)
+–
+(KNOB4)
+on the bottom strip to adjust release tail and MIDI routing, synced with Global Settings
+[GLO]
+.
+
+01.
+(KNOB1)
+TAIL
+
+Sets release ring-out from 15 ms to 1.5 s, shown as Open in Clock Only and Chord Drone.
+
+02.
+(KNOB2)
+CH
+
+Selects Omni or MIDI channels 1–16, or the starting four-channel range in 4-Ch Gate.
+
+03.
+(KNOB3)
+CLOCK
+
+Locks to external 30–300 BPM MIDI clock on Auto, returning to internal tempo after 1.5 seconds of silence.
+
+04.
+(KNOB4)
+RUN/STOP
+
+Sets MIDI Start and Stop response to Off, Beat 1, or Sync.
+
+14.3 MIDI IMPLEMENTATION
+
+In active MIDI modes, incoming MIDI CCs and expression messages shape the live sound.
+
+Message
+
+Target
+
+CC 1
+
+Mod wheel
+
+CC 64
+
+Sustain pedal
+
+CC 70
+
+Rail coupling
+
+CC 71
+
+Filter resonance and scream
+
+CC 72
+
+Tail length
+
+CC 74
+
+Low-pass filter darkening
+
+PITCH BEND
+
+±2 semitones
+
+AFTERTOUCH
+
+Channel and poly aftertouch
+
+15 // HOW TO
+
+↑ INDEX
+
+15.1 SWELL A MUTED VOICE
+
+On Live Mixer, muting a voice turns its Filter key into a pressure-controlled swell gate.
+
+01.
+Open Global Settings with
+[GLO]
+and set Mute Mode to Latching.
+
+02.
+Select Live Mixer with
+[SEL]
+and tap one of
+Keys 13–16
+to mute a voice.
+
+03.
+Press that voice's Filter key on
+Keys 1–4
+to fade it in and out by finger pressure.
+
+15.2 TURN A VOICE INTO DRUM PINGS
+
+Below 1 Hz, an oscillator stops producing a steady pitch and fires slow clicks into its filter.
+
+01.
+Open Oscillators with
+[HOME]
+, then hold
+[OCT-]
+or
+[OCT+]
+while lowering a voice below 1 Hz until it clicks slowly.
+
+02.
+Open Filters with
+[FX]
+, select that voice, and set the low-pass cutoff in the bass range.
+
+03.
+Raise low-pass resonance just below self-oscillation so each click rings and decays.
+
+15.3 CROSS-MODULATE TWO LFOS
+
+Each voice has two LFOs, and LFO B can modulate LFO A's rate or depth.
+
+01.
+Open Modulation with
+[LFO]
+and set LFO A on any voice to sweep pitch or filter cutoff.
+
+02.
+Select LFO B on the same voice and set its target to LFO A's rate or depth.
+
+03.
+Choose a slow wave and raise depth so LFO A's motion never repeats.
+
+15.4 SYNC RHYTHM LAB TO EXTERNAL MIDI
+
+Locks Rhythm Lab and Tap directly to an external sequencer or DAW clock.
+
+01.
+Open Global Settings with
+[GLO]
+and set MIDI Clock In to Auto.
+
+02.
+Send MIDI clock over 3.5 mm TRS Type A or USB-C and select Rhythm Lab with
+[SEL]
+.
+
+03.
+Hold any Divide key on
+Keys 5–8
+or Euclid key on
+Keys 9–12
+to gate voices in time.
+
+16 // FAQ
+
+↑ INDEX
+
+01.
+Is flashing Ruido safe, and can I revert to the factory M-VAVE firmware?
+
++
+
+Yes. Ruido writes only to the application slot and leaves the factory boot sector untouched, so you can revert to stock M-VAVE firmware on The Firmware Hub at any time. If an update is ever interrupted, hold
+[OCT-]
+while switching power on to enter USB rescue mode.
+
+02.
+Does Ruido output digital audio over USB-C as well as the 3.5 mm analog jack?
+
++
+
+Yes. Alongside the 3.5 mm analog output, Ruido streams class-compliant 44.1 / 48 kHz stereo digital audio over USB-C to macOS, Windows, Linux, iOS, and standalone USB hosts.
+
+03.
+Can I plug Ruido straight into a mono guitar pedalboard?
+
++
+
+Yes. Use a 3.5 mm TRS stereo to dual 1/4" TS breakout cable rather than plugging a mono 3.5 mm TS cable directly into the stereo jack, then open Global Settings with
+[GLO]
+and set Output Routing to Mono.
+
+04.
+Why does Ruido sound scratchy after updating?
+
++
+
+Upgrading from v0.7 to v0.8 can leave mismatched saved data in flash. Open Global Settings with
+[GLO]
+, scroll to Factory Reset, and run Factory Presets or Clean Init to clear it.
+
+05.
+Why doesn't ENV do anything?
+
++
+
+Ruido omits built-in envelopes by design, so
+[ENV]
+stays unlit and unassigned on the front panel.
+[ARP]
+opens Auto Ruido Patch,
+[REC]
+opens Rec Key Loop, and
+[SEQ]
+opens the MIDI page.
+
+06.
+How can I avoid stepping from the knob detents?
+
++
+
+Hold
+[OCT-]
+while turning any knob for fine adjustments, or use the pressure keys and open Modulation with
+[LFO]
+to sweep pitch and filters smoothly.
+
+07.
+Why square and pulse waves instead of wavetables or multiple shapes?
+
++
+
+Ruido models a CD40106 CMOS drone circuit, which naturally outputs square and pulse waves. Their sharp switching edges drive power-rail coupling and hard sync, while their odd-only harmonics stay clear and open when pushed into fuzz and distortion pedals.
+
+08.
+Why doesn't Ruido include built-in digital reverb or delay?
+
++
+
+Ruido puts all of its DSP into 4x oversampling and per-voice high-pass and low-pass Sallen-Key filters, so external guitar pedals and Eurorack modules get an alias-free signal.
+
+M-VAVE FM-1 // FIRMWARE
+
+INSTALL OR UPDATE RUIDO
+
+Connect your M-VAVE FM-1 over USB-C and install or update Ruido right from Chrome, Edge, or Brave.
+
+[ INSTALL ON THE FIRMWARE HUB ↗ ]
+
+RUIDO • GPL-3.0-ONLY • © 2026 MIGUELHD
+
+TOP ↑
+
+·
+
+INDEX
+
+·
+
+FAQ
+
+·
+
+FIRMWARE HUB ↗
+
+·
+
+GITHUB ↗
+
+Questions or feedback? Email
+[email protected]
+.
+
+CREDITS & OPEN SOURCE
+
++
+
+AUTHOR & LICENSE
+
+Created by
+
+Miguel Hernández Domenech
+
+and released under the
+
+GNU General Public License v3.0
+.
+
+Contact:
+
+[email protected]
+.
+
+OPEN-SOURCE CREDITS
+
+Built on
+Felucca
+by Leo Kuroshita and
+Dinghy
+by zvenson (GPL-3.0), with contributions from isod89, ChanceTheMaker, keremimo, and makkuro. Uses
+fm1-emu
+by Joakim Eriksson (MIT) for build verification and unmodified AC79NN bootloader blobs by JieLi Tech (Apache-2.0). Full details in
+Third-Party Notices
+.
+
+WARRANTY & TRADEMARKS
+
+Provided "as is" without warranty of any kind. M-VAVE, FM-1, Felucca, and Hügelton Instruments are trademarks of their respective owners; Ruido is an independent project and is not affiliated with or endorsed by them.

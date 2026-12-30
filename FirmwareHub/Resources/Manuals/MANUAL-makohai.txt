@@ -1,0 +1,240 @@
+Source: https://delirioux.github.io/makohai/cheatsheet/
+Firmware: Makohai (makohai)
+Licence: GPL-3.0
+
+Makohai cheat sheet
+
+Makohai
+
+FM-1 · 1.6.1
+
+Early-90s tracker grooves on six lanes. Mix the styles lane by lane, and call the drop.
+
+The basics
+
+▶
+Start with an
+intro
+, the lanes in one by one · playing: the
+end
+, they fade out one by one
+
+SCL
+▶
+Everything at once · playing: stop now
+
+SELECT
+The
+tempo
+·
+MASTER
+: the volume
+
+1–4
+The setting on the screen, a knob for each of
+four lanes
+
+ALGO
+ALGORITHM
+: the
+marked lane
+of the six
+(LEAD, ARP, PAD, BASS, DRUMS, SFX) – the buttons and keys act on it
+
+PRESETS
+The next
+setting
+in the group
+– or the group’s button again
+
+SCL
+hold
+Every knob in
+steps of 10
+
+Mix it live
+
+GLO
+1
+On LIVE:
+STYLE
+, the next one, queued
+
+SEQ
+LAUNCH
+: every unlocked lane moves to it ·
+SCL
+held: your tempo stays
+
+GLO
+2
+BLEND
+: lane by lane instead
+– drums, bass, pad, lead
+
+GLO
+3
+ENERGY
+: every lane busier or calmer · KNOB 4:
+SPACE
+
+●
+INTER
+: the marked lane alone for two bars, the others back one by one
+
+●
+hold
+DROP
+: the marked lane alone, everything back when you let go
+
+LFO
+A new idea
+for the marked lane, at once
+
+ENV
+The marked lane
+fades out
+over a bar · again: in
+
+SCL
+ENV
+LOCK
+: the lane keeps its style
+
+KEYS
+Play the marked lane
+
+– PAD: a chord in key; DRUMS and SFX: a sound a white key
+
+OCT−
+OCT+
+The keys’ octave
+– both: back to the middle
+
+The settings, by group
+
+HOME
+PLAY
+: VOLUME · STYLE · SOUND · MELODY · RHYTHM · PITCH · DENSITY · OCTAVE · CHANGE
+
+FX
+SOUND
+: REVERB · FILTER · RESO · WOBBLE · BRIGHT · DRIVE · CRUSH · VARY · MUTATE
+
+ARP
+TRACKER
+: PAN · AUTOPAN · PAN RATE · SWING · ECHO · SLIDE · GLIDES · PORTA · VIBRATO · TREMOLO · TREMOR · GATE · RETRIG · RATE
+
+GLO
+SONG
+: LIVE · KEY
+(key, scale, chords, bars)
+· ARC
+(on, build, peak, auto drop)
+· SETS
+
+The eighteen styles
+
+STYLE
+EPIC · HYPER · FUSION · OLDSKOOL · SYMPHONY · TROPIC · STEEL · DRIFT · FUNK · RAVE · DUB · TRIBAL · FABLE · PC FM · BOOGIE · ZEN · FACTORY · AMIGA
+
+Your own parts
+
+EDIT
+The marked lane’s
+part
+· again: back
+– PRESETS: NOTES, FX, PART, BAR, RANGE
+
+KEYS
+White: a
+note
+of the scale
+(drums: a drum)
+· black: a
+rest
+
+(drums: the next step)
+
+ENV
+In EDIT: a
+tie
+
+– or SCL + a black key
+
+●
+In EDIT:
+RECORD
+what you play ·
+SCL
+held:
+GRAB
+, what the lane plays into this bar
+
+LFO
+In EDIT: a bar
+made for you
+, or a variation of yours ·
+SCL
+held: all new
+
+SEQ
+In EDIT:
+COPY
+from the lane set on PART
+
+SCL
+EDIT
+In EDIT:
+clear
+this bar
+
+4
+On NOTES:
+UNDO
+
+Keep and connect
+
+SAVE
+Everything saved
+
+– playing: as soon as you stop
+
+GLO
+› SETS
+Eight sets
+: SET · LOAD
+(at once, playing too)
+· STORE · CLEAR
+
+HOME
+hold
+SETUP
+: LOOK · MIDI · MIDI 2 · SYNC · BACK · RESET · SYSTEM · AUDIO · VOICES · MASTER
+(GLUE, the mix's compressor)
+
+– EDIT: out
+
+SYNC
+In SETUP: CLK OUT · CLK IN
+(follows a clock)
+· NOTES IN · CC OUT
+
+MIDI CH
+Lead
+1
+· pad
+2
+· bass
+3
+· arp
+4
+· drums
+10
+
+SCL
+HOME
+DEMO
+: full-screen pictures, cut on the beat
+
+SCL held is a shift key; the firmware’s own messages call it SEL. Every detail: the manual in the repository.

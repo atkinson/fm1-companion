@@ -1,0 +1,79 @@
+Source: https://sereja-petrov.ru/chiptrack/?view=hub#guide
+Firmware: CHIPTRACK (chiptrack)
+Licence: Not stated
+
+CHIPTRACK by Serëja | M-VAVE FM-1
+
+CHIP
+TRACK
+by Serëja
+Play
+Install
+Guide
+ENG
+RU
+
+M-VAVE FM-1 / FIRMWARE 1.0
+
+Five tracks. Notes, phrases and chains. Shape your sound with ADSR, scales, tables and LIVE ARP.
+CHIPTRACK
+SWITCH ON
+Start the instrument and enable audio.
+CHIPTRACK / FM-1 / 1.0
+
+Play in browser
+Install on FM-1
+Connect your FM1
+Volume
+
+Release all notes
+Mute sound
+
+Play the browser instrument from your FM-1
+
+Try CHIPTRACK before installing it. Connect FM-1 by USB and start it normally, without REC. Select its MIDI input and play. CHIPTRACK does not need to be installed on the device. Sound comes from this browser.
+
+MIDI input
+Connect
+
+CHIPTRACK 1.0 sends notes, knobs and buttons automatically. Other firmware can play this instrument through ordinary USB MIDI notes; use MIDI Learn for controls it transmits. Start FM-1 normally, without REC, and close M-Flasher.
+
+Assign knobs and buttons
+
+Choose a browser control, press Learn, then move a control on your FM-1. Assignments stay in this browser. Only controls that send MIDI can be assigned. Sustain (CC64) works automatically.
+
+Browser control
+
+Knob message type
+Absolute · 0 to 127
+Relative · 1 / 127
+Relative · 65 / 63
+
+Learn
+Remove assignment
+
+Buttons use MIDI note on/off or CC values 127/0. For endless encoders, choose the relative mode used by your firmware. CC64, CC120 and CC123 keep their standard functions.
+
+Knobs, keys and saving
+Hands on
+Drag a knob to turn it. Use the mouse wheel or arrow keys for fine adjustments. ALGORITHM moves between columns; K4 moves between rows.
+Play notes with
+A W S E D F T G Y H U J K
+. Space starts or stops playback. Escape releases all notes. Click a small diamond to hold a button for a shortcut.
+In LIVE ARP, hold two or three notes at once. With GRID C selected, they alternate rapidly to create the C command arpeggio effect.
+
+TAKE IT TO YOUR FM-1
+Open installer
+Firmware package
+Sound sources & credits
+
+KEEP PLAYING. KEEP LEARNING.
+Your guide, right here.
+Browse the full guide without leaving the instrument. Swipe horizontally, use the arrows or choose a chapter.
+Download EN Guide
+Скачать RU Гайд
+Chapter
+←
+→
+CHIPTRACK / Serëja / 2026
+sereja-petrov.ru

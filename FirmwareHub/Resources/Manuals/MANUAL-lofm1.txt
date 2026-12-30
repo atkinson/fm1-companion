@@ -1,0 +1,341 @@
+Source: https://lofm.stephen8n.com/#controls
+Firmware: LoFM-1 (lofm1)
+Licence: GPL-3.0
+
+Lo-FM for the FM-1
+
+LO-FM
+by CU_STE
+
+AISLING
+FM-1
+AISLING on the M-VAVE FM-1
+SMK-37
+AISLING on the M-VAVE SMK-37 Elite
+VOXBOX
+A touch screen beside the FM-1, a kit
+FX-1
+SESH
+GNOMES
+OTHERS
+LO-FM
+A lofi record player for the FM-1
+ZODIAC
+Twelve signs that play themselves, for the FM-1
+DROVER
+A generative sequencer, for VIBE FM
+
+Record store
+make a record
+emulator
+install
+controls
+theme
+
+lo-fm · a lofi record player for M-VAVE's FM-1
+by CU_STE ·
+www.stephen8n.com
+
+Lo-FM
+
+Lofi, from an FM-1: a small band, played onto a worn record.
+
+It wobbles, it crackles, it dips on every kick. Leave it playing, or cut the record up under your fingers.
+
+Install 0.6.0
+Try it in the browser
+
+press anywhere to start the record
+
+FIRST PRESSING
+
+LO-FM
+
+⏮
+
+play
+
+⏭
+
+0:00
+
+0.6.0
+
+What's new · Lo-FM 0.6.0 · December 2026
+A Japanese porch, an Addis night
+
+A koto, a shamisen, a kokyu and a pair of congas join the band, with
+sixteen new records
+.
+
+Install 0.6.0
+Hear the Japanese records
+Hear the Ethiopian ones
+
+Your records stay on the FM-1 through the update. Install 0.6.0 before you put ENGAWA or ADDIS on: an older Lo-FM refuses most of their records.
+
+ENGAWA.
+
+Eight Japanese records
+, one for each of a year's small moments: mist, blossom, a wind bell, a festival, a shower, the moon, the north wind, snow.
+
+ADDIS.
+
+Eight records after Ethiopian jazz
+, led by a vibraphone, with congas under most of them. Three have no bass at all.
+
+Made by an outsider.
+Every tune is Lo-FM's own. Corrections from Japanese and Ethiopian listeners are welcome.
+
+Made, not recorded.
+The firmware makes the four new instruments itself, with no recordings.
+Your own records
+can use them:
+lead koto
+,
+lead shamisen
+,
+lead kokyu
+and
+kit congas
+.
+
+Firmware · 22 December 2026
+
+Lo-FM 0.5.0: three traditions, four instruments
+
+A darbuka, a dhol, a tumbi and a harmonium join the band, with eighteen new records.
+Hear the darbuka
+.
+
+TURF SMOKE.
+
+Six Irish records
+: slow airs, a jig and a reel taken slowly, on a nylon guitar, a piano and tape strings. These play on 0.4.0 too.
+
+TULIP GLASS.
+
+Six Turkish records
+, five of them over a darbuka. Long notes on the saxophone bend, and long notes on the keys tremble.
+
+MUSTARD FIELD.
+
+Six records inspired by Punjabi folk and bhangra
+, with the dhol laid back, a harmonium on two and a tumbi on two. They are made by an outsider: corrections are welcome.
+
+Made, not recorded.
+The firmware makes the four new instruments itself, with no recordings.
+Your own records
+can use them:
+kit darbuka
+,
+kit dhol
+,
+keys harmonium
+and
+lead tumbi
+.
+
+Smooth covers.
+A record can now carry a finer picture in place of the pixels. FERRY WAKE and TUBEWELL are the first two.
+
+Taking records off.
+Until now, a record taken off the FM-1 came back. Now it stays off.
+
+Firmware · 9 December 2026
+
+Lo-FM 0.4.0: the covers come to life
+
+Windows flicker, stars twinkle, rain falls, and the band learns to count to five.
+Hear the one in five
+. Records put on before 0.4.0 need putting on again for their covers to move.
+
+Covers that move.
+Lamps and windows flicker, single stars twinkle, some lights pulse with the beat. Rain, snow, bubbles, smoke or specks of light drift over the picture, more of them as you turn DUST up. Nearly every record in
+the store
+has some.
+
+A bar of five.
+FIVE FLIGHTS UP, a new record on the ELECTROJAZZ shelf: the ride cymbal swings three beats and two, under an upright piano and a soprano saxophone. It needs 0.4.0 on the FM-1.
+
+A clean record.
+DUST right down now takes the hiss, the rumble and the crackle away altogether.
+
+A phaser.
+The tenth black key, held, sweeps the record through a phaser. It takes the place of the spin back.
+
+Quieter drums, more colour.
+KEY OF KEYS and ELECTROJAZZ have their percussion further back, and the jazz records no longer all start alike: two are on an upright piano now, one on a nylon guitar.
+
+In the record maker.
+
+Your own records
+can be in five (
+bar 20
+) and can name their cover's
+weather
+and
+light
+s.
+
+Firmware · 7 December 2026
+
+Lo-FM 0.3.0: a saxophone joins the band
+
+A soprano sax to play a record's tune, and four records of electroswing to go with it.
+
+A saxophone.
+A soprano sax joins the band, to play a record's tune.
+The record maker
+knows it too:
+lead sax
+.
+
+Electroswing.
+Four new records in
+the record store
+, quick and swung, each with the saxophone out front: GIN FIZZ, SPATS, PENNY ARCADE and SHOESHINE.
+
+ELECTROJAZZ.
+They join
+a pack of records
+for late at night: an electric piano, a vibraphone, a muted trumpet and an upright bass over a quiet beat.
+
+A softer ride cymbal.
+A drummer can now touch the ride as well as strike it.
+
+Firmware · 6 December 2026
+
+Lo-FM 0.2.0: a crate of records
+
+Coming from LoFM-1 0.1.0? Its eight winter records are no longer built in: after installing, put SNOW GNOMES on from
+the record store
+.
+
+A crate of records.
+The FM-1 now holds up to thirty-two records, put on and taken off over USB. New records no longer need a new firmware.
+
+The record store.
+
+A page of sleeves
+: listen, pick, and put them on your FM-1.
+
+The record maker.
+
+Write a record of your own
+as a few lines of text, or start one from the beat of a Yamaha style file.
+
+More players in the band.
+An upright bass, a vibraphone, a muted trumpet, tape strings and a celesta.
+
+Warmer drums.
+A jazz kit recorded in a room and run through tape, in place of the old kit.
+
+Covers.
+Each record's cover is its picture on the screen, and FIRST PRESSING, a new record, comes with the firmware.
+
+Store
+
+The record store · the record maker
+Thirty-two records in the crate
+
+The FM-1 comes with one record. The rest you
+put on over USB
+, or write yourself.
+
+Open the record store
+Make a record
+
+The record store shows every record's sleeve, reads what is in your FM-1's crate, and puts records on and takes them off, from Chrome or Edge. The record maker is a page where a tune written as a few lines of text becomes a record: put it on the FM-1, or save its file. It can start a record from the beat of a Yamaha style file too.
+
+Try
+
+The emulator
+Try it before you flash it
+
+Lo-FM itself in your browser, on a drawn FM-1:
+the same firmware
+, the same knobs.
+
+Open the emulator
+
+Press
+Switch on
+, then PLAY, and turn the knobs to wear the record down or cut it up. Your keyboard plays it too. It comes with the record every Lo-FM comes with.
+
+the controls
+
+PLAY
+puts the needle down, and lifts it
+
+PRESET
+chooses the record. Left alone, a record runs out at its end and the next goes on; touch anything and this one comes round again
+
+K1 FILTER
+left of the middle muffles the record, right of it thins it; the picture softens or thins with it
+
+K2 WOBBLE
+how far the record's speed wanders; the picture bends with it
+
+K3 DUST
+crackle and hiss, and a duller top; it snows on the picture
+
+K4 CHOP
+the record cut up by itself, more and more as you turn it
+
+the top row
+sixteen slices of the last two bars: hold one to loop it, hold several to play them in turn
+
+the row above
+the moves, each for as long as you hold it: half speed, backwards, no drums and more
+
+SELECT
+the tempo: slower or faster
+
+SAVE
+keeps the four knobs for this record: they come back with it
+
+MASTER
+the volume
+
+The screen shows the record's cover, as on a worn television: the knobs bend it, soften it and snow on it. The row of lamps along the top is the sixteen slices, the lit one playing. Turn ALGORITHM for the tips.
+
+Over USB it sends what the band plays as MIDI notes, the keys on channel 1, the bass on 2, the bells on 3 and the drums on 10, with a clock that starts and stops with the needle, so other gear can play along in time.
+
+to install
+
+Lo-FM 0.6.0 is here.
+The install page
+writes it to an FM-1 over USB, from Chrome or Edge.
+
+Connect the FM-1 to a computer by USB.
+
+Open
+the install page
+in Chrome or Edge.
+
+Tick "Also install m-bootloader" (recommended), then press Install.
+
+Do not unplug the cable while it writes. The FM-1 restarts as Lo-FM, with one record in its crate:
+the record store
+has the rest.
+
+Why the bootloader: with
+m-bootloader
+, an open bootloader by Julius Vitkauskas, holding PLAY while switching on brings up a recovery menu, and REC an update mode, even when a firmware won't start. It stays through later installs. While it is there, M-VAVE's own updater will not write to the FM-1.
+
+The same page puts M-VAVE's own firmware and bootloader back. An FM-1 holds one firmware at a time.
+
+Lo-FM is free software under the GNU General Public License, version 3.
+
+From the same hand:
+AISLING
+, an ambient instrument for the
+FM-1
+that you play, and
+Zodiac
+, twelve signs that play themselves.
+
+Built on fm1-base by Charles Vestal and felucca-bsp, which come from Felucca by Leo Kuroshita, Hügelton Instruments. The drums are Virtuosity Drums by Versilian Studios and Karoryfer Samples, the brushes Karoryfer Samples' Big Rusty Drums; the piano, bells, vibraphone and saxophone are from Versilian Studios' VCSL, the upright bass is D. Smolken's, the trumpet and strings are from VSCO 2 Community Edition (all CC0 1.0). The celesta, darbuka, dhol, tumbi and harmonium are made by the firmware. The carols follow the Mutopia Project's public-domain scores.
+
+Not made by or connected with M-VAVE.

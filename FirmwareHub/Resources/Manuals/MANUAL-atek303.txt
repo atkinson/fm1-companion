@@ -1,0 +1,263 @@
+Source: https://animatek.github.io/FM1-Animatek/atek303/cheatsheet/
+Firmware: ATEK303 (atek303)
+Licence: GPL-3.0
+
+ATEK303 for M-VAVE FM-1 · Cheat sheet
+
+ATEK
+303
+Try it
+Editor
+Install
+Backup
+Screen
+Cheat sheet
+Source
+
+FM-1
+SMK-37 Pro
+
+Animatek
+ATEK303 1.7.3 for the M-VAVE FM-1
+
+ATEK303
+cheat sheet
+PLAY
+starts the pattern.
+SELECT
+is the tempo.
+K1
+–
+K4
+: cutoff, reso, env mod, decay.
+SEQ
+: a new acid line. Hold it half a second and let go: mutate this one.
+Press a key: the line transposes, like on a 303.
+SEL
+and a white key: another pattern.
+SAVE
+and a white key: keep yours.
+
+Buttons: press again for the next page
+PLAY
+run / stop (internal or MIDI clock)
+HOME
+VCF · VOICE
+FX
+DRIVE · LOW CUT · CHORUS · DELAY · REVERB
+LFO
+LFO 1 · LFO 2
+EDIT
+step editor · EUCLID · TURING · PATTERN · SEQ
+ENV
+scales: K1 the scale, K2 the root
+REC
+step sequencer on the white keys
+ARP
+step locks
+SEL
+
+SAVE
+load · save patterns
+ALGO
+wave, from any page (14 oscillators)
+GLO
+OPTIONS (COLOR, CONTRAST, SCENE, SEQUENCER)
+OCT−
++
+REC
+UNDO; calls off what is waiting (NEXT)
+
+Pages: K1–K4
+VCF
+HOME
+CUTOFF
+RESO
+ENV MOD
+DECAY
+VOICE
+HOME
+ACCENT
+TUNE
+GATE
+–
+EUCLID
+EDIT
+HITS
+STEPS
+ROTATE
+ACCENTS
+TURING
+EDIT
+LOCK
+NOTES
+RANGE
+ACCENTS
+PATTERN
+EDIT
+DENSITY
+RANGE
+ACCENTS
+SLIDES
+SEQ
+EDIT
+STEPS
+TEMPO
+RATE
+SWING
+DRIVE
+FX
+TYPE
+DRIVE
+TONE
+LEVEL
+CHORUS
+FX
+TYPE
+RATE
+DEPTH
+MIX
+DELAY
+FX
+TIME
+FEEDBACK
+TONE
+MIX
+REVERB
+FX
+DECAY
+DAMP
+SIZE
+MIX
+LFO 1 · 2
+LFO
+DEPTH
+WAVE
+RATE
+DEST
+SCALES
+ENV
+SCALE
+ROOT
+–
+–
+DRIVE
+: overdrive, rat, fuzz, crush.
+CHORUS
+: chorus, flanger, phaser.
+LOW CUT
+: a page of its own, one knob.
+TURING
+changes the notes as they play; LOCK at 100 % keeps them.
+46 scales
+in 7 groups: ACID, MODES, MINOR, MAJOR, EAST, TENSE and MICRO (microtonal).
+
+Animatek
+ATEK303 1.7.3 for the M-VAVE FM-1
+
+Steps on the 16 white keys
+note
+accent
+slide
+tie
+REC
+a tap puts a note, another takes it away. Hold the key +
+K1
+–
+K4
+: change that step
+ARP
+step locks
+: hold a key +
+K1
+–
+K4
+, on any page.
+ARP
+with the key held clears them
+SEQ
++ 2 keys
+loop
+those steps. + 1 key: end the loop, or set the last step
+black keys 1–4
+the page of 16 steps (up to 64)
+EDIT
+the editor:
+SELECT
+the step,
+K1
+–
+K4
+note, octave, acc/slide, gate; a key writes and moves on
+Options: GLO
+Colour, MIDI channels, notes and clock out,
+CLK OFFSET
+,
+KNOB CC OUT
+, fine tuning,
+PATTERN LOADS
+(all, or the sequence only) and
+SOUND MODEL
+(A classic, B circuit).
+SELECT
+the line,
+K1
+–
+K4
+the value.
+Patterns: 2 banks of 64
+SEL
+, a white key
+load it; while it plays, at the end of this one (
+NEXT
+)
+SELECT
+
+PRESETS
+which 16 are on the keys · bank A / B
+hold
+SEL
++ keys
+a chain, up to 32, round and round
+SAVE
+, a white key
+save there. In use: the same key again to confirm
+ENV
+twice
+delete
+A pattern keeps its sound, effects, LFOs and scale. Step locks, loops and chains are not saved. Bank B comes with 34 lines after acid classics. Unsaved changes stay until you switch off.
+MIDI
+Notes play (stopped) or transpose (running); clock drives the sequencer. Out by USB: notes (accent 127), clock and knobs, as OPTIONS say. And the sound: it records on the computer.
+SEQUENCER OFF
+: a sound module; notes always play, the clock drives only the delay and LFOs.
+74
+cutoff
+75
+reso
+76
+env mod
+77
+decay
+78
+accent
+79
+tune
+80
+wave
+Web editor
+The sound, the steps, the patterns and the screen, over USB in Chrome or Edge.
+animatek.github.io/FM1-Animatek/atek303/editor
+Install, leave, rescue
+Install from
+thefirmwarehub.com
+or
+animatek.github.io/FM1-Animatek
+(Chrome or Edge): battery charged, no USB hub.
+Any installer can put another firmware or M-VAVE's back.
+If it fails twice at start: safe mode.
+PLAY
+retries,
+REC
+updates.
+
+ATEK303 is free software (GPL-3.0): github.com/animatek/FM1-Animatek. The voice of the ATEK303 VCV Rack module, on Open303 by Robin Schmidt (MIT). Built on fm1-base (Charles Vestal) and felucca-bsp (Hügelton Instruments). Not affiliated with M-VAVE or Roland; TB-303 is a trademark of Roland Corporation. animatek.net

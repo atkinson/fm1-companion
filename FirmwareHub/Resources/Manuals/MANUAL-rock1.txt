@@ -1,0 +1,128 @@
+Source: https://youlsaion.github.io/ROCK-1/cheatsheet.pdf
+Firmware: ROCK-1 (rock1)
+Licence: GPL-3.0
+
+ROCK-1
+LIVE CHEAT SHEET
+M-VAVE FM-1    /    v1.0.2
+The other side of I-ON Communications.
+Start your first song
+or
+01   Choose genre
+GLO + PRESETS
+Hold GLO and turn.
+02   Pick a piece
+PRESETS
+Release GLO. Pick 01–10.
+03   Play one song
+PLAY
+Play along with the band.
+Smart DJ
+SEL + PLAY
+SMART picks band sounds.
+Hold OCT− / OCT+ (0.6 s)
+Previous / next song
+ARP
+Jam screen
+FX
+Effects
+Record a Jam
+2 slots · 1,400 notes each
+1   ARP   /   REC
+Use K1 for VOX, KEYS or BASS.
+Tap REC and play the keys.
+2   PLAY   /   SAVE
+Press PLAY to stop. Release the keys.
+Tap SAVE. Look for SAVED M01.
+3   HOME   /   PLAY
+Press HOME to check the note icon.
+Press PLAY to hear your part.
+Unsaved JAM
+Saved JAM
+External MIDI Keyboard JAM
+Push ARP for Jam screen
+BLE MIDI   /   Power on BLE MIDI Keyboard. Wait for "BT ON" on screen. Play.
+USB MIDI   /   Connect MIDI Keyboard with USB cable. Wait for "USB ON" on screen. Play.
+Navigate ROCK-1
+Turn SELECT for pages. One click past JAM shows the cover and version.
+Sounds from HOME
+SEL + ALGORITHM
+More pages
+Tap ENV
+Cycle to Keyboard   /   K3
+LFO
+Vocal   /   K2
+LFO twice
+Bass   /   K2 picks one of 9 sounds.
+SEQ
+Drums   /   Whole kit
+HOME  /  FX
+Main screen  /  Effects
+GLO
+Global pages / Set List
+ARP
+Jam screen
+Hold SEQ
+16-step drum sequencer
+Hold EDIT
+Edit chord progression
+Hold HOME
+SELECT two clicks right for GUITAR
+SET LIST
+K1 slot / K2 bank / K3 song / K4 live
+Hold SEL
+K1 source / K2 sounds / K3 WAIT
+SEL + ARP
+Toggle guitar neck   /   K1 Pattern   K2 Scale or tones   K3 Green cue   K4 Tempo   /   HOME exits
+SOLO
+Set HOME K4 to SOLO to loop, FULL for the song.
+BASS
+SELECT 3 clicks right to Bass line. K2 Length.
+Song Manager on FM-1
+PC Song Manager
+Tap SAVE   /   First free slot in My Songs (M01–M18).
+SAVED M01   /   Tap SAVE again to update M01.
+Stop. Hold SAVE. Turn SELECT, tap SAVE to open.
+My Songs   /   SELECT a slot. PLAY to load, again to start.
+Save As   /   Choose M01–M18. SAVE copies with JAM.
+HOME + SAVE stars a piece. HOME + PRESETS lists stars.
++ New Song or Edit Song   /   Drag steps in Song order.
+Guitar Practice   /   Land on green as chords change.
+Tempo Trainer   /   Set start, goal and BPM step.
+Load Song   /   Download MIDI, WAV or stems ZIP.
+Share backing   /   Copy link. Offline, use Open link.
+Setlist   /   Arrange up to 16 slots. Send to FM-1.
+Lead the band with a MIDI controller
+Hold HOME. Choose MIDI IN and set Notes to FOOT.
+SWITCH
+CC
+TAP
+HOLD 600 ms
+A
+80
+Play / Stop
+Three-bar ending
+B
+81
+Fill
+One-bar break
+C
+82
+Chorus
+Verse
+D
+83
+Loop Solo
+Extend current Solo once
+127 down / 0 up
+CC 110 / 111
+Previous / next song
+CC 102   /   Start a WAIT slot
+CC 11
+Expression pedal
+Band dynamics 0–100
+CC 112 Guide   ·   113 / 114 Next / prev shape   ·   115 Trio   ·   116 Trade (SEL + F5)   ·   117 A–B   ·   118 Section loop   ·   119 Trainer
+WEB EMULATOR
+Scan or click, then choose Switch on.
+FULL MANUAL  /  GITHUB
+youlsa    •    I-ON SIDE-B    •    youlsa@i-on.net

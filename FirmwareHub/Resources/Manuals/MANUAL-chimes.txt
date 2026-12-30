@@ -1,0 +1,40 @@
+Source: https://github.com/adamcharleswilsonmusic-code/chimes/releases/download/v1.4.12-rc.1/chimes-quick-start.pdf
+Firmware: Chimes (chimes)
+Licence: GPL-3.0
+
+M-VAVE FM-1   /   QUICK START
+Chimes
+Pearled Aluminum wind chimes
+Trust This Mechanism     ·     Firmware 1.4.12
+Play your first gust
+Turn up the physical master volume. The wind plays the six chimes automatically. Tap Play to
+pause the wind and let the notes ring out. Play the six keybed zones to strike the tubes by hand.
+Shape the wind
+KNOB 1   WIND STRENGTH
+KNOB 2   GUST SPACING
+How hard the breeze pushes the chimes.
+Turn up for longer rests on average.
+KNOB 3   STRENGTH VARIATION
+KNOB 4   MAX VELOCITY
+How much one gust differs from the next.
+Limits the loudest wind strike, from 0 to 127.
+A second gust can arrive quickly, followed by a longer lull.
+Lower Max Velocity to hear the tubes brush softly while the wind still moves them.
+Tune and shape the sound
+Home
+Select chooses the root. Algorithm chooses a scale or a six-note chord.
+Octave – / +
+Tap and release on Home to shift all six one octave. At a limit the tuning stays together.
+GLO
+Turn Select to choose a tube. Turn knob 1 to hear and set its note in the scale or chord.
+Edit
+Knobs 1–3 set Tone, Decay and Wind Memory. At 100%, three gusts repeat.
+FX
+Turn Select for Echo, Reverb or Noise. Knob 1 mixes the chosen effect in.
+Save and recall
+Save stores the current settings in the single preset slot. ARP loads the saved settings.
+Turn PRESETS for a reminder, or look on Edit. Home returns to the chime view.
+FACTORY TUNING
+D6    F#6    A6    D7    E7    F#7
+Middle C is C4.
+USB install and firmware downloads

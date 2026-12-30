@@ -1,0 +1,149 @@
+Source: https://ihavenocluewhatimdoing.com/smileyface/cheatsheet/
+Firmware: Smileyface (smileyface)
+Licence: GPL-3.0
+
+Cheat sheet · Smileyface
+
+Smileyface
+CHEAT SHEET
+
+v1.3.0-tutorialtime
+
+Home
+Guide
+Play online
+Share
+
+STEPS
+PLAY
+
+KEYS
+Write a note, move on
+White keys cue patterns
+SELECT
+Move the cursor. SEL held: wrap the pattern
+Stopped: pick a pad. EDIT held: move the pattern along (the others shift)
+PRESETS
+Pick a pattern (cued while it plays)
+Pick a pattern (cued while it plays)
+ALGORITHM
+Next page of knobs
+Next page of knobs
+KNOB 1 to 4
+The sound (see the pages below)
+The sound (see the pages below)
+HOME
+Next view. Hold: projects
+Next view. Hold: projects
+GLO
+Manual. After a twist of the knobs: what that page does
+Manual. After a twist of the knobs: what that page does
+PLAY
+Start, stop: loops the pattern you are on
+Start, stop: plays the chain from its first pattern, round and round
+SEQ
+Tap tempo
+Tap tempo
+ENV
+Accent on the step. Held: write with one
+Held: accent everything
+SEL
+Tap: slide on the step. Held: write with a slide
+Stopped, hold: copy the pattern to the first empty pad
+EDIT
+Rest, move on
+Tap: clear what is lined up (and the chain, when stopped). Held + SELECT: move the pattern
+LFO
+Random pattern
+Random pattern
+ARP
+Nudge a few steps
+Nudge a few steps
+SAVE
+Save
+Save
+OCT-/OCT+
+Octave
+Stopped: OCT+ adds the pattern to the chain, OCT- takes the last one off
+GLO + HOME
+Menu: Factory Reset, Roll The Dice, MIDI Clock, Bluetooth
+Menu
+FX
+FX: punch-in pads (16 keys)
+FX: punch-in pads (16 keys)
+REC
+Undo (again: flip back)
+Undo (again: flip back)
+
+Knob pages (ALGORITHM turns them)
+
+1
+CUTOFF
+opens the filter
+RESON
+makes it sing
+ENVMOD
+how far each note sweeps it
+NRM DEC
+how long a normal note's sweep takes
+2
+TUNE
+nudges the pitch
+ACCENT
+how hard accents hit
+SLIDE
+how long slides take
+TEMPO
+the speed
+3
+DRIVE
+the oscillator pushed into the filter: all the way down, it goes silent
+ACC DEC
+how long an accent's sweep takes
+TRACK
+the filter follows the pitch
+ATTACK
+a soft start to each note
+4
+FILT FM
+the oscillator shakes the filter
+DECAY
+how long each note lasts: all the way up, it holds
+LENGTH
+how many steps play
+LEVEL
+how loud it is
+5
+WAVE
+saw or square (a switch)
+SUB OSC
+a square an octave down: off, low, mid, high (a switch)
+MUFFLE
+0, 1, 2 (a switch)
+SWEEP
+slow, norm, fast (a switch)
+6
+ACC SWP
+the Devil Fish switch: sweep, sweep + hi res, no sweep + hi res (a switch)
+SWING
+swings the odd steps late
+POLES
+2, 3 or 4 (a switch)
+ACCENT
+accents on or off (a switch)
+7
+BASS
+keeps the low end when it sings (a switch)
+DRIFT
+a slow wander, like old gear (a switch)
+DIODE
+a grittier, softer filter (a switch)
+
+Tips
+Hold SEL and turn SELECT to wrap the pattern round: the steps slide along and come back at the other end
+Hold ENV or SEL while you press a key to write the note with an accent or a slide
+PLAY view: pick a pattern and press OCT+ to add it to the chain; PLAY plays the chain, round and round (in STEPS it loops one pattern). While it plays, a white key lines up a pattern
+Pages 5 and 6 of the knobs are the switches, drawn as switches: turn a knob right to flip one up
+Hold SEL on a project in the project list to copy it into the first free spot (project 1 is a locked demo, KOROBEINIKI), hold EDIT to start it over (on the demo: delete it, then project 1 is yours; Restore Demos in the menu brings it back when project 1 is empty)
+Send MIDI clock and the FM-1 follows it. The tempo turns cyan
+GLO + HOME is the menu. MIDI Clock sends the clock or follows one (Off, Send, Follow). Roll The Dice fills every pattern of every project with random stuff: hold OCT+ to confirm

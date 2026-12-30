@@ -1,0 +1,676 @@
+Source: https://flierelier.github.io/hexagon78-fm1-boc/manual.html
+Firmware: Hexagon-78 (hexagon78)
+Licence: MPL-2.0
+
+Hexagon-78 — User Manual & 128-Preset Guide (M-VAVE FM-1)
+
+HEXAGON-78 — USER MANUAL
+
+Boards of Canada Polysynth Firmware for M-VAVE FM-1 · 128 Presets · ID: FM-1_778
+
+▶ Play Online Synth
+
+⬇ Download .fwsc
+
+GitHub Source
+
+Quick Start (5 Seconds):
+Turn
+PRESETS
+to browse all
+128 presets
+,
+turn
+ALGORITHM
+to jump across the
+8 Banks (A–H)
+, turn
+SELECT
+to scroll pages,
+turn
+KNOB 1–4
+to edit the 4 big
+K1–K4
+cards, press
+SEQ
+for a guaranteed musical
+
+Random Patch
+, and hold
+PLAY
+for the live
+Tape Motor Brake
+!
+
+1. The 7 Rotary Encoders (Always Consistent on Every Page)
+
+FM-1 Knob
+Function
+
+PRESETS
+Always browses all
+128 presets
+(
+A01
+–
+H16
+)
+
+ALGORITHM
+Always jumps across all
+8 Banks
+(
+A
+–
+H
+) with an on-screen banner
+
+SELECT
+Always scrolls smoothly through all
+20 parameter pages
+
+KNOB 1
+–
+KNOB 4
+Always control the 4 large
+K1
+–
+K4
+cards aligned left-to-right on the LCD
+
+MASTER
+(pot)
+Smooth analog-taper output volume for speaker & headphones
+
+2. The 14 Panel Buttons (1-to-1 with Printed Labels)
+
+Tap the same section button again to step through its sub-pages (e.g.,
+EDIT 1/5
+→
+2/5
+).
+
+Button
+Function
+
+HOME
+Toggles
+HOME 1/2: PERF
+(
+CUT
+,
+RESO
+,
+AGE!
+,
+RMIX
+) ↔
+HOME 2/2: MIX
+(
+LMIX
+,
+DRFT
+,
+DMIX
+,
+MMIX
+)
+
+EDIT
+Cycles
+OSC A
+→
+OSC B
+→
+OSC +
+→
+FILT
+→
+FILT+
+
+ENV
+Toggles
+AMP ENV
+(
+A/D/S/R
+) ↔
+FILT ENV
+(
+F.AT/DC/RL/SWEL
+)
+
+LFO
+Toggles
+LFO MOD
+(
+L1RT/L1DP/L1DS/L2RT
+) ↔
+PITCH
+(
+GLID/DRFT/SAG/VARI
+)
+
+FX
+Cycles
+TAPE
+→
+TONE
+→
+MOD+DL
+→
+SPACE
+→
+MEDIA
+
+SCL
+Opens
+SCALE & CHORD
+(
+SCAL
+,
+VMOD
+Poly/Mono/1-Finger Chords,
+GLID
+,
+VARI
+)
+
+ARP
+Opens
+ARPEGGIO
+(
+ARP
+,
+BPM
+,
+SWNG
+,
+VMOD
+)
+
+GLO
+Toggles
+ATMO
+(
+FMOD
+,
+FLVL
+,
+DRON
+,
+VOL
+) ↔
+GLOB
+(
+DPIT
+,
+NOIS
+,
+POST
+,
+MDIA
+)
+
+SEQ
+Musical BoC Patch Randomizer
+— 8 archetypes + preset hybrid morph, always warm & noise-free
+
+SAVE
+Reload / Reset Preset
+(undoes knob edits or exits a random patch)
+
+PLAY
+(hold)
+Live Tape Motor Brake
+— slows the master tape machine (including reverb/delay) to a halt
+
+REC
+Toggles
+Tape Post-Reverb
+(
+PST
+) ↔
+Pre-Reverb
+(
+PRE
+)
+
+OCT-
+/
+OCT+
+Octave shift
+-2
+to
++2
+(hold both
+5 seconds
+for safe UBOOT recovery)
+
+3. All 20 Parameter Pages (K1–K4)
+
+Button
+Page
+K1
+K2
+K3
+K4
+
+HOME
+1/2 PERF
+CUT
+Cutoff
+RESO
+Resonance
+AGE!
+Tape AGE
+RMIX
+Reverb Mix
+
+HOME
+2/2 MIX
+LMIX
+Layer A/B
+DRFT
+Voice Drift
+DMIX
+Delay Mix
+MMIX
+Mod FX Mix
+
+EDIT
+1/5 OSC A
+WAVE
+10 Analog
+DTUN
+Detune
+SUB
+Sub Osc
+PWM
+PWM / Shape
+
+EDIT
+2/5 OSC B
+MODE
+10 Haunted
+COLR
+Color/Vowel
+INDX
+Harm/Index
+LMIX
+Layer A/B
+
+EDIT
+3/5 OSC +
+OCTA
+Osc A Oct
+OCTB
+Osc B Oct
+AIR
+Air / Chiff
+FDBK
+Fdbk / Grit
+
+EDIT
+4/5 FILT
+FTYP
+L24/L12/B12/DUL
+CUT
+Cutoff
+RESO
+Resonance
+FENV
+Filt Env Amt
+
+EDIT
+5/5 FILT+
+DRIV
+Filter Drive
+HPF
+High-Pass
+KTRK
+Keytrack
+VELF
+Vel→Filter
+
+ENV
+1/2 AMP
+A.AT
+Attack
+A.DC
+Decay
+A.SU
+Sustain
+A.RL
+Release
+
+ENV
+2/2 FILT
+F.AT
+Filt Atk
+F.DC
+Filt Dec
+F.RL
+Filt Rel
+SWEL
+Rev Swell
+
+LFO
+1/2 MOD
+L1RT
+LFO1 Rate
+L1DP
+LFO1 Depth
+L1DS
+LFO1 Dest
+L2RT
+Drift Rate
+
+LFO
+2/2 PITCH
+GLID
+Glide
+DRFT
+Voice Drift
+SAG
+Pitch Sag
+VARI
+Varispeed
+
+FX
+1/5 TAPE
+AGE!
+Tape AGE
+WOW
+Tape Wow
+FLUT
+Flutter
+TSAT
+Tape Sat
+
+FX
+2/5 TONE
+OXID
+Oxide EQ
+DROP
+Dropouts
+LOFI
+S1000 Lo-Fi
+POST
+Post/Pre Rev
+
+FX
+3/5 MOD+DL
+MTYP
+CHR/PHS/ENS/FLG/VBR
+MMIX
+Mod Mix
+DMOD
+TAP/BBD/REV/HLF/SHM/FRZ
+DMIX
+Delay Mix
+
+FX
+4/5 SPACE
+DTIM
+Delay Time
+DFBK
+Delay Fdbk
+RSIZ
+Reverb Size
+RDMP
+Reverb Damp
+
+FX
+5/5 MEDIA
+MDIA
+FLT/VHS/NFB/AM/CAS
+WIDE
+Mono↔Stereo
+RMIX
+Reverb Mix
+VARI
+Varispeed
+
+SCL
+SCALE
+SCAL
+Key Scale
+VMOD
+Poly/Mono/Chords
+GLID
+Glide
+VARI
+Varispeed
+
+ARP
+ARPEGGIO
+ARP
+OFF/UP/DN/UD/RND/BOC
+BPM
+50–160
+SWNG
+Swing
+VMOD
+Voice Mode
+
+GLO
+1/2 ATMO
+FMOD
+6 Field Beds
+FLVL
+Field Level
+DRON
+VHS Drone
+VOL
+Master Vol
+
+GLO
+2/2 GLOB
+DPIT
+Drone Pitch
+NOIS
+Osc Pink Noise
+POST
+Post/Pre Rev
+MDIA
+Media EQ
+
+Engines & FX Quick Reference
+
+Layer A (10 Analog Waves):
+
+SAW
+,
+PLS
+(PWM),
+TRI
+,
+S+T
+(SH-101),
+2SW
+(Dual Saw),
+SP3
+(Super-3),
+SNC
+(Sync),
+WEP
+(Worn EP),
+C70
+(CS-70M Brass),
+RMD
+(Ring-Mod).
+
+Layer B (10 Haunted / Acoustic / Vocal):
+
+FM
+(DX7 Warm FM),
+FLT
+(Mellotron Flute),
+ORG
+(Farfisa Organ),
+STR
+(Solina Strings),
+BEL
+(Glass Bell),
+VOX
+(Formant Choir
+OO→AA→EE→MM
+),
+GTR
+(Nylon Guitar),
+S1K
+(12-bit S1000 Brass),
+HPN
+(Felt/Honky Tape Piano),
+REC
+(1970s School Recorder).
+
+Mod FX (5):
+
+CHR
+Juno Chorus ·
+PHS
+Small Stone Phaser ·
+ENS
+Solina Ensemble ·
+FLG
+Tape Flanger ·
+VBR
+Boss VB-2 Vibrato.
+
+Delays (6):
+
+TAP
+Space Echo ·
+BBD
+Dark BBD ·
+REV
+Backmask Reverse ·
+HLF
+Half-Speed (-1 Oct) ·
+SHM
+Shimmer (+1 Oct) ·
+FRZ
+Infinite Freeze Cloud.
+
+Media EQs (5):
+
+FLT
+Flat ·
+VHS
+VHS Hi-Fi ·
+NFB
+16mm Optical Film ·
+AM
+Transistor Radio ·
+CAS
+Ferric Cassette.
+
+Field Beds (6, post-FX, 0% silent default):
+
+VNL
+Vinyl+Hiss ·
+RAN
+Rain ·
+SWR
+Shortwave ·
+16M
+16mm Projector ·
+WND
+Highlands Wind ·
+VHS
+VHS Tracking + 60 Hz CRT.
+
+4. All 128 Presets (8 Banks × 16)
+
+Bank A — MHTRTC
+
+A01 Olson VHS · A02 Roygbiv SH · A03 Turquoise · A04 Aquarius Bs · A05 Eagle Mind · A06 Telephasic · A07 Sixtyten · A08 Kaini Rec · A09 Wildlife · A10 Open Light · A11 Pete Alone · A12 Happy Cycl · A13 Rue Whirl · A14 Smokes Qty · A15 Important · A16 Bocuma Flt
+
+Bank B — Geogaddi & Occult
+
+B01 Music Math · B02 1969 Choir · B03 1969 Organ · B04 Julie Candy · B05 Gyroscope · B06 Sunshine Rc · B07 Dawn Half · B08 Backmask · B09 Horizon Rdr · B10 A Is To B · B11 Alpha Omega · B12 Corsair Drn · B13 Friendly St · B14 Redpoint · B15 Dandelion · B16 Feel Sky
+
+Bank C — The Campfire Headphase
+
+C01 Dayvan Str · C02 Peacock Flt · C03 Chromakey · C04 Satellite G · C05 Saturday Sn · C06 84 Pontiac · C07 Oscar RedEy · C08 Slow Bird · C09 Compound Ey · C10 Farewell Fr · C11 Macquarie · C12 Sherbet Hd · C13 Moment Clr · C14 Const Chrom · C15 Rainbow Vn · C16 Ataronchrn
+
+Bank D — Tomorrow's Harvest
+
+D01 Reach Dead · D02 Cold Earth · D03 Jacquard · D04 White Cycl · D05 Sick Times · D06 Palace Posy · D07 New Seeds · D08 Come 2 Dust · D09 Sundown Pad · D10 Semena Mrtv · D11 Gemini Brs · D12 Nothing Rl · D13 Split Inf · D14 Uritual · D15 Collapse · D16 Telepath
+
+Bank E — Early & EPs
+
+E01 Balloon Key · E02 Nlogax 96 · E03 June 9th · E04 Seeya Later · E05 Twoism Pad · E06 Melissa Jc · E07 Sixtyniner · E08 Iced Cooly · E09 Kid 4 Today · E10 Amo Bishop · E11 Beaut Place · E12 Zoetrope · E13 Left Side · E14 Skyliner · E15 Telegraph · E16 Coke Sign
+
+Bank F — Analog Lab
+
+F01 SH101 SubBs · F02 SH101 Lead · F03 CS70M Swell · F04 Prophet Pad · F05 ProOne Plk · F06 Hollow Tri · F07 Juno 60 Pad · F08 Super3 Wash · F09 Sync Slicer · F10 RingMod Bel · F11 Worn Rhodes · F12 Acid 101 · F13 Dusty Arp · F14 Tape Poly6 · F15 Flanger Pad · F16 Seasick Saw
+
+Bank G — Tape Acoustic & Voices
+
+G01 NFB Flute · G02 School Rec · G03 Felt Piano · G04 Honky VHS · G05 Choir OOH · G06 Choir AAH · G07 Choir EEH · G08 Nylon Folk · G09 Warped Gtr · G10 Farfisa 72 · G11 Harmonium · G12 Solina Str · G13 DX7 Ghost · G14 Glass Harm · G15 S1000 Horn · G16 Tape Harp
+
+Bank H — VHS, Reverse & Ambient
+
+H01 1978 Attic · H02 NFB 16mm · H03 Numbers SW · H04 Highlands · H05 Rain Study · H06 VHS Track · H07 Freeze Cld · H08 Backmask 2 · H09 Half Melt · H10 Jet Flang · H11 VB2 Warble · H12 432Hz Tape · H13 AM Memory · H14 Mono 1974 · H15 Sub Horizn · H16 Endless Shm
+
+5. MIDI Implementation (USB-C & TRS MIDI IN)
+
+MIDI Message
+Function
+
+Note On / Off & Pitch Bend
+Velocity-sensitive playback (±2 semitones bend)
+
+Program Change
+0–127
+Direct 1-to-1 selection of all 128 presets (
+A01
+–
+H16
+)
+
+CC 1
+(Mod Wheel)
+Tape AGE!
+master nostalgia macro
+
+CC 7
+/
+CC 64
+Master Volume / Sustain Pedal
+
+CC 20–23
+Controls
+K1
+–
+K4
+on the current page
+
+CC 71
+/
+CC 74
+Filter Resonance / Filter Cutoff
+
+CC 91
+/
+CC 93
+Reverb Mix / Mod FX Mix
+
+CC 120
+/
+CC 123
+All Sound Off / Panic
+
+6. Installing & Recovery
+
+python3 fm1_base/firmware/bsp/tools/fm1_install.py hexagon78.fwsc
+
+Includes the full USB-MIDI OTA update loader (
+FM-1_778
+, supporting both P25Q80 and UC25HQ80 flash chips) so you can return to stock V15 or switch to any other custom firmware anytime. Emergency recovery: hold
+OCT-
++
+OCT+
+for 5 seconds.

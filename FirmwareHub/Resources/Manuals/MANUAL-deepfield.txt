@@ -1,0 +1,455 @@
+Source: https://deepfield.fog.baby/cheatsheet/
+Firmware: DEEP FIELD (deepfield)
+Licence: MPL-2.0
+
+DEEP FIELD cheat sheet
+
+DEEP FIELD
+· Cheat sheet
+
+DEEP FIELD
+at a glance
+
+For DEEP FIELD 1.11, checked against its source.
+
+An ambient drone machine for the
+M-VAVE FM-1
+. Each key starts a voice, a note that
+swells in and keeps sounding. KNOB 1–4 shape every voice at once, and PLAY sets them moving.
+
+Play it in your browser
+
+The full manual
+
+Install on an FM-1
+
+Print
+
+FX
+a button
+
+PRESETS
+a knob
+
+white key 1
+a key, counted from the left
+
+Q
+your computer's keyboard, in the browser
+
+Getting around
+
+tap
+HOME
+
+HOME page: TIMBRE, DRIFT, SUB, TREMOLO on KNOB 1–4. Reverb lives on FX and the FX mixer; every preset comes with it on.
+
+turn
+SELECT
+
+The next or previous page.
+
+tap
+EDIT
+
+OSC: model, shape, sub, noise (shape and noise named for the model). Turn SELECT for NOISE, again for NOISE 2 (type, gust, duck, width).
+
+tap
+ENV
+
+ENVELOPE: attack, release, aftertouch, glide. Turn SELECT for LEAD.
+
+tap
+LFO
+
+LFO: tremolo rate, vibrato (to 40 cents either way, DRIFT its rate), random, width. Turn SELECT for VOICES: spread, cross mod, timbre drift, pan drift (what makes eight voices sound like eight).
+
+tap
+FX
+
+ENSEMBLE. Turn SELECT for DELAY, DELAY 2, REVERB.
+
+tap
+ARP
+
+GEN. Turn SELECT for GEN 2 and GEN 3, whose knobs are the mode's too — a knob the mode never reads is empty.
+
+tap
+GLO
+
+MIX: BED (everything latched), LEAD (what you play over it), OUT (a trim under the MASTER pot). Turn SELECT for FX MIX (ensemble, delay, reverb, shimmer on one screen), then GLOBAL (scale, root, morph, TEMPO — the arp and a synced delay time both follow it), MIDI, USB and CHORD. SELECT turned right until it stops lands on CHORD from any page.
+
+GLO
++
+turn
+SELECT
+right
+
+CHORD: KNOB 1 from OFF to 5TH, TRIAD, SUS, 7TH or 9TH and every key plays a chord in your scale (the screen names it); KNOB 2 is VOICING (CLOSE, OPEN, WIDE). With LATCH on, the next chord key leads the chord you have to the new one: the lowest voice goes to the key, shared notes stay, the rest glide to the nearest free note. The sounding chord's key again stops it. With LATCH off the chord plays as leads while you hold the key.
+
+turn
+MASTER
+
+Volume: the speaker, the headphones and the USB recording.
+
+Playing
+
+tap
+any key
+
+Start a voice: it swells in and keeps sounding (LATCH on, SEL lit). How hard you strike it is its weight: the level over 18 dB, how bright it is, and how fast it arrives (VELOCITY, on by default; off, every key strikes full). A firm press is already a full strike: the keybed counts its hardest 15 % as full.
+
+tap
+its lit key
+
+Stop that voice; it fades out as you let go, however slowly you pressed. If GEN moved it, its light moved too: tap the key it sounds on.
+
+hold
+its key
++
+turn
+KNOB 1–4
+
+That voice alone: LEVEL (−24 to +6 dB, or MUTE), TONE (its own TIMBRE), TUNE (±50 cents), LOCK (ON: GEN and the arp leave it be). Several keys held: all of them. Saved with the preset.
+
+press harder on
+a held key
+
+Aftertouch: brighter, with more vibrato (at the LFO's own rate), while you press. The top seven keys have no aftertouch.
+
+tap
+SEL
+
+LATCH off: the voices keep sounding, and each key plays a lead over them while you hold it. Tap again for LATCH on.
+
+hold
+SEL
++
+tap
+keys
+
+Move the chord: each key moves the whole latched chord there, its lowest note to that key. Let go of SEL and the keys play as before.
+
+hold
+SEL
++
+tap
+HOME
+
+Stop every voice. SEL held is the chord's button and has no timer: held with nothing touched, it does nothing.
+
+tap
+OCT-
+OCT+
+
+The keys an octave down or up, two each way.
+
+Shaping the sound
+
+turn
+KNOB 1
+
+On HOME, TIMBRE: dark to bright.
+
+turn
+KNOB 2
+
+On HOME, DRIFT: how much each voice wanders.
+
+turn
+KNOB 3
+
+On HOME, SUB: an octave below, on every model. The same value as SUB on OSC.
+
+turn
+KNOB 4
+
+On HOME, TREMOLO: each voice slowly fades down and back up.
+
+turn
+ALGORITHM
+
+The model: ADDITIVE, SUPERSAW, FM, BOWED, FORMANT, BELL, SHEPARD, WAVEFOLD, WAVETABLE (wavetables), FM 4-OP (four-operator FM), SYNC (hard sync), TAPE (a worn tape loop), RESONATOR (a singing bowl); every voice crosses over smoothly. TIMBRE, SHAPE and NOISE are named for what they do on each (CUTOFF, VOWEL, PATCH …).
+
+tap
+EDIT
++
+turn
+SELECT
+
+NOISE: wind, rain or crackle under the voices.
+
+GEN: the voices move
+
+tap
+PLAY
+
+GEN on or off. PLAY's colour shows the mode. Turning it on opens the GEN page (KNOB 1 the mode, KNOB 2–4 set it; GEN 2 or GEN 3 stays if open); turning it off leaves the page be. ARP opens the page any time. Turn the mode while GEN runs and the one you stop on starts a third of a second later; the ones you pass play nothing.
+
+hold
+SEL
++
+tap
+PLAY
+
+The next move now (ARP: the next step), and the countdown starts over.
+
+WALK
+
+One voice at a time moves to a nearby note.
+
+SHIFT
+
+The whole chord shifts along the scale, one voice after another, a RATE apart. RETURN is how hard home pulls.
+
+RANDOM
+
+Several move at once, each its own way.
+
+ARP
+
+An arpeggio through the voices' notes, the first step of each bar accented. On GEN 2, EUCLID puts rests between the notes (3/8, 5/16 …) and DIV sets the step (1/16 to a bar). On GEN 3, MUTATE swaps notes for other chord notes, octaves or scale neighbours and DEVIATE turns notes into rests: each value is one fixed variation that repeats, 0 is off, higher changes more.
+
+PROG
+
+The chord is led through a progression over the scale you set, one or two voices at a time while the rest hold (nothing is frozen — LOCK a voice yourself if you want a pedal under it): ROUND, UNDERTOW (sinks), SLOW RISE (climbs), TWO ROOMS, OPEN DOOR, COLOUR, BREATH, STONES on KNOB 4. On GEN 2, ROAM develops it: 0 plays it as written, up redraws about one chord in seven and moves the key centre.
+
+LOOP
+
+A phrase comes back at the velocities, the rhythm and the note lengths you played it with — hold a note for a second and it comes back held for a second. Selecting LOOP with nothing recorded says REC THEN PLAY: press REC on GEN, GEN 2 or GEN 3 to record one (four clicks count you in at TEMPO over a full-screen 4 3 2 1, then a timer runs; LATCH lifts for the take, REC again closes it and it loops at once, at the speed you played it), or just play with LATCH off and your last eight notes are caught on their own. A recorded phrase loops until PLAY stops GEN; DECAY fades a phrase that was only caught, and at 0 holds that for good, OCT JUMP throws notes an octave, ROAM on GEN 2 carries each pass to another degree.
+
+MELODY
+
+The top voice sings a line in the scale over the held chord: a phrase and its answer, mostly by step, long notes on chord notes. RANGE is how far it goes (2 to 8 scale steps), CHANCE how many notes it takes, ROAM on GEN 2 how much it is varied.
+
+TURN
+
+The chord climbs and falls through its inversions: a voice fades out, moves an octave and comes back. The notes never change. RANGE is how far it goes before it turns round.
+
+SWELL
+
+No voice moves: a different few fade down every RATE and the rest come back. DEPTH is how far they fade, VOICES how many at once (never all).
+
+STRUM
+
+Every RATE the chord is struck across as leads, a note a SPREAD apart: 8 ms a strum, a few hundred a harp. PATTERN is ARP's (UP DOWN alternates the strokes), OCTAVES on GEN 2.
+
+BASS
+
+A bass line under the chord at TEMPO and DIV, below C3, following the chord as it changes: ROOT, OCTAVE, FIFTHS, WALKING, CLIMB, PULSE, DROP or FREE on KNOB 4; ROAM on GEN 2 varies it, and MUTATE and DEVIATE on GEN 3 work as in ARP. With CHORD on, one finger plays the chords and BASS follows them. Use headphones or the line out.
+
+turn
+KNOB 2
+left
+
+RATE down to 0.1 s: below a second GEN plays the chord instead of changing it.
+
+Effects
+
+hold
+FX
++
+tap
+white key 1–4
+
+Ensemble, delay, reverb, shimmer on or off, on any preset. Switched off, the delay and reverb ring out.
+
+hold
+FX
++
+tap
+white key 5
+
+The noise layer on or off.
+
+tap
+SEQ
+
+FREEZE: the reverb holds what it has. Tap again to let it go.
+
+tap
+FX
++
+turn
+SELECT
+
+DELAY: type, time, feedback, mix — a DLY TIME move takes the repeats out for 12 ms and lands them on the new time, so it no longer swoops (TAPE still slides, inside a tone and a half). DELAY 2: tone, diffusion, wow, gate. REVERB: decay, damping, shimmer (the octave up read twice, one a side, so it is as wide as the hall), reverb.
+
+Presets and saving
+
+turn
+PRESETS
+
+Change the sound: the screen lists the presets and a line fills; then it blends in over MORPH (4 s) under your chord. LATCH, GEN and FREEZE stay. With nothing latched, the preset's chord comes in too.
+
+hold
+SEL
++
+turn
+PRESETS
+
+The preset's chord comes too, in place of yours: the old voices release as the new swell (factory chords stand on C and play in ROOT). SCALE changes to the scale the chord was written in.
+
+hold
+HOME
+1 s
+
+The preset back as saved: its sound, effect switches and GEN values blend back in; your chord keeps playing.
+
+tap
+SAVE
++
+turn
+PRESETS
++
+tap
+SAVE
+
+Save the sound and its chord (each voice's own values too) to U1–U16. HOME cancels.
+
+MIDI and Bluetooth
+
+in over
+USB
+TRS
+Bluetooth
+
+Notes (any channel by default), and clock to time GEN.
+
+out over
+USB
+Bluetooth
+
+The keys and GEN's moves. The TRS jack is in only.
+
+tap
+GLO
++
+turn
+SELECT
++
+turn
+ALGORITHM
++
+tap
+REC
+
+Connect a Bluetooth MIDI keyboard: the MIDI page shows CONNECTED or NOT CONNECTED and lists the devices it finds; ALGORITHM picks one, REC connects it, REC again disconnects. On other pages REC searches first.
+
+hold
+REC
+1 s
+
+Bluetooth on or off.
+
+tap
+GLO
++
+turn
+SELECT
+
+MIDI: in and out channels, local, velocity (on by default). Turn again for USB: recording and clock out.
+
+send
+a CC
+
+Every knob has one, in and out: 16–19 TIMBRE DRIFT REVERB TREMOLO, 21 SUB, 9 MODEL, 109–113 GEN's MODE RATE CHANCE RANGE RETURN, 15 CHORDS, 51 ROAM, 54 BED, 2 SCALE, 3 ROOT … (the manual has the table). A knob turned sends its CC; a CC in never lights SAVE.
+
+send
+CC 57–63
+
+Switches: 57 LATCH, 58 GEN, 59 FREEZE, 60–63 ensemble, delay, reverb, shimmer (64 up is on); 12 the noise layer. Triggers: 13 the preset as saved, 14 GEN's next move now.
+
+send
+SysEx
+
+F0 7D 44 46 01 64 F7 asks for every user preset; each comes back as a frame you can keep, share, and send back into a U slot. tools/fm1_bank.py dumps and loads a bank.
+
+send
+program 0–31
+
+Load the sound of F1–F16, then U1–U16 (never a chord).
+
+send
+NRPN
+
+A voice's own values, in and out: CC 99 = 1 LEVEL, 2 TONE, 3 TUNE, 4 LOCK; CC 98 = its note; CC 6 = the value.
+
+In the browser
+
+type
+Q
+to
+I
+A
+to
+K
+
+White keys 1–8 and 9–16.
+
+type
+1
+to
+0
+-
+
+The black keys.
+
+type
+P
+O
+Esc
+
+PLAY, REC, HOME.
+
+type
+Z
+X
+
+OCT- and OCT+.
+
+drag
+a knob
+
+Up or down to turn it.
+
+shift-click
+a button
+a key
+
+Keep it held (right-click works too); click it again to let go. That's how to do the hold combos, or hold a chord, with a mouse.
+
+click
+the panel
+
+The typed keys work while the panel has focus. The Keyboard shortcuts box under it turns them off.
+
+Good to know
+
+A button always opens the same page, and SELECT steps between pages. GLO opens the two mixer pages first, then the scale and the rest. The four boxes at the bottom of the screen are the four knobs.
+
+SEL, PLAY and SEQ are lit while their mode is on: LATCH, GEN, FREEZE.
+
+F1–F16 are the factory presets, every model at least once. SHIFT, RANDOM, ARP, PROG and LOOP are the GEN mode of two each and WALK of the rest (press PLAY to hear it); MELODY, TURN, SWELL, STRUM and BASS are on none, so turn MODE to hear them. F16 INIT is every value at its start. U1–U16 are yours.
+
+Switching on, the name falls into a vortex for three seconds (press anything to skip). Then it is silent: the last preset's sound is ready, and nothing plays until you press a key.
+
+Knobs: turned slowly, small steps; turned fast, big ones. A knob with a few values moves one a click. A value glides to where you turn it and a choice fades across, so turning never clicks.
+
+Key lights: bright is a voice sounding there (tap to stop it), half is sound going (a voice fading, the held chord while LATCH is off), a glow is the scale.
+
+On the screen only sound gives off light. Sun means latched, white your hand (a lead, an open voice), cyan where you are, teal an effect on, orange something to look at.
+
+The settings (scale, octave, MIDI, Bluetooth on or off) are stored only when you save a preset. SAVE is lit while a sound or a setting is unsaved.
+
+SEL is a button (LATCH) and SELECT is a knob (pages): different controls.
+
+The keys send the velocity you struck them at over MIDI, whatever VELOCITY says; that switch only decides whether DEEP FIELD itself listens. A factory preset's chord is struck full, and its balance against the rest of the bank sits in each voice's LEVEL.
+
+Update mode: hold REC while you switch on. Hardware calibration (buttons and knobs): hold OCT- and OCT+ while you switch on.
+
+Back to the stock firmware: the installer puts M-VAVE's own back.
+
+When in doubt,
+the manual
+is right. M-VAVE and FM-1 are trademarks of their owners; DEEP FIELD is not affiliated with M-VAVE.

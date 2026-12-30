@@ -1,0 +1,1156 @@
+Source: https://bestchickcorea.github.io/evenkeel-fm1/guide.html
+Firmware: Evenkeel FM1 (evenkeelfm1)
+Licence: AGPL-3.0
+
+Evenkeel FM1 guide
+
+EVENKEEL FM1 0.9.30
+
+Quick start and guide
+
+Evenkeel FM1 turns the M-VAVE FM-1 into a six-operator FM and sample synth: voices of up to four elements,
+sixteen-part multis, effects, model synths, filter and mix pages and a hold, all on the FM-1's own keys, knobs and
+screen. This page gets you playing in five minutes, then explains every page.
+
+Unofficial firmware, at your own risk.
+Evenkeel FM1 isn't made or supported by M-VAVE or Yamaha.
+You can always go back to stock: see
+If something goes wrong
+.
+
+Quick start
+The panel
+The screen
+
+Choosing sounds
+Editing a voice
+Every page
+
+Saving
+Multi mode
+Filters (FLT)
+Mix (MIX)
+Hold
+Signal flow (FLOW)
+
+MIDI
+Emulator keys
+Back up and update
+
+Library and Edit
+
+Mod matrix
+
+Sequencer
+
+Assistant
+
+If something goes wrong
+
+Quick start
+
+Want to try it before installing? The
+emulator
+runs the same firmware in your browser.
+
+1
+Install
+
+Open the
+installer page
+in
+Chrome or Edge
+on a computer, plug the FM-1 in with a data USB
+cable and allow MIDI. Click
+Connect FM-1
+, then
+Install Evenkeel FM1
+(about a minute; don't unplug),
+then
+Send the sounds
+(about half a minute).
+
+2
+Play
+
+The FM-1 starts on the
+HOME
+screen with the first voice,
+Hall Grand
+. Play the keys.
+
+OCT−
+and
+OCT+
+shift the octave; press both together to go back to 0.
+
+MASTER
+is the volume.
+
+3
+Pick a sound
+
+Turn
+PRESETS
+, from any page. It runs through
+Preset 1
+, then
+Preset 2
+, then
+your own
+Internal
+memory: 64 voices each, A01 to D16.
+
+4
+Shape it
+
+The four knobs set the four cards on screen, in their colours. Press
+ENV
+for the envelope,
+
+FX
+for the effects;
+SELECT
+turns the pages.
+
+HOME
+takes you back.
+
+5
+Keep it
+
+Press
+SAVE
+, turn KNOB 1 to an Internal slot, then press
+OCT+
+to
+store. Changed your mind?
+Hold SAVE
+to undo your edits.
+
+6
+Hold a note, shape it
+
+Press
+PLAY
+, play a chord and let go: it keeps sounding while both hands are on the knobs (PLAY's kind: Hold).
+
+FLT
+opens the filters,
+MIX
+balances the elements. Press PLAY again to stop.
+
+The panel
+
+Evenkeel FM1 uses the FM-1's controls like this (the emulator draws them with the same names):
+
+Control
+What it does
+
+SELECT
+Turns the pages of the current screen (the
+1/8
+at the top right says where you are).
+
+PRESETS
+Changes the voice, from any page (in multi mode: the multi).
+
+ALGORITHM
+An FM element's algorithm, or a sample element's wave; in a drum set, the drum key. In multi mode: the part the keys play.
+
+MASTER
+The output volume.
+
+KNOB 1–4
+Set the four cards on the screen. Each card's square and bar has its knob's colour: coral, amber, green, blue.
+
+Page buttons
+FX
+
+SCL
+
+ENV
+
+LFO
+
+EDIT
+
+GLO
+
+HOME
+
+SAVE
+
+FLT
+
+MIX
+: each opens its screen; press it again to move on to its next page.
+
+PLAY
+A tap: what the keys play, on or off (Hold, arpeggio, Turing machine, Markov, chords). Held: its page. (HOLD in 0.9.13-0.9.24.)
+
+FLOW
+The voice's
+signal flow
+, and the sound live. (REC until 0.9.17.)
+
+OCT−
+
+OCT+
+Shift the keys an octave (both together: back to 0). On the SAVE and voice-mode pages they mean
+back
+and
+confirm
+.
+
+Hold
+EDIT
++ a white key
+Chooses what you edit: the first white key is the voice's common settings, the next four elements 1–4, the next six operators 1–6.
+
+Reading the screen
+
+HOME, the play screen
+
+Top right:
+the battery (a bolt when the FM-1 runs on USB power), and what PLAY plays when it's on (HOLD, ARP, TURING, MARKOV, CHORDS).
+
+Top bar:
+the screen you're on (its button's colour), then where you are:
+P1 A01
+is Preset 1,
+slot A01 (
+P2
+Preset 2,
+I
+Internal). On edit pages it also says which element and operator, e.g.
+E1 OP1
+.
+
+Title and page:
+the section's name and the page, e.g.
+Envelope 1/7
+.
+SELECT
+turns the pages.
+
+Four cards:
+one per knob, in the knob's colour. The bar under the value shows where it sits in its range.
+
+Bottom row:
+
+C 1 2
+are the voice's common settings and its elements (the one you edit is lit);
+
+1–6
+in orange are an FM element's operators; the dots on the right are the pages.
+
+HOME shows the voice's name and its
+voice mode
+(here
+1FM+1WM
+: one FM element and one sample element).
+
+Large type:
+hold
+GLO
+and the page's four settings show large, a row each; the
+knobs still set them while you hold it (a quick tap still opens GLO). GLO,
+USB and view
+,
+Large view
+
+On also shows each knob's name and value large for a moment as you turn it.
+
+Choosing sounds
+
+Three memories of 64 voices:
+Preset 1 and Preset 2 are the factory voices;
+Internal
+is yours to fill
+(it starts as copies of the factory voices, with bank D empty).
+
+PRESETS
+runs through them in order: Preset 1 A01…D16, Preset 2 A01…D16, Internal A01…D16.
+
+A voice
+is up to four
+elements
+sounding together. An
+FM element
+is six operators with an
+algorithm; a
+sample element
+(WM) plays a wave: a recording, a single cycle, the FM element's sound, or a
+
+model engine
+(plucked string, tonewheel organ, struck modes, scanned string, formant voice, analog, wave
+morph, synth drum).
+
+Drum sets
+put a different sound on each key.
+
+Polyphony is shared: 16 FM and 16 sample element voices across all notes. A new note takes the oldest notes'
+voices, released ones first, with a short fade so it doesn't click.
+
+Editing a voice
+
+EDIT, page 1: the voice mode
+
+Press
+EDIT
+. You start on the voice's
+common
+settings: voice mode, pitch and
+volume, controllers (what the wheels, aftertouch and pedals do).
+
+Hold EDIT and press a white key
+to choose what to edit: the first white key for common, the next four
+for elements 1–4, the next six for operators 1–6 of the FM element.
+
+SELECT
+turns the pages; the knobs set the cards. Edits are heard at once.
+SAVE
+
+stores them; holding SAVE undoes them.
+
+Changing the voice mode
+
+On EDIT's first page, turn KNOB 1 to the mode you want, then press
+OCT+
+to change it
+(
+OCT−
+keeps the old one). The modes:
+1FM mono, 2FM mono, 4FM mono, 1FM poly, 2FM poly,
+1WM poly, 2WM poly, 4WM poly, 1FM+1WM, 2FM+2WM, drum set
+. Elements of a kind the new mode keeps stay as they were.
+
+An element's own pages
+
+ENV draws the envelope
+
+LFO
+
+SCL: tuning
+
+An FM element
+
+Algorithm
+(also
+ALGORITHM
+): how the six operators feed each other, with registers,
+feedback paths, an accumulator and noise as inputs.
+
+Each
+operator
+: oscillator (wave, ratio or fixed frequency, detune), envelope (rates and levels, with hold
+and loop), output level and key scaling, velocity and modulation sensitivity.
+
+The element's
+LFO
+(two on an FM element: the main one and a simpler second one),
+pitch envelope
+and two
+filters
+(low- or high-pass, moved by an envelope, the LFO or velocity).
+
+A sample element
+
+Source:
+a wave (1-124: the 112 preset waves, then the 12 drum waves), the FM element's sound, a single cycle, or a model engine.
+
+ALGORITHM
+steps through the waves.
+
+Character:
+drive and bit crush, and what the FM element hears of this element (raw, after drive, after the filter).
+
+A
+model engine
+gets its own pages: a ready-made setting to start from, then the engine's knobs (for
+Analog, for example: wave, PWM, a second oscillator, sync, sub, noise, drift).
+
+Then its envelope, output level, sensitivity, LFO, pitch envelope and two filters.
+
+Every page
+
+Button
+What's there
+
+HOME
+The play screen: the voice's name and mode, Volume, Wheel range, portamento Time, Master. Press HOME again for
+multi mode
+.
+
+EDIT
+Everything in the voice: common settings, then the chosen element's or operator's pages (see
+Editing a voice
+).
+
+ENV
+The chosen element's (or operator's) envelope, drawn as you change it, then its pitch envelope.
+
+LFO
+The chosen element's LFO, the same settings as in EDIT, one press away: speed, delay, wave (triangle, saws, square, sine, sample & hold), pitch, amplitude and filter depth, initial phase. An FM element also has a second, simpler LFO on the same pages: its own speed, pitch depth, wave, mode and time. The LFO belongs to the element, not the operator.
+
+SCL
+Tuning: note shift, fine tune, micro tuning (equal temperament, pure major and minor keys and more), random pitch; the element's own pitch settings.
+
+FX
+The effects.
+Effects from
+: each voice's own effects, or one global set for everything. Then the chains: modulation (chorus, flanger, ensemble, tremolo) and reverbs and delays.
+
+GLO
+Settings for the whole FM-1, kept through power-off:
+Keys
+(velocity curve, fixed velocity, what the wheel and foot pedal send),
+MIDI
+(channels, local, notes received),
+Program change
+(and Master, Play mode),
+Effects
+(quality, effects from, output),
+USB and view
+(USB port: Computer or Keyboard; Large view).
+
+FLT
+The current element's
+filters
+: both filters and their envelopes, then resonance and sensitivity. (ARP until 0.9.13.)
+
+MIX
+The voice's
+elements side by side
+: level, detune, note shift, pan; in multi mode the parts' volumes and pans. (SEQ until 0.9.13.)
+
+FLOW
+The
+signal flow
+: the element's algorithm or source and filters, the whole voice, and the output live.
+
+SAVE
+Store the voice
+, or empty a slot.
+
+GLO, page 1: Keys
+
+Effects quality (GLO, page 4)
+
+Auto
+(the default): full effects, switching to a lighter version only while the chip is busy with many
+notes, and back again when it isn't.
+
+Full
+: always the full effects.
+Light
+: every effect type at about half the work.
+Off
+: dry.
+
+Output
+:
+Limiter
+(the default) keeps loud chords from clipping;
+Glue + limiter
+adds gentle
+compression;
+Off
+leaves the level alone.
+
+Playing big chords with long releases? If you hear notes cut short, it's the polyphony being shared,
+not a fault. Fewer elements per voice (e.g. a 1FM poly voice) leave more notes.
+
+Saving
+
+SAVE: place, name, then OCT+
+
+Press
+SAVE
+.
+
+KNOB 1, Store to:
+the Internal slot (I A01 to I D16; the screen shows what's there now). Any voice fits any slot.
+
+KNOB 2, Letter
+and
+KNOB 3, Character:
+pick a letter of the name, then change it.
+
+KNOB 4, Action:
+
+Store the voice
+, or
+Empty the slot
+.
+
+OCT+
+stores;
+OCT−
+goes back without storing.
+
+Hold SAVE
+(from any page) to undo all your edits to the current voice.
+
+Your Internal voices, multis and settings stay on the FM-1 through power-off and through Evenkeel FM1
+updates.
+Back them up
+to a file now and then.
+
+Multi mode
+
+Multi mode, HOME
+
+Press
+HOME
+on the HOME screen (or set GLO, Play mode: Multi). HOME again goes back to voice mode.
+
+A
+multi
+is sixteen parts, each a voice on its own MIDI channel (part 1 on channel 1, and so on), with one
+effects chain for them all: the multi's.
+
+PRESETS
+changes the multi.
+ALGORITHM
+(or hold EDIT + a white key)
+chooses the part the FM-1's keys play.
+
+EDIT
+has the parts: voice, volume, pan, tune, note shift, outputs.
+
+FX
+has the multi's effects.
+
+Play the other parts from a DAW or sequencer over USB MIDI, on channels 1–16.
+
+Filters (FLT)
+
+FLT, page 1: filter 1
+
+FLT
+opens the current element's two filters, the same settings as at the end of
+EDIT's element pages, one press away. The top bar says which element (E1, E2…).
+
+Each filter:
+type
+(low-pass, high-pass or through),
+cutoff
+, what
+moves
+it (its envelope,
+the LFO, or the envelope and velocity), its envelope's rates and levels, then key scaling.
+
+Last page:
+resonance
+, and the filters'
+velocity
+and
+LFO
+sensitivity.
+
+Hold EDIT and press a white key
+to switch element; you stay on FLT.
+
+Press
+PLAY
+(Hold) first and play a chord: it keeps sounding while you sweep the cutoff.
+
+Mix (MIX)
+
+MIX, page 1: the elements' levels
+
+MIX
+puts every element of the voice side by side, one card each, so you balance a
+2- or 4-element voice without switching elements.
+
+Four pages:
+Level
+,
+Detune
+,
+Note shift
+and
+Pan
+(the pan memory each element uses).
+
+In
+multi mode
+, MIX shows the 16 parts instead: four pages of
+volumes
+, then four of
+pans
+.
+
+A drum set has no elements to mix: its keys are on EDIT's Drum keys pages.
+
+PLAY: hold, arpeggio, Turing, Markov, chords
+
+Tap
+
+PLAY
+to turn it on or off: its light comes on and what it plays shows at the top right.
+It's off at power-on.
+
+Hold
+
+PLAY
+for its page. Page 1:
+Kind
+,
+Tempo
+,
+Rate
+(1/4 to 1/32,
+triplets too) and
+Gate
+(how much of each step a note sounds). Page 2: the kind's own settings.
+
+Hold
+: notes keep sounding after you let go, so both hands are free for the knobs. A new chord (after letting
+go of all the keys) replaces what was held.
+
+Arpeggio
+: the keys you hold, one at a time: up, down, up and down, as played or at random, over 1-4 octaves.
+
+Latch
+keeps it going after you let go.
+Chord
+turns each key into a chord first (major, minor, 7ths,
+sus, power, octave, or the scale's own chord).
+
+Turing
+: a looping random melody, after Music Thing's Turing Machine.
+Change
+at 0% locks the loop;
+higher, it changes a little each time round.
+Length
+2-16 steps, in a
+Scale
+and
+Key
+over 1-4
+octaves. It runs on its own; hold a key to move it there (the keys don't sound).
+
+Markov
+: play a few phrases and it learns which note tends to follow which, then plays on in that manner
+between your notes.
+Change
+: how often it picks any note of the scale instead.
+Learned
+: Forget it
+starts again.
+
+Chords
+: each key plays a chord: its type, or the scale's own chord on that degree (
+Scale triad
+,
+
+Scale 7th
+) in the scale and key you set.
+
+The notes start with the FM-1's audio blocks (within 3 ms), and it works for MIDI notes too. In multi mode it
+plays the part the keys play.
+
+MIDI clock (0.9.27): while a DAW or drum machine sends clock (USB or the TRS jack), PLAY takes its tempo. Half a
+second without it, PLAY's own Tempo again.
+
+Mod matrix and step lanes (0.9.27)
+
+Each voice can have a mod matrix of its own: four routes that move a setting from a source, two tempo LFOs and two
+16-step lanes that run on the beat. It's kept in the voice, stored with it and carried by backups and the Library (an
+SY77 file leaves it out).
+
+Where
+: press
+LFO
+, then
+LFO
+again for each section: the
+element's LFO,
+Mod route 1-4
+,
+Tempo LFOs
+,
+Lane A
+,
+Lane A steps
+,
+Lane B
+,
+Lane B
+steps
+. SELECT moves page by page.
+
+A route
+:
+Source
+(main or sub LFO, pitch or filter EG, velocity, key, mod wheel, wheel 2,
+aftertouch, breath, foot, expression, bend, a random value per note, tempo LFO 1 or 2, lane A or B),
+
+Destination
+(pitch, operator level, cutoff, resonance, level, pan, LFO speed, vibrato, tremolo),
+
+Amount %
+(minus turns it round),
+Curve
+, and on its second page the
+Element
+and
+Operator
+it
+moves (or every) and
+Smooth
+(a glide to new values, up to 2 s). 100% is: pitch an octave, levels 24 dB,
+cutoff 64 steps, resonance all of it, pan hard over, LFO speed 4 times, vibrato and tremolo their full depth.
+
+Tempo LFOs
+: a rate from 4 bars to 1/32 (dotted and triplets too), a shape (sine, triangle, saws, square,
+sample and hold), and
+Restart
+at each note or locked to the beat.
+
+Step lanes
+: up to 16 steps of -100 to +100 at a rate, jumping or gliding: a filter sequence, a gate, a
+line of pitches on one held key (58 is a fifth, 100 an octave).
+
+The beat
+: PLAY's Tempo, or MIDI clock while it comes (its Start sets the lanes to their first step).
+
+On the installer page,
+Edit
+shows the matrix with
+Ready-made
+ones (tempo wobble, trance gate,
+filter sequence, gliding bassline, ping-pong pan and more),
+Random
+and
+Clear
+. The assistant can set it
+too.
+
+A 4FM mono voice has the routes and tempo LFOs but no room for the lanes; a drum set has no matrix.
+
+Signal flow (FLOW)
+
+FLOW with a note playing
+
+FLOW
+shows how the current element makes its sound. For an
+FM element
+: its six
+operators in the order they run (OP6 first). The short arrow between boxes: one operator into the next. Blue lines:
+from another operator;
+amber
+: feedback. Tags over a box:
+W
+the sample
+element,
+S
+the running sum,
+N
+noise.
+Green
+lines go down from
+the operators you hear to the line that goes out. The bar in each box is the operator's output level.
+
+For a
+sample element
+: its wave or model engine, then its two filters.
+
+The row below is the whole voice: its elements, the effects (modulation and reverb), out.
+
+At the bottom, the
+sound itself, live
+: the output's waveform, held still on a played note and sized to fit.
+
+Hold EDIT and press a white key
+to look at another element.
+
+MIDI
+
+The FM-1 is a USB MIDI device: plug it into a computer or a USB host and it plays and sends notes.
+
+TRS MIDI in
+(0.9.18): a keyboard's MIDI out into the FM-1's TRS jack plays it, always on, by the same
+channel settings as USB. (A 5-pin MIDI out needs a TRS-to-5-pin adapter.)
+
+A USB keyboard
+(0.9.18): GLO,
+USB and view
+,
+USB port: Keyboard
+makes the FM-1 the host for a
+class-compliant USB-MIDI controller (an MPK mini, say). The FM-1's port gives no power, so put a
+powered USB
+hub
+between them. In Keyboard mode a computer can't see the FM-1. Every power-on starts as Computer; Keyboard
+takes over after 3 seconds only if no computer has picked the FM-1 up, so the Evenkeel page and updates always
+work. Finding the keyboard can freeze the screen for a second or two; the sound keeps going.
+
+GLO, MIDI:
+
+Keys channel
+(what the FM-1's keys send on),
+Receive channel
+(1–16 or omni),
+
+Local
+(Off: the keys only send MIDI, for playing through a DAW without doubling),
+Notes received
+.
+
+GLO, Program change:
+Off, Normal or Direct, and the device number.
+
+Controllers: the voice's EDIT > Controllers page sets what the mod wheel, aftertouch, foot pedal and CCs do
+to vibrato, tremolo, filter, pan, brightness and volume. CC 65 switches portamento.
+
+The emulator and its computer keys
+
+The
+emulator
+runs the same firmware in Chrome or Edge, so you can learn the panel or
+make voices without the FM-1. Click the screen to power it up (browsers need a click before they play sound). Turn a
+knob by dragging up or down, or with the mouse wheel.
+Connect MIDI keyboard
+plays it from a real keyboard.
+
+Keys
+Do
+
+A
+to
+'
+White keys, from F2
+
+W
+
+E
+
+R
+
+Y
+
+U
+
+O
+
+P
+
+[
+The black keys
+
+Shift
++ a white key
+EDIT's choice:
+Shift
++
+A
+common,
+S
+
+D
+
+F
+
+G
+elements 1–4,
+H
+to
+'
+operators 1–6
+
+Z
+
+X
+OCT− / OCT+
+
+Space
+PLAY (hold it for its page)
+
+←
+
+→
+SELECT
+
+↑
+
+↓
+PRESETS
+
+,
+
+.
+ALGORITHM
+
+Under the panel (0.9.29), the installer page's
+Edit
+,
+Library
+and
+Sequencer
+work on the emulator just
+as they do on an FM-1: edit its voice on one screen, put voices from SY77 disks or DX7 files into its memory, play a song
+through it. Its knobs and the page follow each other.
+
+The emulator's
+Back up
+and
+Restore
+use the same files as the installer page, so a voice made in the
+browser goes onto the FM-1, and the other way round.
+
+Back up, restore and update
+
+Back up:
+on the
+installer page
+,
+Connect FM-1
+, then
+Back up
+. It saves your
+Internal voices, multis and settings to a
+.fm1
+file.
+
+Restore:
+
+Connect FM-1
+, then
+Restore
+and choose the file.
+
+Update:
+open the newer installer page and install as the first time. Your voices and settings stay.
+
+Evenkeel FM1 doesn't read other FM-1 firmwares' projects, patterns or samples.
+
+Your own waves
+
+The
+installer page
+can swap the FM-1's wave ROM for your own WAV files (Evenkeel FM1 0.9.19 or later):
+
+In
+Your own waves
+, choose files or a folder (or drop them). The page converts them on your computer and
+shows what each wave will be;
+Send your waves to the FM-1
+puts them on. Nothing is uploaded anywhere.
+
+A file named with a wave number takes that wave (
+026 Strings.wav
+,
+c003 Snare.wav
+for drum
+wave 3); any other file takes the next free wave from 1 up. Waves you don't give stay built-in.
+
+The screen shows your waves by their files' names (up to 10 letters, without the number, the note and ".wav").
+
+All the waves share about 306 KB, packed 4:1: each keeps its attack and a short loop (a file with a loop in it),
+or the start of a one-shot. The fewer you send, the more each keeps.
+
+Back to the built-in waves
+(on the page, when the FM-1 plays yours) puts the original wave ROM back. Your
+voices and settings aren't touched either way. Installing an update keeps your waves.
+
+Library and Edit (on the installer page)
+
+The
+installer page
+has a
+Library
+and an
+Edit
+tab (Evenkeel FM1 0.9.22 or later):
+
+Library
+:
+Read the FM-1
+shows its 64 voices and 16 multis;
+Open a file
+shows a file's beside them:
+SY77 or TG77 disk files (.T0x, .J0x), SY77 SysEx, DX7 / DX7II / TX802 SysEx, TX81Z / DX21 / DX100 SysEx, Evenkeel
+backups and voices. Drag a voice or multi onto a slot (or pick it, then the slot); drag between the FM-1's own slots
+to swap them (multis follow their voices). Rename, clear, save a voice or the bank (SY77 SysEx, DX7 SysEx, Evenkeel).
+Pick a file's voice and the FM-1 plays it at once, nothing stored (0.9.23;
+Back to the FM-1's voice
+when done).
+Nothing changes on the FM-1 until
+Send changes to the FM-1
+. Back up first.
+
+DX7 and four-operator voices become one FM element each: the algorithm as their chart draws it, the envelopes,
+levels, frequencies, pitch EG and LFO converted. Close to the original, not exact.
+
+Edit
+(0.9.29: on one screen): the voice the FM-1 plays, with every change heard as you make it.
+
+Six main controls
+along the top: Volume, Brightness, Resonance, Attack, Release and Reverb mix. Each one
+moves every element together, so a quick change is one slider.
+
+The picture
+shows how the voice is made: its elements, each FM element's six operators wired by its
+algorithm (the ones you hear are filled), the filters, the LFO and pitch envelope, the effects. Click a part to edit it beside the
+picture. Each setting has a sentence saying what it does (
+Explanations
+turns them off).
+
+Envelopes are shapes: drag a point sideways for its time, up and down for its level, or use the arrow keys.
+
+Undo
+and
+Redo
+(one drag is one step),
+↺
+or a double-click puts a setting back as loaded,
+and
+Compare
+plays the voice as it was loaded, then your edits again.
+
+All controls
+shows every setting at once;
+⚙
+has the FM-1's own settings (GLO, PLAY, the global
+effects). Turning the FM-1's knobs shows up on the page, too.
+
+Store
+keeps it in an Internal slot.
+Multi
+edits the multi: its name, effects and 16 parts.
+
+Sequencer (on the installer page)
+
+The installer page's
+Sequencer
+tab (recording needs Evenkeel FM1 0.9.24 or later):
+
+Open a song
+: the song on an SY77 or TG77 disk file (.T0x) or a MIDI file. Each track plays its channel, so
+put the disk's voices and multi on the FM-1 in the Library, then
+Play this multi
+: each part plays its own channel.
+Play, stop (the space bar), loop, change the tempo, click a bar to go there;
+M
+mutes a track,
+S
+solos it.
+The FM-1's load shows while it plays: a dense song may need lighter voices on some parts.
+
+Record
+: arm a track (
+R
+), press Record and play the FM-1's keys (or a keyboard on its MIDI in): what you
+play goes into the track when you stop. Replace or overdub, quantize, a count-in bar.
+
+Song jobs
+: the SY77's edit jobs (quantize, gate, velocity, crescendo, transpose, thin out, erase, note shift,
+clock move, copy, erase, delete and create measures, mix, erase track, clear song, get, put and copy pattern), with
+undo. The pattern track as text:
+1 2 [ 3 4 ]x3 5
+.
+
+Save as a MIDI file
+, or
+Save as an SY77 disk file
+: the song written into the disk file it came from
+(or one you pick), that disk's voices and multis kept, to load on an SY77 or TG77.
+
+An assistant at the knobs (Claude)
+
+Ask for a sound in words ("warmer, with a slow swell", "the G-funk whistle") and an AI assistant turns the FM-1's
+knobs for you. In the Claude desktop app, download
+Evenkeel FM1.mcpb
+from the
+
+Releases
+, double-click it and choose Install, plug
+in the FM-1 and start a chat. Other assistants that speak MCP can run it too (see
+
+tools/fm1-mcp
+).
+
+It reads what the FM-1 plays, finds any setting by name (the voice's mode too), changes it so you hear it at once,
+plays notes for you to judge, and undoes or redoes. Nothing is stored until you ask.
+
+Multis: it lists and plays them (multi mode), describes their parts, changes them and stores one when you ask;
+it goes back to voice mode by playing a voice.
+
+From 0.9.26, the FM-1's own settings too: PLAY (on, its kind, tempo, rate, scale and key), master volume, the
+velocity curve and MIDI, the global effects.
+
+On Windows, close the installer page while the assistant works with the FM-1 (one program at a time on its MIDI
+port). On a Mac they can share it.
+
+If something goes wrong
+
+What you see
+What to do
+
+Some waves are silent
+The sounds weren't sent yet: on the installer page,
+Connect FM-1
+, then
+Send the sounds
+.
+
+No FM-1 found
+Use Chrome or Edge, allow MIDI, use a data cable straight into the computer (no hub), and close anything else using the FM-1 (a DAW, another tab). If GLO, USB port is on Keyboard, set it back to Computer (or power on with the computer plugged in).
+
+The install stopped
+Connect and install again: the FM-1 waits in its update mode until it's done.
+
+It won't start
+After two failed starts in a row it goes into its update mode by itself. Install again from the installer page.
+
+It starts but misbehaves
+Hold
+OCT+
+while switching on:
+safe mode
+starts with the settings' defaults, one processor core, the factory waves and Preset 1 A1 (your saved settings stay as they were unless you change one). Switch off to leave it. (0.9.28)
+
+Nothing else works
+Hold
+OCT−
+while switching on: the FM-1 goes straight into the chip's own update mode (a dark screen), where the installer page, any other installer or the rescue script finds it. (0.9.28)
+
+Washed-out colours, no reds
+Newer FM-1s' screens need M-VAVE's full screen set-up, which Evenkeel sends from 0.9.28: install 0.9.28 or later.
+
+"Flash locked"
+Evenkeel couldn't confirm the FM-1's flash chip, so it stores nothing. Install again; if it persists, go back to stock (below) and report it.
+
+"USB: not a MIDI device" with a USB keyboard
+The hub was found before the keyboard was ready: unplug the keyboard from the hub and plug it back in, and wait for "USB keyboard here". Use the hub's first port: big hubs (7 or 10 ports, card readers) are often a hub inside a hub, which the FM-1 can't reach. The TRS jack is the sure way in.
+
+Notes cut off in big chords
+The 16 + 16 element voices are shared; voices with fewer elements leave more notes. GLO, Effects quality
+Auto
+also helps.
+
+Back to stock
+Any FM-1 installer puts another firmware on, M-VAVE's own V15 included (The Firmware Hub has it). If nothing finds the FM-1, the rescue script in the release zip puts stock back: see the
+README
+.
+
+Evenkeel FM1 ·
+Source and releases on GitHub
+·
+
+Installer
+·
+Emulator
+·
+Found a bug?
+Open an issue
+.
+Like it?
+Buy me a coffee
+.
+
+Not affiliated with, made or endorsed by M-VAVE or Yamaha. Screens captured from the emulator, firmware 0.9.12 and 0.9.13.

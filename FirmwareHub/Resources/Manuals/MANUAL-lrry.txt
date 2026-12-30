@@ -1,0 +1,192 @@
+Source: https://oscillr.github.io/LRRY/cheatsheet/
+Firmware: L/RRY (lrry)
+Licence: GPL-3.0
+
+L/RRY cheat sheet
+
+Emulator
+Editor
+Manual
+Patreon
+Try
+
+Install
+
+Menu
+Emulator
+Editor
+Manual
+Patreon
+Try DUELL
+
+Stereo-Field
+Morphing Synthesizer
+
+cheat sheet for the M-VAVE FM-1
+
+checked against L/RRY 1.0 · full details in SPEC.md
+
+Print
+
+The capsule
+
+Getting around
+
+Turn
+SELECT
+Switches between the pages of a module; in lists and the menu it moves the row.
+
+Tap
+EDIT
+/
+FX
+/
+ENV
+/
+LFO
+/
+GLO
+/
+ARP
+/
+SEQ
+/
+SEL
+Switches between the modules. EDIT: the sources, filters and dirt stages. FX: CHORUS, DELAY, REVERB in a chain, each with its own MIX. GLO: routing, mixer and pans.
+
+Tap
+HOME
+MORPH page. Tap again for MACRO: each of the four knobs has a macro, which moves many values of the patch at once, or any parameter. SETTINGS > MORPH picks them.
+
+Hold
+HOME
+Opens SETTINGS.
+HOME
+closes it.
+
+Turn
+ALGORITHM
+Moves the MORPH fader, from any page. SETTINGS > PLAYING > ALGORITHM KNOB picks something else for it.
+
+Hold
+EDIT
+/
+FX
+/
+ENV
+/
+LFO
+/
+ARP
+/
+GLO
+/
+SEQ
+/
+REC
+Quick page: the four knobs become performance controls. Let go to go back.
+
+Hold
+OCT-
++ turn a knob
+Resets that knob's card to its default. In a dialog or menu
+OCT-
+means back / no,
+OCT+
+do it / yes.
+
+Playing
+
+Tap
+OCT-
+/
+OCT+
+Octave down / up of the keys. Both together reset the octave to 0.
+
+Tap
+REC
+(not on sequencer pages)
+HOLD: the notes keep sounding. Tap again to release.
+
+Tap
+PLAY/STOP
+Stopped: starts when you let go. Running: stops at once.
+
+Hold
+PLAY/STOP
+, or press it twice
+STOP ALL: silences everything, delay, chorus and reverb tails too.
+
+Mod wheel (CC1)
+Moves the MORPH fader too.
+
+Sound
+
+MORPH page
+Knob 1 FILTER SWEEP moves both filter cutoffs and filters the whole sound; the middle is the patch as saved, and it is not saved with the patch. Knob 2 ROLL: turn left to roll End A, right to roll End B. Knob 3 UNDO steps back. End B is saved exactly as it sounds, with the patch.
+
+GLO > ROUTING
+The 9 filter routings for the 2 filters and 2 dirt stages, ANALOG DRIFT and ANALOG WARMTH.
+
+GLO > MIXER
+Every source's level, pan and bus, and the pans of both filters and both dirt stages.
+
+SETTINGS > MODULES > EFFECTS OFF
+Switches chorus, delay and reverb off and gives their voices back.
+
+Sequencer / patterns
+
+Turn a knob with
+REC
+armed
+Records a parameter lock. Tap
+SEQ
+, turn
+SELECT
+to PARAMETER LOCKS to change or delete them.
+
+Hold
+SEQ
+QUICK SEQ tools on the keys.
+
+Saving & loading
+
+Tap
+SAVE
+Opens PATCHES (PATTERNS on a sequencer page).
+SELECT
+moves between PATCHES, PATTERNS and TOOLS.
+
+Hold
+SAVE
+Overwrites the slot your patch came from;
+OCT+
+yes,
+OCT-
+no.
+
+MIDI program change
+Program n loads patch slot n + 1 of the 128 (bank 0 or 1).
+
+Backup (installer page or editor Backup page)
+Saves your patches, patterns and settings to a file. Back up before every flash.
+
+Good to know
+
+Each patch's own level is
+PATCH LEVEL
+(GLO > VOICE 2/2); it's saved with the patch.
+
+KEY VELOCITY
+and
+AFTERTOUCH
+are in SETTINGS > PLAYING.
+
+Teach a CC with MIDI LEARN on the unit (SETTINGS > MIDI > MIDI LEARN). CC1 mod wheel, CC11 expression, CC64 sustain pedal are inputs.
+
+Best with headphones:
+L/RRY lives in stereo.
+
+Try it first in your browser: oscillr.github.io/LRRY/emu
+
+L/RRY · Stereo-Field Morphing Synthesizer · by OSCILL/R · checked against L/RRY 1.0.

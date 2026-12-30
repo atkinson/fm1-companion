@@ -1,0 +1,250 @@
+Source: https://perplexon.github.io/phosphor-fm/
+Firmware: Phosphor FM (phosphorfm)
+Licence: GPL-3.0
+
+Phosphor FM: HD output
+
+Phosphor FM, video synth for the FM-1
+
+Until the FM-1 streams, its eight scenes play as a demo.
+
+The FM-1 with Phosphor FM on a cable.
+Your monitor or projector goes on the device that shows this page.
+
+iPad: this page in the MIDIWeb Browser app.
+Mac: Chrome or Edge.
+
+Connect, then allow MIDI with SysEx.
+Tap the picture to hide everything.
+
+DEMO
+
+Phosphor FM turns the M-VAVE FM-1 into a
+video
+synthesizer: it makes pictures, not sound. Inspired by the analog video synthesizers of the 1970s, above all the Rutt-Etra, a simulated electron beam draws on a
+glowing phosphor tube, like an oscilloscope or a vector monitor.
+You play it with the keys and
+knobs; sound coming in over USB moves it. This page draws the same beam in HD.
+
+Flashing light.
+STROBE, and less so TEAR and INVERT, flash the whole picture several times a second.
+This can trigger seizures in people with photosensitive epilepsy. Tell your audience first.
+
+BLACK 1–8
+Pages: OSC X, OSC Y, OSC Z, MOD, SCAN, SHAPE, FEEDBACK, TUBE.
+
+KNOB 1–4
+The page's four values.
+Hold FX: the next four.
+
+WHITE 1–8
+Eight scenes. The picture glides there.
+
+WHITE 9–16
+Hold: performance effects (below).
+
+OCT− OCT+
+Page back and on.
+
+ALGORITHM
+The page's choice: wave shape, scan mode, mirror, phosphor.
+
+PRESETS
+On SCAN: the field (lines, rings, spokes, checker).
+
+SELECT
+Speed of all motion.
+
+REC
+Dice: a new random patch.
+
+PLAY
+Run or freeze the motion.
+
+SAVE + WHITE
+Store the picture in that scene.
+SAVE + HOME twice: factory scenes.
+
+ARP
+Input: computer or audio interface.
+
+GLO
+On-screen labels on or off.
+
+HOME
+Hold: map of all keys. Tap: drawing time.
+
+MASTER
+Volume of the input you hear.
+
+OCT− + OCT+
+Hold 5 s at power-on: update mode.
+
+Press white keys
+1
+to
+8
+. Each scene is a different picture, and they melt into each other.
+
+Press black
+1
+(OSC X) and turn
+KNOB 1
+: the figure knots into new loops.
+
+Press
+ALGORITHM
+: the wave changes shape. Try AUDIO with music playing.
+
+Press black
+7
+(FEEDBACK), turn
+KNOB 1
+and
+KNOB 2
+: the picture falls into a tunnel.
+
+Hold white
+9
+to
+16
+for the effects, on the beat of the music.
+
+Out of ideas? Press
+REC
+for a new patch. Like it?
+SAVE
++ a white key.
+
+The black keys open the pages. The screen shows the four knobs at the bottom. Hold
+FX
+for the second row.
+
+PAGE
+KNOB 1 · 2 · 3 · 4
+FX + KNOB
+ALGORITHM
+
+OSC X · Y
+Ratio · Drift · FM · Level
+–
+Sine, triangle, saw, square, audio
+
+OSC Z
+Ratio · Drift · Duty · Gate
+(the beam's brightness)
+–
+Shape
+
+MOD
+Ratio · Drift · Depth
+–
+Shape
+
+SCAN
+Lines · Bend · Light · Freq
+Speed · Warp
+Vector, raster, polar, grid
+
+SHAPE
+Symmetry · Echoes · Echo time · Size
+Tilt · Turn X · Turn Y · Depth
+Mirror
+
+FEEDBACK
+Amount · Zoom · Turn · Shift X
+Shift Y
+–
+
+TUBE
+Persist · Focus · Gain · Yoke
+Sag · Burn · Glass · React
+P31, P7, P4, P22
+
+REACT
+moves the picture with the sound: loud bends the lines, highs widen the beam, a kick punches it.
+
+Hold white keys 9–16. They hit on the beat: a kick in the sound, else the MIDI clock, else twice a second. Let go and the picture comes back.
+
+9
+SLAM
+A hit: bigger, brighter
+
+10
+WARP
+Zooms and spins away
+
+11
+INVERT
+The picture inverted
+
+12
+SCRAMBLE
+New figure on every beat
+
+13
+DEGAUSS
+Colours swim and settle
+
+14
+TEAR
+Lost sync: jumps and bends
+
+15
+STROBE
+Full flash on the beat
+
+16
+BLACKOUT
+Dark, then a clean glass
+
+LISSAJOUS · RUTT-ETRA · MANDALA · TUNNEL · HALFTONE · DEGAUSS · VORTEX · SCOPE
+on white keys 1–8.
+SAVE + a white key puts your picture there instead; it stays after a power-off.
+
+SCENES
+on this page (key N) saves scenes as files, plays a file, stores a file in one of the eight places,
+and backs up or restores all eight. Needs Phosphor FM 1.1 or newer on the FM-1.
+
+The FM-1 is a USB audio and MIDI device. Play music from a computer, iPad or phone into it, and the picture moves with it.
+
+ARP
+switches to an audio interface on the FM-1's USB port instead.
+MASTER
+sets how loud you hear the input.
+
+Clock sets the speed (120 BPM = normal). Notes 36–43 pick scenes 1–8. CC 20–70 turn all 51 values.
+
+The FM-1 sends the recipe, not the pixels: this page draws the same beam at your screen's resolution. It sends no video itself: plug the monitor or projector into the device that shows this page.
+
+iPad: MIDIWeb Browser app. Computer: Chrome or Edge. CONNECT, then allow MIDI with SysEx.
+
+SQUARE
+FM-1 picture or full screen ·
+CRT
+scanlines ·
+REC
+MP4 video ·
+
+FULL
+full screen. Keys S, C, R, F, H (hide), M (manual), N (scenes).
+
+Hold
+OCT−
+and
+OCT+
+for 5 seconds while powering on. The FM-1 also goes there after two failed starts. From there you install Phosphor FM again, another firmware, or M-VAVE's original.
+
+Phosphor FM 1.1 · GPL-3.0 ·
+github.com/PerplexOn/phosphor-fm
+
+The eight scenes on your FM-1.
+Save
+one as a file,
+play
+a file right away, or
+
+store
+it in one of the eight places. A backup holds all eight. Files are small and plain, so you can share them.
+
+REC 0:00
