@@ -69,6 +69,9 @@ struct RootView: View {
         .sheet(item: $model.restoreTarget) { backup in
             RestoreSheet(backup: backup)
         }
+        .sheet(isPresented: $model.quickStartPresented) {
+            DocumentSheet(title: "Quick Start", text: model.quickStartText)
+        }
         .fileImporter(
             isPresented: $model.importerPresented,
             allowedContentTypes: [UTType(filenameExtension: "fwsc") ?? .data, .data],

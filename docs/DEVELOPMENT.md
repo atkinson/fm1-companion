@@ -103,6 +103,17 @@ xcodebuild -project FirmwareHub.xcodeproj \
            test
 ```
 
+Build and package a release, including the docs beside the app:
+
+```sh
+tools/package_release.sh 1.1.0
+```
+
+The app version in `MARKETING_VERSION` must match the script argument. The
+script builds, ad-hoc signs, verifies, copies `README.md`, `LICENSE`,
+`THIRD_PARTY.md` and `QUICKSTART.txt` beside the app, and writes the zip and
+SHA-256 to `dist/`.
+
 The app is **not sandboxed**, because a full-flash backup needs the FM-1's USB
 download disk, which macOS only releases to a root-owned helper. The app itself
 runs as your user; the bundled MIT-licensed M-Flasher helper asks macOS for an
@@ -359,7 +370,7 @@ The suite covers the parts that can be checked without an FM-1:
 - CoreMIDI client creation and endpoint discovery inside the sandboxed app host.
 
 ```text
-79 tests, 0 failures
+80 tests, 0 failures
 ```
 
 **Hardware status.** CoreMIDI detection, handshake, identity parsing and

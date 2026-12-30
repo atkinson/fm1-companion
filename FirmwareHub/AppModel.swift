@@ -162,6 +162,7 @@ final class AppModel {
     var sort: SortOrder = .featured
     var installTarget: InstallTarget?
     var backupSheetPresented = false
+    var quickStartPresented = false
     var restoreTarget: FM1Backup?
     var selectedUnitID: String?
     var backupUnitFilter: String?
@@ -425,6 +426,18 @@ final class AppModel {
     var appVersion: String {
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
         return version
+    }
+
+    var quickStartText: String {
+        guard let url = Bundle.main.url(forResource: "QUICKSTART", withExtension: "txt"),
+              let text = try? String(contentsOf: url, encoding: .utf8) else {
+            return "The bundled Quick Start document is missing from this build."
+        }
+        return text
+    }
+
+    func showQuickStart() {
+        quickStartPresented = true
     }
 
     func stockFirmware() -> StockFirmware? { catalogue?.stock }

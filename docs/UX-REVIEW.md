@@ -228,7 +228,7 @@ The Library now adds decision data rather than decorative covers:
 
 `FirmwareHubTests/DesignSystemTests.swift` scans every view source and fails if a
 fixed font size, custom button style, gradient, capsule, shadow, tertiary text or
-AppKit presentation panel reappears. Current suite: **79 tests, 79 passing**.
+AppKit presentation panel reappears. Current suite: **80 tests, 80 passing**.
 
 ## Evidence
 

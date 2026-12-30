@@ -41,6 +41,9 @@ struct FM1CompanionApp: App {
                 }
             }
             CommandGroup(replacing: .help) {
+                Button("Quick Start") {
+                    model.showQuickStart()
+                }
                 Button("FM-1 Companion Help") {
                     model.navigate(to: .guide)
                 }

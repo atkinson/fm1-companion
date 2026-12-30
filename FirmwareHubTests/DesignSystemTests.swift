@@ -156,6 +156,27 @@ extension DesignSystemTests {
         XCTAssertTrue(store.contains("trashItem(at: url"))
         XCTAssertFalse(store.contains("removeItem(at: importedURL"))
     }
+
+    func testQuickStartDocumentIsBundled() throws {
+        let url = try XCTUnwrap(
+            Bundle.main.url(forResource: "QUICKSTART", withExtension: "txt"),
+            "QUICKSTART.txt must be copied into the app bundle"
+        )
+        let text = try String(contentsOf: url, encoding: .utf8)
+        XCTAssertTrue(text.contains("BACK UP FIRST"))
+        XCTAssertTrue(text.contains("Safety & Rescue"))
+
+        let app = try String(
+            contentsOf: viewsDirectory
+                .deletingLastPathComponent()
+                .appendingPathComponent("FirmwareHubApp.swift"),
+            encoding: .utf8
+        )
+        XCTAssertTrue(app.contains("Button(\"Quick Start\")"))
+
+        let root = try String(contentsOf: viewsDirectory.appendingPathComponent("RootView.swift"), encoding: .utf8)
+        XCTAssertTrue(root.contains("model.quickStartText"))
+    }
 }
 
 extension DesignSystemTests {
