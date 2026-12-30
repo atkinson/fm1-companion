@@ -38,6 +38,14 @@ INSTALL FIRMWARE
 5. Watch the install log. A normal install has two phases and takes about a
    minute.
 
+FIRMWARE-SPECIFIC INSTRUCTIONS
+- Open a firmware's Getting Started section for its maker guide, browser demo,
+  editor and video links.
+- Use "Download Guide for Offline" to keep a searchable plain-text copy on this
+  Mac. The app stores maker guides under Application Support/FM1Companion/Manuals.
+- If no maker guide is listed, the app shows the maker page and repository
+  instead. Do not guess controls from the port name.
+
 IF SOMETHING GOES WRONG
 - Open Safety & Rescue in the sidebar.
 - The official M-VAVE V15 image is bundled under Library > Safe starting point.
@@ -50,6 +58,7 @@ WHERE YOUR FILES LIVE
 - Full-flash backups: ~/Library/Application Support/FM1Companion/Backups/
 - Downloads: ~/Library/Application Support/FM1Companion/Packages/
 - Imports: ~/Library/Application Support/FM1Companion/Imported/
+- Maker guides cached by the app: ~/Library/Application Support/FM1Companion/Manuals/
 
 MORE HELP
 - Help > Safety & Rescue has update-mode and recovery instructions.

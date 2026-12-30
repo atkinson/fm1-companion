@@ -120,6 +120,7 @@ enum CatalogueRemoteNormalizer {
                 "editorURL": text(raw["editor"]),
                 "playURL": text(raw["play"]),
                 "videoURL": text(raw["video"]),
+                "manualURL": text(raw["cheat"]),
                 "talkURL": text(raw["talk"]),
                 "cardURL": text(raw["card"]).isEmpty ? "" : absolute(text(raw["card"])),
                 "color": text(raw["color"]),
@@ -149,7 +150,7 @@ enum CatalogueRemoteNormalizer {
         }
 
         var rootObject: [String: Any] = [
-            "schema": 1,
+            "schema": 2,
             "snapshotDate": snapshotDate,
             "catalogUpdated": rawUpdated,
             "source": source,

@@ -18,7 +18,7 @@ The release is an **unsigned, ad-hoc-signed macOS app**. Apple has not notarized
 it, so macOS will warn you the first time it opens. Only download it from this
 repository, and check the SHA-256 published with the release.
 
-1. Download `FM1Companion-1.1.0-macOS.zip` from the
+1. Download `FM1Companion-1.2.0-macOS.zip` from the
    [releases page](https://github.com/atkinson/fm1-companion/releases/latest).
 2. Unzip it and drag `FM1Companion.app` into **Applications**.
 3. Control-click the app and choose **Open**, then **Open** again.
@@ -37,7 +37,7 @@ app once with the same command. Nothing else in the app needs this.
 You can verify the download before opening it:
 
 ```sh
-shasum -a 256 ~/Downloads/FM1Companion-1.1.0-macOS.zip
+shasum -a 256 ~/Downloads/FM1Companion-1.2.0-macOS.zip
 ```
 
 The release checksum is published in the release notes.
@@ -45,6 +45,11 @@ The release checksum is published in the release notes.
 The zip also includes `README.md`, `QUICKSTART.txt`, `LICENSE` and
 `THIRD_PARTY.md`. The same Quick Start is available inside the app from
 **Help → Quick Start**.
+
+Maker manuals are **not bundled or redistributed**. When you choose
+**Download Guide for Offline** on a firmware page, the app fetches the maker's
+guide and keeps a plain-text copy under
+`~/Library/Application Support/FM1Companion/Manuals/`.
 
 ### Requirements
 
@@ -81,6 +86,9 @@ private.
 - **Full-flash backup and guarded restore.** Read the whole 1 MiB chip through
   the FM-1 ROM download mode. Restores are preflighted against the factory unit
   ID, model and flash chip, with a live diff and a pre-restore snapshot.
+- **Maker guides.** Firmware details include the maker's guide, browser demo,
+  editor and video links where listed. Guides can be read online or downloaded
+  and converted to a searchable local copy for offline use.
 - **A way back.** The official V15 image is bundled, pinned and installable
   offline.
 - **Import your own packages.** Drop a `.fwsc` file on the app. Catalogue

@@ -6,6 +6,9 @@ struct FirmwareDetailView: View {
 
     @State private var copiedSHA = false
     @State private var downloadError: String?
+    @State private var manualText: String?
+    @State private var showManual = false
+    @State private var manualError: String?
 
     private var availability: PackageStore.Availability {
         _ = model.packages.revision
@@ -112,13 +115,91 @@ struct FirmwareDetailView: View {
                 }
             }
 
-            Section("About") {
+            Section("Getting Started") {
                 Text(firmware.what)
                     .font(.body)
                     .textSelection(.enabled)
                     .fixedSize(horizontal: false, vertical: true)
 
-                if !firmware.installNote.isEmpty {
+                Label(
+                    "Install it from the buttons above. After the FM-1 restarts, use the maker guide for controls, presets and MIDI setup.",
+                    systemImage: "book.closed"
+                )
+                .font(.callout)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+
+                VStack(alignment: .leading, spacing: 6) {
+                    if firmware.manualIsImage {
+                        Text("The maker guide is an image. Open it online below.")
+                            .font(.callout)
+                            .foregroundStyle(.secondary)
+                    } else if firmware.manualURLValue != nil {
+                        switch model.manualCache.state(for: firmware) {
+                        case .cached:
+                            Button {
+                                showCachedManual()
+                            } label: {
+                                Label("Read Offline Guide", systemImage: "book")
+                            }
+                            .buttonStyle(.bordered)
+                        case .downloading:
+                            HStack(spacing: 6) {
+                                ProgressView().controlSize(.small)
+                                Text("Downloading maker guide…")
+                                    .font(.callout)
+                                    .foregroundStyle(.secondary)
+                            }
+                        case .failed(let message):
+                            Text(message)
+                                .font(.callout)
+                                .foregroundStyle(.red)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Button {
+                                Task { await downloadManual() }
+                            } label: {
+                                Label("Retry Guide Download", systemImage: "arrow.clockwise")
+                            }
+                            .buttonStyle(.bordered)
+                        case .idle:
+                            Button {
+                                Task { await downloadManual() }
+                            } label: {
+                                Label("Download Guide for Offline", systemImage: "arrow.down.doc")
+                            }
+                            .buttonStyle(.bordered)
+                        }
+                    } else {
+                        Text("No maker guide is listed in the catalogue. Use the maker's page or repository below for controls.")
+                            .font(.callout)
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+
+                    if let manualURL = firmware.manualURLValue {
+                        Link("Open Maker Guide Online", destination: manualURL)
+                    }
+                    if let playURL = URL(string: firmware.playURL), !firmware.playURL.isEmpty {
+                        Link("Try It in the Browser", destination: playURL)
+                    }
+                    if let editorURL = URL(string: firmware.editorURL), !firmware.editorURL.isEmpty {
+                        Link("Open the Editor", destination: editorURL)
+                    }
+                    if let videoURL = URL(string: firmware.videoURL), !firmware.videoURL.isEmpty {
+                        Link("Watch a Demo", destination: videoURL)
+                    }
+                }
+
+                if let manualError {
+                    Label(manualError, systemImage: "exclamationmark.triangle")
+                        .font(.callout)
+                        .foregroundStyle(.red)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+
+            if !firmware.installNote.isEmpty {
+                Section("About") {
                     Label(firmware.installNote, systemImage: "exclamationmark.triangle")
                         .font(.callout)
                         .foregroundStyle(.secondary)
@@ -154,10 +235,7 @@ struct FirmwareDetailView: View {
                 linkRow("Release", "tag", firmware.releaseURL)
                 linkRow("Maker's Page", "globe", firmware.siteURL)
                 linkRow("Maker's Installer", "bolt.horizontal", firmware.installerURL)
-                linkRow("Play in Browser", "play.circle", firmware.playURL)
-                linkRow("Editor", "slider.horizontal.3", firmware.editorURL)
                 linkRow("Questions", "bubble.left", firmware.talkURL)
-                linkRow("Video", "film", firmware.videoURL)
             }
 
             Section("Before You Install") {
@@ -194,6 +272,30 @@ struct FirmwareDetailView: View {
             }
         }
         .formStyle(.grouped)
+        .sheet(isPresented: $showManual) {
+            DocumentSheet(title: "\(firmware.name) — Maker Guide", text: manualText ?? "")
+        }
+    }
+
+    private func showCachedManual() {
+        manualError = nil
+        guard let cached = model.manualCache.cachedText(for: firmware) else {
+            manualError = "The cached guide could not be read. Download it again."
+            return
+        }
+        manualText = cached
+        showManual = true
+    }
+
+    private func downloadManual() async {
+        manualError = nil
+        do {
+            manualText = try await model.manualCache.fetch(firmware)
+            showManual = true
+        } catch {
+            // ManualCache publishes the failure text in its state, which the
+            // Getting Started section renders with a Retry button.
+        }
     }
 
     @ViewBuilder

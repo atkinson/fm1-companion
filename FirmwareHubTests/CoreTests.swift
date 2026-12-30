@@ -40,7 +40,7 @@ enum TestResources {
 final class CatalogueTests: XCTestCase {
     func testCatalogueLoadsFromAppBundle() throws {
         let catalogue = try CatalogueLoader.load()
-        XCTAssertEqual(catalogue.schema, 1)
+        XCTAssertEqual(catalogue.schema, 2)
         XCTAssertEqual(catalogue.firmwares.count, 613)
         XCTAssertEqual(catalogue.source.license, "CC-BY-4.0")
         XCTAssertTrue(catalogue.source.url.contains("thefirmwarehub.com"))
@@ -949,12 +949,20 @@ final class CatalogueRefreshTests: XCTestCase {
         let data = try Data(contentsOf: rawCatalogueURL)
         let (catalogue, normalized) = try CatalogueRemoteNormalizer.normalize(data, snapshotOverride: "2026-12-27")
         XCTAssertEqual(catalogue.firmwares.count, 613)
+        XCTAssertEqual(catalogue.firmwares.filter { $0.manualURLValue != nil }.count, 305)
         XCTAssertEqual(catalogue.source.name, "The Firmware Hub")
         XCTAssertEqual(catalogue.source.license, "CC-BY-4.0")
         XCTAssertEqual(catalogue.firmwares.first?.id, "zp12")
         XCTAssertFalse(catalogue.source.attribution.isEmpty)
         XCTAssertNotNil(catalogue.stock)
         XCTAssertNoThrow(try JSONDecoder().decode(Catalogue.self, from: normalized))
+    }
+
+    func testBundledCatalogueIncludesMakerGuides() throws {
+        let catalogue = try CatalogueLoader.load()
+        let withGuides = catalogue.firmwares.filter { $0.manualURLValue != nil }
+        XCTAssertEqual(withGuides.count, 305)
+        XCTAssertNotNil(catalogue.firmwares.first(where: { $0.id == "jekyllhyde" })?.manualURLValue)
     }
 
     func testDuplicateFirmwareIDsAreRejected() throws {
@@ -1289,5 +1297,26 @@ final class FullFlashBackupGateTests: XCTestCase {
         XCTAssertEqual(store.verifiedFullFlashBackups.count, 1)
         XCTAssertTrue(store.hasVerifiedFullFlashBackup(for: "0011223344556677"))
         XCTAssertFalse(store.hasVerifiedFullFlashBackup(for: "8899AABBCCDDEEFF"))
+    }
+}
+
+@MainActor
+final class ManualCacheTests: XCTestCase {
+    func testHTMLExtractionKeepsGuideText() throws {
+        let html = "<html><body><h1>Getting started</h1><p>Hold OCT and turn the encoder.</p></body></html>"
+        let text = try ManualCache.extractedText(
+            from: Data(html.utf8),
+            contentType: "text/html; charset=utf-8",
+            url: URL(string: "https://example.com/guide")!
+        )
+        XCTAssertTrue(text.contains("Getting started"))
+        XCTAssertTrue(text.contains("Hold OCT"))
+    }
+
+    func testGitHubBlobLinksUseRawContent() {
+        let blob = URL(string: "https://github.com/maker/repo/blob/main/docs/GUIDE.md")!
+        let raw = ManualCache.readableURL(blob)
+        XCTAssertEqual(raw.host, "raw.githubusercontent.com")
+        XCTAssertEqual(raw.path, "/maker/repo/main/docs/GUIDE.md")
     }
 }

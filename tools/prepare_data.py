@@ -147,6 +147,7 @@ def normalize_firmware(fw: dict, order: int) -> dict:
         "editorURL": text(fw.get("editor")),
         "playURL": text(fw.get("play")),
         "videoURL": text(fw.get("video")),
+        "manualURL": text(fw.get("cheat")),
         "talkURL": text(fw.get("talk")),
         "cardURL": absolute_package(text(fw.get("card"))) if fw.get("card") else "",
         "color": text(fw.get("color")),
@@ -257,7 +258,7 @@ def main() -> int:
         }
 
     catalogue = {
-        "schema": 1,
+        "schema": 2,
         "snapshotDate": SNAPSHOT_DATE,
         "catalogUpdated": text(raw.get("updated")),
         "source": {

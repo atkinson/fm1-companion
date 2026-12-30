@@ -83,6 +83,7 @@ struct Firmware: Decodable, Identifiable, Hashable, Sendable {
     let editorURL: String
     let playURL: String
     let videoURL: String
+    let manualURL: String?
     let talkURL: String
     let cardURL: String
     let color: String
@@ -107,6 +108,16 @@ struct Firmware: Decodable, Identifiable, Hashable, Sendable {
     var packageURLValue: URL? {
         guard !packageURL.isEmpty else { return nil }
         return URL(string: packageURL)
+    }
+
+    var manualURLValue: URL? {
+        guard let manualURL, !manualURL.isEmpty else { return nil }
+        return URL(string: manualURL)
+    }
+
+    var manualIsImage: Bool {
+        guard let manualURLValue else { return false }
+        return ["png", "jpg", "jpeg", "gif", "webp"].contains(manualURLValue.pathExtension.lowercased())
     }
 
     var isInstallable: Bool {
@@ -322,6 +333,11 @@ enum CatalogueLoader {
             return bundled
         }
         guard let cachedDate = cached.snapshotDateValue else {
+            return bundled
+        }
+        guard cached.schema >= bundled.schema else {
+            // Older cached refreshes do not carry maker-guide URLs. Use the
+            // bundled snapshot until the next refresh writes the current schema.
             return bundled
         }
         if let bundledDate = bundled.snapshotDateValue, cachedDate < bundledDate {

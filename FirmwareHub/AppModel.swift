@@ -147,6 +147,7 @@ final class AppModel {
     let backupBackend: MFlasherBackend
     let backupStore: FM1BackupStore
     let unitRegistry: UnitRegistry
+    let manualCache: ManualCache
     let backupSession: BackupSession
     let restoreSession: RestoreSession
 
@@ -205,10 +206,12 @@ final class AppModel {
         let store = FM1BackupStore()
         let backend = MFlasherBackend()
         let unitRegistry = UnitRegistry()
+        let manualCache = ManualCache()
         self.midiSource = source
         self.monitor = monitor
         self.backupStore = store
         self.unitRegistry = unitRegistry
+        self.manualCache = manualCache
         self.favorites = favorites
         self.downloadQueue = downloadQueue
         self.backupBackend = backend
