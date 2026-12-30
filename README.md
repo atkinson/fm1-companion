@@ -18,7 +18,7 @@ The release is an **unsigned, ad-hoc-signed macOS app**. Apple has not notarized
 it, so macOS will warn you the first time it opens. Only download it from this
 repository, and check the SHA-256 published with the release.
 
-1. Download `FM1Companion-1.3.0-macOS.zip` from the
+1. Download `FM1Companion-1.3.1-macOS.zip` from the
    [releases page](https://github.com/atkinson/fm1-companion/releases/latest).
 2. Unzip it and drag `FM1Companion.app` into **Applications**.
 3. Control-click the app and choose **Open**, then **Open** again.
@@ -37,7 +37,7 @@ app once with the same command. Nothing else in the app needs this.
 You can verify the download before opening it:
 
 ```sh
-shasum -a 256 ~/Downloads/FM1Companion-1.3.0-macOS.zip
+shasum -a 256 ~/Downloads/FM1Companion-1.3.1-macOS.zip
 ```
 
 The release checksum is published in the release notes.

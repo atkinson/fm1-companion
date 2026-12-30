@@ -126,8 +126,9 @@ install. The package SHA-256 is checked again immediately before the write.
 3. Serve the running firmware's reads from the logical image until it asks for
    `0xE0000000`. This stages the package's own update loader.
 4. The FM-1 restarts. Wait up to 30 seconds for an identity beginning `ota-`.
-5. Refuse a loader outside the known family `ota-FM-1_9xx` (the stock rollback
-   is the one exception: it may use any FM-1 loader).
+5. Accept a loader whose identity is `ota-` plus the package product, or a
+   loader in the older `ota-FM-1_9xx` family. Refuse every other loader (the
+   stock rollback is the one exception: it may use any FM-1 loader).
 6. Send `start upgrade`, wait about 2 seconds.
 7. Serve the whole image until the loader asks for `0xF0000000`.
 8. The FM-1 reboots; wait up to 40 seconds for a non-loader identity.
@@ -143,7 +144,8 @@ resumed when the FM-1 is still in update mode.
 
 At the start of an install, the app looks for an update loader. If one exists:
 
-- with a known `ota-FM-1_9xx` identity, it writes the image directly;
+- with an `ota-` identity matching the package product, or a known
+  `ota-FM-1_9xx` identity, it writes the image directly;
 - for the official V15 rollback, any FM-1 loader is accepted;
 - otherwise it refuses and tells the visitor to finish that update with the
   updater that started it.

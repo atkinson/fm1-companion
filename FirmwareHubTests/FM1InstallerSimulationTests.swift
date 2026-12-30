@@ -72,6 +72,22 @@ final class FM1InstallerSimulationTests: XCTestCase {
         XCTAssertEqual(source.writtenImage, package.image)
     }
 
+    func testResumeWritesThroughThePackagesOwnLoader() async throws {
+        let package = makePackage(product: "FM-1_728")
+        let source = SimulatedFM1DeviceSource(
+            package: package,
+            finalIdentity: "FM-1_728",
+            state: .loader(FM1Identity.parse("ota-FM-1_728")!)
+        )
+
+        let result = try await install(source, package)
+
+        XCTAssertTrue(result.resumed)
+        XCTAssertEqual(result.identity, "FM-1_728")
+        XCTAssertEqual(source.stageRequests, 0)
+        XCTAssertEqual(source.writtenImage, package.image)
+    }
+
     func testStockRollbackMayUseItsOwnLoader() async throws {
         let package = makePackage(product: "FM-1_015")
         let source = SimulatedFM1DeviceSource(

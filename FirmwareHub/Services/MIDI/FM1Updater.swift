@@ -295,7 +295,7 @@ final class FM1Updater: @unchecked Sendable {
         emit(.device(loader.identity))
         log("Update loader \(loader.identity.text) is ready.")
 
-        try checkLoaderAllowed(loader.identity)
+        try checkLoaderAllowed(loader.identity, product: package.product)
         return try await write(loader, package: package, started: started, resumed: false, stageServed: stage.served)
     }
 
@@ -309,15 +309,17 @@ final class FM1Updater: @unchecked Sendable {
             loader.link.close()
             throw FM1InstallError.wrongDevice(found: loader.identity.text, expected: expectedModel)
         }
-        try checkLoaderAllowed(loader.identity)
+        try checkLoaderAllowed(loader.identity, product: package.product)
         emit(.device(loader.identity))
         emit(.phase(.writing, detail: "Resuming the interrupted install."))
         log("Found \(loader.identity.text) already in update mode; resuming.")
         return try await write(loader, package: package, started: started, resumed: true, stageServed: 0)
     }
 
-    private func checkLoaderAllowed(_ identity: FM1Identity) throws {
-        guard allowForeignLoader || identity.loaderIsKnownFamily else {
+    private func checkLoaderAllowed(_ identity: FM1Identity, product: String) throws {
+        guard allowForeignLoader
+            || identity.loaderIsKnownFamily
+            || identity.isLoader(forProduct: product) else {
             throw FM1InstallError.foreignLoader(identity.text)
         }
     }

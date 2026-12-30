@@ -106,7 +106,7 @@ xcodebuild -project FirmwareHub.xcodeproj \
 Build and package a release, including the docs beside the app:
 
 ```sh
-tools/package_release.sh 1.3.0
+tools/package_release.sh 1.3.1
 ```
 
 The app version in `MARKETING_VERSION` must match the script argument. The
@@ -380,7 +380,7 @@ The suite covers the parts that can be checked without an FM-1:
 - CoreMIDI client creation and endpoint discovery inside the sandboxed app host.
 
 ```text
-84 tests, 0 failures
+85 tests, 0 failures
 ```
 
 **Hardware status.** CoreMIDI detection, handshake, identity parsing and

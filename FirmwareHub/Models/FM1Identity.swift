@@ -34,6 +34,13 @@ struct FM1Identity: Hashable, Sendable, CustomStringConvertible {
         isUpdateLoader && text.range(of: #"^ota-FM-1_9\d\d$"#, options: [.regularExpression, .caseInsensitive]) != nil
     }
 
+    /// The loader staged by this exact package, e.g. `FM-1_728` stages
+    /// `ota-FM-1_728`. This is the safe general case; the 9xx rule above keeps
+    /// compatibility with the older SLOOP/Felucca loaders.
+    func isLoader(forProduct product: String) -> Bool {
+        isUpdateLoader && text.caseInsensitiveCompare("ota-\(product)") == .orderedSame
+    }
+
     static func parse(_ text: String) -> FM1Identity? {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let underscore = trimmed.lastIndex(of: "_") else { return nil }
